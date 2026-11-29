@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-11-29T14:05:38+00:00",
+ "maj": "2026-11-29T15:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "efd756497fad",
+   "titre": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "lien": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "source": "BleepingComputer",
+   "date": "2026-11-29T14:20:29+00:00",
+   "extrait": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their…",
+   "tags": []
+  },
   {
    "id": "259243c742ec",
    "titre": "College Board confirms data breach after unauthorized password changes",
@@ -3346,18 +3355,6 @@
    "tags": [
     "Fuite de données",
     "Windows"
-   ]
-  },
-  {
-   "id": "8a105e0775f8",
-   "titre": "SkillEvaluator - Vos skills IA ont peut-être un YAML pété ?",
-   "lien": "https://korben.info/skillevaluator-nvidia-skills-agents.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-18T15:10:16+00:00",
-   "extrait": "SkillEvaluator, l'outil open source de NVIDIA, évalue les skills d'agents IA en trois étages. Testé sur mes douze skills : un YAML cassé noté A, et des skills que l'agent oublie souvent de charger.",
-   "tags": [
-    "IA",
-    "Outil"
    ]
   }
  ]
