@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-11-29T15:05:38+00:00",
+ "maj": "2026-11-29T16:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "00939d404eda",
+   "titre": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "lien": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "source": "BleepingComputer",
+   "date": "2026-11-29T15:16:42+00:00",
+   "extrait": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "efd756497fad",
    "titre": "Webz.io launches self-service dark web APIs with free monthly credits",
@@ -3343,18 +3354,6 @@
    "tags": [
     "CVE",
     "Faille"
-   ]
-  },
-  {
-   "id": "4d21e756021a",
-   "titre": "Microsoft’s Agent Framework PyPI package compromised to steal credentials",
-   "lien": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/",
-   "source": "BleepingComputer",
-   "date": "2026-11-18T16:58:42+00:00",
-   "extrait": "Hackers compromised Microsoft's official Agent Framework Python package on PyPI, publishing two malicious versions designed to steal cloud credentials and other sensitive information from…",
-   "tags": [
-    "Fuite de données",
-    "Windows"
    ]
   }
  ]

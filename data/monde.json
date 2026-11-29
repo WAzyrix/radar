@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-11-29T15:05:38+00:00",
+ "maj": "2026-11-29T16:05:41+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,12 +22,245 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "ee37e7d62c56",
+   "titre": "Le knafeh, une douceur palestinienne croustillante et fondante",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261129-le-knafeh-une-douceur-palestinienne-croustillante-et-fondante",
+   "source": "France 24",
+   "date": "2026-11-29T16:02:34+00:00",
+   "extrait": "Le knafeh est un dessert emblématique de la pâtisserie orientale, à base de fromage. Il séduit par son mélange de textures croustillantes et fondantes et se déguste à toute heure de la journée.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "699176909455",
+   "titre": "Élections en Espagne en direct : participation record, la droite espère un retour au pouvoir",
+   "lien": "https://www.france24.com/fr/europe/20261129-elections-legislatives-espagne-2026-direct-resultats",
+   "source": "France 24",
+   "date": "2026-11-29T16:02:03+00:00",
+   "extrait": "Huit ans après son arrivée au pouvoir, le leader socialiste Pedro Sanchez a convoqué des élections législatives anticipées ce dimanche 29 novembre 2026. Crise du logement, grève générale…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "b47334a5985e",
+   "titre": "Espagne : \"Nous risquons de revenir plusieurs décennies en arrière\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261129-espagne-nous-risquons-de-revenir-plusieurs-d%C3%A9cennies-en-arri%C3%A8re",
+   "source": "France 24",
+   "date": "2026-11-29T15:56:58+00:00",
+   "extrait": "Journée électorale en Espagne. Les élections législatives anticipées ont été convoquées par le Premier ministre Pedro Sanchez. Notre correspondante Maude Petit-Jové témoigne d'une forte…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "2acc8ac7a0ff",
+   "titre": "Gaza : \"Aucune preuve\" que les deux employés de MSF tués étaient membres du Hamas (MSF)",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261129-gaza-aucune-preuve-que-les-deux-employ%C3%A9s-de-msf-tu%C3%A9s-%C3%A9taient-membres-du-hamas-msf",
+   "source": "France 24",
+   "date": "2026-11-29T15:54:31+00:00",
+   "extrait": "Notre invitée, Amande Bazerolle, responsable des opérations d'urgence en Palestine pour Médecins sans frontières (MSF), réagit à la mort de deux employés de l'ONG dans une frappe de l'armée…",
+   "tags": [
+    "Conflits",
+    "Justice"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "8738a182e308",
+   "titre": "Open: This is \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
+   "lien": "https://www.cbsnews.com/video/open-this-is-face-the-nation-with-margaret-brennan-nov-29-2026/",
+   "source": "CBS News",
+   "date": "2026-11-29T15:47:50+00:00",
+   "extrait": "This week on \"Face the Nation with Margaret Brennan,\" Sen. Chris Van Hollen discusses his challenge to Democratic leader Sen. Chuck Schumer, as well as Jensen Huang's upcoming testimony before a…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "83678817d42e",
+   "titre": "Golfers return to East Potomac after storm despite Trump comments",
+   "lien": "https://www.cbsnews.com/news/east-potomac-golf-course-trump-storm/",
+   "source": "CBS News",
+   "date": "2026-11-29T15:46:16+00:00",
+   "extrait": "Golfers were back on the links this weekend at Washington, D.C.'s East Potomac Park despite President Trump's claim that the public course was \"totally wiped out\" by a powerful storm.",
+   "tags": [
+    "Politique",
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "beaad7ceabfc",
+   "titre": "Manifestation contre les violences faites aux femmes : le collectif Nous vivrons, qui combat l’antisémitisme, porte plainte contre le service d’ordre de la CGT",
+   "lien": "https://www.lemonde.fr/societe/article/2026/11/29/manifestation-contre-les-violences-faites-aux-femmes-le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt_6816357_3224.html",
+   "source": "Le Monde",
+   "date": "2026-11-29T15:46:15+00:00",
+   "extrait": "Le syndicat, qui avait appelé à manifester, samedi, à Paris avec le collectif d’associations Grève féministe, s’est dit « scandalisé » de l’attitude de Nous vivrons, dont des membres ont voulu…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "b5fc3e78fc4a",
+   "titre": "Grèce : plus d'un millier de migrants secourus au large de la Crète",
+   "lien": "https://www.france24.com/fr/europe/20261129-gr%C3%A8ce-plus-de-1-000-migrants-sauvetage-large-de-la-cr%C3%AAte-m%C3%A9diterrann%C3%A9e",
+   "source": "France 24",
+   "date": "2026-11-29T15:33:01+00:00",
+   "extrait": "Plus d'un millier de migrants ont été secourus ce week-end lors d'opérations de sauvetage menées au large de la Crète, et deux personnes ont été retrouvées mortes. La plus grande île de Grèce est…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "c20c92107e05",
    "titre": "This week on \"Sunday Morning\" (Nov. 29)",
    "lien": "https://www.cbsnews.com/news/this-week-on-sunday-morning-nov-29-2026/",
    "source": "CBS News",
-   "date": "2026-11-29T15:05:16+00:00",
+   "date": "2026-11-29T15:32:03+00:00",
    "extrait": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "f42ca5405747",
+   "titre": "Israël : la justice va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première",
+   "lien": "https://www.lemonde.fr/international/article/2026/11/29/israel-la-justice-va-demander-la-peine-de-mort-contre-le-meurtrier-palestinien-presume-d-un-colon-une-premiere_6816356_3210.html",
+   "source": "Le Monde",
+   "date": "2026-11-29T15:30:55+00:00",
+   "extrait": "Il s’agit du premier acte d’accusation déposé en Israël depuis l’entrée en vigueur d’une loi, décriée, en mai, sous l’impulsion du ministre sortant de la sécurité intérieure, Itamar Ben Gvir, figure…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "14d3af432395",
+   "titre": "Nature: North Carolina's Blue Ridge Parkway",
+   "lien": "https://www.cbsnews.com/video/nature-north-carolinas-blue-ridge-parkway/",
+   "source": "CBS News",
+   "date": "2026-11-29T15:30:17+00:00",
+   "extrait": "We leave you this Sunday morning with the sights and sound of fall along North Carolina's Blue Ridge Parkway. Videographer: Charles Schultz.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "c1396fc288e7",
+   "titre": "A Taïwan, les élections locales confirment la progression du DPP, opposé à Pekin",
+   "lien": "https://www.lemonde.fr/international/article/2026/11/29/a-taiwan-les-elections-locales-confirment-la-progression-du-dpp-oppose-a-pekin_6816355_3210.html",
+   "source": "Le Monde",
+   "date": "2026-11-29T15:30:03+00:00",
+   "extrait": "Le Parti démocrate progressiste, au gouvernement depuis 2016, a progressé sans cependant parvenir, lors du scrutin du 28 novembre, à remporter les mairies emblématiques de Taipei et de New Taipei…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "287928bac98f",
+   "titre": "France-Afrique du Sud : qui remportera le premier Championnat des nations ? Suivez la finale avec nous",
+   "lien": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/direct-france-afrique-du-sud-qui-remportera-le-premier-championnat-des-nations-suivez-la-finale-avec-nous_8302800.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-11-29T15:30:01+00:00",
+   "extrait": "Le XV de France défie les Springboks, dimanche, à Twickenham (Londres) pour un match de gala qui se conclura par une remise de trophée.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "c62a57c642a1",
+   "titre": "Photos of the week",
+   "lien": "https://www.cbsnews.com/video/photos-of-the-week-112926/",
+   "source": "CBS News",
+   "date": "2026-11-29T15:24:14+00:00",
+   "extrait": "\"Sunday Morning\" looks at some of the most evocative images captured the week of Nov. 22-28, 2026.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "45fb3a51cca9",
+   "titre": "Basket weaver Jeremy Frey on his \"compulsive art\"",
+   "lien": "https://www.cbsnews.com/video/basket-weaver-jeremy-frey-on-his-compulsive-art/",
+   "source": "CBS News",
+   "date": "2026-11-29T15:24:09+00:00",
+   "extrait": "A member of the Passamaquoddy tribe in Maine, Jeremy Frey is one of the country's top basket weavers, and the recipient of a so-called MacArthur \"genius grant.\" Correspondent Martha Teichner watches…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "b48066331288",
+   "titre": "La mobilisation sociale du 1er décembre n'aura \"pas d'impact\" sur les transports, selon la SNCF et la RATP",
+   "lien": "https://www.franceinfo.fr/economie/greve/la-mobilisation-sociale-du-1er-decembre-n-aura-pas-d-impact-sur-les-transports-selon-la-sncf-et-la-ratp_8305848.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-11-29T15:15:38+00:00",
+   "extrait": "Une journée de manifestations de fonctionnaires et de salariés est prévue pour réclamer de meilleurs salaires.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "e9507392dd27",
+   "titre": "Gardien de légende, Manuel Neuer annonce son intention de prendre sa retraite à l'issue de la saison",
+   "lien": "https://www.franceinfo.fr/sports/foot/bayern-munich/gardien-de-legende-manuel-neuer-annonce-son-intention-de-prendre-sa-retraite-a-l-issue-de-la-saison_8305857.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-11-29T15:15:07+00:00",
+   "extrait": "Le champion du monde 2014 a annoncé la nouvelle dimanche alors qu'il est actuellement blessé au pied.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "da328f700616",
+   "titre": "New book recommendations from The Reader and \"Sunday Morning\"",
+   "lien": "https://www.cbsnews.com/news/new-book-recommendations-from-the-reader-fall-2026/",
+   "source": "CBS News",
+   "date": "2026-11-29T15:13:46+00:00",
+   "extrait": "Washington Monthly's online resource for book lovers offers recommendations on new releases by some of the world's top writers.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "18a79624993f",
+   "titre": "New book recommendations from The Reader (Nov. 29)",
+   "lien": "https://www.cbsnews.com/video/new-book-recommendations-from-the-reader-nov-29-2026/",
+   "source": "CBS News",
+   "date": "2026-11-29T15:13:09+00:00",
+   "extrait": "Washington Monthly's online resource for book lovers offers recommendations on new releases by some of the world's top writers.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "1e368a7c5220",
+   "titre": "\"Behemoth!\" star Pedro Pascal on the people who believed in him",
+   "lien": "https://www.cbsnews.com/news/behemoth-star-pedro-pascal-on-the-people-who-believed-in-him/",
+   "source": "CBS News",
+   "date": "2026-11-29T15:12:00+00:00",
+   "extrait": "The star of \"The Mandalorian\" talks about the friends and loved ones who supported him during his starving-actor days, and how he prepared for his role in \"Behemoth!,\" a world-class cellist…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "8c6e7a18d41c",
+   "titre": "Extended interview: Pedro Pascal on \"Behemoth!\"",
+   "lien": "https://www.cbsnews.com/video/extended-interview-pedro-pascal-on-behemoth/",
+   "source": "CBS News",
+   "date": "2026-11-29T15:10:09+00:00",
+   "extrait": "In this web exclusive, actor Pedro Pascal talks with correspondent Tracy Smith about playing a master cellist in his new film, \"Behemoth!,\" which he called his scariest role to date. He also…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "dddebdcd259b",
+   "titre": "\"Behemoth!\" star Pedro Pascal on the people who believed in him",
+   "lien": "https://www.cbsnews.com/video/behemoth-star-pedro-pascal/",
+   "source": "CBS News",
+   "date": "2026-11-29T15:08:08+00:00",
+   "extrait": "From \"Game of Thrones,\" \"The Last of Us\" and \"The Mandalorian,\" to the new film \"Behemoth!,\" Pedro Pascal has proved he's up for any challenge on screen. He talks with correspondent Tracy Smith…",
    "tags": [],
    "zone": "usa"
   },
@@ -78,18 +311,6 @@
     "Sport"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "b48066331288",
-   "titre": "La mobilisation sociale du 1er décembre n'aura \"pas d'impact\" sur les transports, selon la SNCF et la RATP",
-   "lien": "https://www.franceinfo.fr/economie/greve/la-mobilisation-sociale-du-1er-decembre-n-aura-pas-d-impact-sur-les-transports-selon-la-sncf-et-la-ratp_8305848.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-29T14:49:35+00:00",
-   "extrait": "Une journée de manifestations de fonctionnaires et de salariés est prévue pour réclamer de meilleurs salaires.",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
   },
   {
    "id": "7e84a70e910f",
@@ -148,6 +369,19 @@
    "zone": "usa"
   },
   {
+   "id": "0e4582bf1133",
+   "titre": "De champion de natation à Vesoul à propagandiste de l'Etat islamique en Syrie : le jihadiste français Romain Garnier condamné à perpétuité par la justice irakienne",
+   "lien": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/haute-saone/vesoul/de-champion-de-natation-a-propagandiste-de-daesh-le-djihadiste-romain-garnier-parti-de-vesoul-vers-la-syrie-est-condamne-a-perpetuite-par-la-justice-irakienne-3457988.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-11-29T14:45:29+00:00",
+   "extrait": "Originaire de Vesoul en Haute-Saône et devenu une voix clé de la propagande de l'État islamique, Romain Garnier a été condamné le 26 novembre 2026 à la réclusion à perpétuité par un tribunal en…",
+   "tags": [
+    "Politique",
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "4e8f0fa0b0cb",
    "titre": "Israel's Netanyahu meets opposition leader to discuss unity government",
    "lien": "https://www.cbsnews.com/news/israel-netanyahu-meets-opposition-leader-discuss-forming-unity-government/",
@@ -180,6 +414,18 @@
     "Sport"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "277f6b634ae5",
+   "titre": "EN DIRECT, France-Afrique du Sud : suivez la finale du Championnat des nations de rugby",
+   "lien": "https://www.lemonde.fr/sport/live/2026/11/29/en-direct-france-afrique-du-sud-suivez-la-finale-du-championnat-des-nations-de-rugby_6816350_3242.html",
+   "source": "Le Monde",
+   "date": "2026-11-29T14:40:11+00:00",
+   "extrait": "Deux semaines après les avoir battus, le XV de France affronte, dimanche à Twickenham (Royaume-Uni), les Springboks en finale de la nouvelle compétition. Avec, à la clé, un premier titre planétaire…",
+   "tags": [
+    "Sport"
+   ],
+   "zone": "france"
   },
   {
    "id": "ce61c938d6af",
@@ -287,26 +533,16 @@
   },
   {
    "id": "6dead00c43de",
-   "titre": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+   "titre": "Switzerland votes to ease strict arms export rules",
    "lien": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-11-29T14:09:46+00:00",
-   "extrait": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+   "extrait": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
    "tags": [
     "Politique",
     "Conflits"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "da328f700616",
-   "titre": "New book recommendations from The Reader and \"Sunday Morning\"",
-   "lien": "https://www.cbsnews.com/news/new-book-recommendations-from-the-reader-fall-2026/",
-   "source": "CBS News",
-   "date": "2026-11-29T14:07:17+00:00",
-   "extrait": "Washington Monthly's online resource for book lovers offers recommendations on new releases by some of the world's top writers.",
-   "tags": [],
-   "zone": "usa"
   },
   {
    "id": "5dbd6423092c",
@@ -332,6 +568,16 @@
     "Conflits",
     "Justice"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "c6cc6f8dbc52",
+   "titre": "Pour ou contre la vidéoprotection ? Les habitants de Quimperlé invités à se prononcer par référendum",
+   "lien": "https://france3-regions.franceinfo.fr/bretagne/finistere/quimper/pour-ou-contre-la-videoprotection-les-habitants-de-quimperle-invites-a-se-prononcer-par-referendum-3457955.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-11-29T13:57:14+00:00",
+   "extrait": "Ce dimanche 29 novembre, la ville de Quimperlé organise un référendum sur l'installation de caméras de vidéoprotection. 9000 habitants sont invités à donner leur avis sur la question.",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -416,6 +662,18 @@
    "zone": "france"
   },
   {
+   "id": "34c5c855af80",
+   "titre": "Pour le droit de vote à 16 ans, l’appel des lycéens au gouvernement : « Accorder ce droit, c’est montrer à la France et au monde entier que vous faites confiance à notre génération »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/11/29/l-appel-des-lyceens-au-gouvernement-pour-le-droit-de-vote-a-16-ans-accorder-ce-droit-c-est-montrer-a-la-france-et-au-monde-entier-que-vous-faites-confiance-a-notre-generation_6816345_3232.html",
+   "source": "Le Monde",
+   "date": "2026-11-29T13:23:28+00:00",
+   "extrait": "Des lycéens de toute la France, sous l’impulsion de l’Union syndicale lycéenne, appuyés par un collectif issu du monde de la recherche, de l’enseignement et de la société civile, réclament, dans une…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "311198e74b7a",
    "titre": "\"En dessous de 5 degrés, on a 40 % d'autonomie en moins\" : quand nos batteries prennent froid",
    "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/en-dessous-de-5-degres-on-a-40-d-autonomie-en-moins-quand-nos-batteries-prennent-froid_8305791.html#xtor=RSS-3-[lestitres]",
@@ -456,6 +714,18 @@
    "date": "2026-11-29T13:00:22+00:00",
    "extrait": "« Remue-ménages ». Synonyme à la fois de renoncement et de nouveau départ, un déménagement n’est jamais anodin. Quand Jonathan, 44 ans, se sépare de sa compagne restée dans leur maison, ce père de…",
    "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "9bb079aa5385",
+   "titre": "Le monde agricole cherche à peser dans les négociations entre distributeurs et industriels : « Nous voulons savoir qui nous ment le plus »",
+   "lien": "https://www.lemonde.fr/economie/article/2026/11/29/le-monde-agricole-cherche-a-peser-dans-les-negociations-entre-distributeurs-et-industriels-nous-voulons-savoir-qui-nous-ment-le-plus_6816341_3234.html",
+   "source": "Le Monde",
+   "date": "2026-11-29T13:00:04+00:00",
+   "extrait": "A l’approche des négociations sur les prix des produits alimentaires dans la grande distribution, le secteur agricole craint une année 2027 très compliquée pour ses revenus. Les syndicats…",
+   "tags": [
+    "Économie"
+   ],
    "zone": "france"
   },
   {
@@ -1106,6 +1376,18 @@
    "zone": "monde"
   },
   {
+   "id": "465a83c0d505",
+   "titre": "🔴 Espagne : les bureaux de vote ouvrent pour les législatives anticipées, l'extrême droite aux portes au pouvoir",
+   "lien": "https://www.france24.com/fr/europe/20261128-espagne-les-%C3%A9lecteurs-appel%C3%A9s-aux-urnes-ce-dimanche-pour-des-l%C3%A9gislatives-d%C3%A9cisives",
+   "source": "France 24",
+   "date": "2026-11-29T08:17:18+00:00",
+   "extrait": "",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "e9c65652c23d",
    "titre": "\"On n'a pas vraiment encore payé la note dans les rayons\", avertit l'association de consommateurs Que Choisir Ensemble à propos de l'inflation sur les produits alimentaires",
    "lien": "https://www.franceinfo.fr/economie/inflation/on-n-a-pas-vraiment-encore-paye-la-note-dans-les-rayons-avertit-l-association-de-consommateurs-que-choisir-ensemble-a-propos-de-l-inflation-sur-les-produits-alimentaires_8305500.html#xtor=RSS-3-[lestitres]",
@@ -1575,6 +1857,18 @@
    "zone": "france"
   },
   {
+   "id": "7bbb461f0945",
+   "titre": "Marine Le Pen rattrapée par l’antisémitisme de son parti et l’affairisme de ses vieux amis de la « GUD connexion »",
+   "lien": "https://www.lemonde.fr/politique/article/2026/11/29/marine-le-pen-rattrapee-par-l-antisemitisme-de-son-parti-et-l-affairisme-de-ses-vieux-amis-de-la-gud-connexion_6816227_823448.html",
+   "source": "Le Monde",
+   "date": "2026-11-29T04:30:09+00:00",
+   "extrait": "La candidate du RN à l’élection présidentielle 2027 n’a pas fondamentalement bouleversé le parti hérité de son père, que ce soit sur l’antisémitisme, ou l’inventivité financière, n’opérant ni…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "5a7eab2b7c94",
    "titre": "Los Angeles hit by 5.0 magnitude earthquake, multiple aftershocks",
    "lien": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/",
@@ -1915,18 +2209,6 @@
     "Économie"
    ],
    "zone": "france"
-  },
-  {
-   "id": "465a83c0d505",
-   "titre": "Législatives en Espagne : participation record à la mi-journée dans un vote décisif pour Sanchez",
-   "lien": "https://www.france24.com/fr/europe/20261128-espagne-les-%C3%A9lecteurs-appel%C3%A9s-aux-urnes-ce-dimanche-pour-des-l%C3%A9gislatives-d%C3%A9cisives",
-   "source": "France 24",
-   "date": "2026-11-28T23:43:29+00:00",
-   "extrait": "Les bureaux de vote ont ouvert dimanche en Espagne pour des élections législatives anticipées au cours desquelles le Premier ministre socialiste Pedro Sanchez va tenter de déjouer les pronostics…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
   },
   {
    "id": "41d62131375e",
@@ -3154,286 +3436,6 @@
     "Politique"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "a986d8aedcdc",
-   "titre": "La rapporteure de l'ONU Francesca Albanese refoulée par le Costa Rica",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261128-la-rapporteure-de-l-onu-francesca-albanese-refoul%C3%A9e-par-le-costa-rica",
-   "source": "France 24",
-   "date": "2026-11-28T15:08:33+00:00",
-   "extrait": "La rapporteure de l'ONU pour les Palestiniens, Francesca Albanese, est en partance samedi 28 novembre pour le Mexique après s'être vue interdire l'entrée au Costa Rica pour de soi-disant liens avec…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "e649f8a4fbd4",
-   "titre": "En Allemagne, un parti de gauche radicale assume une collaboration ponctuelle avec l’AfD",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/28/en-allemagne-un-parti-de-gauche-radicale-assume-une-collaboration-ponctuelle-avec-l-afd_6816119_3210.html",
-   "source": "Le Monde",
-   "date": "2026-11-28T15:05:58+00:00",
-   "extrait": "Le parti d’extrême droite Alternative pour l’Allemagne (AfD) est arrivée largement en tête des élections régionales au début de septembre en Saxe-Anhalt, mais il lui a manqué trois sièges pour…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "0b92846e6f36",
-   "titre": "Élections en Espagne : sous Sanchez, les salaires en hausse, les prix aussi",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261128-%C3%A9lections-en-espagne-sous-sanchez-les-salaires-en-hausse-les-prix-aussi",
-   "source": "France 24",
-   "date": "2026-11-28T15:02:30+00:00",
-   "extrait": "L'Espagne retient son souffle ce samedi 28 novembre, à la veille d'élections décisives dans lesquelles le socialiste Pedro Sanchez joue son maintien à la tête du gouvernement face à une droite…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "6dd69aac9ebd",
-   "titre": "Le Liban plaide pour une extension temporaire du mandat de la Finul",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/28/le-liban-plaide-pour-une-extension-temporaire-du-mandat-de-la-finul_6816118_3210.html",
-   "source": "Le Monde",
-   "date": "2026-11-28T15:00:14+00:00",
-   "extrait": "Des tractations ont commencé au Conseil de sécurité, à New York, concernant la Force intérimaire des Nations unies au Liban, dont le mandat prend fin le 31 décembre. Beyrouth espère qu’une…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "ac91025b4c9a",
-   "titre": "Fuites de Beauvau vers le RN : Ambroise de Rancourt, l’émissaire de Marine Le Pen auprès des grands patrons et de la haute fonction publique",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/28/fuites-de-beauvau-vers-le-rn-ambroise-de-rancourt-le-missi-dominici-de-marine-le-pen-aupres-des-grands-patrons-et-de-la-haute-fonction-publique_6816116_823448.html",
-   "source": "Le Monde",
-   "date": "2026-11-28T14:52:22+00:00",
-   "extrait": "Les échanges de l’énarque de 39 ans, mélenchoniste déçu, avec l’ex-préfet du Loiret Hugues Moutouh ont provoqué la perquisition de son domicile et de son bureau, d’où il coordonne le programme…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "da6240d6e34f",
-   "titre": "\"Je ne comprenais pas ce qu'était la Syrie\" : le fils d'Emilie König raconte au tribunal l'absence de sa mère partie rejoindre l'Etat Islamique",
-   "lien": "https://france3-regions.franceinfo.fr/bretagne/morbihan/lorient/je-ne-comprenais-pas-ce-qu-etait-la-syrie-a-la-barre-le-fils-d-emilie-konig-raconte-l-absence-de-sa-mere-partie-rejoindre-l-etat-islamique-3457532.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-28T14:51:54+00:00",
-   "extrait": "Le fils aîné d'Emilie König avait 8 ans quand sa mère est partie en Syrie. Devenu adulte, il a raconté à la barre l'absence de celle qui est jugée devant la cour d'assises spéciale de Paris. Elle…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "17d28a2d37f3",
-   "titre": "En Albanie, des milliers de personnes manifestent contre le pouvoir ; de nouveaux heurts avec la police à Tirana",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/28/en-albanie-des-milliers-de-personnes-manifestent-contre-le-pouvoir-de-nouveaux-heurts-avec-la-police-a-tirana_6816115_3210.html",
-   "source": "Le Monde",
-   "date": "2026-11-28T14:46:10+00:00",
-   "extrait": "La police albanaise a fait usage de gaz lacrymogènes et de canons à eau dans la capitale, où des manifestants ont attaqué des bâtiments officiels. Selon le ministère de la santé, huit personnes ont…",
-   "tags": [
-    "Conflits",
-    "Justice",
-    "Santé"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "7b44856120ae",
-   "titre": "Plus de 500 000 cartouches de protoxyde d'azote saisies dans un entrepôt en Seine-Saint-Denis",
-   "lien": "https://www.franceinfo.fr/faits-divers/police/plus-de-500-000-cartouches-de-protoxyde-d-azote-saisies-dans-un-entrepot-en-seine-saint-denis_8304681.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-28T14:45:28+00:00",
-   "extrait": "\"Nous le savons, la consommation de protoxyde d’azote est nocive. Luttons contre ce fléau !\" a déclaré le ministre de l'Intérieur sur le réseau social X.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "33c39563c75e",
-   "titre": "Afghan women in U.S. fear returning to Taliban rule",
-   "lien": "https://www.cbsnews.com/news/afghan-women-us-deportation-threat-taliban/",
-   "source": "CBS News",
-   "date": "2026-11-28T14:42:42+00:00",
-   "extrait": "The threat of imminent deportation may have subsided, but some Afghan women who fled Taliban rule still face anxiety and legal limbo in America.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "9c6ac3260f76",
-   "titre": "Enarque, pianiste, stratège... Qui est Ambroise de Rancourt, soupçonné d’être le principal destinataire des fuites au profit du Rassemblement national ?",
-   "lien": "https://www.franceinfo.fr/politique/front-national/enarque-pianiste-stratege-qui-est-ambroise-de-rancourt-soupconne-d-etre-le-principal-destinataire-des-fuites-au-profit-du-rassemblement-national_8304378.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-28T14:34:56+00:00",
-   "extrait": "L'ancien directeur de cabinet de Marine Le Pen a été chargé de coordonner le programme présidentiel du parti d'extrême droite pour 2027. Il est suspecté d'avoir été le destinataire d'informations…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "fb398fd43b21",
-   "titre": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-   "lien": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-   "source": "NPR",
-   "date": "2026-11-28T14:28:45+00:00",
-   "extrait": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "49872bc62db0",
-   "titre": "Incidents lors d'OM-Levski Sofia : l'entraîneur Bruno Genesio condamne \"les violences\" et pointe les \"provocations inadmissibles\" de supporters bulgares",
-   "lien": "https://www.franceinfo.fr/sports/foot/ligue-europa/incidents-lors-d-om-levski-sofia-l-entraineur-bruno-genesio-condamne-les-violences-et-pointe-les-provocations-inadmissibles-de-supporters-bulgares_8304726.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-28T14:25:28+00:00",
-   "extrait": "Pour le coach phocéen, le comportement de certains supporters bulgares \"n'a pas sa place dans une enceinte de foot, comme dans la vie de tous jours\".",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "bff438bf6ab9",
-   "titre": "Cinq euros par jour de prison : le Sénat vote en faveur d’une contribution pour les détenus",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/28/cinq-euros-par-jour-de-prison-le-senat-vote-en-faveur-d-une-contribution-pour-les-detenus_6816114_823448.html",
-   "source": "Le Monde",
-   "date": "2026-11-28T14:19:01+00:00",
-   "extrait": "Cette « contribution forfaitaire aux frais d’incarcération », proposée par plusieurs sénateurs Les Républicains, cible tous les détenus exécutant une condamnation définitive qui travaillent ou qui…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "f8c91af96659",
-   "titre": "Mexique : premiers résultats positifs pour la politique sécuritaire de la présidente Claudia Sheinbaum",
-   "lien": "https://www.lemonde.fr/international/article/2026/11/28/mexique-premiers-resultats-positifs-pour-la-politique-securitaire-de-la-presidente-claudia-sheinbaum_6816113_3210.html",
-   "source": "Le Monde",
-   "date": "2026-11-28T14:12:34+00:00",
-   "extrait": "Le 20 novembre, les forces spéciales mexicaines ont réussi à capturer le narcotrafiquant « El Chapo Isidro », un des dix fugitifs les plus recherchés par les Etats-Unis. Un succès pour la cheffe de…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "6dbc53c88b11",
-   "titre": "Salon du livre de Montreuil : \"Avec le théâtre jeunesse, les enfants sont davantage impliqués dans la lecture\"",
-   "lien": "https://www.franceinfo.fr/culture/livres/salon-du-livre-et-de-la-presse-jeunesse-de-montreuil/salon-du-livre-de-montreuil-avec-le-theatre-jeunesse-les-enfants-sont-davantage-impliques-dans-la-lecture_8304390.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-28T14:11:48+00:00",
-   "extrait": "La sélection 2026 des Pépites du salon compte \"Kingsland\" de Sophie Merceron, une pièce de théâtre pour adolescents. Rencontre avec son éditeur Espaces 34. pour évoquer le genre.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "a7161e835424",
-   "titre": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "lien": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-11-28T14:10:01+00:00",
-   "extrait": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "c99829cd5853",
-   "titre": "Bronson Reed, star du catch, est mort à 38 ans « à la suite de complications médicales », quelques semaines après un combat à Riyad",
-   "lien": "https://www.lemonde.fr/disparitions/article/2026/11/28/bronson-reed-star-du-catch-est-mort-a-38-ans-a-la-suite-de-complications-medicales-quelques-semaines-apres-un-combat-a-riyad_6816112_3382.html",
-   "source": "Le Monde",
-   "date": "2026-11-28T14:06:37+00:00",
-   "extrait": "La World Wrestling Entertainment (WWE), la principale ligue de la discipline aux Etats-Unis, a rendu hommage au catcheur australien en le qualifiant de « figure emblématique de la WWE (…). Mais…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "2b2c3dadc21c",
-   "titre": "\"Macbett\" de Ionesco au théâtre Juliette Récamier : le roi, le général et la sorcière ou les ambitions contrariées",
-   "lien": "https://www.franceinfo.fr/culture/spectacles/theatre/macbett-de-ionesco-au-theatre-juliette-recamier-le-roi-le-general-et-la-sorciere-ou-les-ambitions-contrariees_8301612.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-28T14:05:19+00:00",
-   "extrait": "La pièce créée en 1972, adaptée et mise en scène par Jérémie Le Louët, résonne fort avec l'actualité. \"Macbett\", une farce tragique et efficace. Jusqu'au 20 décembre.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "2766cfbd1149",
-   "titre": "Ukraine : Melania Trump coordonne le retour de neuf enfants",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261128-ukraine-melania-trump-coordonne-le-retour-de-neuf-enfants",
-   "source": "France 24",
-   "date": "2026-11-28T14:04:09+00:00",
-   "extrait": "Neuf enfants ont retrouvé leur famille dans le nord de l'Ukraine. Certains d'entre eux n'avaient pas vu leurs proches depuis des années. Ces retrouvailles ont été coordonnées par la Première dame…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "fdb712a62061",
-   "titre": "The Mansion Above Dale Hollow Lake | Post Mortem",
-   "lien": "https://www.cbsnews.com/video/112826-48-hours-post-mortem-episode-6/",
-   "source": "CBS News",
-   "date": "2026-11-28T14:00:08+00:00",
-   "extrait": "\"48 Hours\" correspondents Peter Van Sant and Natalie Morales go behind the scenes of the murder-for-hire death of Michael Harding. They discuss local rumors that the mansion where he lived with his…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "554d84a8a601",
-   "titre": "11/28: CBS Saturday Morning",
-   "lien": "https://www.cbsnews.com/video/112826-cbs-saturday-morning/",
-   "source": "CBS News",
-   "date": "2026-11-28T14:00:00+00:00",
-   "extrait": "Macy's Thanksgiving Day Parade finally gets underway after a weather delay, plus shopping tips for the holiday weekend. All this and more.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "aa721e656b22",
-   "titre": "Le numéro 2 de la Banque centrale européenne écarte un scénario à la grecque pour la dette française",
-   "lien": "https://www.franceinfo.fr/economie/crise/le-numero-2-de-la-banque-centrale-europeenne-ecarte-un-scenario-a-la-grecque-pour-la-dette-francaise_8304585.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-28T13:53:39+00:00",
-   "extrait": "L'agence de notation S&P Global a abaissé vendredi la perspective de stable à négative, la menaçant d'une éventuelle dégradation à l'avenir, en raison des difficultés du pays à réduire son déficit.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "08a1b63aa496",
-   "titre": "\"Ces choses sont fragiles\" : le Planning familial célèbre ses 70 ans sur fond de menaces du Rassemblement national",
-   "lien": "https://www.franceinfo.fr/societe/droits-des-femmes/ces-choses-sont-fragiles-le-planning-familial-celebre-ses-70-ans-sur-fond-de-menaces-du-rassemblement-national_8304648.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-28T13:46:35+00:00",
-   "extrait": "Créé en 1956, le Planning familial fête ses 70 ans à Paris. Médecin et militante historique de l'association, Danielle Gaudry n'est pas surprise par les menaces de Marine Le Pen de couper ses…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "ffdcd9f54d9d",
-   "titre": "Charlie Hebdo, paix au Proche-Orient... Plantu revient sur ses plus célèbres dessins d'actualité",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/avec-judith/20261128-charlie-hebdo-paix-au-proche-orient-plantu-revient-sur-ses-plus-c%C3%A9l%C3%A8bres-dessins-d-actualit%C3%A9",
-   "source": "France 24",
-   "date": "2026-11-28T13:19:04+00:00",
-   "extrait": "Le célèbre dessinateur Plantu était l'invité de notre émission \"Avec Judith\". Au cours de sa carrière, il a posé son regard sur de nombreux événements d'actualité, comme le conflit…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "8319dc7cc0a3",
-   "titre": "Lou Jeanmonnot et Eric Perrot troisièmes du relais mixte simple de Kontiolahti, en Coupe du monde biathlon",
-   "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/lou-jeanmonnot-et-eric-perrot-troisiemes-du-relais-mixte-simple-de-kontiolahti-en-coupe-du-monde-biathlon_8304654.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-28T13:00:54+00:00",
-   "extrait": "Les deux tenants du titre du gros globe de cristal étaient associés dans ce format qui deviendra olympique en 2030.",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "france"
   }
  ]
 }
