@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-11-30T17:05:47+00:00",
+ "maj": "2026-11-30T18:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,36 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "ea66797e724f",
+   "titre": "Alabama, le portail des retraites coupé par précaution",
+   "lien": "https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/",
+   "source": "Zataz",
+   "date": "2026-11-30T18:00:12+00:00",
+   "extrait": "Après une tentative de cyberattaque, le régime de retraite suspend son portail et alerte ses affiliés.",
+   "tags": []
+  },
+  {
+   "id": "f252eb66381e",
+   "titre": "Identité numérique : l’atelier ZATAZ avec 3 600 élèves",
+   "lien": "https://www.zataz.com/identite-numerique-latelier-zataz-avec-3-600-eleves/",
+   "source": "Zataz",
+   "date": "2026-11-30T17:39:36+00:00",
+   "extrait": "Un cadeau dans un jeu vidéo, une vidéo virale, un compte piraté. Avec plus de 3 600 élèves, ZATAZ a travaillé sur les décisions qui changent la suite. Du 14 septembre au 27 novembre 2026, j’ai…",
+   "tags": []
+  },
+  {
+   "id": "b1fc74a6628a",
+   "titre": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+   "lien": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+   "source": "The Hacker News",
+   "date": "2026-11-30T16:38:52+00:00",
+   "extrait": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said…",
+   "tags": [
+    "Malware",
+    "Mobile"
+   ]
+  },
   {
    "id": "852a324e96ef",
    "titre": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
@@ -3324,40 +3354,6 @@
    "extrait": "Microsoft is developing a new Edge security feature to reduce the attack surface by disabling the WebGL, WebGL2, and WebGPU APIs. [...]",
    "tags": [
     "Windows"
-   ]
-  },
-  {
-   "id": "1fc34cf6486a",
-   "titre": "Microsoft confirms app installation, launch issues after hotpatch",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-app-installation-launch-issues-after-hotpatch/",
-   "source": "BleepingComputer",
-   "date": "2026-11-19T10:35:05+00:00",
-   "extrait": "Microsoft has shared a workaround for installation and launch issues affecting Office and third-party applications after installing this month's Windows 11 hotpatch. [...]",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "2c3e7217f0f0",
-   "titre": "Quelqu'un vit peut-être votre vie en ce moment. Comment ne plus perdre votre identité ? #sponso",
-   "lien": "https://korben.info/comment-ne-plus-perdre-votre-identite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-19T10:21:33+00:00",
-   "extrait": "L'article, en partenariat avec Surfshark, détaille six formes de vol d'identité : financier, fiscal, médical, judiciaire, biométrique (voix clonée avec 30 secondes d'audio) et synthétique. Il…",
-   "tags": [
-    "Fuite de données",
-    "Malware"
-   ]
-  },
-  {
-   "id": "67401cc888fc",
-   "titre": "Hackers Breach N-able Cloud Server, Disrupting Email Security Management Across 3 Regions",
-   "lien": "https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html",
-   "source": "The Hacker News",
-   "date": "2026-11-19T09:31:26+00:00",
-   "extrait": "N-able on Wednesday disclosed that unknown threat actors gained unauthorized access to one of the servers in the Mail Assure and Spam Experts Hosted Cloud, causing it to disable management…",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
