@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-11-30T13:05:41+00:00",
+ "maj": "2026-11-30T14:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,26 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "4e555126cebf",
+   "titre": "SimCity 2000 en natif sur Mac Silicon, sans Rosetta",
+   "lien": "https://korben.info/jeux-dos-gog-mac-dosbox.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-11-30T13:11:13+00:00",
+   "extrait": "La version Mac de SimCity 2000 vendue par GOG embarque un DOSBox Intel de 2019 qui passe par Rosetta. Avec innoextract et DOSBox Staging, on lance plutôt l'installeur Windows du jeu en natif sur un…",
+   "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "a884b4e4362a",
+   "titre": "Insurance provider Pacific Blue Cross investigates cyberattack",
+   "lien": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+   "source": "BleepingComputer",
+   "date": "2026-11-30T13:08:08+00:00",
+   "extrait": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+   "tags": []
+  },
+  {
    "id": "e8786a8927fc",
    "titre": "AI-powered React2Keys campaign steals secrets from 400 organizations",
    "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
@@ -32,6 +52,17 @@
    "extrait": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
    "tags": [
     "IA"
+   ]
+  },
+  {
+   "id": "b831fe007cf6",
+   "titre": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+   "lien": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+   "source": "The Hacker News",
+   "date": "2026-11-30T12:23:02+00:00",
+   "extrait": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management…",
+   "tags": [
+    "Faille"
    ]
   },
   {
@@ -3319,39 +3350,6 @@
    "source": "CERT-FR",
    "date": "2026-11-19T00:00:00+00:00",
    "extrait": "Une vulnérabilité a été découverte dans VMware Tanzu. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "6ddd361398ab",
-   "titre": "Multiples vulnérabilités dans Progress WS_FTP Server (19 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1570/",
-   "source": "CERT-FR",
-   "date": "2026-11-19T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Progress WS_FTP Server. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "b6dcf22e70d6",
-   "titre": "Multiples vulnérabilités dans les produits Cisco (19 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1573/",
-   "source": "CERT-FR",
-   "date": "2026-11-19T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "c64b4697d094",
-   "titre": "Multiples vulnérabilités dans PHP (19 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1580/",
-   "source": "CERT-FR",
-   "date": "2026-11-19T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et…",
    "tags": [
     "Faille"
    ]
