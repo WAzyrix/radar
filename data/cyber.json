@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-11-30T20:05:40+00:00",
+ "maj": "2026-11-30T21:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "673003d00dda",
+   "titre": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "lien": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-11-30T20:18:59+00:00",
+   "extrait": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "27fa8715511d",
    "titre": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
@@ -3339,17 +3350,6 @@
    "extrait": "Une publicité TikTok promet un LEGO Formule 1 pour 2,85 €. Découvrez le piège et réagissez si votre carte est exposée.",
    "tags": [
     "Malware"
-   ]
-  },
-  {
-   "id": "6e1cc48f217d",
-   "titre": "Drupal Patches Critical Installer Flaw That Could Give Unauthenticated Attackers Control of Sites",
-   "lien": "https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-11-19T14:33:06+00:00",
-   "extrait": "Under specific conditions, a critical vulnerability in Drupal core can allow an attacker without login credentials to use the built-in installer to attempt to reinstall a site. That can lead to a…",
-   "tags": [
-    "Faille"
    ]
   }
  ]
