@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-11-30T15:05:41+00:00",
+ "maj": "2026-11-30T16:05:47+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "9120781a14c5",
+   "titre": "AI agents can cut security corners—and you wouldn’t even notice",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+   "source": "BleepingComputer",
+   "date": "2026-11-30T15:01:11+00:00",
+   "extrait": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "4e555126cebf",
    "titre": "SimCity 2000 en natif sur Mac Silicon, sans Rosetta",
@@ -3339,17 +3350,6 @@
    "date": "2026-11-19T08:29:34+00:00",
    "extrait": "Throaty Mumbo branche de vraies cartouches N64 sur le port manette d'une Dreamcast et les fait tourner grâce à un recompilateur, sauvegardes comprises. Les jeux qui passent, et ce qu'il faut réunir…",
    "tags": []
-  },
-  {
-   "id": "3d3c58459056",
-   "titre": "Researcher Demonstrates Database RCE Exploits Affecting PostgreSQL, MySQL and Oracle",
-   "lien": "https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html",
-   "source": "The Hacker News",
-   "date": "2026-11-19T08:14:00+00:00",
-   "extrait": "Low-privilege database accounts that cannot read a single application table can still be used to run code on the database server itself, a researcher has shown, by reaching memory-corruption bugs in…",
-   "tags": [
-    "Faille"
-   ]
   }
  ]
 }
