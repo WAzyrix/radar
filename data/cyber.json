@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-11-30T07:05:41+00:00",
+ "maj": "2026-11-30T08:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "1ac87cf279ef",
+   "titre": "Bae - Pour vraiment piloter à distance le Monsieur Cuisine de Lidl",
+   "lien": "https://korben.info/monsieur-cuisine-connect-bae-cuisine.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-11-30T07:11:58+00:00",
+   "extrait": "Bae, un fork open source de Toque, remplace l'appli du Monsieur Cuisine Connect de Lidl et en fait un serveur web : n'importe quel téléphone, iPhone compris, lance une recette que le robot enchaîne…",
+   "tags": [
+    "Outil",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "c95412b9ac22",
+   "titre": "unkernel - 4 vrais usages pour un Linux en WebAssembly",
+   "lien": "https://korben.info/unkernel-linux-webassembly.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-11-30T06:56:01+00:00",
+   "extrait": "unkernel fait tourner le vrai noyau Linux en WebAssembly, dans un onglet ou dans Node, sans hyperviseur ni droits admin. Quatre usages testés sur Mac : le Linux jetable, un outil Linux sur vos…",
+   "tags": [
+    "Outil",
+    "Linux"
+   ]
+  },
   {
    "id": "3d5994da4325",
    "titre": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
@@ -3331,29 +3355,6 @@
    "extrait": "A reported cyberattack on Wellington IT has exposed sensitive information belonging to members of 50 credit unions, the majority of which are located in Ireland. [...]",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "fb8b318a049e",
-   "titre": "10-Year-Old NGINX HTTP/2 Flaw Lets Unauthenticated Attackers Execute Code on Servers",
-   "lien": "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html",
-   "source": "The Hacker News",
-   "date": "2026-11-18T18:31:17+00:00",
-   "extrait": "A flaw in NGINX's HTTP/2 support can allow an attacker to run code on servers with HTTP/2 enabled, without needing to log in. The decade-old flaw, CVE-2026-123007, dubbed \"nginx2root,\" has been…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "11aa6bef2bfb",
-   "titre": "F5 Warns 6 Critical BIG-IP Flaws Can Crash Traffic in Specific Setups, May Allow RCE",
-   "lien": "https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html",
-   "source": "The Hacker News",
-   "date": "2026-11-18T18:15:39+00:00",
-   "extrait": "Six critical vulnerabilities in F5 BIG-IP allow an attacker to crash the Traffic Management Microkernel (TMM) without logging in, disrupting traffic until the TMM restarts. Each flaw needs a…",
-   "tags": [
-    "Faille"
    ]
   }
  ]
