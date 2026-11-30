@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-11-30T14:05:41+00:00",
+ "maj": "2026-11-30T15:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -188,6 +188,83 @@
    "extrait": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and…",
    "tags": [
     "CVE",
+    "Faille"
+   ]
+  },
+  {
+   "id": "e12a9abea7bd",
+   "titre": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+   "source": "CERT-FR",
+   "date": "2026-11-30T00:00:00+00:00",
+   "extrait": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "895920fa073c",
+   "titre": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+   "source": "CERT-FR",
+   "date": "2026-11-30T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "003909dbcbc4",
+   "titre": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+   "source": "CERT-FR",
+   "date": "2026-11-30T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "a905e6a3a461",
+   "titre": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
+   "source": "CERT-FR",
+   "date": "2026-11-30T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "05a0236d57da",
+   "titre": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+   "source": "CERT-FR",
+   "date": "2026-11-30T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "3288bac37698",
+   "titre": "Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
+   "source": "CERT-FR",
+   "date": "2026-11-30T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "1aa879c9f4f1",
+   "titre": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+   "source": "CERT-FR",
+   "date": "2026-11-30T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
     "Faille"
    ]
   },
@@ -3270,86 +3347,6 @@
    "source": "The Hacker News",
    "date": "2026-11-19T08:14:00+00:00",
    "extrait": "Low-privilege database accounts that cannot read a single application table can still be used to run code on the database server itself, a researcher has shown, by reaching memory-corruption bugs in…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "7b2c191d7530",
-   "titre": "CISA Warns of 4 Exploited Flaws Linked to Ransomware, Cryptomining, and LLMjacking Attacks",
-   "lien": "https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html",
-   "source": "The Hacker News",
-   "date": "2026-11-19T08:00:00+00:00",
-   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Synology DiskStation Manager (DSM), BerriAI LiteLLM, Apache Axis, and Vanderbilt…",
-   "tags": [
-    "Faille",
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "e8db2e9669ed",
-   "titre": "nginx2root - Votre nginx est-il vraiment exposé ?",
-   "lien": "https://korben.info/nginx2root-faille-http2.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-19T06:57:06+00:00",
-   "extrait": "nginx 1.31.9 et 1.30.7 corrigent cinq failles d'exécution de code à distance, et un PoC est déjà public. Mais c'est HTTP/2 activé, plus que le numéro de version, qui ouvre la porte : voici comment…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "32675c136bd6",
-   "titre": "Ubuntu - Les futurs correctifs seront écrits par une IA",
-   "lien": "https://korben.info/canonical-surge-agents-correctifs-ubuntu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-19T05:56:20+00:00",
-   "extrait": "Canonical lance Surge, des agents IA qui écrivent des correctifs de sécurité pour les paquets Ubuntu, que son équipe qualifie ensuite pour tout le monde. L'archive Edge permet de les recevoir avant…",
-   "tags": [
-    "Faille",
-    "IA",
-    "Linux"
-   ]
-  },
-  {
-   "id": "d1202d3392a4",
-   "titre": "PHP Warns of Critical Security Flaws Affecting All Supported Versions, Fixes Coming November 19",
-   "lien": "https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html",
-   "source": "The Hacker News",
-   "date": "2026-11-19T04:33:46+00:00",
-   "extrait": "The maintainers of the PHP programming language on Wednesday issued an advisory announcing an upcoming security release that addresses critical flaws. The release is scheduled for November 19, 2026…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "8ce4471b5c20",
-   "titre": "Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/",
-   "source": "CERT-FR",
-   "date": "2026-11-19T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "1ddcfb722bfe",
-   "titre": "Multiples vulnérabilités dans Wireshark (19 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1575/",
-   "source": "CERT-FR",
-   "date": "2026-11-19T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Wireshark. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "470e56e8aa20",
-   "titre": "Vulnérabilité dans VMware Tanzu (19 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1568/",
-   "source": "CERT-FR",
-   "date": "2026-11-19T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans VMware Tanzu. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
    "tags": [
     "Faille"
    ]
