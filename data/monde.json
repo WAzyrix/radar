@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-11-30T03:05:40+00:00",
+ "maj": "2026-11-30T04:05:43+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,6 +22,53 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "8a4c94fa0a9e",
+   "titre": "Kim Jong Un to visit China, says state media",
+   "lien": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-11-30T03:37:32+00:00",
+   "extrait": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "f1ba47009948",
+   "titre": "Conservatives, far-right victorious in Spain's election",
+   "lien": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
+   "source": "CBS News",
+   "date": "2026-11-30T03:35:48+00:00",
+   "extrait": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "593d7cdf18cc",
+   "titre": "EN DIRECT, guerre en Ukraine : l’Estonie ferme sa frontière avec la Russie",
+   "lien": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-l-estonie-ferme-sa-frontiere-avec-la-russie_6816226_3210.html",
+   "source": "Le Monde",
+   "date": "2026-11-30T03:34:47+00:00",
+   "extrait": "Les postes-frontières routiers et piétonniers fermeront lundi à 19 heures (18 heures à Paris) pour au moins six mois.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "12e70d8f852f",
+   "titre": "Ebola en République démocratique du Congo : l’épidémie fait plus de 6 000 morts",
+   "lien": "https://www.lemonde.fr/afrique/article/2026/11/30/ebola-en-rdc-l-epidemie-fait-plus-de-6-000-morts_6816517_3212.html",
+   "source": "Le Monde",
+   "date": "2026-11-30T03:14:50+00:00",
+   "extrait": "Les essais de deux vaccins expérimentaux doivent commencer lundi dans l’est du pays, dans un climat de défiance vis-à-vis des hôpitaux et d’insécurité persistante causée par des groupes armés.",
+   "tags": [
+    "Climat",
+    "Santé"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "b7545788c476",
    "titre": "Extended Interview: How Aaron Baker biked thousands of miles while living with a spinal cord injury",
    "lien": "https://www.cbsnews.com/video/extended-interview-aaron-baker/",
@@ -30,6 +77,18 @@
    "extrait": "Aaron Baker was diagnosed a complete quadriplegic after a spinal cord injury. A tiny quiver of a toe set him on a lengthy recovery quest. He still works at it today, and inspires others along the way.",
    "tags": [],
    "zone": "usa"
+  },
+  {
+   "id": "08e6fa83b126",
+   "titre": "Moyen-Orient en direct : les forces saoudiennes et les Houthis échangent des frappes",
+   "lien": "https://www.france24.com/fr/moyen-orient/20261130-moyen-orient-en-direct-forces-saoudiennes-houthis-echangent-frappes-yemen-israel-liban-iran",
+   "source": "France 24",
+   "date": "2026-11-30T02:58:19+00:00",
+   "extrait": "Les forces saoudiennes ont affirmé, dimanche, avoir frappé le port yéménite de Ras Isa, sur la mer Rouge, puis intercepté des tirs des Houthis du Yémen visant notamment le port saoudien de Jeddah…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
   },
   {
    "id": "7daf9cea374f",
@@ -44,13 +103,27 @@
    "zone": "monde"
   },
   {
-   "id": "8a4c94fa0a9e",
-   "titre": "Kim Jong Un to visit China, says state media",
-   "lien": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "id": "66b501c132fd",
+   "titre": "Watch: Questions remain as People's Party claims victory in Spain's election",
+   "lien": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-11-30T02:41:45+00:00",
-   "extrait": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-   "tags": [],
+   "date": "2026-11-30T02:40:09+00:00",
+   "extrait": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "db812db7fdbf",
+   "titre": "Le dirigeant nord-coréen Kim Jong-un devrait effectuer une visite d'État en Chine lundi",
+   "lien": "https://www.france24.com/fr/asie-pacifique/20261130-le-dirigeant-nord-cor%C3%A9en-kim-jong-un-devrait-effectuer-prochainement-une-visite-d-%C3%A9tat-en-chine",
+   "source": "France 24",
+   "date": "2026-11-30T02:35:24+00:00",
+   "extrait": "Le dirigeant nord-coréen Kim Jong-un se rendra bientôt en Chine à l'invitation du président chinois Xi Jinping, a rapporté lundi l'agence de presse nord-coréenne KCNA. Cette visite aurait lieu, plus…",
+   "tags": [
+    "Politique"
+   ],
    "zone": "monde"
   },
   {
@@ -271,26 +344,14 @@
    "zone": "monde"
   },
   {
-   "id": "432ecfa5b029",
-   "titre": "Thousands of stolen Ukrainian children face Russian indoctrination | 60 Minutes",
-   "lien": "https://www.cbsnews.com/video/ukraine-stolen-children-60-minutes-video-2026-11-29/",
-   "source": "CBS News",
-   "date": "2026-11-30T00:00:21+00:00",
-   "extrait": "Russia is estimated to have taken or forcibly relocated at least 35,000 Ukrainian children. Some are put up for adoption in Russia. Others are sent to camps for military training and re-education.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "fd22d375b6cb",
-   "titre": "Ex-motocross racer finds ways to push himself after being paralyzed from the neck down | 60 Minutes",
-   "lien": "https://www.cbsnews.com/video/aaron-baker-spinal-cord-injury-60-minutes-video-2026-11-29/",
-   "source": "CBS News",
-   "date": "2026-11-30T00:00:17+00:00",
-   "extrait": "A doctor gave Aaron Baker a one in a million chance of ever feeding himself again after he broke his neck in a motocross accident. Baker beat the odds, inspiring others along the way.",
+   "id": "1c578a66162c",
+   "titre": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+   "lien": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-11-30T00:01:40+00:00",
+   "extrait": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
    "tags": [],
-   "zone": "usa"
+   "zone": "monde"
   },
   {
    "id": "44a5a21b46eb",
@@ -313,11 +374,33 @@
    "zone": "usa"
   },
   {
+   "id": "432ecfa5b029",
+   "titre": "Thousands of stolen Ukrainian children face Russian indoctrination | 60 Minutes",
+   "lien": "https://www.cbsnews.com/video/ukraine-stolen-children-60-minutes-video-2026-11-29/",
+   "source": "CBS News",
+   "date": "2026-11-30T00:00:00+00:00",
+   "extrait": "Russia is estimated to have taken or forcibly relocated at least 35,000 Ukrainian children. Some are put up for adoption in Russia. Others are sent to camps for military training and re-education.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "fd22d375b6cb",
+   "titre": "Ex-motocross racer finds ways to push himself after being paralyzed from the neck down | 60 Minutes",
+   "lien": "https://www.cbsnews.com/video/aaron-baker-spinal-cord-injury-60-minutes-video-2026-11-29/",
+   "source": "CBS News",
+   "date": "2026-11-30T00:00:00+00:00",
+   "extrait": "A doctor gave Aaron Baker a one in a million chance of ever feeding himself again after he broke his neck in a motocross accident. Baker beat the odds, inspiring others along the way.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
    "id": "704ba4d9eaef",
    "titre": "Jensen Huang back at Nvidia and set to testify before Congress | 60 Minutes",
    "lien": "https://www.cbsnews.com/video/jensen-huang-return-60-minutes-video-2026-11-29/",
    "source": "CBS News",
-   "date": "2026-11-30T00:00:12+00:00",
+   "date": "2026-11-30T00:00:00+00:00",
    "extrait": "Jensen Huang is back as Nvidia's CEO. But wild stock market swings since his saga began have raised questions about whether the company and Huang are too big to fail. More, next Sunday on 60 Minutes.",
    "tags": [
     "Politique",
@@ -350,14 +433,14 @@
    "zone": "usa"
   },
   {
-   "id": "f1ba47009948",
-   "titre": "Conservatives, far-right victorious in Spain's election",
-   "lien": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
+   "id": "3e87965c95d7",
+   "titre": "11/29/2026: Ukraine's Stolen Children; One in a Million",
+   "lien": "https://www.cbsnews.com/video/60minutes-2026-11-29/",
    "source": "CBS News",
-   "date": "2026-11-29T23:57:17+00:00",
-   "extrait": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
+   "date": "2026-11-30T00:00:00+00:00",
+   "extrait": "First, a report on Ukraine's stolen children. Then, an ex-motocross racer finds ways to push himself after being paralyzed from the neck down.",
    "tags": [
-    "Politique"
+    "Conflits"
    ],
    "zone": "usa"
   },
@@ -3375,80 +3458,6 @@
     "Climat"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "0a3cf7129b60",
-   "titre": "Pregnant inmate escapes in prison SUV after stop at Whataburger",
-   "lien": "https://www.cbsnews.com/news/pregnant-prisoner-escapes-corrections-vehicle-new-mexico/",
-   "source": "CBS News",
-   "date": "2026-11-29T02:35:27+00:00",
-   "extrait": "Rebecca Taylor, who was not restrained because of her pregnancy, slid into the front seat of the transport vehicle and drove away.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "d171a27f0363",
-   "titre": "Many Americans finding inventive ways to save on grocery costs",
-   "lien": "https://www.cbsnews.com/news/americans-inventive-ways-to-save-grocery-costs/",
-   "source": "CBS News",
-   "date": "2026-11-29T02:34:26+00:00",
-   "extrait": "With grocery prices up about 33% between January 2019 and June 2026, many Americans are looking for new ways to save.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "7e0ceefa13e2",
-   "titre": "San Francisco charity marks 50 million meals served amid growing need",
-   "lien": "https://www.cbsnews.com/video/san-francisco-charity-marks-50-million-meals-served-amid-growing-need/",
-   "source": "CBS News",
-   "date": "2026-11-29T02:30:58+00:00",
-   "extrait": "For more than 75 years, St. Anthony's has supported people in need in San Francisco. This Thanksgiving, the charity hit 50 million meals served. Itay Hod has the story.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "ba3dbc585720",
-   "titre": "Google halts 'illegal construction' of Belgian AI data centre",
-   "lien": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-11-29T02:28:05+00:00",
-   "extrait": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "50caf4ea8b83",
-   "titre": "Pregnant prisoner who escaped in New Mexico remains at large",
-   "lien": "https://www.cbsnews.com/video/pregnant-prisoner-who-escaped-in-new-mexico-remains-at-large/",
-   "source": "CBS News",
-   "date": "2026-11-29T02:27:57+00:00",
-   "extrait": "Authorities in New Mexico are offering a $5,000 reward for information leading to the arrest of Rebecca Taylor, a pregnant inmate who escaped custody after stealing a prison van on Wednesday.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "a580cb6802b4",
-   "titre": "How apps are helping Americans save money on groceries by finding discounts online",
-   "lien": "https://www.cbsnews.com/video/how-apps-are-helping-americans-save-money-on-groceries-by-finding-discounts-online/",
-   "source": "CBS News",
-   "date": "2026-11-29T02:26:31+00:00",
-   "extrait": "Amid an affordability crisis in the U.S., a retired Pennsylvania couple is helping their social media followers save money on groceries through a unique app that finds online discounts. Ali Bauman…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "f873d13ab8c1",
-   "titre": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-   "lien": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-11-29T02:17:31+00:00",
-   "extrait": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-   "tags": [],
-   "zone": "monde"
   }
  ]
 }
