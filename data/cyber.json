@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-11-30T18:05:39+00:00",
+ "maj": "2026-11-30T19:05:47+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,26 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "960e769c2e0c",
+   "titre": "CHU de Bordeaux : le pirate diffuse les données volées",
+   "lien": "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/",
+   "source": "Zataz",
+   "date": "2026-11-30T18:39:56+00:00",
+   "extrait": "ScarlettGroup annonce la divulgation des données dérobées au CHU de Bordeaux. Le pirate revendique près de quatre millions de fiches patients et conteste le bilan officiel. La cyberattaque contre le…",
+   "tags": []
+  },
+  {
+   "id": "3d8affc7ef65",
+   "titre": "Cyberattaque à la DSAC, fuite de données de paiement",
+   "lien": "https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/",
+   "source": "Zataz",
+   "date": "2026-11-30T18:20:08+00:00",
+   "extrait": "Cyberattaque du portail DSAC en novembre 2026. Des données d’usagers, de commandes et de cartes partielles ont fuité.",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
    "id": "ea66797e724f",
    "titre": "Alabama, le portail des retraites coupé par précaution",
    "lien": "https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/",
@@ -31,6 +51,18 @@
    "date": "2026-11-30T18:00:12+00:00",
    "extrait": "Après une tentative de cyberattaque, le régime de retraite suspend son portail et alerte ses affiliés.",
    "tags": []
+  },
+  {
+   "id": "b4b4304da442",
+   "titre": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+   "lien": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "source": "The Hacker News",
+   "date": "2026-11-30T17:53:41+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to…",
+   "tags": [
+    "Malware",
+    "IA"
+   ]
   },
   {
    "id": "f252eb66381e",
@@ -979,7 +1011,7 @@
    "lien": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
    "source": "The Hacker News",
    "date": "2026-11-26T07:02:34+00:00",
-   "extrait": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has…",
+   "extrait": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has…",
    "tags": [
     "CVE",
     "Faille"
@@ -3320,40 +3352,6 @@
    "extrait": "Élise Lucet sert d’appât à une arnaque crypto diffusée via Google Ads. Les indices du piège et les réflexes bancaires.",
    "tags": [
     "Malware"
-   ]
-  },
-  {
-   "id": "df5a560c1b8f",
-   "titre": "Drupal patches critical RCE flaw, warns exploits may surface quickly",
-   "lien": "https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly/",
-   "source": "BleepingComputer",
-   "date": "2026-11-19T13:08:08+00:00",
-   "extrait": "The Drupal Security Team has patched a critical remote code execution vulnerability that can let attackers take over vulnerable sites. [...]",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "193208e89084",
-   "titre": "Everything Is a Web Application, Including Your Firewall",
-   "lien": "https://thehackernews.com/2026/11/everything-is-web-application-including.html",
-   "source": "The Hacker News",
-   "date": "2026-11-19T11:52:23+00:00",
-   "extrait": "One of the early targets of PHP2Shell exploitation was the firewall. On October 28, Palo Alto Networks confirmed that attackers were exploiting the two PHP vulnerabilities, CVE-2026-109618 and…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "937f390d6b18",
-   "titre": "Microsoft tests new Edge Lockdown Mode that disables GPU APIs",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-tests-new-edge-lockdown-mode-that-disables-gpu-apis/",
-   "source": "BleepingComputer",
-   "date": "2026-11-19T11:46:00+00:00",
-   "extrait": "Microsoft is developing a new Edge security feature to reduce the attack surface by disabling the WebGL, WebGL2, and WebGPU APIs. [...]",
-   "tags": [
-    "Windows"
    ]
   }
  ]
