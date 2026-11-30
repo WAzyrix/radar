@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-11-30T05:05:39+00:00",
+ "maj": "2026-11-30T06:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "3d5994da4325",
+   "titre": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "lien": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "source": "The Hacker News",
+   "date": "2026-11-30T05:46:07+00:00",
+   "extrait": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) SSH implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
   {
    "id": "00939d404eda",
    "titre": "New Balance Japan suffers breach exposing 3.7 million customer records",
@@ -3341,18 +3353,6 @@
    "date": "2026-11-18T18:15:39+00:00",
    "extrait": "Six critical vulnerabilities in F5 BIG-IP allow an attacker to crash the Traffic Management Microkernel (TMM) without logging in, disrupting traffic until the TMM restarts. Each flaw needs a…",
    "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "9c40ff9a7698",
-   "titre": "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
-   "lien": "https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html",
-   "source": "The Hacker News",
-   "date": "2026-11-18T17:10:45+00:00",
-   "extrait": "A critical security flaw in Apache Roller, an open-source, Java-based blogging platform, has come under active exploitation in the wild, according to the Apache Software Foundation (ASF) The…",
-   "tags": [
-    "CVE",
     "Faille"
    ]
   }
