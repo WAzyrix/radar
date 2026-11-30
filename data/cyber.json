@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-11-30T19:05:47+00:00",
+ "maj": "2026-11-30T20:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,24 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "27fa8715511d",
+   "titre": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
+   "lien": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/",
+   "source": "Zataz",
+   "date": "2026-11-30T19:43:35+00:00",
+   "extrait": "Un pirate informatique vend des accès Fortinet et revendique plusieurs intrusions, dont deux entreprises françaises.",
+   "tags": []
+  },
+  {
+   "id": "4437ee80bc19",
+   "titre": "Cyberattaque en Tchéquie : trois services publics suspendus",
+   "lien": "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/",
+   "source": "Zataz",
+   "date": "2026-11-30T19:07:09+00:00",
+   "extrait": "Cyberattaque : trois services publics suspendus et une mystérieuse revendication signée Gothic Panda.",
+   "tags": []
+  },
   {
    "id": "960e769c2e0c",
    "titre": "CHU de Bordeaux : le pirate diffuse les données volées",
@@ -3332,26 +3350,6 @@
    "extrait": "Under specific conditions, a critical vulnerability in Drupal core can allow an attacker without login credentials to use the built-in installer to attempt to reinstall a site. That can lead to a…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "aeb5f60225bd",
-   "titre": "Test des devolo BE9300 et BE6500, le mesh WiFi 7 que j'installe chez tous mes potes",
-   "lien": "https://korben.info/test-des-devolo-be9300-et-be6500-le-mesh-wifi-7-que-jinstalle-chez-tous-mes-potes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-19T14:26:40+00:00",
-   "extrait": "Le pack de trois devolo WiFi 7 Mesh BE9300 (environ 700 euros) est tri-bande, avec 9,3 Gbit/s annoncés, un port 2,5 Gbit/s et trois ports Gigabit. Le BE6500, à 150 euros la borne, 6,5 Gbit/s et deux…",
-   "tags": []
-  },
-  {
-   "id": "e4dbb4a47c13",
-   "titre": "Élise Lucet, appât d’une arnaque crypto sur Google Ads",
-   "lien": "https://www.zataz.com/elise-lucet-appat-dune-arnaque-crypto-sur-google-ads/",
-   "source": "Zataz",
-   "date": "2026-11-19T14:01:02+00:00",
-   "extrait": "Élise Lucet sert d’appât à une arnaque crypto diffusée via Google Ads. Les indices du piège et les réflexes bancaires.",
-   "tags": [
-    "Malware"
    ]
   }
  ]
