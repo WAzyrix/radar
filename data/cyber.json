@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-11-30T08:05:43+00:00",
+ "maj": "2026-11-30T09:03:52+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,41 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "5d885b0f565e",
+   "titre": "easyDNS data breach exposes customer personal info, AWS keys",
+   "lien": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "source": "BleepingComputer",
+   "date": "2026-11-30T08:53:56+00:00",
+   "extrait": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "53c93a9854fb",
+   "titre": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "lien": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+   "source": "The Hacker News",
+   "date": "2026-11-30T08:51:11+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and…",
+   "tags": [
+    "Malware",
+    "IA",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "e13a78c7f70f",
+   "titre": "Kapitsa - Le moteur LLM local super rapide pour Apple Silicon",
+   "lien": "https://korben.info/kapitsa-inference-llm-apple-silicon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-11-30T07:41:09+00:00",
+   "extrait": "Kapitsa lance Claude Code, Codex ou opencode sur un modèle local de votre Mac et décode plus vite que les autres moteurs dans la plupart de ses propres mesures. Lancez-le en --private : par défaut…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "1ac87cf279ef",
    "titre": "Bae - Pour vraiment piloter à distance le Monsieur Cuisine de Lidl",
@@ -3321,40 +3356,6 @@
    "extrait": "De multiples vulnérabilités ont été découvertes dans les produits NetApp. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "b326b8531a92",
-   "titre": "Ukraine, FBI arrest ransomware gang members tied to $40M in ransoms",
-   "lien": "https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/",
-   "source": "BleepingComputer",
-   "date": "2026-11-18T23:08:33+00:00",
-   "extrait": "Ukrainian authorities, working with the FBI, have arrested four suspected members of an international ransomware organization linked to more than $40.5 million in ransom payments from at least 28…",
-   "tags": [
-    "Ransomware"
-   ]
-  },
-  {
-   "id": "ede0adf4c578",
-   "titre": "Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam",
-   "lien": "https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/",
-   "source": "BleepingComputer",
-   "date": "2026-11-18T20:49:32+00:00",
-   "extrait": "Coinbase says it blocked $4.7 million in cryptocurrency transfers to scammers promoting a fake giveaway using an AI-generated deepfake of Elon Musk during a Tesla livestream that attracted more than…",
-   "tags": [
-    "Malware",
-    "IA"
-   ]
-  },
-  {
-   "id": "9f639cd35360",
-   "titre": "Data breach impacts 40 Irish credit unions in reported IT provider hack",
-   "lien": "https://www.bleepingcomputer.com/news/security/data-breach-impacts-40-irish-credit-unions-in-reported-it-provider-hack/",
-   "source": "BleepingComputer",
-   "date": "2026-11-18T19:39:33+00:00",
-   "extrait": "A reported cyberattack on Wellington IT has exposed sensitive information belonging to members of 50 credit unions, the majority of which are located in Ireland. [...]",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
