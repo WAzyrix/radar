@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-01T03:14:51+00:00",
+ "maj": "2026-12-01T04:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "2f015bd83c61",
+   "titre": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "lien": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T02:29:47+00:00",
+   "extrait": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "cdfa4e86dec1",
    "titre": "New Google Authenticator update locks iOS 27 users out of accounts",
@@ -3337,18 +3348,6 @@
    "extrait": "A critical flaw in VMware vCenter lets an attacker with network access bypass authentication and gain unauthorized access to the system, Broadcom, which owns VMware, said in an advisory published…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "75044bab3e73",
-   "titre": "Five warning signs of ransomware breach before encryption or data theft",
-   "lien": "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft/",
-   "source": "BleepingComputer",
-   "date": "2026-11-19T15:00:10+00:00",
-   "extrait": "Ransomware attacks often involve credential theft, lateral movement, and attempts to disable security controls long before encryption begins. Acronis examines five warning signs that can help…",
-   "tags": [
-    "Ransomware",
-    "Fuite de données"
    ]
   }
  ]
