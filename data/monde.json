@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-01T18:05:41+00:00",
+ "maj": "2026-12-01T19:05:40+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,13 +22,157 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "5a6d3676b4c6",
+   "titre": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "lien": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-01T19:04:12+00:00",
+   "extrait": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "96f33b806860",
+   "titre": "Emmanuel Macron appelle à réduire la dépendance de l'Europe envers Nvidia et à diversifier ses approvisionnements en semi-conducteurs",
+   "lien": "https://www.franceinfo.fr/internet/emmanuel-macron-appelle-a-reduire-la-dependance-de-l-europe-envers-nvidia-et-a-diversifier-ses-approvisionnements-en-semi-conducteurs_8309961.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T18:58:48+00:00",
+   "extrait": "Le chef de l'Etat s'est refusé à tout commentaire sur le scandale autour du patron de Nvidia, Jensen Huang, empêtré dans un scandale mêlant adultère, contrebande et espionnage.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "d883601645b4",
+   "titre": "Live Updates: Schumer wins leadership vote; Jensen Huang testifies",
+   "lien": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+   "source": "CBS News",
+   "date": "2026-12-01T18:57:13+00:00",
+   "extrait": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term. Follow live updates.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "fe0c5657b125",
+   "titre": "Mobilisation du 1er décembre : 48 000 personnes ont manifesté en France, selon le ministère de l'Intérieur, la CGT en revendique 100 000",
+   "lien": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T18:53:07+00:00",
+   "extrait": "Ces chiffres de participation sont en baisse. Lors de la précédente journée de mobilisation sociale, le 21 novembre, 82 500 personnes avaient manifesté en France, dont 21 500 à Paris.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "b23378e72ffa",
-   "titre": "Florida UPS worker accused of stealing $46,000 in Pokémon cards",
+   "titre": "UPS worker accused of stealing $46,000 in Pokémon cards",
    "lien": "https://www.cbsnews.com/news/pokemon-cards-florida-ups-worker-theft/",
    "source": "CBS News",
-   "date": "2026-12-01T18:02:39+00:00",
+   "date": "2026-12-01T18:53:01+00:00",
    "extrait": "Matthew Mazur, a 40-year-old Florida resident, allegedly swiped the cards at the UPS facility where he worked and then sold them to a card dealer, authorities said.",
    "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "d480e9e1289d",
+   "titre": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
+   "lien": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
+   "source": "CBS News",
+   "date": "2026-12-01T18:51:13+00:00",
+   "extrait": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "f88e84b74bcd",
+   "titre": "Christa Pike's isolation causing \"psychological harm,\" attorneys say",
+   "lien": "https://www.cbsnews.com/news/christa-pike-isolation-botched-execution-tennessee/",
+   "source": "CBS News",
+   "date": "2026-12-01T18:42:53+00:00",
+   "extrait": "Attorneys for Christa Pike, who survived Tennessee's failed attempt to execute her, plan to contest her current isolation in court Tuesday.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "0cc30978605f",
+   "titre": "Disparition de Marion Wagon : ce que l'on sait de l'agriculteur qui possède la propriété sur laquelle des fouilles sont menées",
+   "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-ce-que-l-on-sait-de-l-agriculteur-qui-possede-la-propriete-sur-laquelle-des-fouilles-sont-menees_8309697.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T18:34:57+00:00",
+   "extrait": "Les enquêteurs ont repris mardi des fouilles censées durer \"plusieurs jours\", à une dizaine de kilomètres d'Agen, dans le cadre de l'enquête sur la disparition de Marion Wagon en 1996. Elle était…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "c55629f6f4c1",
+   "titre": "Why cyberattacks on critical infrastructure are the new reality",
+   "lien": "https://www.cbsnews.com/video/why-cyberattacks-on-critical-infrastructure-are-the-new-reality/",
+   "source": "CBS News",
+   "date": "2026-12-01T18:31:48+00:00",
+   "extrait": "A recent string of cyberattacks in the U.S. and Europe has raised concerns about the security vulnerability of our critical infrastructure. Leigh Kiniry reports on how cyberattacks are likely the…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "f38596808118",
+   "titre": "Alstom, qui pâtit de ses retards de livraison, réorganise sa production et son ingénierie",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/alstom-reorganise-sa-production-et-son-ingenierie-pour-rendre-ses-commandes-rentables_6817273_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T18:25:26+00:00",
+   "extrait": "L’objectif du constructeur ferroviaire est de mettre en place une organisation plus efficace, alors que l’allongement de ses délais pour livrer ses commandes sont synonymes de revenus en baisse et…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "3414096ab60e",
+   "titre": "United Nations accuses Israel of committing war crimes in Lebanon",
+   "lien": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+   "source": "CBS News",
+   "date": "2026-12-01T18:21:58+00:00",
+   "extrait": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "e30dce5ca34d",
+   "titre": "L'acteur Michael Caine, icône britannique du cinéma, est mort à l'âge de 93 ans",
+   "lien": "https://www.franceinfo.fr/culture/cinema/l-acteur-britannique-oscarise-michael-caine-est-mort-a-l-age-de-93-ans_8309862.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T18:19:30+00:00",
+   "extrait": "Michael Caine était connu notamment pour ses rôles dans \"Hannah et ses sœurs\" et \"L'Œuvre de Dieu, la part du Diable\", pour lesquels il a été oscarisé, en 1987 et en 2000.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "51dd4938abd7",
+   "titre": "How to choose the right car insurance policy",
+   "lien": "https://www.cbsnews.com/news/how-to-choose-the-right-car-insurance-policy/",
+   "source": "CBS News",
+   "date": "2026-12-01T18:16:04+00:00",
+   "extrait": "The wrong car insurance policy could cost you more than you think. Here's how to find coverage that fits.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "a58ba0158145",
+   "titre": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+   "lien": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
+   "source": "NPR",
+   "date": "2026-12-01T18:10:24+00:00",
+   "extrait": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy.",
+   "tags": [
+    "Économie"
+   ],
    "zone": "usa"
   },
   {
@@ -78,22 +222,12 @@
    "zone": "monde"
   },
   {
-   "id": "d480e9e1289d",
-   "titre": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
-   "lien": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
-   "source": "CBS News",
-   "date": "2026-12-01T17:53:44+00:00",
-   "extrait": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "e30dce5ca34d",
-   "titre": "L'acteur Michael Caine, icône britannique du cinéma, est mort à l'âge de 93 ans",
-   "lien": "https://www.franceinfo.fr/culture/cinema/l-acteur-britannique-oscarise-michael-caine-est-mort-a-l-age-de-93-ans_8309862.html#xtor=RSS-3-[lestitres]",
+   "id": "56e62865291e",
+   "titre": "Un mort par semaine dans une voiture immergée : la Sécurité routière dévoile les gestes qui sauvent",
+   "lien": "https://www.franceinfo.fr/societe/securite-routiere/un-mort-par-semaine-dans-une-voiture-immergee-la-securite-routiere-devoile-les-gestes-qui-sauvent_8309919.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
-   "date": "2026-12-01T17:51:17+00:00",
-   "extrait": "Michael Caine était connu notamment pour ses rôles dans \"Hannah et ses sœurs\" et \"L'Œuvre de Dieu, la part du Diable\" pour lesquels il a été oscarisé, en 1987 et en 2000.",
+   "date": "2026-12-01T17:55:07+00:00",
+   "extrait": "Alors que 85 % des victimes succombent par noyade, les autorités dévoilent les réflexes vitaux à adopter pour s'extraire rapidement d'un habitacle avant son immersion complète.",
    "tags": [],
    "zone": "france"
   },
@@ -120,23 +254,11 @@
    "zone": "monde"
   },
   {
-   "id": "d883601645b4",
-   "titre": "Live Updates: Schumer wins leadership vote; Jensen Huang testifies",
-   "lien": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
-   "source": "CBS News",
-   "date": "2026-12-01T17:47:25+00:00",
-   "extrait": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term. Follow live updates.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "822a0c1949ec",
    "titre": "Présidentielle 2027 : dans leur accord avec LFI, les Verts décrochent des concessions sur l’Europe mais ont dû accepter une sortie de l’OTAN",
    "lien": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-dans-leur-accord-avec-lfi-les-verts-decrochent-des-concessions-sur-l-europe-mais-ont-du-accepter-une-sortie-de-l-otan_6817267_823448.html",
    "source": "Le Monde",
-   "date": "2026-12-01T17:45:41+00:00",
+   "date": "2026-12-01T17:45:38+00:00",
    "extrait": "L’« accord de coalition », présenté lundi 30 novembre, promet certes de maintenir l’aide à l’Ukraine et met de côté « la désobéissance » aux traités européens, mais prévoit bien une sortie de la…",
    "tags": [
     "Conflits"
@@ -144,13 +266,15 @@
    "zone": "france"
   },
   {
-   "id": "fe0c5657b125",
-   "titre": "Mobilisation du 1er décembre : 48 000 personnes ont manifesté en France, dont 6 000 à Paris, selon le ministère de l'Intérieur",
-   "lien": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-01T17:45:39+00:00",
-   "extrait": "Ces chiffres de participation sont en baisse. Lors de la précédente journée de mobilisation sociale, le 21 novembre, 82 500 personnes avaient manifesté en France, dont 21 500 à Paris.",
-   "tags": [],
+   "id": "6ac9fadaaa6a",
+   "titre": "Les démocrates reconduisent Chuck Schumer à leur tête au Sénat, malgré une fronde progressiste après les élections de mi-mandat",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/01/les-democrates-reconduisent-chuck-schumer-a-leur-tete-au-senat-malgre-une-fronde-progressiste-apres-les-elections-de-mi-mandat_6817266_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T17:42:55+00:00",
+   "extrait": "Chef de la majorité de 2021 à 2025, le sénateur new-yorkais de 76 ans a été réélu par ses pairs, mardi, face à son concurrent de l’aile progressiste, Chris Van Hollen.",
+   "tags": [
+    "Politique"
+   ],
    "zone": "france"
   },
   {
@@ -188,18 +312,6 @@
     "Politique"
    ],
    "zone": "france"
-  },
-  {
-   "id": "3414096ab60e",
-   "titre": "United Nations accuses Israel of committing war crimes in Lebanon",
-   "lien": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-   "source": "CBS News",
-   "date": "2026-12-01T17:37:39+00:00",
-   "extrait": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
   },
   {
    "id": "edd4d4940d83",
@@ -367,16 +479,16 @@
    "zone": "monde"
   },
   {
-   "id": "5a6d3676b4c6",
-   "titre": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-   "lien": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-01T17:00:47+00:00",
-   "extrait": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+   "id": "dd3da5e84d64",
+   "titre": "Aux Etats-Unis, Los Angeles en alerte maximale face aux risques d’inondations « potentiellement mortelles »",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/01/aux-etats-unis-los-angeles-en-alerte-maximale-face-aux-risques-d-inondations-potentiellement-mortelles_6817254_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T16:58:45+00:00",
+   "extrait": "Face à ces puissantes intempéries, divers grands sites touristiques de Los Angeles ont décidé de garder portes closes. De nombreuses écoles du sud de la Californie sont aussi fermées.",
    "tags": [
-    "Politique"
+    "Climat"
    ],
-   "zone": "monde"
+   "zone": "france"
   },
   {
    "id": "c79b5a7816f3",
@@ -532,6 +644,16 @@
    "source": "franceinfo",
    "date": "2026-12-01T16:37:34+00:00",
    "extrait": "\"Je n'ai pas pensé qu'elle était en contact avec le renseignement chinois ou qu'elle était une espionne\", a par ailleurs expliqué Jensen Huang dans sa déclaration introductive, lors de l'audition à…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "aa36ac97d827",
+   "titre": "« La Loi de la bête », sur Netflix : deux femmes se déchirent autour du sort d’un tueur d’enfants",
+   "lien": "https://www.lemonde.fr/culture/article/2026/12/01/la-loi-de-la-bete-sur-netflix-deux-femmes-se-dechirent-autour-du-sort-d-un-tueur-d-enfants_6817250_3246.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T16:30:28+00:00",
+   "extrait": "En quatre épisodes réalistes et sensibles, la série ausculte vingt-cinq ans d’évolution du traitement judiciaire d’un fait divers ayant bouleversé la Pologne à la fin des années 1980.",
    "tags": [],
    "zone": "france"
   },
@@ -770,6 +892,16 @@
    "zone": "monde"
   },
   {
+   "id": "b94f70e8ca12",
+   "titre": "Disparition de Marion Wagon : des fouilles se poursuivent sur une propriété isolée en bord de Garonne",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/01/disparition-de-marion-wagon-des-fouilles-se-poursuivent-sur-une-propriete-isolee-en-bord-de-garonne_6817237_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T15:36:49+00:00",
+   "extrait": "Une trentaine de gendarmes ratissent depuis lundi la propriété d’un agriculteur de 76 ans condamné dans le passé pour agressions sexuelles, selon une source proche du dossier.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "d21805a6a832",
    "titre": "Does pet insurance change what treatment your pet gets?",
    "lien": "https://www.cbsnews.com/news/does-pet-insurance-change-treatment-your-pet-gets/",
@@ -884,6 +1016,18 @@
    "zone": "usa"
   },
   {
+   "id": "105f3d2bd606",
+   "titre": "Robert Ménard, le maire de Béziers, condamné à 10 000 euros d’amende et un an d’inéligibilité pour avoir refusé de célébrer le mariage d’un homme sous OQTF",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/01/robert-menard-le-maire-de-beziers-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-homme-sous-oqtf_6817234_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T15:15:22+00:00",
+   "extrait": "Le délibéré prononcé mardi au tribunal correctionnel de Montpellier a été plus sévère que les réquisitions du procureur. L’édile de 73 ans a déclaré faire appel, ce qui suspend l’inéligibilité…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "ccaa1b9f1b4a",
    "titre": "Tips for managing high-functioning anxiety from a psychiatrist",
    "lien": "https://www.cbsnews.com/video/tips-for-managing-high-functioning-anxiety-from-a-psychiatrist/",
@@ -980,6 +1124,16 @@
    "source": "franceinfo",
    "date": "2026-12-01T14:58:50+00:00",
    "extrait": "C'était une révolution au moment de son annonce l'an dernier : le remboursement intégral des fauteuils roulants par la Sécurité sociale et la mise en place d'un guichet unique. Aujourd'hui, les…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "b23b45d38895",
+   "titre": "Nvidia : Jensen Huang se défend sur sa liaison avec Alice Huang et sur les ventes de puces",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/nvidia-jensen-huang-se-defend-sur-sa-liaison-avec-alice-huang-et-sur-les-ventes-de-puces_6817230_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T14:57:41+00:00",
+   "extrait": "Le patron de Nvidia est auditionné par les chefs de file de deux commissions de la Chambre des représentants, principalement au sujet du scandale d’adultère, d’espionnage et de contrebande qui l’a…",
    "tags": [],
    "zone": "france"
   },
@@ -1581,6 +1735,18 @@
    "extrait": "Dopée par l'essor de l'intelligence artificielle et des deepfakes, cette menace économique fragilise les entreprises. La facture pèse à plus de 96 % sur le secteur économique, portée notamment par…",
    "tags": [
     "Tech"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "e3caf21d6962",
+   "titre": "Raphaël Languillon, géographe : « Dans la mise en place du zéro artificialisation nette, l’Etat a un rôle à jouer en termes d’aides et de fiscalité »",
+   "lien": "https://www.lemonde.fr/le-monde-evenements/article/2026/12/01/raphael-languillon-geographe-dans-la-mise-en-place-du-zero-artificialisation-nette-l-etat-a-un-role-a-jouer-en-termes-d-aides-et-de-fiscalite_6817203_4333359.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T13:16:03+00:00",
+   "extrait": "Les coups de boutoir se multiplient contre ce dispositif de la loi Climat et résilience, accusé désormais d’aggraver la crise du logement. Dans un entretien au « Monde », le chercheur en aménagement…",
+   "tags": [
+    "Climat"
    ],
    "zone": "france"
   },
@@ -3218,175 +3384,6 @@
     "Économie"
    ],
    "zone": "france"
-  },
-  {
-   "id": "155df0294d13",
-   "titre": "Il était une fois le musée d'Orsay : six dates pour retracer l'histoire étonnante du monument qui fête ses 40 ans mardi",
-   "lien": "https://www.franceinfo.fr/culture/arts-expos/musee-orsay/il-etait-une-fois-le-musee-d-orsay-six-dates-pour-retracer-l-histoire-etonnante-du-monument-qui-fete-ses-40-ans-mardi_8286722.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-01T05:00:01+00:00",
-   "extrait": "Dans l'ancienne gare métamorphosée en musée, il s'est passé bien des choses en quatre décennies. Pour se rafraîchir la mémoire, nous avons sélectionné de grands temps forts, quelques anecdotes et…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "04450220105f",
-   "titre": "Trump says Iran may have used Musk's Starlink in war: Here's what we know",
-   "lien": "https://www.cbsnews.com/video/trump-says-iran-may-have-used-musks-starlink-war-heres-what-we-know/",
-   "source": "CBS News",
-   "date": "2026-12-01T04:51:00+00:00",
-   "extrait": "A Washington Post report alleges that Iran used Starlink, an internet service run by Elon Musk's SpaceX, to target U.S. forces. Iran's foreign ministry spokesman suggested that its military had used…",
-   "tags": [
-    "Politique",
-    "Conflits",
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "9b963c099e0d",
-   "titre": "Comment on a renoncé aux cocotiers pour sauver notre plage de rêve en Guadeloupe",
-   "lien": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/01/comment-on-a-renonce-aux-cocotiers-pour-sauver-notre-plage-de-reve_6817013_6125299.html",
-   "source": "Le Monde",
-   "date": "2026-12-01T04:45:06+00:00",
-   "extrait": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité. La commune de Deshaies a choisi de renoncer à son image de…",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "fa26f6165dc5",
-   "titre": "Jensen Huang, le patron de Nvidia au cœur d’un scandale, est devenu indispensable à Donald Trump",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/01/comment-jensen-huang-est-devenu-indispensable-a-donald-trump_6817012_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-01T04:45:06+00:00",
-   "extrait": "Le fondateur de cette entreprise qui porte la croissance américaine doit s’expliquer devant le Congrès à partir de mardi. Il est un des grands soutiens du président des Etats-Unis, qui l’a imposé de…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9702d5225fb5",
-   "titre": "Procès en appel du financement libyen de la campagne de Nicolas Sarkozy : « Une extrême gravité des faits, uniques dans l’histoire de la Vᵉ République »",
-   "lien": "https://www.lemonde.fr/societe/article/2026/12/01/proces-en-appel-du-financement-libyen-de-la-campagne-de-nicolas-sarkozy-une-extreme-gravite-des-faits-uniques-dans-l-histoire-de-la-v-republique_6816984_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-01T04:32:21+00:00",
-   "extrait": "L’ancien chef de l’Etat a été condamné, lundi, par la cour d’appel de Paris à cinq ans de prison ferme pour une « association de malfaiteurs » qui a mis en place « un pacte corruptif » avec le…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "e2527845bd7c",
-   "titre": "Où en est l’épidémie du sida en France ?",
-   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/ou-en-est-l-epidemie-du-sida-en-france_6816982_4355770.html",
-   "source": "Le Monde",
-   "date": "2026-12-01T04:30:20+00:00",
-   "extrait": "Les associations françaises s’inquiètent d’une persistance des contaminations au VIH et de moyens de lutte en baisse. Le nombre de diagnostics parmi les jeunes a bondi de 41 % en dix ans.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "2c6161125563",
-   "titre": "La vie au smic, entre calculs permanents et peur de l’imprévu : « A force de faire le minimum, tout s’est dégradé chez moi »",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/la-vie-au-smic-entre-calculs-permanents-et-peur-de-l-imprevu-avant-on-arrivait-a-s-en-sortir_6816983_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-01T04:30:08+00:00",
-   "extrait": "La hausse de 24 euros du salaire minimum à 1 502 euros mensuels net au 1ᵉʳ décembre ne changera pas le quotidien des 2,1 millions de personnes qui le touchent aujourd’hui. A Marseille, à Compiègne…",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "73d2cb06bfef",
-   "titre": "Au Canada, le gouvernement dit avoir été victime d’une cyberattaque menée avec « des outils assistés par l’IA »",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/01/au-canada-le-gouvernement-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_6816979_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-01T04:25:26+00:00",
-   "extrait": "La ministre des affaires étrangères a notamment fait état d’une « faille de cybersécurité » portant atteinte au portail de contrôle des licences d’exportations d’armes.",
-   "tags": [
-    "Politique",
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "c530175bafdc",
-   "titre": "Former Baltimore Ravens legend Haloti Ngata dies at 42",
-   "lien": "https://www.cbsnews.com/news/former-baltimore-ravens-defensive-lineman-haloti-ngata-dies-at-42/",
-   "source": "CBS News",
-   "date": "2026-12-01T04:20:00+00:00",
-   "extrait": "Former Baltimore Ravens star defensive lineman Haloti Ngata has died, the Ravens confirmed on Monday. He was 42 years old.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "7143d309a527",
-   "titre": "Les séries de la semaine : « The Body », « Mix Tape », « Bad Monkey » et « Alice »",
-   "lien": "https://www.lemonde.fr/culture/article/2026/12/01/les-series-de-la-semaine-the-body-mix-tape-bad-monkey-et-alice_6816947_3246.html",
-   "source": "Le Monde",
-   "date": "2026-12-01T04:15:09+00:00",
-   "extrait": "Chaque mardi, La Matinale du Monde propose une sélection de séries à découvrir sur petit écran. Aujourd’hui, notamment, une farce mélodramatique dans un lycée catholique jugée blasphématoire par…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "70b138d81b4c",
-   "titre": "Réforme des retraites : que proposent les candidats à la présidentielle de 2027 ?",
-   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
-   "source": "Le Monde",
-   "date": "2026-12-01T04:15:01+00:00",
-   "extrait": "Age, trimestres, pénibilité, capitalisation… Tous les principaux prétendants à l’Elysée entendent réformer le système des retraites, avec des orientations radicalement différentes.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "21dd841db23c",
-   "titre": "L’Avent : comment ce concept « magico-religieux » s’est imposé avant Noël",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/01/l-avent-comment-ce-concept-magico-religieux-s-est-impose-avant-noel_6655847_3233.html",
-   "source": "Le Monde",
-   "date": "2026-12-01T04:00:31+00:00",
-   "extrait": "Le terme, qui désigne les quatre semaines précédant Noël, est souvent associé à son calendrier, une tradition née dans l’Allemagne protestante au début du XXᵉ siècle. L’Avent ouvre une période à la…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "e35f70cd317a",
-   "titre": "EN DIRECT, grève du 1ᵉʳ décembre : nouvelle journée de mobilisation dans la fonction publique pour dénoncer « la gravité de leur situation salariale »",
-   "lien": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-nouvelle-journee-de-mobilisation-dans-la-fonction-publique-a-l-appel-de-l-intersyndicale_6816914_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-01T04:00:10+00:00",
-   "extrait": "Porté en particulier par la CGT et la CFDT, cet appel à la mobilisation « pour la revalorisation des grilles indiciaires et du point d’indice », est le quatrième depuis la rentrée, après le 29…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "e35522f40bd0",
-   "titre": "Présidentielle 2027 : Marine Tondelier ouvre la voie au retrait de sa candidature après avoir trouvé un accord de coalition avec LFI",
-   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/marine-tondelier-ouvre-la-voie-a-son-retrait-de-la-presidentielle-de-2027_6816915_6205049.html",
-   "source": "Le Monde",
-   "date": "2026-12-01T04:00:05+00:00",
-   "extrait": "La secrétaire nationale des Ecologistes a annoncé, lundi, au « 20 heures » de France 2, être parvenue à s’entendre avec La France insoumise. Ce texte de « coalition », qui surmonte selon elle les «…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "e69c287b23d5",
-   "titre": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-   "lien": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-01T03:34:54+00:00",
-   "extrait": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "monde"
   }
  ]
 }
