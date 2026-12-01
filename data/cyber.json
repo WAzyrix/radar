@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-11-30T23:05:44+00:00",
+ "maj": "2026-12-01T00:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "cdfa4e86dec1",
+   "titre": "New Google Authenticator update locks iOS 27 users out of accounts",
+   "lien": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+   "source": "BleepingComputer",
+   "date": "2026-11-30T23:16:29+00:00",
+   "extrait": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA)…",
+   "tags": [
+    "Mobile"
+   ]
+  },
   {
    "id": "54d68ac6d42f",
    "titre": "Turnitin confirms student data exposed in education platform breach",
@@ -3338,18 +3349,6 @@
    "tags": [
     "Ransomware",
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "7cc3b724b66a",
-   "titre": "Critical NGINX ‘NGINX2Root’ bugs let attackers hijack servers",
-   "lien": "https://www.bleepingcomputer.com/news/security/critical-nginx-nginx2root-bugs-let-attackers-hijack-servers/",
-   "source": "BleepingComputer",
-   "date": "2026-11-19T14:57:24+00:00",
-   "extrait": "Two critical NGINX vulnerabilities dubbed \"nginx2root\" allow unauthenticated attackers to execute code remotely on vulnerable web servers, with researchers demonstrating how the flaws can be chained…",
-   "tags": [
-    "Faille",
-    "Linux"
    ]
   }
  ]
