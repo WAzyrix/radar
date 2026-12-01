@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-01T20:05:40+00:00",
+ "maj": "2026-12-01T21:05:48+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,20 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "55646f42a8eb",
+   "titre": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+   "lien": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T20:35:25+00:00",
+   "extrait": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+   "tags": [
+    "Malware",
+    "IA",
+    "Outil",
+    "Windows"
+   ]
+  },
   {
    "id": "4939d779215e",
    "titre": "UK probes suspected AI-powered cyberattack on pensions department",
@@ -3354,18 +3368,6 @@
    "extrait": "Threat actors have been observed using the ROMULUS ClickFix malware delivery platform to deliver a previously undocumented remote access trojan (RAT) that shares similarities with CNCMachineRMS…",
    "tags": [
     "Malware"
-   ]
-  },
-  {
-   "id": "fa700a4eb8ce",
-   "titre": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
-   "lien": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
-   "source": "The Hacker News",
-   "date": "2026-11-20T05:30:01+00:00",
-   "extrait": "A newly disclosed unpatched zero-day technique called FastUnlock lets someone with physical access to a locked Windows computer start programs without signing in. Whoever uses it gets only a limited…",
-   "tags": [
-    "Faille",
-    "Windows"
    ]
   }
  ]
