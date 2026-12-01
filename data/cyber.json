@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-01T16:05:50+00:00",
+ "maj": "2026-12-01T17:05:53+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,43 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "c91957f1152d",
+   "titre": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "lien": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T16:31:45+00:00",
+   "extrait": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "IA"
+   ]
+  },
+  {
+   "id": "e7cc222a91a1",
+   "titre": "Google lets users opt out of AI training on Search activity without disabling Search history",
+   "lien": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T16:10:33+00:00",
+   "extrait": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "7533c27b713d",
+   "titre": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "lien": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T15:40:23+00:00",
+   "extrait": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's…",
+   "tags": [
+    "Faille",
+    "IA",
+    "Outil"
+   ]
+  },
   {
    "id": "8a25b2a6cbbd",
    "titre": "Test de l'improbable coussin chauffant Mellow de chez Duux",
@@ -3326,40 +3363,6 @@
    "tags": [
     "Faille",
     "Linux"
-   ]
-  },
-  {
-   "id": "96435ada9d31",
-   "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (20 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1593/",
-   "source": "CERT-FR",
-   "date": "2026-11-20T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la…",
-   "tags": [
-    "Faille",
-    "Linux"
-   ]
-  },
-  {
-   "id": "7fc1ef9960a7",
-   "titre": "Multiples vulnérabilités dans les produits Mattermost (20 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1588/",
-   "source": "CERT-FR",
-   "date": "2026-11-20T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Mattermost. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "0eaca1313f1f",
-   "titre": "Multiples vulnérabilités dans Apache Tomcat (20 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1587/",
-   "source": "CERT-FR",
-   "date": "2026-11-20T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Apache Tomcat. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité…",
-   "tags": [
-    "Faille"
    ]
   }
  ]

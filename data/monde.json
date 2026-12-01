@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-01T16:05:50+00:00",
+ "maj": "2026-12-01T17:05:53+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,19 +19,283 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "France 24"
+ ],
  "articles": [
+  {
+   "id": "5a6d3676b4c6",
+   "titre": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "lien": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-01T17:00:47+00:00",
+   "extrait": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "c79b5a7816f3",
+   "titre": "L'Assemblée adopte en première lecture une majoration des pensions alimentaires en cas de non-respect du droit de visite",
+   "lien": "https://www.franceinfo.fr/societe/l-assemblee-adopte-en-premiere-lecture-une-majoration-des-pensions-alimentaires-en-cas-de-non-respect-du-droit-de-visite_8309763.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T16:56:17+00:00",
+   "extrait": "La logique du texte est de compenser les dépenses supplémentaires assumées par un des parents lorsque l'autre n'exerce pas son droit de visite et d'hébergement d'un enfant dans le cas de couples…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "9a1d74d9ec2c",
+   "titre": "Netflix fined nearly half a million dollars over joke about Michelangelo's David",
+   "lien": "https://www.cbsnews.com/video/netflix-fine-penis-joke-michelangelo-david-6-underground/",
+   "source": "CBS News",
+   "date": "2026-12-01T16:55:00+00:00",
+   "extrait": "Netflix and two production companies have been fined 420,000 Euros (nearly $500,000) in Italy for showing Michelangelo's iconic David statue and making a joke about the size of the figure's penis in…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "3414096ab60e",
+   "titre": "United Nations accuses Israel of committing war crimes in Lebanon",
+   "lien": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+   "source": "CBS News",
+   "date": "2026-12-01T16:54:42+00:00",
+   "extrait": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "aea1e3d802ab",
+   "titre": "Israeli opposition leader says deal reached to form new government",
+   "lien": "https://www.cbsnews.com/news/gadi-eizenkot-israel-coalition-government-netanyahu/",
+   "source": "CBS News",
+   "date": "2026-12-01T16:52:59+00:00",
+   "extrait": "Israeli opposition leader Gadi Eisenkot says coalition agreements have been signed and he will \"move quickly\" to form a government to oust Netanyahu.",
+   "tags": [],
+   "zone": "usa"
+  },
   {
    "id": "d883601645b4",
    "titre": "Live Updates: Schumer wins leadership vote; Jensen Huang testifies",
    "lien": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
    "source": "CBS News",
-   "date": "2026-12-01T16:02:44+00:00",
+   "date": "2026-12-01T16:49:59+00:00",
    "extrait": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term. Follow live updates.",
    "tags": [
     "Politique"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "a51c20e7c0f3",
+   "titre": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner organisé entre les candidats du centre et de la droite à la présidentielle",
+   "lien": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T16:44:43+00:00",
+   "extrait": "Malgré les efforts du président du Sénat, Edouard Philippe, Bruno Retailleau, David Lisnard et Gabriel Attal ne sont pas parvenus à trouver un accord pour adopter un système de départage afin de…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "894753a06d94",
+   "titre": "How to protect yourself this flu season",
+   "lien": "https://www.cbsnews.com/video/how-to-protect-yourself-this-flu-season/",
+   "source": "CBS News",
+   "date": "2026-12-01T16:44:35+00:00",
+   "extrait": "New CDC data show flu cases are on the rise across the U.S. Dr. Janette Nesheiwat shares how you can protect yourself this flu season.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "f250abffed59",
+   "titre": "New Ghana banknote to be changed after complaints it featured wrong sister",
+   "lien": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-01T16:44:17+00:00",
+   "extrait": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "5ff1277fc52e",
+   "titre": "Schumer elected Senate majority leader, beating Van Hollen",
+   "lien": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/",
+   "source": "CBS News",
+   "date": "2026-12-01T16:44:06+00:00",
+   "extrait": "Sen. Chuck Schumer was elected Senate majority leader for the next Congress, defeating a challenge from Sen. Chris Van Hollen of Maryland and the Democratic Party's left flank.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "0c4fa1597249",
+   "titre": "Cyberattaques au Canada : comment l'IA facilite le travail des pirates informatiques",
+   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaques-au-canada-comment-l-ia-facilite-le-travail-des-pirates-informatiques_8309721.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T16:42:29+00:00",
+   "extrait": "De la création de faux profils à la conception de logiciels malveillants, l'intelligence artificielle intervient désormais à toutes les étapes des cyberattaques. Elle permet aux pirates d'agir plus…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "00ce917eb9a4",
+   "titre": "EN DIRECT, manifestations du 1ᵉʳ décembre : « Ça sent la fin du mouvement, c’est presque morose »",
+   "lien": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-manifestations-du-1-decembre-ca-sent-la-fin-du-mouvement-c-est-presque-morose_6816914_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T16:41:43+00:00",
+   "extrait": "De Paris à Toulouse, les manifestants étaient moins nombreux ce mardi à répondre à ce quatrième appel à la mobilisation depuis la rentrée, porté en particulier par les syndicats de la fonction…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "2e614e29262d",
+   "titre": "MLB heads toward lockout at midnight as owners push salary cap",
+   "lien": "https://www.cbsnews.com/news/mlb-lockout-owners-push-salary-cap/",
+   "source": "CBS News",
+   "date": "2026-12-01T16:40:18+00:00",
+   "extrait": "The MLB Players Association is resisting calls from owners to institute a salary cap with the current labor deal expiring at 11:59 p.m. on Tuesday.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "68de45062e15",
+   "titre": "Auditionné par le Congrès américain, le patron de Nvidia assure ne pas avoir transmis d'informations sensibles à sa maîtresse chinoise",
+   "lien": "https://www.franceinfo.fr/internet/nvidia/auditionne-par-le-congres-americain-le-patron-de-nvidia-assure-ne-pas-avoir-transmis-d-informations-sensibles-a-sa-maitresse-chinoise_8309712.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T16:37:34+00:00",
+   "extrait": "\"Je n'ai pas pensé qu'elle était en contact avec le renseignement chinois ou qu'elle était une espionne\", a par ailleurs expliqué Jensen Huang dans sa déclaration introductive, lors de l'audition à…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "eea7e4af1cf3",
+   "titre": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+   "lien": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-01T16:35:00+00:00",
+   "extrait": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "055b9b335884",
+   "titre": "Affaire Marion Wagon. \"On pourrait tomber sur une affaire hors normes\" : ce que cherchent les gendarmes chez un agriculteur du Lot-et-Garonne",
+   "lien": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/lot-et-garonne/agen/affaire-marion-wagon-on-pourrait-tomber-sur-une-affaire-hors-normes-ce-que-cherchent-les-gendarmes-chez-un-agriculteur-du-lot-et-garonne-3458960.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T16:28:02+00:00",
+   "extrait": "Trente ans après la disparition de Marion Wagon à Agen dans le Lot-et-Garonne les gendarmes mènent d'importantes fouilles dans la propriété d'un arboriculteur à Sérignac-sur-Garonne. Mobilisant…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "fcc95960748d",
+   "titre": "Here's how to claim a Trump Account for your child",
+   "lien": "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/",
+   "source": "CBS News",
+   "date": "2026-12-01T16:24:21+00:00",
+   "extrait": "Billionaire Michael Dell urged parents to claim the accounts, which are each seeded with $250 that he and his wife donated.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "daf7152405da",
+   "titre": "Ava DuVernay on why she wanted to reexamine the 14th Amendment in her new Netflix documentary",
+   "lien": "https://www.cbsnews.com/video/ava-duvernay-on-why-she-wanted-to-reexamine-the-14th-amendment-in-her-new-netflix-documentary/",
+   "source": "CBS News",
+   "date": "2026-12-01T16:19:52+00:00",
+   "extrait": "Academy Award-nominated director and producer Ava DuVernay joins \"CBS Mornings\" to talk about her new documentary about the 14th Amendment, called \"14th,\" which premiered last week.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "b4b53d95b57b",
+   "titre": "Victime d’une cyberattaque, l’AFP ne rouvrira pas l’une de ses principales plateformes avant le 7 décembre",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/victime-d-une-cyberattaque-l-afp-ne-rouvrira-pas-l-une-de-ses-principales-plateformes-avant-le-7-decembre_6817246_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T16:15:03+00:00",
+   "extrait": "L’Agence France-Presse travaille à la sécurisation de la plateforme de diffusion de dépêches et d’images AFP Forum, qui a subi une intrusion hostile dans la nuit du 26 au 27 novembre. Le flux des…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "27efc121a75a",
+   "titre": "Les condamnations des trois policiers dans l'affaire Michel Zecler sont désormais définitives",
+   "lien": "https://www.franceinfo.fr/faits-divers/producteur-passe-a-tabac-par-des-policiers/affaire-michel-zecler-notre-suivi-du-proces/les-condamnations-des-trois-policiers-dans-l-affaire-michel-zecler-sont-desormais-definitives_8309742.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T16:15:02+00:00",
+   "extrait": "Le délai prévu pour faire appel a expiré sans qu'aucun recours ne soit déposé dans l'affaire de l'agression du producteur de musique Michel Zecler. Les peines prononcées le 20 novembre contre les…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "5ff9093ef927",
+   "titre": "Here's what one of the Trump Accounts founders wants you to know about the program",
+   "lien": "https://www.cbsnews.com/video/heres-what-one-of-the-trump-accounts-founders-wants-you-to-know-about-the-program/",
+   "source": "CBS News",
+   "date": "2026-12-01T16:14:32+00:00",
+   "extrait": "Brad Gerstner, one of the investors who helped bring Trump Accounts to life, joins \"CBS Mornings\" to talk about ways to take advantage of the program amid Michael Dell's announcement that 90% of the…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "8c0f57dcd4f8",
+   "titre": "A Montréal, une polémique à base de pâtes au fromage enflamme les débats sur les finances de la ville",
+   "lien": "https://www.franceinfo.fr/monde/canada/quebec/a-montreal-une-polemique-a-base-de-pates-au-fromage-enflamme-les-debats-sur-les-finances-de-la-ville_8309331.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T16:10:04+00:00",
+   "extrait": "La maire de Montréal a comparé le choix de consommer des \"mac and cheese\" bon marché avec la rigueur budgétaire de la ville, provoquant de vives réactions.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "fae5efe5dcad",
+   "titre": "Pourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles",
+   "lien": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T16:08:33+00:00",
+   "extrait": "La cour d'appel de Paris a considéré que le régime libyen qui a succédé à Mouammar Kadhafi \"était légitime à demander des comptes\". Elle a aussi condamné l'ex-chef de l'Etat et ses anciens…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "a096a6285f2d",
+   "titre": "\"Aujourd'hui, on veut envoyer un signal : on est prêts\" : face à la menace russe, l'Estonie forme ses lycéens au pilotage de drones",
+   "lien": "https://www.franceinfo.fr/societe/armee-securite-defense/reportage-aujourd-hui-on-veut-envoyer-un-signal-on-est-prets-face-a-la-menace-russe-l-estonie-forme-ses-lyceens-au-pilotage-de-drones_8309628.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T16:06:02+00:00",
+   "extrait": "En Estonie, apprendre à piloter un drone est désormais une matière qui s'enseigne au lycée. Voire à l'école ! Le plus petit des pays baltes veut à la fois renforcer sa défense face à la menace russe…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "a3c3df998a2c",
+   "titre": "Le romancier et écrivain Louis-Philippe Dalembert élu au couvert de Didier Decoin à l'Académie Goncourt",
+   "lien": "https://www.franceinfo.fr/culture/livres/prix-litteraires/le-romancier-et-ecrivain-louis-philippe-dalembert-elu-au-couvert-de-didier-decoin-a-l-academie-goncourt_8309703.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T16:05:05+00:00",
+   "extrait": "Le nouveau juré du Goncourt, 64 ans, est un romancier, nouvelliste, poète et essayiste d'expression française et créole.",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "0c806fc89669",
@@ -46,16 +310,16 @@
    "zone": "usa"
   },
   {
-   "id": "5ff1277fc52e",
-   "titre": "Schumer elected Senate majority leader, beating Van Hollen",
-   "lien": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/",
-   "source": "CBS News",
-   "date": "2026-12-01T15:57:28+00:00",
-   "extrait": "Sen. Chuck Schumer was elected Senate majority leader for the next Congress, defeating a challenge from Sen. Chris Van Hollen of Maryland and the Democratic Party's left flank.",
+   "id": "491223b16013",
+   "titre": "Russia strikes key Ukrainian bridge in major daytime attack",
+   "lien": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-01T15:58:01+00:00",
+   "extrait": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine.",
    "tags": [
-    "Politique"
+    "Conflits"
    ],
-   "zone": "usa"
+   "zone": "monde"
   },
   {
    "id": "896a6bd0fa46",
@@ -68,28 +332,26 @@
    "zone": "usa"
   },
   {
-   "id": "5a6d3676b4c6",
-   "titre": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-   "lien": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "id": "c83fcb2c9b19",
+   "titre": "Man accused of Washington crime spree claimed to be GTA character, police say",
+   "lien": "https://www.bbc.co.uk/news/articles/cq5y1j0z8xplo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-01T15:52:12+00:00",
-   "extrait": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
+   "date": "2026-12-01T15:53:52+00:00",
+   "extrait": "The suspect faces multiple charges, including car theft, unarmed car jacking and burglary.",
    "tags": [
-    "Politique"
+    "Justice"
    ],
    "zone": "monde"
   },
   {
-   "id": "3414096ab60e",
-   "titre": "United Nations accuses Israel of committing war crimes in Lebanon",
-   "lien": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-   "source": "CBS News",
-   "date": "2026-12-01T15:51:33+00:00",
-   "extrait": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
+   "id": "62cb22eea0cd",
+   "titre": "A la Guadeloupe, 20 000 habitants privés d’eau et des écoles fermées après une casse sur le réseau de distribution",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/01/guadeloupe-des-habitants-prives-d-eau-et-des-ecoles-fermees-apres-une-casse-sur-le-reseau-de-distribution_6817239_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T15:47:44+00:00",
+   "extrait": "Depuis vendredi 27 novembre, une partie du réseau d’eau potable de Pointe-à-Pitre est coupée. Un retour à la normale était prévu mardi 1ᵉʳ décembre. La Guadeloupe connaît une crise chronique de la…",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "fe0c5657b125",
@@ -156,6 +418,16 @@
    "extrait": "Pet insurance can affect the financial side of veterinary care, but there are other important limits to understand.",
    "tags": [],
    "zone": "usa"
+  },
+  {
+   "id": "89825b6dbf23",
+   "titre": "\"Turandot\" à l'Opéra Bastille : le triomphe de Robert Wilson ne se dément pas",
+   "lien": "https://www.franceinfo.fr/culture/spectacles/turandot-a-l-opera-bastille-le-triomphe-de-robert-wilson-ne-se-dement-pas_8309577.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T15:35:34+00:00",
+   "extrait": "La production de l'ultime œuvre de Giacomo Puccini par le metteur en scène américain, entrée au répertoire de l'opéra de Paris en 2021, est d'une beauté magnétique. Hypnotique.",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "b8583be5f11f",
@@ -338,6 +610,18 @@
    "extrait": "Découvert aux États-Unis en 1981, le sida continue de susciter de nombreuses craintes, près de 45 ans après son apparition. En France, les personnes vivant avec le VIH restent confrontées aux…",
    "tags": [],
    "zone": "monde"
+  },
+  {
+   "id": "86438803b026",
+   "titre": "Voiture électrique : derrière les promesses des constructeurs, des dépenses quotidiennes pas si avantageuses",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/voiture-electrique-derriere-les-promesses-des-constructeurs-des-depenses-quotidiennes-pas-si-avantageuses_6817232_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T15:00:05+00:00",
+   "extrait": "Les ventes de véhicules électriques ont représenté près de la moitié du marché au mois de novembre. Les fabricants vantent les économies réalisées par rapport au thermique pour attirer les…",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "france"
   },
   {
    "id": "e2b12629a7b2",
@@ -708,16 +992,6 @@
    "zone": "usa"
   },
   {
-   "id": "aea1e3d802ab",
-   "titre": "Israeli opposition leader says deal reached to form new government",
-   "lien": "https://www.cbsnews.com/news/gadi-eizenkot-israel-coalition-government-netanyahu/",
-   "source": "CBS News",
-   "date": "2026-12-01T14:00:47+00:00",
-   "extrait": "Israeli opposition leader Gadi Eizenkot says coalition agreements have been signed and he will \"move quickly\" to form a government to oust Netanyahu.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "ce9234c6715c",
    "titre": "A Saint-Brieuc, le SAMU, submergé par les appels, est en grève illimitée : « On a l’impression de faire une médecine dangereuse, pour les gens et pour nous »",
    "lien": "https://www.lemonde.fr/societe/article/2026/12/01/a-saint-brieuc-le-samu-est-submerge-par-les-appels-on-a-l-impression-de-faire-une-medecine-dangereuse-pour-les-gens-et-pour-nous_6817217_3224.html",
@@ -839,16 +1113,6 @@
    "zone": "monde"
   },
   {
-   "id": "055b9b335884",
-   "titre": "Disparition de Marion Wagon : que cherchent les gendarmes chez un agriculteur du Lot-et-Garonne ?",
-   "lien": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/lot-et-garonne/agen/affaire-marion-wagon-on-pourrait-tomber-sur-une-affaire-hors-normes-ce-que-cherchent-les-gendarmes-chez-un-agriculteur-du-lot-et-garonne-3458960.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-01T13:45:21+00:00",
-   "extrait": "Trente ans après la disparition de Marion Wagon à Agen dans le Lot-et-Garonne les gendarmes mènent d'importantes fouilles dans la propriété d'un arboriculteur à Sérignac-sur-Garonne. Mobilisant…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
    "id": "078138065e5f",
    "titre": "Antoine Dupont, Louis Bielle-Biarrey, Florian Verhaeghe... Cinq rugbymen Français nommés dans le XV de l'année 2026",
    "lien": "https://www.franceinfo.fr/sports/rugby/antoine-dupont-louis-bielle-biarrey-florian-verhaeghe-cinq-rugbymen-francais-nommes-dans-le-xv-de-l-annee-2026_8309484.html#xtor=RSS-3-[lestitres]",
@@ -929,7 +1193,7 @@
    "titre": "Netflix heavily fined over joke about Michelangelo's David",
    "lien": "https://www.cbsnews.com/news/netflix-michelangelo-joke-fine-italy-art/",
    "source": "CBS News",
-   "date": "2026-12-01T13:27:29+00:00",
+   "date": "2026-12-01T13:27:00+00:00",
    "extrait": "An Italian appeals court found a joke in a Netflix film had denigrated one of the country's most celebrated artistic treasures.",
    "tags": [
     "Justice"
@@ -1453,7 +1717,7 @@
   },
   {
    "id": "cdd86ce67f2e",
-   "titre": "\"Des actes de terrorisme\" : trois lieux de culte chrétiens de Cisjordanie occupée ont été attaqués par des colons israéliens",
+   "titre": "\"Des actes de terrorisme\" : trois lieux de culte chrétiens de Cisjordanie occupée attaqués par des colons israéliens",
    "lien": "https://www.franceinfo.fr/monde/israel/des-actes-de-terreur-trois-lieux-de-culte-chretiens-de-cisjordanie-occupee-ont-ete-attaques-par-de-colons-israeliens_8309349.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-01T11:28:04+00:00",
@@ -1522,16 +1786,6 @@
    "zone": "monde"
   },
   {
-   "id": "a993b94e26b0",
-   "titre": "USAID documents reveal agency's push to control \"disinformation\"",
-   "lien": "https://www.cbsnews.com/news/usaid-documents-tech-companies-disinformation/",
-   "source": "CBS News",
-   "date": "2026-12-01T11:00:09+00:00",
-   "extrait": "Internal emails show USAID officials discussed countering \"disinformation\" at an agency known for distributing food and medical aid.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "e084a359d124",
    "titre": "Supreme Court to weigh whether states can ban AR-15s",
    "lien": "https://www.cbsnews.com/news/supreme-court-to-weigh-ban-ar-15-rifles-guns/",
@@ -1554,6 +1808,16 @@
     "Politique"
    ],
    "zone": "france"
+  },
+  {
+   "id": "a993b94e26b0",
+   "titre": "USAID documents reveal agency's push to control \"disinformation\"",
+   "lien": "https://www.cbsnews.com/news/usaid-documents-tech-companies-disinformation/",
+   "source": "CBS News",
+   "date": "2026-12-01T11:00:00+00:00",
+   "extrait": "Internal emails show USAID officials discussed countering \"disinformation\" at an agency known for distributing food and medical aid.",
+   "tags": [],
+   "zone": "usa"
   },
   {
    "id": "a48e9afaee95",
@@ -1762,7 +2026,7 @@
   },
   {
    "id": "777651ed3ff9",
-   "titre": "How the Trump administration is using a post-9/11 counterterrorism tool at home",
+   "titre": "How the White House is targeting the left using a post-9/11 playbook",
    "lien": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool",
    "source": "NPR",
    "date": "2026-12-01T10:00:00+00:00",
@@ -1775,11 +2039,11 @@
   },
   {
    "id": "9ed6e8a6b15e",
-   "titre": "Senate Democrats to pick between Schumer and Van Hollen for their majority leader",
+   "titre": "Senate Democrats pick Chuck Schumer to serve as majority leader",
    "lien": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
    "source": "NPR",
    "date": "2026-12-01T10:00:00+00:00",
-   "extrait": "Maryland Sen. Chris Van Hollen is challenging current minority leader, Sen. Chuck Schumer of New York, for the top job in the upper chamber.",
+   "extrait": "The New York Democrat beat back a challenge from Maryland Sen. Chris Van Hollen. The victory keeps Schumer in the top Democratic post in the Senate, a job he has held since 2017.",
    "tags": [
     "Politique"
    ],
@@ -1872,12 +2136,14 @@
   },
   {
    "id": "c203b71de64e",
-   "titre": "Does Schumer 'see the writing on the wall'? Sanders adviser questions his agenda",
+   "titre": "Schumer wins leadership vote. Does he 'see the writing on the wall'? Sanders aide asks",
    "lien": "https://www.npr.org/2026/12/01/nx-s1-6058092/senate-democrats-leadership-schumer-van-hollen-faiz-shakir",
    "source": "NPR",
    "date": "2026-12-01T09:44:15+00:00",
-   "extrait": "Faiz Shakir, a senior adviser to Sen. Bernie Sanders, says the contest between Chuck Schumer and Chris Van Hollen is about whether Democrats can unite behind a new governing agenda.",
-   "tags": [],
+   "extrait": "As Chuck Schumer secures another term as Senate Democratic leader, progressive strategist Faiz Shakir questions whether he will embrace an agenda that reflects voters' demands for change.",
+   "tags": [
+    "Politique"
+   ],
    "zone": "usa"
   },
   {
@@ -2508,18 +2774,6 @@
    "zone": "france"
   },
   {
-   "id": "a51c20e7c0f3",
-   "titre": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner qu'il a organisé entre les candidats du centre et de la droite à la présidentielle",
-   "lien": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-01T05:27:15+00:00",
-   "extrait": "Edouard Philippe, Bruno Retailleau, David Lisnard et Gabriel Attal ne sont pas parvenus à trouver un accord pour adopter un système de départage afin de désigner un candidat unique à l'Elysée. Le…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
    "id": "8a420b01a25a",
    "titre": "Santiago Abascal, l’artisan du retour de l’extrême droite aux portes du pouvoir en Espagne",
    "lien": "https://www.lemonde.fr/international/article/2026/12/01/en-espagne-santiago-abascal-l-artisan-du-retour-de-l-extreme-droite-aux-portes-du-pouvoir_6817078_3210.html",
@@ -3022,18 +3276,6 @@
    "zone": "usa"
   },
   {
-   "id": "fcc95960748d",
-   "titre": "Here's how to claim a Trump Account for your child",
-   "lien": "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/",
-   "source": "CBS News",
-   "date": "2026-12-01T00:59:41+00:00",
-   "extrait": "Billionaire Michael Dell urged parents to claim the accounts, which are each seeded with $250 that he and his wife donated.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "98864facd50c",
    "titre": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
    "lien": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
@@ -3148,270 +3390,6 @@
     "Justice"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "1e0ef0941615",
-   "titre": "Judge pauses firing squad execution for Fort Hood gunman",
-   "lien": "https://www.cbsnews.com/video/judge-pauses-firing-squad-execution-for-fort-hood-gunman/",
-   "source": "CBS News",
-   "date": "2026-12-01T00:21:27+00:00",
-   "extrait": "A judge on Monday temporarily halted Fort Hood shooter Nidal Hasan's execution by firing squad. Hasan killed 13 people and wounded 31 others when he opened fire inside a crowded building at the Army…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "9548b0ccc933",
-   "titre": "Primaire du centre et de la droite : \"les divergences demeurent\", déplore Gérard Larcher",
-   "lien": "https://www.france24.com/fr/france/20261201-primaire-du-centre-et-de-la-droite-les-divergences-demeurent-d%C3%A9plore-g%C3%A9rard-larcher",
-   "source": "France 24",
-   "date": "2026-12-01T00:17:26+00:00",
-   "extrait": "Lundi soir, Gérard Larcher a réuni les quatre prétendants à l'Élysée du centre et de la droite Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau pour tenter de trouver une solution…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "50f2c3bfa75c",
-   "titre": "What to expect from Senate Democrats' leadership vote",
-   "lien": "https://www.cbsnews.com/video/what-to-expect-from-senate-democrats-leadership-vote/",
-   "source": "CBS News",
-   "date": "2026-12-01T00:12:21+00:00",
-   "extrait": "Democrats in the Senate will vote on their new leadership for the next Congress Tuesday. Julia Manchester, White House correspondent for the Hill, and Dave Levinthal, senior editor for the…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "41ea7d0789a1",
-   "titre": "Emmanuel Macron appelle Donald Trump à ne pas \"s'ingérer\" dans la présidentielle française",
-   "lien": "https://www.france24.com/fr/france/20261130-france-emmanuel-macron-appelle-donald-trump-pas-s-ingerer-presidentielle-francaise",
-   "source": "France 24",
-   "date": "2026-11-30T23:59:11+00:00",
-   "extrait": "Interrogé par Politico lundi, le chef de l'État français Emmanuel Macron a estimé préférable que le président américain Donald Trump reste en dehors de l'élection présidentielle française.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "438fe4bafb89",
-   "titre": "Details on right-wing wins in Spain's election",
-   "lien": "https://www.cbsnews.com/video/details-on-right-wing-parties-wins-in-spains-election/",
-   "source": "CBS News",
-   "date": "2026-11-30T23:58:49+00:00",
-   "extrait": "In Spain, conservative and far-right parties surged to victory in snap elections on Sunday as voters rejected the country's ruling socialist party. CBS News' Inaya Iman has more.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "2d3937844b33",
-   "titre": "Supreme Court to hear arguments over AR-15 bans",
-   "lien": "https://www.cbsnews.com/video/supreme-court-to-hear-arguments-over-ar-15-bans/",
-   "source": "CBS News",
-   "date": "2026-11-30T23:52:00+00:00",
-   "extrait": "The Supreme Court will hear arguments this week over whether AR-15 bans violate the Second Amendment. CBS News legal contributor Jessica Levinson has more.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "4eb06986a112",
-   "titre": "En Israël, le Parlement vote l’abrogation d’une mesure-clé de la réforme judiciaire controversée de Benyamin Nétanyahou",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/01/en-israel-le-parlement-vote-l-abrogation-d-une-mesure-cle-de-la-reforme-judiciaire-controversee-de-benyamin-netanyahou_6816715_3210.html",
-   "source": "Le Monde",
-   "date": "2026-11-30T23:46:48+00:00",
-   "extrait": "Le texte adopté lundi à la Knesset, qui doit encore être approuvé en deuxième et en troisième lectures avant d’entrer en vigueur, annule l’amendement de la réforme qui politise la nomination des…",
-   "tags": [
-    "Politique",
-    "Conflits",
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "09c33a0444ba",
-   "titre": "Footage of California arrest reignites criticism of ICE tactics",
-   "lien": "https://www.cbsnews.com/video/footage-of-arrest-reignites-criticism-of-ice-tactics/",
-   "source": "CBS News",
-   "date": "2026-11-30T23:41:03+00:00",
-   "extrait": "A chaotic arrest by ICE agents in California has been caught on camera, adding to a string of similar videos emerging recently which have reignited concerns over immigration enforcement tactics. CBS…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "a71ae6a0ac43",
-   "titre": "Hackers breached Air Force cloud computing platform, Reuters reports",
-   "lien": "https://www.cbsnews.com/video/hackers-breached-an-air-force-cloud-computing-platform-reuters-reports/",
-   "source": "CBS News",
-   "date": "2026-11-30T23:32:36+00:00",
-   "extrait": "A new report from Reuters reveals that the U.S. Air Force's flagship cloud computing platform was breached by hackers, potentially exposing sensitive military information. CBS News' Nicole Sganga…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "69b3d4c805ba",
-   "titre": "11/30: CBS Evening News",
-   "lien": "https://www.cbsnews.com/video/113026-cbs-evening-news/",
-   "source": "CBS News",
-   "date": "2026-11-30T23:30:00+00:00",
-   "extrait": "California braces for life-threatening flooding and landslides; a strong earthquake jolts the LA area.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "0e0f2d81004a",
-   "titre": "Fusillade de Fort Hood en 2009 : la justice américaine suspend l'exécution du tireur",
-   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261130-fusillade-fort-hood-2009-justice-americaine-suspend-execution-tireur-nidal-hasan",
-   "source": "France 24",
-   "date": "2026-11-30T23:29:39+00:00",
-   "extrait": "L'exécution prévue jeudi de Nidal Hasan, condamné à mort pour la fusillade sur la base militaire de Fort Hood en 2009, a été suspendue lundi jusqu'à nouvel ordre par un juge fédéral américain qui…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "ba8afae6f2bb",
-   "titre": "Anthropic delays next AI model for safety reasons",
-   "lien": "https://www.cbsnews.com/video/anthropic-delays-next-ai-model-for-safety-reasons/",
-   "source": "CBS News",
-   "date": "2026-11-30T23:24:04+00:00",
-   "extrait": "The CEO of Anthropic, Dario Amodei, announced Monday that the company is delaying progress on their next AI model by at least six weeks for safety reasons. CBS News' Jo Ling Kent has more.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "246a430d11d5",
-   "titre": "Jensen Huang set to testify before lawmakers",
-   "lien": "https://www.cbsnews.com/video/jensen-huang-set-to-testify-before-lawmakers/",
-   "source": "CBS News",
-   "date": "2026-11-30T23:21:22+00:00",
-   "extrait": "Nvidia CEO Jensen Huang is set to testify before Congress this week for the first time since his resignation and subsequent reinstatement. CBS News' Nikole Killion has more.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "16afb92889f3",
-   "titre": "EN DIRECT, guerre en Ukraine : l’Estonie ferme sa frontière avec la Russie",
-   "lien": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-estonie-ferme-sa-frontiere-avec-la-russie_6816226_3210.html",
-   "source": "Le Monde",
-   "date": "2026-11-30T23:09:34+00:00",
-   "extrait": "Entrée en vigueur lundi à 19 heures, la fermeture de cette frontière durera six mois. L’Estonie a annoncé sa décision il y a deux semaines, après une attaque de sabotage présumé contre une…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "148c14f60038",
-   "titre": "What to know as Trump says it's \"possible\" Iran had Starlink access",
-   "lien": "https://www.cbsnews.com/video/what-to-know-as-trump-says-its-possible-iran-had-starlink-access/",
-   "source": "CBS News",
-   "date": "2026-11-30T23:08:37+00:00",
-   "extrait": "According to reporting that first appeared in the Washington Post, Iran has obtained Starlink communications equipment to wage attacks on U.S. forces. The company is owned by Elon Musk and SpaceX…",
-   "tags": [
-    "Politique",
-    "Conflits",
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "c50f5b9eabcd",
-   "titre": "Présidentielle 2027 : \"Une très bonne nouvelle pour notre pays et notre peuple\", déclare Jean-Luc Mélenchon, après l'annonce d'un accord entre les Ecologistes et La France insoumise",
-   "lien": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-30T22:56:16+00:00",
-   "extrait": "\"Nous sommes tombés d'accord sur une coalition gouvernementale, programmatique, législative\", a annoncé Marine Tondelier, lundi.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "319273e70980",
-   "titre": "Le Premier ministre canadien Mark Carney dénonce l'annulation de compétitions sportives dans son pays mais maintient sa décision de bannir les athlètes russes",
-   "lien": "https://www.franceinfo.fr/monde/canada/le-premier-ministre-canadien-mark-carney-denonce-l-annulation-de-competitions-sportives-en-raison-de-la-decision-du-canada-de-bannir-les-athletes-russes_8307630.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-30T22:54:10+00:00",
-   "extrait": "World Aquatics a pris la décision, vendredi, de déplacer au Mexique une manche de la Coupe du monde de plongeon prévue à Montréal en février et d'enlever du calendrier une manche de natation…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "17bfee08027e",
-   "titre": "Maps and charts show record number of measles cases in U.S. this year",
-   "lien": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/",
-   "source": "CBS News",
-   "date": "2026-11-30T22:51:20+00:00",
-   "extrait": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't been vaccinated.",
-   "tags": [
-    "Santé"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "cdb842628681",
-   "titre": "Why Do American Schools Keep Ignoring The Best Way To Teach?",
-   "lien": "https://www.cbsnews.com/video/why-do-american-schools-keep-ignoring-the-best-way-to-teach/",
-   "source": "CBS News",
-   "date": "2026-11-30T22:46:00+00:00",
-   "extrait": "A few years ago, reporter Emily Hanford's podcast \"Sold a Story\" exposed how badly American schools were teaching kids to read. It led to sweeping reform, including state laws requiring schools to…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "0debeb5f4246",
-   "titre": "En Iran, une blogueuse condamnée à mort pour le partage d'une photo d'impact de missile",
-   "lien": "https://www.france24.com/fr/moyen-orient/20261130-iran-blogueuse-iranienne-condamnee-a-mort-partage-photo-missile",
-   "source": "France 24",
-   "date": "2026-11-30T22:35:29+00:00",
-   "extrait": "Sevda Ebrahimi, une blogueuse iranienne de 32 ans, a été condamnée à mort pour avoir envoyé à des médias iraniens basés à l'étranger une image, prise de loin, du site d'impact d'un missile ayant…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "bbdc2783a1f1",
-   "titre": "Los Angeles se prépare à une violente tempête, inondations attendues",
-   "lien": "https://www.lemonde.fr/planete/article/2026/11/30/los-angeles-se-prepare-a-une-violente-tempete-inondations-attendues_6816693_3244.html",
-   "source": "Le Monde",
-   "date": "2026-11-30T22:27:18+00:00",
-   "extrait": "« Ne prêtez pas attention aux réseaux sociaux qui minimisent l’importance de cette tempête. Il s’agit d’une tempête très grave » dont les « répercussions seront nombreuses », alerte le service…",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "df50c847a484",
-   "titre": "Sénégal : le président Bassirou Diomaye Faye n'écarte pas une dissolution de l'Assemblée nationale",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261130-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-n-%C3%A9carte-pas-une-dissolution-de-l-assembl%C3%A9e-nationale",
-   "source": "France 24",
-   "date": "2026-11-30T22:22:28+00:00",
-   "extrait": "Le président sénégalais Bassirou Diomaye Faye n'a pas exclu de dissoudre l'Assemblée nationale, alors que le pays, surendetté, se trouve dans une impasse politique. Le Sénégal vit au rythme d'un…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
   }
  ]
 }
