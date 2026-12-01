@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-01T14:05:40+00:00",
+ "maj": "2026-12-01T15:05:47+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "61209818faef",
+   "titre": "Japan's largest power company JERA hacked, operations unaffected",
+   "lien": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T14:18:36+00:00",
+   "extrait": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "574375ba0b11",
    "titre": "CISA orders federal agencies to patch HFS servers by Thursday",
@@ -3351,17 +3362,6 @@
    "source": "CERT-FR",
    "date": "2026-11-20T00:00:00+00:00",
    "extrait": "Une vulnérabilité a été découverte dans KeyCloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "3aca047f6328",
-   "titre": "Vulnérabilité dans les produits Palo Alto Networks (20 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1584/",
-   "source": "CERT-FR",
-   "date": "2026-11-20T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans les produits Palo Alto Networks. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
    "tags": [
     "Faille"
    ]
