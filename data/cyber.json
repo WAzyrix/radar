@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-01T08:05:46+00:00",
+ "maj": "2026-12-01T09:05:46+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,29 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "cf1fa0741625",
+   "titre": "Weight2Shell - Mêmes poids, même hash, mais pas la même IA",
+   "lien": "https://korben.info/weight2shell-backdoor-poids-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-01T08:01:25+00:00",
+   "extrait": "CertiK a caché dans un Qwen une porte dérobée qui ouvre la Calculatrice quand le modèle tourne sous MLX-LM sur un Mac, et répond poliment sur une A100, avec le même fichier. Ce que la démo prouve…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "ea7153658a4b",
+   "titre": "WSA-Next - Le WSA lâché par Microsoft passe à Android 15",
+   "lien": "https://korben.info/wsa-next-android-15-windows-11.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-01T08:00:00+00:00",
+   "extrait": "WSA-Next garde la partie Windows du WSA abandonné par Microsoft et y installe un Android 15 avec Google Play, jusqu'à Windows 11 26H2. Installation, enregistrement du PC chez Google, root par…",
+   "tags": [
+    "Windows",
+    "Mobile"
+   ]
+  },
   {
    "id": "a9d6daf829dc",
    "titre": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
@@ -3337,26 +3360,6 @@
    "date": "2026-11-19T16:43:51+00:00",
    "extrait": "À Tokyo, un suspect est arrêté après une opération de SMS blaster ayant perturbé plus de 10 000 téléphones.",
    "tags": []
-  },
-  {
-   "id": "dba6ef721cb3",
-   "titre": "Un SMS blaster découvert dans une voiture",
-   "lien": "https://www.zataz.com/un-sms-blaster-decouvert-dans-une-voiture/",
-   "source": "Zataz",
-   "date": "2026-11-19T16:33:54+00:00",
-   "extrait": "Un SMS blaster découvert dans une voiture est associé à neuf victimes et à des SMS frauduleux se faisant passer pour la police.",
-   "tags": []
-  },
-  {
-   "id": "c5e7bc1c4238",
-   "titre": "PHP security updates fix 18 flaws, including critical RCE bugs",
-   "lien": "https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/",
-   "source": "BleepingComputer",
-   "date": "2026-11-19T16:28:23+00:00",
-   "extrait": "The PHP development team released security updates addressing 18 vulnerabilities, including critical flaws that could allow unauthenticated attackers to remotely execute code on vulnerable servers…",
-   "tags": [
-    "Faille"
-   ]
   }
  ]
 }
