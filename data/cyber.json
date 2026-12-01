@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-01T17:05:53+00:00",
+ "maj": "2026-12-01T18:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "45b0dd984ab1",
+   "titre": "Anthropic cryptography disclosure draws backlash after RSA panic",
+   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T17:50:15+00:00",
+   "extrait": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "72366b3fa03c",
+   "titre": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "lien": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T16:50:26+00:00",
+   "extrait": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of…",
+   "tags": [
+    "Faille",
+    "Malware",
+    "Mobile"
+   ]
+  },
   {
    "id": "c91957f1152d",
    "titre": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
@@ -787,6 +811,17 @@
    "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
    "tags": [
     "Faille"
+   ]
+  },
+  {
+   "id": "37805286491e",
+   "titre": "IA locale - Ollama, LM Studio, llama.cpp et votre machine",
+   "lien": "https://korben.info/ia-locale-ollama-lm-studio-llama-cpp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-11-29T16:57:26+00:00",
+   "extrait": "Faire tourner une IA en local se joue d'abord sur la mémoire : ce qu'un Mac à mémoire unifiée ou un PC avec sa VRAM peut charger, et à quelle vitesse. Puis Ollama, LM Studio et llama.cpp, leurs…",
+   "tags": [
+    "IA"
    ]
   },
   {
@@ -3329,40 +3364,6 @@
    "extrait": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "af7bab821b93",
-   "titre": "Multiples vulnérabilités dans Siemens Industrial Edge (20 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1590/",
-   "source": "CERT-FR",
-   "date": "2026-11-20T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Siemens Industrial Edge. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "3c0a19488796",
-   "titre": "Multiples vulnérabilités dans les produits IBM (20 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1597/",
-   "source": "CERT-FR",
-   "date": "2026-11-20T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "c504a905936b",
-   "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (20 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1592/",
-   "source": "CERT-FR",
-   "date": "2026-11-20T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une…",
-   "tags": [
-    "Faille",
-    "Linux"
    ]
   }
  ]
