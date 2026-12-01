@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-01T19:05:40+00:00",
+ "maj": "2026-12-01T20:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "4939d779215e",
+   "titre": "UK probes suspected AI-powered cyberattack on pensions department",
+   "lien": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T19:59:41+00:00",
+   "extrait": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+   "tags": [
+    "IA",
+    "Outil"
+   ]
+  },
   {
    "id": "5e84e990510a",
    "titre": "Canada says AI-driven attack breached its export permit system",
@@ -3354,18 +3366,6 @@
    "tags": [
     "Faille",
     "Windows"
-   ]
-  },
-  {
-   "id": "c5e24a06d395",
-   "titre": "VMware patches vCenter zero-day exploited in attacks since September",
-   "lien": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
-   "source": "BleepingComputer",
-   "date": "2026-11-20T00:26:25+00:00",
-   "extrait": "Broadcom has released security updates to fix a critical VMware vCenter Server authentication bypass vulnerability that Chinese-linked hackers have exploited in zero-day attacks since September…",
-   "tags": [
-    "Faille",
-    "Fuite de données"
    ]
   }
  ]
