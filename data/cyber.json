@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-01T07:05:44+00:00",
+ "maj": "2026-12-01T08:05:46+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,53 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "a9d6daf829dc",
+   "titre": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+   "lien": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T07:38:25+00:00",
+   "extrait": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed…",
+   "tags": [
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "f39a9aa894ea",
+   "titre": "Xerox replacing UK printer QR labels after old domain serves porn",
+   "lien": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T07:00:00+00:00",
+   "extrait": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising…",
+   "tags": []
+  },
+  {
+   "id": "2319b562f8e8",
+   "titre": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "lien": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T06:26:48+00:00",
+   "extrait": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects…",
+   "tags": [
+    "Fuite de données",
+    "IA",
+    "Outil"
+   ]
+  },
+  {
+   "id": "ce6b0e4dd120",
+   "titre": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "lien": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T06:20:22+00:00",
+   "extrait": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "8efba2c14378",
    "titre": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
@@ -3309,46 +3356,6 @@
    "extrait": "The PHP development team released security updates addressing 18 vulnerabilities, including critical flaws that could allow unauthenticated attackers to remotely execute code on vulnerable servers…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "cb9bb31c4ca7",
-   "titre": "Luxor : des récompenses Bitcoin détournées",
-   "lien": "https://www.zataz.com/luxor-des-recompenses-bitcoin-detournees/",
-   "source": "Zataz",
-   "date": "2026-11-19T16:19:45+00:00",
-   "extrait": "Luxor confirme le détournement de puissance de calcul Bitcoin après une compromission de sa plateforme Commander.",
-   "tags": []
-  },
-  {
-   "id": "2d64500f05e7",
-   "titre": "Infoblox : des configurations réseau dérobées",
-   "lien": "https://www.zataz.com/infoblox-des-configurations-reseau-derobees/",
-   "source": "Zataz",
-   "date": "2026-11-19T16:03:36+00:00",
-   "extrait": "Infoblox confirme une fuite via un prestataire compromis, exposant des configurations réseau et des données de salariés.",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "6cc8d0af0547",
-   "titre": "Scattered Spider : six ans de prison pour un pirate",
-   "lien": "https://www.zataz.com/scattered-spider-six-ans-de-prison-pour-un-pirate/",
-   "source": "Zataz",
-   "date": "2026-11-19T15:52:51+00:00",
-   "extrait": "Scattered Spider : six ans de prison pour un pirate impliqué dans des attaques par SMS et des vols de cryptomonnaies.",
-   "tags": []
-  },
-  {
-   "id": "b497415f2ca3",
-   "titre": "Bitget : 1 052 bitcoins déplacés après le piratage",
-   "lien": "https://www.zataz.com/bitget-1-052-bitcoins-deplaces-apres-le-piratage/",
-   "source": "Zataz",
-   "date": "2026-11-19T15:42:35+00:00",
-   "extrait": "Après le piratage de Bitget, plus de 78 millions $ ont été déplacés, dont une large part vers CoinJoin.",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
