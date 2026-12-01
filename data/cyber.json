@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-01T21:05:48+00:00",
+ "maj": "2026-12-01T22:05:46+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,20 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "b685aab28bc3",
+   "titre": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "lien": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T21:59:05+00:00",
+   "extrait": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent…",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "IA",
+    "Outil"
+   ]
+  },
   {
    "id": "55646f42a8eb",
    "titre": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
@@ -3357,17 +3371,6 @@
    "tags": [
     "Faille",
     "Windows"
-   ]
-  },
-  {
-   "id": "ba74506a96ac",
-   "titre": "ROMULUS ClickFix Attacks Deliver RAT That Can Spy on Users and Control PCs",
-   "lien": "https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html",
-   "source": "The Hacker News",
-   "date": "2026-11-20T07:11:39+00:00",
-   "extrait": "Threat actors have been observed using the ROMULUS ClickFix malware delivery platform to deliver a previously undocumented remote access trojan (RAT) that shares similarities with CNCMachineRMS…",
-   "tags": [
-    "Malware"
    ]
   }
  ]
