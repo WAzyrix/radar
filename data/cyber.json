@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-01T06:05:40+00:00",
+ "maj": "2026-12-01T07:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "8efba2c14378",
+   "titre": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+   "lien": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "source": "The Hacker News",
+   "date": "2026-12-01T05:27:31+00:00",
+   "extrait": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI)…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "a514f13b09a4",
    "titre": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
@@ -3338,18 +3349,6 @@
    "extrait": "Après le piratage de Bitget, plus de 78 millions $ ont été déplacés, dont une large part vers CoinJoin.",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "f92f66411a81",
-   "titre": "PHP Fixes 7 Critical Flaws, Including Bugs That Could Allow Remote Code Execution",
-   "lien": "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html",
-   "source": "The Hacker News",
-   "date": "2026-11-19T15:18:07+00:00",
-   "extrait": "The PHP Foundation has released security updates to address multiple critical security flaws that could be exploited to achieve remote code execution on affected deployments, including…",
-   "tags": [
-    "CVE",
-    "Faille"
    ]
   }
  ]
