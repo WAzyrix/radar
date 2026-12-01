@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-01T02:05:39+00:00",
+ "maj": "2026-12-01T03:05:39+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,11 +22,68 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "d4a91a8210d0",
+   "titre": "Ukraine en direct : Volodymyr Zelensky a rencontré le commandant suprême de l'Otan en Europe",
+   "lien": "https://www.france24.com/fr/europe/20261201-ukraine-russie-en-direct-volodymyr-zelensky-rencontre-commandant-supreme-otan-europe",
+   "source": "France 24",
+   "date": "2026-12-01T02:54:58+00:00",
+   "extrait": "Le président ukrainien Volodymyr Zelensky a déclaré lundi qu'il avait discuté de propositions précises concernant les garanties de sécurité et le processus visant à mettre fin à la guerre en Ukraine…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "ffd4d0aa54b1",
+   "titre": "Pregnant inmate captured 4 days after escaping in prison SUV",
+   "lien": "https://www.cbsnews.com/news/pregnant-inmate-captured-escape-corrections-suv-whataburger-stop/",
+   "source": "CBS News",
+   "date": "2026-12-01T02:18:00+00:00",
+   "extrait": "A pregnant inmate was captured in New Mexico on Sunday night, four days after escaping custody while outside of the prison for a prenatal appointment.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "9bb08a4a46d1",
+   "titre": "Los Angeles braces for 'life-threatening' storms and flash floods",
+   "lien": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-01T02:05:08+00:00",
+   "extrait": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "43ff44e6b4b3",
+   "titre": "How businesses are adapting to GLP-1 usage and changing consumer demands",
+   "lien": "https://www.cbsnews.com/video/businesses-adapting-glp-1-usage-changing-consumer-demands/",
+   "source": "CBS News",
+   "date": "2026-12-01T02:03:35+00:00",
+   "extrait": "The millions of Americans who use GLP-1 drugs are reshaping consumer spending and buying patterns. Now, many businesses are rethinking what they offer. CBS News MoneyWatch reporter Megan Cerullo has…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "9e6cc2b89711",
+   "titre": "Supreme Court to consider whether some immigrants remain eligible for green cards",
+   "lien": "https://www.cbsnews.com/video/supreme-court-consider-some-immigrants-eligible-green-cards/",
+   "source": "CBS News",
+   "date": "2026-12-01T02:03:00+00:00",
+   "extrait": "The Supreme Court is considering whether certain immigrants remain eligible for green cards after losing their asylum status due to criminal convictions. CBS News legal analyst Jessica Levinson has…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "6a61c9ca42ff",
    "titre": "Trump administration names an RFK Jr. ally as temporary FDA head",
    "lien": "https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/",
    "source": "CBS News",
-   "date": "2026-12-01T02:01:17+00:00",
+   "date": "2026-12-01T02:01:00+00:00",
    "extrait": "Dr. Sara Brenner becomes acting commissioner of the powerful health regulatory agency, two weeks after President Trump pulled the nomination of Dr. Heidi Overton.",
    "tags": [
     "Politique",
@@ -81,14 +138,16 @@
    "zone": "usa"
   },
   {
-   "id": "ffd4d0aa54b1",
-   "titre": "Pregnant inmate captured 4 days after escaping in prison SUV",
-   "lien": "https://www.cbsnews.com/news/pregnant-inmate-captured-escape-corrections-suv-whataburger-stop/",
-   "source": "CBS News",
-   "date": "2026-12-01T01:40:58+00:00",
-   "extrait": "A pregnant inmate was captured in New Mexico on Sunday night, four days after escaping custody while outside of the prison for a prenatal appointment.",
-   "tags": [],
-   "zone": "usa"
+   "id": "3809269ff181",
+   "titre": "IA : Anthropic annonce ralentir de six semaines le rythme de développement de son nouveau modèle",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/01/ia-anthropic-annonce-ralentir-de-six-semaines-le-rythme-de-developpement-de-son-nouveau-modele_6816814_4408996.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T01:41:27+00:00",
+   "extrait": "Ce report est prévu jusqu’à janvier 2027, fait savoir le PDG de l’entreprise californienne, Dario Amodei, qui précise que cette décision n’est pas liée à des incidents. Le groupe procédera ensuite à…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "france"
   },
   {
    "id": "9b2951956c19",
@@ -458,6 +517,18 @@
    "extrait": "A new report from Reuters reveals that the U.S. Air Force's flagship cloud computing platform was breached by hackers, potentially exposing sensitive military information. CBS News' Nicole Sganga…",
    "tags": [
     "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "69b3d4c805ba",
+   "titre": "11/30: CBS Evening News",
+   "lien": "https://www.cbsnews.com/video/113026-cbs-evening-news/",
+   "source": "CBS News",
+   "date": "2026-11-30T23:30:00+00:00",
+   "extrait": "California braces for life-threatening flooding and landslides; a strong earthquake jolts the LA area.",
+   "tags": [
+    "Climat"
    ],
    "zone": "usa"
   },
@@ -935,7 +1006,7 @@
    "lien": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
    "source": "NPR",
    "date": "2026-11-30T20:10:35+00:00",
-   "extrait": "Experts say the attack poses no immediate risk to the public, and may never be truly useable.",
+   "extrait": "Experts say the attack poses no immediate risk to the public. It's unclear if the approach will ever be useable in the real world.",
    "tags": [
     "Conflits"
    ],
@@ -3441,77 +3512,6 @@
     "Politique"
    ],
    "zone": "france"
-  },
-  {
-   "id": "13134f1a1810",
-   "titre": "Le CHU de Bordeaux victime d'une cyberattaque, des données médicales et administratives consultées et exfiltrées",
-   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-medicales-et-administratives-consultees-et-exfiltrees_8306634.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-30T08:28:21+00:00",
-   "extrait": "L'établissement appelle à la vigilance \"face à d'éventuels courriels, appels téléphoniques ou messages inhabituels\".",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "2a650e5c5610",
-   "titre": "Ça n'est pas \"une vendetta\" contre Edouard Philippe, assure la lanceuse d'alerte dans l'affaire de détournement de fonds publics au Havre",
-   "lien": "https://www.franceinfo.fr/politique/edouard-philippe/ca-n-est-pas-une-vendetta-contre-edouard-philippe-estime-la-lanceuse-d-alerte-dans-l-affaire-de-detournement-de-fonds-publics-au-havre_8306610.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-30T08:24:36+00:00",
-   "extrait": "Cornélia Findeisen, lanceuse d'alerte dans l'affaire qui implique Édouard Philippe pour favoritisme, prise illégale d'intérêt et détournement de fonds publics, estime que l'ex-Premier ministre…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "981ff7188f80",
-   "titre": "\"On est dans les clous !\" : les communes obligées de supprimer toutes les places de stationnement situées avant un passage piéton",
-   "lien": "https://www.franceinfo.fr/societe/securite-routiere/reportage-on-est-dans-les-clous-les-communes-obligees-de-supprimer-toutes-les-places-de-stationnement-situees-avant-un-passage-pieton_8306508.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-30T08:18:20+00:00",
-   "extrait": "Les municipalités ont encore jusqu'au 31 décembre pour supprimer chaque place avant un passage piéton, afin de dégager la vue et d'éviter des accidents. Alors que Paris est en retard, Lille assure…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "c615c1507b91",
-   "titre": "Budget 2027 : \"En l'état, je ne vois pas comment nous ne censurerions pas\", déclare Olivier Faure, premier secrétaire du PS",
-   "lien": "https://www.franceinfo.fr/economie/budget/budget-2027-en-l-etat-je-ne-vois-pas-comment-nous-ne-censurerions-pas-declare-olivier-faure-premier-secretaire-du-ps_8306628.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-30T08:16:39+00:00",
-   "extrait": "Le Parti socialiste sera reçu lundi à Matignon sur la question du budget de la France pour l'année 2027. Olivier Faure ambitionne \"d'introduire de la justice fiscale dans le projet\".",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "6a67d6f2aa09",
-   "titre": "Procès en appel dans l'affaire du financement libyen : le témoignage de Yohanna Brette, partie civile dans l'affaire de l'attentat du DC-10",
-   "lien": "https://www.franceinfo.fr/politique/video-proces-en-appel-dans-l-affaire-du-financement-libyen-yohanna-brette-partie-civile-dans-l-affaire-de-l-attentat-du-dc-10-se-dit-febrile-mais-confiante-avant-la-decision_8306562.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-30T08:09:37+00:00",
-   "extrait": "La cour d'appel de Paris dira si, oui ou non, l'ancien président doit retourner derrière les barreaux. Nicolas Sarkozy est soupçonné d'avoir scellé \"un pacte\" avec l'ex-dictateur libyen Mouammar…",
-   "tags": [
-    "Politique",
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "eeaa7a009f37",
-   "titre": "Brazil legend Neymar passes 500 career goals",
-   "lien": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-11-30T08:07:46+00:00",
-   "extrait": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
-   "tags": [],
-   "zone": "monde"
   }
  ]
 }
