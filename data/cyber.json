@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-01T15:05:47+00:00",
+ "maj": "2026-12-01T16:05:50+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,26 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "8a25b2a6cbbd",
+   "titre": "Test de l'improbable coussin chauffant Mellow de chez Duux",
+   "lien": "https://korben.info/test-de-limprobable-coussin-chauffant-mellow-de-chez-duux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-01T15:32:52+00:00",
+   "extrait": "Le coussin chauffant Mellow de Duux fonctionne sur une batterie de 10 000 mAh et chauffe grâce à un élément en graphène, avec trois niveaux et six à neuf heures d'autonomie. Il coûte environ 100…",
+   "tags": []
+  },
+  {
+   "id": "ffb1310ae17e",
+   "titre": "Why the Service Desk Must Rethink Identity Verification",
+   "lien": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01T15:01:11+00:00",
+   "extrait": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "61209818faef",
    "titre": "Japan's largest power company JERA hacked, operations unaffected",
@@ -256,6 +276,61 @@
    "extrait": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow…",
    "tags": [
     "IA"
+   ]
+  },
+  {
+   "id": "3e34af082307",
+   "titre": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+   "source": "CERT-FR",
+   "date": "2026-12-01T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "d058e61e6ee4",
+   "titre": "Vulnérabilité dans Samba (01 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+   "source": "CERT-FR",
+   "date": "2026-12-01T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "8282fc0e9b01",
+   "titre": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+   "source": "CERT-FR",
+   "date": "2026-12-01T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "ff02a1d0858e",
+   "titre": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+   "source": "CERT-FR",
+   "date": "2026-12-01T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "e2256d501909",
+   "titre": "Multiples vulnérabilités dans Citrix XenServer (01 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+   "source": "CERT-FR",
+   "date": "2026-12-01T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
+   "tags": [
+    "Faille"
    ]
   },
   {
@@ -3283,85 +3358,6 @@
    "source": "CERT-FR",
    "date": "2026-11-20T00:00:00+00:00",
    "extrait": "De multiples vulnérabilités ont été découvertes dans Apache Tomcat. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "a472fbbfcd26",
-   "titre": "Vulnérabilité dans GitLab (20 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1591/",
-   "source": "CERT-FR",
-   "date": "2026-11-20T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "710d5d8c8692",
-   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (20 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1594/",
-   "source": "CERT-FR",
-   "date": "2026-11-20T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données…",
-   "tags": [
-    "Faille",
-    "Linux"
-   ]
-  },
-  {
-   "id": "3fea43a85e2c",
-   "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (20 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1596/",
-   "source": "CERT-FR",
-   "date": "2026-11-20T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à…",
-   "tags": [
-    "Faille",
-    "Linux"
-   ]
-  },
-  {
-   "id": "5b1ee5db38c8",
-   "titre": "Vulnérabilité dans Metabase (20 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1585/",
-   "source": "CERT-FR",
-   "date": "2026-11-20T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Metabase. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "ce0f204eed68",
-   "titre": "Multiples vulnérabilités dans Moodle (20 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1581/",
-   "source": "CERT-FR",
-   "date": "2026-11-20T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Moodle. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "ce90111d6f79",
-   "titre": "Multiples vulnérabilités dans Tenable Security Center (20 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1583/",
-   "source": "CERT-FR",
-   "date": "2026-11-20T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Tenable Security Center. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "b389d7640e0d",
-   "titre": "Vulnérabilité dans KeyCloak (20 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1586/",
-   "source": "CERT-FR",
-   "date": "2026-11-20T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans KeyCloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
    "tags": [
     "Faille"
    ]

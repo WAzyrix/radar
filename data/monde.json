@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-01T15:05:47+00:00",
+ "maj": "2026-12-01T16:05:50+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,13 +22,277 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "d883601645b4",
+   "titre": "Live Updates: Schumer wins leadership vote; Jensen Huang testifies",
+   "lien": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+   "source": "CBS News",
+   "date": "2026-12-01T16:02:44+00:00",
+   "extrait": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term. Follow live updates.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "0c806fc89669",
+   "titre": "House to vote on compelling DOJ to release more Epstein files",
+   "lien": "https://www.cbsnews.com/news/epstein-files-thomas-massie-house-vote-justice-department/",
+   "source": "CBS News",
+   "date": "2026-12-01T16:02:27+00:00",
+   "extrait": "GOP Rep. Thomas Massie circumvented Republican leaders to force the vote.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "5ff1277fc52e",
+   "titre": "Schumer elected Senate majority leader, beating Van Hollen",
+   "lien": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:57:28+00:00",
+   "extrait": "Sen. Chuck Schumer was elected Senate majority leader for the next Congress, defeating a challenge from Sen. Chris Van Hollen of Maryland and the Democratic Party's left flank.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "896a6bd0fa46",
+   "titre": "Questions swirl after 2 U.S. women killed \"execution\"-style in Panama",
+   "lien": "https://www.cbsnews.com/news/panama-murders-american-entrepreneur-friend-execution-style/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:57:02+00:00",
+   "extrait": "The murders of two American nationals at a chocolate farm in Panama could be part of a murder-for-hire plot, according to local media reports.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
    "id": "5a6d3676b4c6",
-   "titre": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+   "titre": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
    "lien": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-01T15:03:24+00:00",
+   "date": "2026-12-01T15:52:12+00:00",
    "extrait": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "3414096ab60e",
+   "titre": "United Nations accuses Israel of committing war crimes in Lebanon",
+   "lien": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:51:33+00:00",
+   "extrait": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "fe0c5657b125",
+   "titre": "Mobilisation du 1er décembre : moins de 2% de grévistes dans la fonction publique d'Etat à la mi-journée",
+   "lien": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T15:47:42+00:00",
+   "extrait": "Les 5,8 millions d'agents publics sont appelés à faire grève, et deux des principaux syndicats ont également appelé le privé à les rejoindre.",
    "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "7d4313e1f064",
+   "titre": "Israel's Gadi Eisenkot reaches deal with opposition leaders, inches closer to forming government",
+   "lien": "https://www.cbsnews.com/video/israels-gadi-eisenkot-reaches-deal-with-opposition/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:45:36+00:00",
+   "extrait": "Israel's Gadi Eisenkot is getting closer to forming a government, a major blow for Benjamin Netanyahu. CBS News' Courtney Kealy reports.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "302d4c40edab",
+   "titre": "When is the best time to buy pet insurance? Here's what pet owners should know now.",
+   "lien": "https://www.cbsnews.com/news/best-time-to-buy-pet-insurance-what-pet-owners-should-know/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:43:05+00:00",
+   "extrait": "The timing can make a big difference in what your pet insurance covers and how much you pay for it.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "bca894681c64",
+   "titre": "20 ans de France 24 : nos journalistes racontent la guerre à Gaza",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-20-ans-de-france-24-nos-journalistes-racontent-la-guerre-%C3%A0-gaza",
+   "source": "France 24",
+   "date": "2026-12-01T15:37:47+00:00",
+   "extrait": "\"La vie des gens peut basculer très très vite.” Le 7 octobre 2023, l'attaque du Hamas en Israël fait des centaines de victimes et déclenche une guerre dévastatrice dans la bande de Gaza. Pour les…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "09cd53a2809d",
+   "titre": "Spain's vote-winner vows to govern but not cling to power at all costs",
+   "lien": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-01T15:36:57+00:00",
+   "extrait": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "d21805a6a832",
+   "titre": "Does pet insurance change what treatment your pet gets?",
+   "lien": "https://www.cbsnews.com/news/does-pet-insurance-change-treatment-your-pet-gets/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:36:15+00:00",
+   "extrait": "Pet insurance can affect the financial side of veterinary care, but there are other important limits to understand.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "b8583be5f11f",
+   "titre": "California attorney general says he'll pursue probe into Nvidia",
+   "lien": "https://www.cbsnews.com/news/california-attorney-general-rob-bonta-jensen-huang-nvidia-probe/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:32:12+00:00",
+   "extrait": "California Attorney General Rob Bonta told CBS News that he is demanding documents from Nvidia over claims the chip giant violated a ban on certain U.S. chip sales to China.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "5c3802a77645",
+   "titre": "Should you use a credit card to pay for pet care?",
+   "lien": "https://www.cbsnews.com/news/should-you-use-credit-card-for-pet-care/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:32:05+00:00",
+   "extrait": "Credit cards can bridge the budgetary gap when paying for vet care, but they're not the best long-term option.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "da665a7ced3b",
+   "titre": "Le Premier ministre, Sébastien Lecornu, assure que le droit de vote à 16 ans est un \"débat noble\"",
+   "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-sebastien-lecornu-estime-que-le-droit-de-vote-a-16-ans-est-un-debat-noble_8309658.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T15:31:23+00:00",
+   "extrait": "Ce dernier estime néanmoins que ce changement entraînerait \"l'alignement de la majorité civile et pénale\" au même âge. Et trouve \"déraisonnable\" de modifier le corps électoral juste avant la…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "1a9573c69d4d",
+   "titre": "Questions swirl around Panama cacao farmer's \"execution-style\" murder in her home",
+   "lien": "https://www.cbsnews.com/video/questions-swirl-around-panama-cacao-farmers-execution-style-murder-in-her-home/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:26:03+00:00",
+   "extrait": "Authorities are investigating the deaths of Lyn Bishop and her friend Desiree Wells after they were killed \"execution-style\" on Bishop's organic cacao farm in the Chiriquí province of Panama. Lilia…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "0b8b6610cdc4",
+   "titre": "When is it too late to buy pet insurance?",
+   "lien": "https://www.cbsnews.com/news/when-is-it-too-late-to-buy-pet-insurance/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:19:47+00:00",
+   "extrait": "Waiting too long to insure your pet could leave you facing expensive veterinary bills without coverage.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "8f2455358099",
+   "titre": "Where to get the latest CBS Mornings Deals",
+   "lien": "https://www.cbsnews.com/video/cbs-mornings-deals-120126/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:19:29+00:00",
+   "extrait": "It's Day 5 of CBS Mornings Deals' special series, 12 Days of Gifting, where we show viewers even more products at even lower prices. Visit cbsdeals.com to take advantage of these exclusive deals…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "9ae8b3764eaa",
+   "titre": "U.S. envoy condemns \"Israeli terrorists\" for church arson attacks",
+   "lien": "https://www.cbsnews.com/news/west-bank-church-arson-attack-us-huckabee-condemns-israeli-terrorists/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:19:05+00:00",
+   "extrait": "U.S. Ambassador Mike Huckabee slams \"Israeli terrorists\" for setting fire to churches in the occupied West Bank and calls on Israel to hold them accountable.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "e098fbb5b984",
+   "titre": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+   "lien": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-01T15:17:25+00:00",
+   "extrait": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "b748ca9824ec",
+   "titre": "Cyber Monday was the biggest online shopping day of all time",
+   "lien": "https://www.cbsnews.com/news/cyber-monday-online-spending-record-adobe-electronics-ai/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:16:27+00:00",
+   "extrait": "Consumers spent heavily on personal electronics, household appliances and other products for Cyber Monday this year, according to Adobe.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "ccaa1b9f1b4a",
+   "titre": "Tips for managing high-functioning anxiety from a psychiatrist",
+   "lien": "https://www.cbsnews.com/video/tips-for-managing-high-functioning-anxiety-from-a-psychiatrist/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:15:13+00:00",
+   "extrait": "Dr. Sue Varma, a board-certified psychiatrist and the author of \"Practical Optimism: The Art, Science, and Practice of Exceptional Well-Being,\" joins \"CBS Mornings\" to talk about high-functioning…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "8fc5548d3c5f",
+   "titre": "Uproar over attacks on churches in West Bank",
+   "lien": "https://www.cbsnews.com/video/uproar-over-attacks-on-churches-in-west-bank/",
+   "source": "CBS News",
+   "date": "2026-12-01T15:12:54+00:00",
+   "extrait": "Two churches in the occupied West Bank were arsoned, and a monastery was vandalized overnight, officials say. CBS News' Courtney Kealy has more.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "8e48632d20ef",
+   "titre": "Le maire de Béziers, Robert Ménard, condamné à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de célébrer le mariage d'un étranger sous OQTF",
+   "lien": "https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T15:06:41+00:00",
+   "extrait": "L'élu a assuré qu'il allait faire appel, se disant \"sidéré de ce verdict\". \"Cette condamnation sera un honneur rendu à votre inlassable courage, cher Robert Ménard !\"",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "5e72400c909d",
+   "titre": "Niger : l'armée endeuillée par une série d'attaques jihadistes",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-niger-l-arm%C3%A9e-endeuill%C3%A9e-par-une-s%C3%A9rie-d-attaques-jihadistes",
+   "source": "France 24",
+   "date": "2026-12-01T15:02:22+00:00",
+   "extrait": "L'armée nigérienne est en deuil après plusieurs attaques meurtrières sur différents théâtres d'opération. Des dizaines de soldats ont perdu la vie ces derniers jours. Pourtant, malgré des succès…",
+   "tags": [
+    "Conflits"
+   ],
    "zone": "monde"
   },
   {
@@ -42,6 +306,50 @@
    "zone": "usa"
   },
   {
+   "id": "5f9796e30871",
+   "titre": "Soudan du Sud : le pays se prépare à ses premières élections depuis 2011",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-soudan-du-sud-le-pays-se-pr%C3%A9pare-%C3%A0-ses-premi%C3%A8res-%C3%A9lections-depuis-2011",
+   "source": "France 24",
+   "date": "2026-12-01T15:01:39+00:00",
+   "extrait": "Au Soudan du Sud, le recensement électoral s'est achevé ce week-end en vue des premières élections présidentielle et législatives depuis l'indépendance du pays, il y a 15 ans. L'État entend tout…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "b2fc3ea637af",
+   "titre": "Vote en Californie pour débaptiser l'aéroport John Wayne : l'acteur est accusé d'avoir tenu des propos racistes",
+   "lien": "https://www.franceinfo.fr/culture/cinema/vote-en-californie-pour-debaptiser-l-aeroport-john-wayne-l-acteur-est-accuse-d-avoir-tenu-des-propos-racistes_8309583.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T15:00:40+00:00",
+   "extrait": "Légende du cinéma hollywoodien pour ses rôles de cow-boy et de soldat héroïque, John Wayne est aujourd'hui remis en question par une partie des Américains.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "e01f88c3bb00",
+   "titre": "VIH : les préjugés persistent malgré les progrès médicaux",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-vih-les-pr%C3%A9jug%C3%A9s-persistent-malgr%C3%A9-les-progr%C3%A8s-m%C3%A9dicaux",
+   "source": "France 24",
+   "date": "2026-12-01T15:00:07+00:00",
+   "extrait": "Découvert aux États-Unis en 1981, le sida continue de susciter de nombreuses craintes, près de 45 ans après son apparition. En France, les personnes vivant avec le VIH restent confrontées aux…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "e2b12629a7b2",
+   "titre": "\"Les délais sont hyper longs\" : bilan mitigé un an après la réforme du remboursement des fauteuils roulants",
+   "lien": "https://www.franceinfo.fr/sante/handicap/les-delais-sont-hyper-longs-bilan-mitige-un-an-apres-la-reforme-du-remboursement-des-fauteuils-roulants_8308227.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-01T14:58:50+00:00",
+   "extrait": "C'était une révolution au moment de son annonce l'an dernier : le remboursement intégral des fauteuils roulants par la Sécurité sociale et la mise en place d'un guichet unique. Aujourd'hui, les…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "08afe4bf284f",
    "titre": "House panel issues JFK files report, recommends Congress rebuke CIA",
    "lien": "https://www.cbsnews.com/news/jfk-files-report-house-task-force-congress-cia/",
@@ -52,16 +360,6 @@
     "Politique"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "8e48632d20ef",
-   "titre": "Le maire de Béziers, Robert Ménard, condamné à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de célébrer le mariage d'un étranger sous OQTF",
-   "lien": "https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-01T14:55:27+00:00",
-   "extrait": "L'élu a assuré qu'il allait faire appel, se disant \"sidéré de ce verdict\". \"Cette condamnation sera un honneur rendu à votre inlassable courage, cher Robert Ménard !\"",
-   "tags": [],
-   "zone": "france"
   },
   {
    "id": "42135c3c20bb",
@@ -113,18 +411,6 @@
    "date": "2026-12-01T14:46:27+00:00",
    "extrait": "Your current car insurance policy may no longer be your best option. Here's why it's worth comparing your options.",
    "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "d883601645b4",
-   "titre": "Live Updates: Senate Democrats elect leader; Jensen Huang testifies",
-   "lien": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
-   "source": "CBS News",
-   "date": "2026-12-01T14:46:18+00:00",
-   "extrait": "Nvidia CEO Jensen Huang is on Capitol Hill for a closed-door interview with House committees.",
-   "tags": [
-    "Politique"
-   ],
    "zone": "usa"
   },
   {
@@ -238,6 +524,16 @@
    "zone": "usa"
   },
   {
+   "id": "f9245fcc2086",
+   "titre": "Une éruption solaire exceptionnelle, il y a 14 300 ans, attestée par des traces dans les glaces de l’Antarctique",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/01/une-eruption-solaire-exceptionnelle-il-y-a-14-300-ans-attestee-par-des-traces-dans-les-glaces-de-l-antarctique_6817226_1650684.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T14:30:15+00:00",
+   "extrait": "L’examen d’une carotte glaciaire révélant une concentration remarquable de béryllium 10 confirme l’événement, mis au jour en 2023 par l’analyse du carbone 14 contenu dans des pins sylvestres…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "ccf400dcff09",
    "titre": "Chine : Kim Jong-un à Pékin pour une visite d'État historique",
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-chine-kim-jong-un-%C3%A0-p%C3%A9kin-pour-une-visite-d-%C3%A9tat-historique",
@@ -278,6 +574,16 @@
    "extrait": "En septembre 2021, les Taliban fermaient les portes des collèges et lycées aux adolescentes afghanes. En 2022, les nouvelles autorités suspendaient l'accès des femmes aux universités. Cinq ans plus…",
    "tags": [],
    "zone": "monde"
+  },
+  {
+   "id": "4ac096cdc1ef",
+   "titre": "Le succès inattendu de plusieurs films en salle offre un ballon d’oxygène bienvenu à leurs distributeurs",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/01/le-succes-inattendu-de-plusieurs-films-en-salle-offre-un-ballon-d-oxygene-bienvenu-a-leurs-distributeurs_6817223_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T14:26:21+00:00",
+   "extrait": "En 2026, des films d’auteur, tels « La Gradiva », « Notre Salut » et « Soudain », et des films d’animation, comme « Jim Queen » ou « Le Corset », ont obtenu des résultats en salle bien meilleurs que…",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "5ab1d5b68a2f",
@@ -402,18 +708,6 @@
    "zone": "usa"
   },
   {
-   "id": "3414096ab60e",
-   "titre": "United Nations accuses Israel of committing war crimes in Lebanon",
-   "lien": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-   "source": "CBS News",
-   "date": "2026-12-01T14:02:45+00:00",
-   "extrait": "The United Nations Human Rights agency says both Israel and the Iran-backed Hezbollah group have committed war crimes during their conflict in Lebanon.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "aea1e3d802ab",
    "titre": "Israeli opposition leader says deal reached to form new government",
    "lien": "https://www.cbsnews.com/news/gadi-eizenkot-israel-coalition-government-netanyahu/",
@@ -424,12 +718,22 @@
    "zone": "usa"
   },
   {
+   "id": "ce9234c6715c",
+   "titre": "A Saint-Brieuc, le SAMU, submergé par les appels, est en grève illimitée : « On a l’impression de faire une médecine dangereuse, pour les gens et pour nous »",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/01/a-saint-brieuc-le-samu-est-submerge-par-les-appels-on-a-l-impression-de-faire-une-medecine-dangereuse-pour-les-gens-et-pour-nous_6817217_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T14:00:07+00:00",
+   "extrait": "Le nombre d’appels au 15 a presque doublé depuis la mise en place, en 2023, du service d’accès aux soins, qui visait à désengorger les urgences. Les médecins urgentistes et une partie des assistants…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "a33f82290245",
-   "titre": "EN DIRECT, mobilisation du 1ᵉʳ décembre | « Les raisons de la colère restent intactes », assurent les syndicats de la fonction publique : suivez les manifestations avec nos envoyés spéciaux",
+   "titre": "EN DIRECT, mobilisation du 1ᵉʳ décembre | « Les raisons de la colère restent intactes », assurent les syndicats de la fonction publique. Suivez la fin des manifestations avec nos envoyés spéciaux",
    "lien": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-mobilisation-du-1-decembre-ce-n-est-pas-parce-qu-on-est-moins-que-la-colere-a-disparu-suivez-les-manifestations-avec-nos-envoyes-speciaux_6816914_3224.html",
    "source": "Le Monde",
    "date": "2026-12-01T13:59:41+00:00",
-   "extrait": "Porté en particulier par les syndicats de la fonction publique, l’appel à la mobilisation « pour la revalorisation des grilles indiciaires et du point d’indice », est le quatrième depuis la rentrée…",
+   "extrait": "Porté en particulier par les syndicats de la fonction publique, l’appel à la mobilisation « pour la revalorisation des grilles indiciaires et du point d’indice » est le quatrième depuis la rentrée…",
    "tags": [],
    "zone": "france"
   },
@@ -555,18 +859,6 @@
    "zone": "france"
   },
   {
-   "id": "fe0c5657b125",
-   "titre": "Grève du 1er décembre : la manifestation parisienne s'est élancée à 14 heures de la place d'Italie vers la place de la République",
-   "lien": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-01T13:38:08+00:00",
-   "extrait": "D'autres cortèges sont prévus dans un certain nombre de grandes villes du pays, de Lille à Bordeaux. Les manifestations réclament notamment des hausses de salaires.",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
    "id": "7ba188b87a48",
    "titre": "Modi government's bills to expand parliament clear first hurdle",
    "lien": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
@@ -609,6 +901,16 @@
    "extrait": "Léon Marchand a été sacré champion du monde du 200 m quatre nages en petit bassin, pulvérisant au passage son propre record du monde, mardi au premier jour de compétition à Pékin.",
    "tags": [],
    "zone": "monde"
+  },
+  {
+   "id": "3fd276fc483a",
+   "titre": "L’impact des débris des fusées d’Elon Musk dans le golfe du Mexique inquiète les défenseurs de l’environnement",
+   "lien": "https://www.lemonde.fr/planete/article/2026/12/01/dechets-spatiaux-et-boules-de-feu-dans-le-golfe-du-mexique-l-impact-des-fusees-d-elon-musk-inquiete-les-defenseurs-de-l-environnement_6817211_3244.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T13:30:06+00:00",
+   "extrait": "Explosions, chutes de débris, effet de souffle… Appelés à se multiplier, les tirs de fusées de la base texane de l’entreprise spatiale du milliardaire, à quelques kilomètres de la frontière…",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "c839c01557b2",
@@ -703,18 +1005,6 @@
     "Conflits"
    ],
    "zone": "france"
-  },
-  {
-   "id": "9ae8b3764eaa",
-   "titre": "U.S. envoy condemns \"Israeli terrorists\" for church arson attacks",
-   "lien": "https://www.cbsnews.com/news/west-bank-church-arson-attack-us-huckabee-condemns-israeli-terrorists/",
-   "source": "CBS News",
-   "date": "2026-12-01T13:05:42+00:00",
-   "extrait": "U.S. Ambassador Mike Huckabee slams \"Israeli terrorists\" for setting fire to churches in the occupied West Bank and calls on Israel to hold them accountable.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
   },
   {
    "id": "413a12fa918e",
@@ -823,7 +1113,7 @@
    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-l-integralite-du-protocole-d-accord-entre-la-france-insoumise-et-les-ecologistes_6817200_6205049.html",
    "source": "Le Monde",
    "date": "2026-12-01T12:44:25+00:00",
-   "extrait": "Cet accord doit encore être validé par les adhérents du parti vert entre les 10 et 13 décembre, ce qui devrait être une formalité.",
+   "extrait": "Cet accord doit encore être validé par les adhérents du parti vert entre les 10 et 13 décembre.",
    "tags": [
     "Politique"
    ],
@@ -843,11 +1133,11 @@
   },
   {
    "id": "d41c9b1409eb",
-   "titre": "Mondiaux en petit bassin : Léon Marchand en or avec un record du monde sur 200 m 4 nages",
+   "titre": "Mondiaux en petit bassin : Léon Marchand décroche l'or du 200 m 4 nages et un record du monde",
    "lien": "https://www.france24.com/fr/sports/20261201-mondiaux-en-petit-bassin-l%C3%A9on-marchand-en-or-avec-un-record-du-monde-sur-200-m-4-nages",
    "source": "France 24",
    "date": "2026-12-01T12:39:32+00:00",
-   "extrait": "Léon Marchand a décroché l'or sur 200 m quatre nages, mardi à Pékin, pour son entrée en lice aux Championnats du monde de natation en petit bassin. Le Français pulvérise son propre record du monde…",
+   "extrait": "Léon Marchand a décroché l'or du 200 m quatre nages mardi à Pékin, pour son entrée en lice aux Championnats du monde de natation en petit bassin. Le Français pulvérise son propre record du monde de…",
    "tags": [],
    "zone": "monde"
   },
@@ -888,13 +1178,12 @@
   },
   {
    "id": "2011adf2aeac",
-   "titre": "EN DIRECT, guerre en Ukraine : à Kiev, une attaque russe de grande ampleur fait au moins 5 morts",
+   "titre": "EN DIRECT, guerre en Ukraine : à Kiev, une attaque russe de grande ampleur fait au moins cinq morts et des dizaines de blessés",
    "lien": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-a-kiev-une-attaque-russe-de-grande-ampleur-fait-au-moins-5-morts_6816226_3210.html",
    "source": "Le Monde",
    "date": "2026-12-01T12:23:23+00:00",
-   "extrait": "Le président ukrainien Volodymyr Zelensky a aussi déplore « des dizaines de blessés ». Vitali Klitschko, maire de la capitale, fait état de pannes d’électricité, de chauffage et de l’alimentation en…",
+   "extrait": "Vitali Klitschko, maire de la capitale, fait état de pannes d’électricité, de chauffage et de l’alimentation en eau sur la rive gauche et une partie de la rive droite. Cinq établissements scolaires…",
    "tags": [
-    "Politique",
     "Conflits"
    ],
    "zone": "france"
@@ -1312,7 +1601,7 @@
   },
   {
    "id": "639ca606b864",
-   "titre": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+   "titre": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
    "lien": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
    "source": "NPR",
    "date": "2026-12-01T10:38:36+00:00",
@@ -1580,6 +1869,28 @@
     "Santé"
    ],
    "zone": "france"
+  },
+  {
+   "id": "c203b71de64e",
+   "titre": "Does Schumer 'see the writing on the wall'? Sanders adviser questions his agenda",
+   "lien": "https://www.npr.org/2026/12/01/nx-s1-6058092/senate-democrats-leadership-schumer-van-hollen-faiz-shakir",
+   "source": "NPR",
+   "date": "2026-12-01T09:44:15+00:00",
+   "extrait": "Faiz Shakir, a senior adviser to Sen. Bernie Sanders, says the contest between Chuck Schumer and Chris Van Hollen is about whether Democrats can unite behind a new governing agenda.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "9536b62193ae",
+   "titre": "FAA head to testify before Congress for first time since nationwide ground stop",
+   "lien": "https://www.npr.org/2026/12/01/nx-s1-6058051/faa-head-to-testify-before-congress-for-first-time-since-nationwide-ground-stop",
+   "source": "NPR",
+   "date": "2026-12-01T09:42:56+00:00",
+   "extrait": "The FAA administrator and the Transportation Secretary will testify before lawmakers this week about the state of the nation's air traffic control system following last month's ground stop.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
   },
   {
    "id": "3367ebe89ebe",
@@ -2420,6 +2731,16 @@
    "zone": "france"
   },
   {
+   "id": "70b138d81b4c",
+   "titre": "Réforme des retraites : que proposent les candidats à la présidentielle de 2027 ?",
+   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T04:15:01+00:00",
+   "extrait": "Age, trimestres, pénibilité, capitalisation… Tous les principaux prétendants à l’Elysée entendent réformer le système des retraites, avec des orientations radicalement différentes.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "21dd841db23c",
    "titre": "L’Avent : comment ce concept « magico-religieux » s’est imposé avant Noël",
    "lien": "https://www.lemonde.fr/idees/article/2026/12/01/l-avent-comment-ce-concept-magico-religieux-s-est-impose-avant-noel_6655847_3233.html",
@@ -2780,16 +3101,6 @@
    "zone": "france"
   },
   {
-   "id": "e098fbb5b984",
-   "titre": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
-   "lien": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-01T00:40:19+00:00",
-   "extrait": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
    "id": "9b69cc05f61c",
    "titre": "LA area rocked by over 150 aftershocks following 5.0 earthquake",
    "lien": "https://www.cbsnews.com/video/la-area-rocked-by-over-150-aftershocks/",
@@ -3101,345 +3412,6 @@
     "Politique"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "4fdfa05e3ca8",
-   "titre": "Democratic governor on why he signed his children up for Trump Accounts",
-   "lien": "https://www.cbsnews.com/video/democratic-governor-why-he-signed-children-up-trump-accounts/",
-   "source": "CBS News",
-   "date": "2026-11-30T22:19:38+00:00",
-   "extrait": "Roughly 70 million children are eligible for Trump Accounts and, according to the White House, the Trump administration auto-enrolled roughly 60 million children into the tax-advantaged savings…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "d9c62de0ed6c",
-   "titre": "Nicolas Sarkozy en appel : cinq ans ferme, mais toujours libre. Pourquoi ?",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261130-sarkozy-en-appel-5-ans-ferme-mais-toujours-libre-pourquoi",
-   "source": "France 24",
-   "date": "2026-11-30T22:17:56+00:00",
-   "extrait": "La cour d'appel de Paris a rendu ses décisions dans l'affaire libyenne. Nicolas Sarkozy a été condamné à cinq ans de prison ferme et a été reconnu coupable \"d'association de malfaiteurs\". Ses…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "bef49ce5816f",
-   "titre": "Anthropic ralentit le rythme de développement de son nouveau modèle d'IA pour éviter des dérapages",
-   "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/pour-eviter-des-derapages-anthropic-a-ralenti-le-rythme-de-developpement-de-ses-nouveaux-modeles-d-ia-selon-son-patron_8307471.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-30T22:14:58+00:00",
-   "extrait": "L'entreprise américaine a dit vouloir consacrer six semaines supplémentaires au calibrage de ses modèles avant de les entraîner sur des corpus de données pour les ancrer autour de valeurs communes à…",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "c72ba6467726",
-   "titre": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
-   "lien": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
-   "source": "NPR",
-   "date": "2026-11-30T22:12:15+00:00",
-   "extrait": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "6e54f63c2fe3",
-   "titre": "A Gaza, trois personnes ont été tuées lors de tirs israéliens, selon les secours",
-   "lien": "https://www.franceinfo.fr/monde/palestine/a-gaza-trois-personnes-ont-ete-tuees-lors-de-tirs-israeliens-selon-les-secours_8307621.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-30T22:11:12+00:00",
-   "extrait": "Une femme et sa nièce ont été tuées \"dans des tirs d'artillerie\" de l'armée israélienne ayant visé \"une maison\", dans la ville de Khan Younès, selon la Défense civile. Un adolescent de 14 ans est…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "a7d158925004",
-   "titre": "Estonia's border shutdown with Russia poses dilemma for families",
-   "lien": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-11-30T22:03:24+00:00",
-   "extrait": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "ed1812df6de1",
-   "titre": "Un homme de 42 ans meurt dans la Drôme dans un accident de snowkite",
-   "lien": "https://www.franceinfo.fr/faits-divers/un-homme-de-42-ans-meurt-dans-la-drome-dans-un-accident-de-snowkite_8307624.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-30T22:02:38+00:00",
-   "extrait": "Parti du Vercors avec deux compagnons, le pratiquant s'est retrouvé isolé dans le brouillard avant que ses amis ne repèrent sa voile en contrebas et donnent l'alerte vers 15 heures.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "ffeed13940d5",
-   "titre": "11/30: The Takeout with Major Garrett",
-   "lien": "https://www.cbsnews.com/video/113026-the-takeout-with-major-garrett/",
-   "source": "CBS News",
-   "date": "2026-11-30T22:00:00+00:00",
-   "extrait": "Trump says it's \"possible\" Iran had Starlink access; Jensen Huang set to testify before lawmakers this week.",
-   "tags": [
-    "Politique",
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "7d70c55d3f47",
-   "titre": "Victoire du Parti populaire : en Espagne, un sentiment de déclassement malgré une économie dynamique",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261130-victoire-du-pp-en-espagne-un-sentiment-de-d%C3%A9classement-malgr%C3%A9-une-%C3%A9conomie-dynamique",
-   "source": "France 24",
-   "date": "2026-11-30T21:56:01+00:00",
-   "extrait": "Pedro Sanchez n'a pas à rougir de son bilan économique : une croissance dynamique, en hausse de 2,6 % en 2026, un déficit maîtrisé à 2,6 % du PIB et une dette de 100,3 % du PIB qui confirme son…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "cf43d5efa246",
-   "titre": "Donald Trump réunit son Conseil de la paix pour faire avancer ses projets pour Gaza",
-   "lien": "https://www.france24.com/fr/moyen-orient/20261130-gaza-trump-r%C3%A9unit-conseil-paix-pour-faire-avancer-projets-isf",
-   "source": "France 24",
-   "date": "2026-11-30T21:53:13+00:00",
-   "extrait": "Lundi, le président américain Donald Trump a rencontré les principaux responsables du Conseil de la paix pour faire le point sur les obstacles persistants dans la mise en œuvre de l'accord de…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "8cb4ae9c0a72",
-   "titre": "Associations de lutte contre le sida : \"On se sent ignorés et démunis de moyens\"",
-   "lien": "https://www.france24.com/fr/france/20261130-associations-lutte-contre-sida-on-se-sent-ignor%C3%A9s-d%C3%A9munis-moyens-vih",
-   "source": "France 24",
-   "date": "2026-11-30T21:36:50+00:00",
-   "extrait": "Financements en baisse, actions de prévention fragilisées, publics les plus exposés laissés de côté : les associations dénoncent un essoufflement de la mobilisation contre le VIH. Ana Popova…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "2f5e863516d4",
-   "titre": "WLFI drops over 50% as World Liberty Financial sells holdings",
-   "lien": "https://www.cbsnews.com/news/wlfi-world-liberty-financial-usd1-crypto-downturn/",
-   "source": "CBS News",
-   "date": "2026-11-30T21:28:41+00:00",
-   "extrait": "The company said it sold some crypto holdings to pay down debt after the WLFI coin lost half its value over the weekend.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "db9677e944dd",
-   "titre": "Eva Joly se dit \"fière du système judiciaire français\" après la condamnation en appel de Nicolas Sarkozy dans l'affaire du financement libyen",
-   "lien": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/eva-joly-se-dit-fiere-du-systeme-judiciaire-francais-apres-la-condamnation-en-appel-de-nicolas-sarkozy-dans-l-affaire-du-financement-libyen_8307594.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-30T21:26:35+00:00",
-   "extrait": "L'ancienne magistrate Eva Joly a salué sur franceinfo la résistance de l'institution judiciaire. Elle a également comparé l'annonce du pourvoi en cassation par l'ancien président à l'attitude…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "1f604a863e5f",
-   "titre": "Ce que contient l’arrêt du procès en appel de l’affaire libyenne : « Nicolas Sarkozy a joué un rôle déterminant dans la constitution de l’association de malfaiteurs »",
-   "lien": "https://www.lemonde.fr/societe/article/2026/11/30/ce-que-contient-l-arret-du-proces-en-appel-de-l-affaire-libyenne-nicolas-sarkozy-a-joue-un-role-determinant-dans-la-constitution-de-l-association-de-malfaiteurs_6816691_3224.html",
-   "source": "Le Monde",
-   "date": "2026-11-30T21:17:46+00:00",
-   "extrait": "La cour d’appel de Paris, dans un arrêt de 578 pages, a consacré lundi 30 novembre un long développement à « l’association de malfaiteurs », qui a mis en place le pacte de corruption avec la Libye…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "226d32a71f4d",
-   "titre": "Présidentielle française : Les Écologistes annoncent avoir conclu un projet d'accord avec LFI",
-   "lien": "https://www.france24.com/fr/france/20261130-presidentielle-fran%C3%A7aise-2027-ecologistes-annoncent-avoir-conclu-projet-accord-avec-france-insoumise-lfi",
-   "source": "France 24",
-   "date": "2026-11-30T21:13:15+00:00",
-   "extrait": "La secrétaire nationale des Écologistes Marine Tondelier s'est félicitée lundi soir d'avoir trouvé un \"accord de coalition autour de la candidature de Jean-Luc Mélenchon\". Elle a expliqué que le…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "0b72a1055511",
-   "titre": "Alabama settles federal case alleging prison abuses",
-   "lien": "https://www.cbsnews.com/news/alabama-settles-federal-case-prison-system-abuses/",
-   "source": "CBS News",
-   "date": "2026-11-30T21:13:00+00:00",
-   "extrait": "Alabama settled a federal lawsuit that had accused its prison system of constitutional violations, dodging what would have been a historic trial.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "b5546fe0387a",
-   "titre": "Kevin Hern sworn in early as Oklahoma's newest senator",
-   "lien": "https://www.cbsnews.com/news/kevin-hern-sworn-in-early-as-oklahomas-newest-senator/",
-   "source": "CBS News",
-   "date": "2026-11-30T21:08:09+00:00",
-   "extrait": "Kevin Hern, who's represented Oklahoma in the House since 2018, was sworn in early to the Senate, after being elected to a six-year term in the new year.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "f1eb7f13a0bb",
-   "titre": "Cisjordanie occupée : que sait-on de l'agression d'une journaliste espagnole ?",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261130-cisjordanie-occup%C3%A9e-que-sait-on-de-l-agression-d-une-journaliste-espagnole",
-   "source": "France 24",
-   "date": "2026-11-30T21:02:53+00:00",
-   "extrait": "Des images d'une journaliste espagnole bousculée par des colons israéliens circulent sur les réseaux sociaux. Diffusées par la chaine Telecinco, elles illustrent l'augmentation drastique du nombre…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "7a83359211c7",
-   "titre": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-   "lien": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-   "source": "NPR",
-   "date": "2026-11-30T20:46:16+00:00",
-   "extrait": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "1ab4a2271c57",
-   "titre": "These identical twins are making history, with one replacing the other in Congress",
-   "lien": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
-   "source": "NPR",
-   "date": "2026-11-30T20:45:23+00:00",
-   "extrait": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "20598e8f5c57",
-   "titre": "18 mois de prison ferme pour un jeune homme de 21 ans jugé pour l'incendie d'un lycée à Salon-de-Provence",
-   "lien": "https://www.franceinfo.fr/faits-divers/justice-proces/18-mois-de-prison-ferme-pour-un-jeune-homme-de-21-ans-juge-pour-l-incendie-d-un-lycee-a-salon-de-provence_8307564.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-30T20:38:38+00:00",
-   "extrait": "Il n'a pas su expliquer son geste commis le 3 octobre à l'aube, que son avocat attribue à une influence des réseaux sociaux en pleine mobilisation lycéenne. Parti d'une poubelle, le sinistre a…",
-   "tags": [
-    "Politique",
-    "Climat",
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b53c60adda5b",
-   "titre": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
-   "lien": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-11-30T20:30:14+00:00",
-   "extrait": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen.",
-   "tags": [
-    "Politique",
-    "Justice"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "3b024629c1e2",
-   "titre": "L’historien Michel Winock claque la porte du journal « Sud Ouest »",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/30/l-historien-michel-winock-claque-la-porte-du-journal-sud-ouest_6816689_3234.html",
-   "source": "Le Monde",
-   "date": "2026-11-30T20:30:09+00:00",
-   "extrait": "Ce spécialiste des mouvements intellectuels et politiques a mis fin à sa longue collaboration avec le quotidien régional après avoir vu l’une de ses chroniques refusée. La Société civile des…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "88d68da12175",
-   "titre": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-   "lien": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-11-30T20:25:07+00:00",
-   "extrait": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "8de2fbbfe6b9",
-   "titre": "Emilie König, ex-djihadiste, condamnée à seize ans de réclusion : « Pour assurer son avenir, il faut complètement assumer son passé »",
-   "lien": "https://www.lemonde.fr/societe/article/2026/11/30/l-ex-djihadiste-emilie-konig-condamnee-a-16-ans-de-reclusion-pour-assurer-son-avenir-il-faut-completement-assumer-son-passe_6816688_3224.html",
-   "source": "Le Monde",
-   "date": "2026-11-30T20:15:08+00:00",
-   "extrait": "Le président de la cour d’assises a expliqué que cette peine visait à la fois à « sanctionner la gravité » des faits reprochés à l’accusée, tout en tenant compte de sa « personnalité » et de son «…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "ab93cd05bc3a",
-   "titre": "Présidentielle 2027 : Marine Tondelier annonce un « accord de coalition » avec LFI qui sera soumis au vote des adhérents",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-qui-sera-soumis-au-vote-des-adherents_6816687_823448.html",
-   "source": "Le Monde",
-   "date": "2026-11-30T20:12:07+00:00",
-   "extrait": "La candidate des Ecologistes à la présidentielle a annoncé, lundi soir sur France 2, le succès des négociations entre sa formation et La France insoumise, douze jours après avoir ouvert la porte à…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "7c3c5cbc320e",
-   "titre": "Le PSG contre les amateurs de Saint-Pierre-de-Milizac, choc de Ligue 1 entre Nice et Toulouse… Découvrez le tirage au sort des 32es de finale de la Coupe de France",
-   "lien": "https://www.franceinfo.fr/sports/foot/le-psg-contre-une-equipe-de-n2-choc-de-ligue-1-entre-nice-et-toulouse-decouvrez-le-tirage-au-sort-des-32es-de-finale-de-la-coupe-de-france_8307486.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-30T20:11:38+00:00",
-   "extrait": "Les Lensois, tenants du titre, iront défier Reipertswiller, un club alsacien de Régional 1. Le petit club de Nationale 2 Saint-Pierre-de-Milizac, lui, recevra le Paris Saint-Germain, champion de…",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b7f685edd14b",
-   "titre": "Anthropic has found a theoretical way to crack advanced encryption",
-   "lien": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-   "source": "NPR",
-   "date": "2026-11-30T20:10:35+00:00",
-   "extrait": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "0c632e5be2d2",
-   "titre": "\"Nicolas Sarkozy est le seul bénéficiaire\" : comment la cour d'appel de Paris justifie sa condamnation à cinq ans de prison ferme pour association de malfaiteurs",
-   "lien": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/nicolas-sarkozy-est-le-seul-beneficiaire-comment-la-cour-d-appel-de-paris-justifie-sa-condamnation-a-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs_8307243.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-11-30T20:10:24+00:00",
-   "extrait": "L'ancien président de la République ne sera pas incarcéré dans l'attente de l'examen de son pourvoi en cassation. Il a été condamné pour association de malfaiteurs, mais relaxé de trois autres…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
   }
  ]
 }
