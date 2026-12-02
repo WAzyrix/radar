@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-02T04:05:40+00:00",
+ "maj": "2026-12-02T05:05:46+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,15 +22,121 @@
  "erreurs": [],
  "articles": [
   {
-   "id": "d883601645b4",
-   "titre": "Live Updates: Jensen Huang testifies; Schumer wins leadership vote",
-   "lien": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+   "id": "2e614e29262d",
+   "titre": "MLB institutes lockout Wednesday as owners push salary cap",
+   "lien": "https://www.cbsnews.com/news/mlb-lockout-owners-push-salary-cap/",
    "source": "CBS News",
-   "date": "2026-12-02T04:01:29+00:00",
-   "extrait": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term. Follow live updates.",
+   "date": "2026-12-02T05:00:34+00:00",
+   "extrait": "Major League Baseball enacted a lockout Wednesday as the MLB Players Association continues to resist calls from owners to institute a salary cap.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "19647e6ddedf",
+   "titre": "Footage shows rescue efforts and floodwaters as storm hits Southern California",
+   "lien": "https://www.cbsnews.com/video/footage-shows-rescue-efforts-floodwaters-storm-hits-southern-california/",
+   "source": "CBS News",
+   "date": "2026-12-02T04:43:00+00:00",
+   "extrait": "Heavy rain hit Southern California on Tuesday, triggering flash floods and landslides in the area. Videos show the floodwaters and rescue efforts.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "5a6d3676b4c6",
+   "titre": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "lien": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-02T04:40:45+00:00",
+   "extrait": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
    "tags": [
     "Politique"
    ],
+   "zone": "monde"
+  },
+  {
+   "id": "d883601645b4",
+   "titre": "Huang's testimony draws criticism; Schumer wins Senate leadership battle",
+   "lien": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
+   "source": "CBS News",
+   "date": "2026-12-02T04:39:18+00:00",
+   "extrait": "Nvidia CEO Jensen Huang testified to a pair of House committees behind closed doors while Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f4444d7c7636",
+   "titre": "Auditionné à huis clos par le Congrès, le PDG de Nvidia, Jensen Huang, dément avoir violé les règles américaines d’exportation, sans convaincre",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/02/auditionne-a-huis-clos-par-le-congres-le-pdg-de-nvidia-jensen-huang-dement-avoir-viole-les-regles-americaines-d-exportation-sans-convaincre_6817483_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-02T04:33:27+00:00",
+   "extrait": "Réinstallé à son poste sous la pression de Donald Trump le 23 novembre, le patron fondateur du géant des microprocesseurs, a été longuement entendu, mardi, par deux commissions de la Chambre des…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "6b5a47356543",
+   "titre": "Warren Buffett: \"I don't believe in lots of inherited wealth\" | 60 Minutes Archive",
+   "lien": "https://www.cbsnews.com/video/warren-buffett-i-dont-believe-lots-inherited-wealth-60-minutes-archive/",
+   "source": "CBS News",
+   "date": "2026-12-02T04:25:00+00:00",
+   "extrait": "Warren Buffett gave billions to the Gates Foundation. He explained to 60 Minutes that he doesn't \"believe in lots of inherited wealth.\"",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "778a39ad5381",
+   "titre": "Warren Buffett wasn't worried when Howard Buffett dropped out of college | 60 Minutes Archive",
+   "lien": "https://www.cbsnews.com/video/warren-buffett-wasnt-worried-howard-buffett-dropped-out-of-college-60-minutes-archive/",
+   "source": "CBS News",
+   "date": "2026-12-02T04:23:00+00:00",
+   "extrait": "Warren Buffett told 60 Minutes \"it made no difference\" to him if his son Howard found his way in college or not. In fact, he said, \"none of our kids graduated from college.\"",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "46907e747e4e",
+   "titre": "Warren Buffett: \"There's no sense in trying to compete with me\" | 60 Minutes Archive",
+   "lien": "https://www.cbsnews.com/video/warren-buffett-theres-no-sense-trying-compete-60-minutes-archive/",
+   "source": "CBS News",
+   "date": "2026-12-02T04:22:00+00:00",
+   "extrait": "Warren Buffett says he always told his son Howard to find something he loved as much as he loved making money, noting that Howard is \"not going to play my game. He should have his own game.\"",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "214357f5e07d",
+   "titre": "Howard Buffett was \"surprised\" his dad wanted him as successor | 60 Minutes Archive",
+   "lien": "https://www.cbsnews.com/video/howard-buffett-surprised-dad-wanted-successor-60-minutes-archive/",
+   "source": "CBS News",
+   "date": "2026-12-02T04:18:00+00:00",
+   "extrait": "Howard Buffett said he was surprised when his father, Berkshire Hathaway founder Warren Buffett, chose him as his successor at the company.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "7051dafb1d4e",
+   "titre": "Huang showed \"willful blindness\" over national security risks, lawmaker says",
+   "lien": "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/",
+   "source": "CBS News",
+   "date": "2026-12-02T04:17:14+00:00",
+   "extrait": "The top Republicans on two key House committees suggested Tuesday they weren't satisfied with Nvidia CEO Jensen Huang's marathon closed-door interview on Capitol Hill.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "4b315b173c54",
+   "titre": "Warren Buffett: \"There's no Forbes 400 in the graveyard\" | 60 Minutes Archive",
+   "lien": "https://www.cbsnews.com/video/warren-buffett-no-forbes-400-graveyard-60-minutes-archive/",
+   "source": "CBS News",
+   "date": "2026-12-02T04:12:00+00:00",
+   "extrait": "David Rubenstein and Warren Buffett were among those who pledged to give away the bulk of their wealth. As Buffett explained it in 2015, \" There's no Forbes 400 in the graveyard.\"",
+   "tags": [],
    "zone": "usa"
   },
   {
@@ -46,14 +152,16 @@
    "zone": "monde"
   },
   {
-   "id": "7051dafb1d4e",
-   "titre": "Huang showed \"willful blindness\" over national security risks, lawmaker says",
-   "lien": "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/",
-   "source": "CBS News",
-   "date": "2026-12-02T03:59:32+00:00",
-   "extrait": "The top Republicans on two key House committees suggested Tuesday they weren't satisfied with Nvidia CEO Jensen Huang's marathon closed-door interview on Capitol Hill.",
-   "tags": [],
-   "zone": "usa"
+   "id": "8f14324aeaf8",
+   "titre": "Au Liban, les tensions s’accentuent après la décision du gouvernement de porter l’affaire des explosifs du Hezbollah devant une justice d’exception",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/02/au-liban-les-tensions-s-accentuent-apres-la-decision-du-gouvernement-de-porter-l-affaire-des-explosifs-du-hezbollah-devant-une-justice-d-exception_6817475_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-02T03:58:30+00:00",
+   "extrait": "Des partisans du groupe pro-iranien ont manifesté et bloqué des routes pour protester contre la décision de porter devant le Conseil de justice les personnes arrêtées après la saisie d’une…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
   },
   {
    "id": "1e5c23ead4de",
@@ -328,16 +436,6 @@
    "source": "CBS News",
    "date": "2026-12-02T00:46:17+00:00",
    "extrait": "Jensen Huang, the embattled CEO of Nvidia, apologized for multiple extramarital affairs in his first round of questioning this week on Capitol Hill. Jo Ling Kent has more details from his…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "2e614e29262d",
-   "titre": "MLB to institute lockout Wednesday as owners push salary cap",
-   "lien": "https://www.cbsnews.com/news/mlb-lockout-owners-push-salary-cap/",
-   "source": "CBS News",
-   "date": "2026-12-02T00:43:07+00:00",
-   "extrait": "Major League Baseball Commissioner Rob Manfred said that the lockout would begin at 12:01 a.m. Eastern time on Wednesday.",
    "tags": [],
    "zone": "usa"
   },
@@ -1000,18 +1098,6 @@
    "extrait": "A la tête du jury, Willem Dafoe aura la délicate tâche d'esquiver les polémiques, notamment liées au conflit au Proche-Orient, qui avaient alourdi l'atmosphère des dernières éditions.",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "5a6d3676b4c6",
-   "titre": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-   "lien": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-01T21:10:26+00:00",
-   "extrait": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
   },
   {
    "id": "fdc018d7da77",
@@ -3284,99 +3370,6 @@
    "extrait": "Le PNF a estimé que le prince belge était le responsable d’une entreprise de fraude fiscale dont les agissements ont débuté dans les années 1990, jusqu’à son effondrement en 2018. Il a demandé des…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "51d5cc791357",
-   "titre": "Le géant de l'intelligence artificielle Anthropic fait état d'avancées sur la cryptographie, mais loin de la percée redoutée pour les systèmes de sécurité",
-   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-geant-de-l-intelligence-artificielle-anthropic-fait-etat-d-avancees-sur-la-cryptographie-mais-loin-de-la-percee-redoutee-pour-les-systemes-de-securite_8308212.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-01T11:45:06+00:00",
-   "extrait": "Certains experts au sein de la tech s'inquiètent d'une possible brèche dans les systèmes de chiffrement actuels en raison des progrès de l'IA.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "e07688a5bac3",
-   "titre": "EN DIRECT, mobilisation du 1ᵉʳ décembre | « Les cortèges s’essoufflent. Il y a de la lassitude mais aussi de la peur » : suivez les manifestations avec nos envoyés spéciaux",
-   "lien": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-a-paris-lyon-marseille-toulouse-et-lille-suivez-les-manifestations-avec-nos-envoyes-speciaux_6816914_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-01T11:42:44+00:00",
-   "extrait": "Porté en particulier par les syndicats de la fonction publique, l’appel à la mobilisation « pour la revalorisation des grilles indiciaires et du point d’indice », est le quatrième depuis la rentrée…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "aec65f2409c2",
-   "titre": "La Cour européenne des droits de l'homme condamne la Russie pour la disparition d'enfants ukrainiens après l'annexion de la Crimée",
-   "lien": "https://www.franceinfo.fr/monde/russie/la-cour-europeenne-des-droits-de-l-homme-condamne-la-russie-pour-la-disparition-d-enfants-ukrainiens-apres-l-annexion-de-la-crimee_8308671.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-01T11:38:07+00:00",
-   "extrait": "Cette condamnation revêt un caractère surtout symbolique : depuis son exclusion en 2022 du Conseil de l'Europe, organisme dont émane la CEDH, à la suite de l'invasion massive de l'Ukraine, Moscou…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "10fd79c511f5",
-   "titre": "Première finale des championnats du monde en petit bassin et premier record du monde à Pékin, pour Lani Pallister sur 400 m",
-   "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/video-premiere-finale-des-championnats-du-monde-en-petit-bassin-et-premier-record-du-monde-a-pekin-pour-lani-pallister-sur-400m_8309424.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-01T11:33:58+00:00",
-   "extrait": "L'Australienne Lani Pallister a chipé mardi la meilleure marque de l'histoire à la Canadienne Summer McIntosh en devenant la première femme sous les 3'50\" sur le 400 mètres nage libre.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "85e778822627",
-   "titre": "Jorys Bovet, député de l’Allier, exclu du groupe RN à l’Assemblée nationale",
-   "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/allier/montlucon/jorys-bovet-depute-de-l-allier-exclu-du-groupe-rn-a-l-assemblee-nationale-3459068.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-01T11:30:02+00:00",
-   "extrait": "Jorys Bovet, député de l'Allier, a été exclu du groupe RN de l'Assemblée nationale, lundi 30 novembre. L'information est parue au Journal Officiel.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "5037e1622cc7",
-   "titre": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
-   "lien": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
-   "source": "NPR",
-   "date": "2026-12-01T11:30:00+00:00",
-   "extrait": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "8ca5df91fbb5",
-   "titre": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
-   "lien": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-01T11:29:49+00:00",
-   "extrait": "This is the most significant advance since former President Joseph Kabila was named leader of the new rebel alliance.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "1021216e5225",
-   "titre": "U.S. military blows up alleged drug-smuggling boat, killing 6 people",
-   "lien": "https://www.cbsnews.com/news/us-military-blows-up-alleged-drug-boat-caribbean-6-killed/",
-   "source": "CBS News",
-   "date": "2026-12-01T11:29:00+00:00",
-   "extrait": "At least 246 people have been killed in boat strikes since the Trump administration began targeting those it calls \"narcoterrorists\" in September 2025.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
   }
  ]
 }
