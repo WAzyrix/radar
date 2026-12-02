@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-02T10:05:41+00:00",
+ "maj": "2026-12-02T11:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "526667292128",
+   "titre": "FBI warns of scammers impersonating European venture capitalists",
+   "lien": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T10:16:28+00:00",
+   "extrait": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+   "tags": []
+  },
   {
    "id": "69dd3bd08770",
    "titre": "Comix.to va-t-il survivre ? C'est à Cloudflare d'en décider",
@@ -3363,19 +3372,6 @@
     "Faille",
     "IA",
     "Mobile"
-   ]
-  },
-  {
-   "id": "c9ddefa65f50",
-   "titre": "Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network",
-   "lien": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html",
-   "source": "The Hacker News",
-   "date": "2026-11-20T10:32:50+00:00",
-   "extrait": "Threat actors have been observed exploiting a recently disclosed critical security flaw in Cisco Expressway to breach a Russian organization shortly after the public release of a proof-of-concept…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données"
    ]
   }
  ]
