@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-02T11:05:42+00:00",
+ "maj": "2026-12-02T12:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,29 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "f7c4262e9548",
+   "titre": "HPE warns of hardcoded credentials in Networking COP platform",
+   "lien": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T11:31:04+00:00",
+   "extrait": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "8448104dc2b8",
+   "titre": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+   "lien": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T11:30:00+00:00",
+   "extrait": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected…",
+   "tags": [
+    "IA",
+    "Outil"
+   ]
+  },
   {
    "id": "526667292128",
    "titre": "FBI warns of scammers impersonating European venture capitalists",
@@ -3347,31 +3370,6 @@
    "extrait": "US cybersecurity company F5 warned customers to patch five critical BIG-IP vulnerabilities that attackers can exploit to trigger denial-of-service (DoS) or gain remote code execution. [...]",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "b6dced9e8be0",
-   "titre": "SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws",
-   "lien": "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
-   "source": "The Hacker News",
-   "date": "2026-11-20T10:38:22+00:00",
-   "extrait": "SonicWall has urged all customers still running Generation 6 firewalls to retire and replace them immediately and stop exposing the devices on the internet edge, citing security risks fueled by…",
-   "tags": [
-    "Faille",
-    "IA"
-   ]
-  },
-  {
-   "id": "8cd61d70f489",
-   "titre": "Signal bloque les captures pour tenir Gemini et Siri à distance",
-   "lien": "https://korben.info/signal-bloque-captures-ecran-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-20T10:36:02+00:00",
-   "extrait": "Signal bloque les captures d'écran sur iOS 27 et active sa protection sur Android quand un assistant IA lit l'écran. Ce n'est pas une faille, la parade a des trous, et Signal réclame aux éditeurs…",
-   "tags": [
-    "Faille",
-    "IA",
-    "Mobile"
    ]
   }
  ]
