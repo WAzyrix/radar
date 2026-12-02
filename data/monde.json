@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-02T20:05:47+00:00",
+ "maj": "2026-12-02T21:05:41+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,8 +19,134 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "France 24"
+ ],
  "articles": [
+  {
+   "id": "a6f797ce6b97",
+   "titre": "Huang's testimony contrasts with past remarks on China and chips",
+   "lien": "https://www.cbsnews.com/news/jensen-huang-house-testimony-china-megaspeed-chips/",
+   "source": "CBS News",
+   "date": "2026-12-02T20:50:35+00:00",
+   "extrait": "Here's what Nvidia CEO Jensen Huang is saying now and what he said then about China, chip smuggling, U.S. national security and more.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "e745a7747be9",
+   "titre": "Trump says U.S. doesn't need a deal with Iran to end the war",
+   "lien": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+   "source": "CBS News",
+   "date": "2026-12-02T20:48:54+00:00",
+   "extrait": "President Trump says he's no longer looking to make a deal with Iran to end the war, but Tehran says it will \"not remain in the same position.\"",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "906fa987eeb2",
+   "titre": "DOJ withholds memo on Qatari Air Force One, invoking privilege",
+   "lien": "https://www.cbsnews.com/news/justice-department-memo-qatar-air-force-one/",
+   "source": "CBS News",
+   "date": "2026-12-02T20:47:00+00:00",
+   "extrait": "The Justice Department is refusing to make public the legal analysis that determined President Trump could accept a luxury jumbo jet from the Qatari government, now in use as Air Force One.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "9f48f43b7131",
+   "titre": "Confusion as hundreds feared dead in boat incident off Mauritania",
+   "lien": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-02T20:42:41+00:00",
+   "extrait": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "235a34d8d43d",
+   "titre": "Les députés rejettent à nouveau le projet de budget de la Sécurité sociale en commission",
+   "lien": "https://www.franceinfo.fr/economie/budget/les-deputes-rejettent-a-nouveau-le-projet-de-budget-de-la-securite-sociale-en-commission_8311707.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-02T20:37:13+00:00",
+   "extrait": "Le texte doit être examiné en nouvelle lecture à partir de mardi en séance à l'Assemblée nationale. Son adoption pourrait passer par l'utilisation de l'article 49.3, pour la première fois de cette…",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "eb0cc1ab1691",
+   "titre": "Officer, 2 children killed in Ocean County; suspect dead in police shootout",
+   "lien": "https://www.cbsnews.com/news/officer-shot-barnegat-township-new-jersey/",
+   "source": "CBS News",
+   "date": "2026-12-02T20:27:00+00:00",
+   "extrait": "A violent spree across Stafford, Barnegat and Lacey townships left two children and a police officer dead, four officers injured and the suspect killed in a police shootout.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "0f23ec2a4066",
+   "titre": "Nvidia lawyer ran $10 million lobbying push for chip sales to China",
+   "lien": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/",
+   "source": "CBS News",
+   "date": "2026-12-02T20:22:58+00:00",
+   "extrait": "Nvidia general counsel Tim Teter has led an aggressive lobbying effort to sell more chips to China. Sources said he spoke multiple times a day with government officials, including Howard Lutnick.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "6ee10540af3c",
+   "titre": "Un homme condamné à 30 ans de réclusion criminelle pour le féminicide de Sonia à Dunkerque en 2023",
+   "lien": "https://www.franceinfo.fr/faits-divers/justice-proces/un-homme-condamne-a-30-ans-de-reclusion-criminelle-pour-le-feminicide-de-sonia-a-dunkerque-en-2023_8311698.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-02T20:22:55+00:00",
+   "extrait": "L'homme de 44 ans est reconnu coupable d'avoir tué son ancienne compagne de 29 ans par étranglement en juin 2023. Il avait ensuite pris la fuite pour l'Italie avec sa fille aînée, déclenchant une…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "15667e7cd6bd",
+   "titre": "MLB union head accuses owners of trying to bully players with lockout",
+   "lien": "https://www.cbsnews.com/news/mlb-lockout-players-union-head-accuses-owners-bully/",
+   "source": "CBS News",
+   "date": "2026-12-02T20:22:48+00:00",
+   "extrait": "The second MLB lockout in five years has halted player signings and team trades in a dispute that threatens opening day on March 24 and perhaps the entire 2027 season.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "01070f7b16ed",
+   "titre": "Lutnick to testify about Nvidia before Senate panel, official says",
+   "lien": "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/",
+   "source": "CBS News",
+   "date": "2026-12-02T20:11:41+00:00",
+   "extrait": "The news about Lutnick came hours after Nvidia CEO Jensen Huang wrapped up lengthy closed-door testimony before two House committees.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "ed7c5f72d567",
+   "titre": "Une mission d'information parlementaire propose d'interdire les publicités pour les aliments ultra-transformés durant la journée",
+   "lien": "https://www.franceinfo.fr/sante/alimentation/une-mission-d-information-parlementaire-propose-d-interdire-les-publicites-pour-les-aliments-ultra-transformes-durant-la-journee_8311683.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-02T20:06:15+00:00",
+   "extrait": "Nuisibles pour la santé comme pour l'environnement, les aliments ultra-transformés sont ciblés par un rapport parlementaire. Les députés réclament également l'interdiction de ces produits dans les…",
+   "tags": [
+    "Santé"
+   ],
+   "zone": "france"
+  },
   {
    "id": "9a65c7672edb",
    "titre": "Ford recalls 704,000 cars due to carbon monoxide risk, 2 deaths",
@@ -55,19 +181,6 @@
    "zone": "france"
   },
   {
-   "id": "e745a7747be9",
-   "titre": "Trump says U.S. doesn't need a deal with Iran to end the war",
-   "lien": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-   "source": "CBS News",
-   "date": "2026-12-02T19:54:36+00:00",
-   "extrait": "President Trump says he's no longer looking to make a deal with Iran to end the war, but Tehran says it will \"not remain in the same position.\"",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "91658684520e",
    "titre": "\"Je ne sais pas quand je pourrai me regarder dans un miroir\" : près d'un an après l'incendie de Crans-Montana, le long combat des rescapés pour se reconstruire",
    "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/temoignages-je-ne-sais-pas-quand-je-pourrai-me-regarder-dans-un-miroir-pres-d-un-an-apres-l-incendie-de-crans-montana-le-long-combat-des-rescapes-pour-se-reconstruire_8311287.html#xtor=RSS-3-[lestitres]",
@@ -77,6 +190,16 @@
    "tags": [
     "Climat"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "f47d749f4a05",
+   "titre": "\"C'était un chercheur dans l'âme\" : ce qu'Alain Carpentier a apporté à la médecine",
+   "lien": "https://www.franceinfo.fr/sante/soigner/coeur-artificiel/c-etait-un-chercheur-dans-l-ame-ce-qu-alain-carpentier-a-apporte-a-la-medecine_8311044.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-02T19:48:23+00:00",
+   "extrait": "Inventeur de la prothèse cardiaque Carmat, Alain Carpentier a donné un énorme espoir dans la chirurgie cardiaque mais qui n'a jamais réussi à se concrétiser. Un de ses confrères chirurgiens, qui a…",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -264,18 +387,6 @@
     "Justice"
    ],
    "zone": "france"
-  },
-  {
-   "id": "eb0cc1ab1691",
-   "titre": "Officer, 2 children killed in Ocean County; suspect dead in police shootout",
-   "lien": "https://www.cbsnews.com/news/officer-shot-barnegat-township-new-jersey/",
-   "source": "CBS News",
-   "date": "2026-12-02T18:56:38+00:00",
-   "extrait": "A violent spree across Stafford, Barnegat and Lacey townships left two children and a police officer dead, four officers injured and the suspect killed in a police shootout.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
   },
   {
    "id": "4b912aee317d",
@@ -648,7 +759,7 @@
    "lien": "https://www.lemonde.fr/planete/article/2026/12/02/cancer-du-sein-le-gouvernement-appele-a-reconnaitre-son-origine-professionnelle-aujourd-hui-invisibilisee_6817587_3244.html",
    "source": "Le Monde",
    "date": "2026-12-02T17:00:02+00:00",
-   "extrait": "L’Assemblée vote, jeudi, sur une proposition de résolution invitant le gouvernement à reconnaître le cancer du sein comme maladie professionnelle. Travail de nuit, rayonnements ionisants, produits…",
+   "extrait": "L’Assemblée nationale vote, jeudi, sur une proposition de résolution invitant le gouvernement à reconnaître le cancer du sein comme maladie professionnelle. Travail de nuit, rayonnements ionisants…",
    "tags": [
     "Politique",
     "Santé"
@@ -1181,18 +1292,6 @@
    "date": "2026-12-02T15:17:35+00:00",
    "extrait": "A recent spike in e-bike accidents has sparked tighter restrictions across the U.S. Tom Hanson reports.",
    "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "01070f7b16ed",
-   "titre": "Lutnick to testify about Nvidia before Senate panel, official says",
-   "lien": "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/",
-   "source": "CBS News",
-   "date": "2026-12-02T15:15:21+00:00",
-   "extrait": "The news about Lutnick came hours after Nvidia CEO Jensen Huang wrapped up lengthy closed-door testimony before two House committees.",
-   "tags": [
-    "Politique"
-   ],
    "zone": "usa"
   },
   {
@@ -2175,7 +2274,7 @@
   },
   {
    "id": "43938b68c2e1",
-   "titre": "Le Conseil des ministres ouvre la porte à une possible utilisation de l'article 49.3 de la Constitution pour faire adopter le budget 2027",
+   "titre": "Le Conseil des ministres ouvre la porte à une possible utilisation du 49.3 pour faire adopter le budget 2027",
    "lien": "https://www.franceinfo.fr/economie/budget/le-conseil-des-ministres-ouvre-la-porte-a-une-possible-utilisation-de-l-article-49-3-de-la-constitution-pour-faire-adopter-le-budget-2027_8310888.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-02T11:06:14+00:00",
@@ -3317,108 +3416,6 @@
    "source": "franceinfo",
    "date": "2026-12-02T05:04:30+00:00",
    "extrait": "Les spécialistes sont engagés dans une course contre la montre pour renforcer les techniques de chiffrement, indispensables pour sécuriser nos communications. Les évolutions de l'IA ne représentent…",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "099c45188837",
-   "titre": "North Korea and China pledged closer ties in Kim's first state visit",
-   "lien": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-02T05:04:02+00:00",
-   "extrait": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "1c1b41979b9e",
-   "titre": "Cinq questions sur le DPI-A, ce test génétique des embryons qu'une proposition de loi veut autoriser en France",
-   "lien": "https://www.franceinfo.fr/societe/pma/cinq-questions-sur-le-dpi-a-ce-test-genetique-des-embryons-qu-une-proposition-de-loi-veut-autoriser-en-france_8269052.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-02T05:03:07+00:00",
-   "extrait": "Un texte transpartisan est débattu à l'Assemblée sur le diagnostic préimplantatoire des aneuploïdies. Cet examen consiste, lors d'une PMA, à vérifier que les embryons ne possèdent pas un nombre de…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "a59d0f0a46b6",
-   "titre": "A look at Warren Buffett's legacy as he dies at age 96",
-   "lien": "https://www.cbsnews.com/video/a-look-at-warren-buffetts-legacy-as-he-dies-at-96/",
-   "source": "CBS News",
-   "date": "2026-12-02T05:00:55+00:00",
-   "extrait": "The legendary billionaire investor Warren Buffett has died at the age of 96, Berkshire Hathaway said Tuesday. CBS News contributor Javier David has more.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "1fd0bff3c7c4",
-   "titre": "Les voitures électriques neuves sont désormais plus vendues que les thermiques en France, mais elles restent très minoritaires sur les routes",
-   "lien": "https://www.franceinfo.fr/economie/automobile/les-voitures-electriques-neuves-sont-desormais-plus-vendues-que-les-thermiques-en-france-mais-elles-restent-tres-minoritaires-sur-les-routes_8309499.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-02T05:00:29+00:00",
-   "extrait": "Pour la première fois, les véhicules électriques sont majoritaires dans les immatriculations du mois de novembre. Pourtant, 86% des voitures en circulation en France au début de l'année 2026 étaient…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "2c22e91cc718",
-   "titre": "« On nous a dit qu’il fallait doubler les postes d’insertion, et maintenant, qu’il faut tout stopper » : les structures d’insertion vers l’emploi déstabilisées par les baisses de financement de l’Etat",
-   "lien": "https://www.lemonde.fr/vie-au-travail/article/2026/12/02/on-nous-a-dit-qu-il-fallait-doubler-les-postes-d-insertion-et-maintenant-qu-il-faut-tout-stopper-les-structures-d-insertion-vers-l-emploi-destabilisees-par-les-baisses-de-financement-de-l-etat_6817492_6768900.html",
-   "source": "Le Monde",
-   "date": "2026-12-02T05:00:22+00:00",
-   "extrait": "Les entreprises, les agences de travail temporaire et les associations d’insertion par l’activité économique se voient contraintes de redimensionner leurs activités ou d’embaucher des CDI classiques…",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "23d9b9efded1",
-   "titre": "Présidentielle 2027 : Emmanuel Macron, l’impossible retrait",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-02T05:00:12+00:00",
-   "extrait": "Ces derniers jours, le chef de l’Etat est intervenu à plusieurs reprises dans le débat politique. Les prémices d’une activité qui ne devrait pas faiblir d’ici à la fin de son mandat. Il n’écarte pas…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "67addfbf00d8",
-   "titre": "Après la défaite des socialistes en Espagne, jamais l’Union européenne n’a été aussi à droite",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/02/apres-la-defaite-de-pedro-sanchez-en-espagne-jamais-l-union-europeenne-n-a-ete-aussi-a-droite_6817491_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-02T05:00:12+00:00",
-   "extrait": "Les sociaux-démocrates ne sont aujourd’hui plus au pouvoir que dans trois des vingt-sept Etats membres de l’Union. L’extrême droite est déjà présente dans sept gouvernements du Vieux Continent, et…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "27fdf20dea63",
-   "titre": "Eramet, le producteur français de manganèse, minerai stratégique pour Paris, sous pression au Gabon",
-   "lien": "https://www.lemonde.fr/afrique/article/2026/12/02/au-gabon-le-manganese-dernier-actif-majeur-de-la-france-en-afrique-sous-la-menace_6817489_3212.html",
-   "source": "Le Monde",
-   "date": "2026-12-02T05:00:00+00:00",
-   "extrait": "Libreville veut obliger les industriels à transformer le minerai sur son territoire. Un défi pour le groupe minier français qui exploite la plus grande mine de manganèse du monde car, en face, les…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "b7a1dbc4e4c3",
-   "titre": "Les contenus générés par IA et destinés aux clients de l’UE doivent désormais être marqués d’un filigrane",
-   "lien": "https://www.lemonde.fr/pixels/article/2026/12/02/les-contenus-generes-par-ia-doivent-desormais-etre-marques-d-un-filigrane-dans-l-union-europeenne_6817488_4408996.html",
-   "source": "Le Monde",
-   "date": "2026-12-02T05:00:00+00:00",
-   "extrait": "A partir de mercredi, l’AI Act oblige les éditeurs d’intelligence artificielle à inclure sur les photos, les vidéos et les textes générés un marquage invisible à l’œil nu, aussi difficile à effacer…",
    "tags": [
     "Tech"
    ],

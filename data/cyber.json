@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-02T20:05:47+00:00",
+ "maj": "2026-12-02T21:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "6ac03b793036",
+   "titre": "New TZRat Android malware silently livestreams victims’ screens",
+   "lien": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T20:57:23+00:00",
+   "extrait": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+   "tags": [
+    "Malware",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "edb6192ec51f",
+   "titre": "BDL, la vitrine d’extorsion de Silent Ransom Group",
+   "lien": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/",
+   "source": "Zataz",
+   "date": "2026-12-02T20:43:11+00:00",
+   "extrait": "Un site diffuse des centaines de fuites de données de Silent Ransom Group. ZATAZ décrypte 142 victimes et le calcul des 85 milliards d’euros de revenus.",
+   "tags": [
+    "Ransomware",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "a496ac4bfbd0",
    "titre": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
@@ -3340,27 +3364,6 @@
    "tags": [
     "Fuite de données"
    ]
-  },
-  {
-   "id": "4714af039177",
-   "titre": "Cyberattaques : la boîte de Pandora est-elle ouverte avec l’IA ARTEX",
-   "lien": "https://www.zataz.com/cyberattaques-la-boite-de-pandora-est-elle-ouverte-avec-lia-artex/",
-   "source": "Zataz",
-   "date": "2026-11-21T13:39:38+00:00",
-   "extrait": "ARTEX révèle comment l'IA accélère les cyberattaques, le vol de données et les intrusions. La boîte de Pandore 2.0 a-t-elle été ouverte ?",
-   "tags": [
-    "Fuite de données",
-    "IA"
-   ]
-  },
-  {
-   "id": "0ad755f2681c",
-   "titre": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
-   "lien": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
-   "source": "The Hacker News",
-   "date": "2026-11-21T11:53:07+00:00",
-   "extrait": "A malicious webpage could extract a Meta Muse user's private conversations and stored memories from the assistant without triggering any approval prompt, researchers have shown. The same attack…",
-   "tags": []
   }
  ]
 }
