@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-02T17:05:42+00:00",
+ "maj": "2026-12-02T18:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,46 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "d062e01a5701",
+   "titre": "Paramount : des pirates pakistanais revendiquent un vol de données",
+   "lien": "https://www.zataz.com/paramount-des-pirates-pakistanais-revendiquent-un-vol-de-donnees/",
+   "source": "Zataz",
+   "date": "2026-12-02T17:58:25+00:00",
+   "extrait": "Des pirates pakistanais revendiquent le vol de 20 Go de données de Paramount et ciblent des entreprises françaises.",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "fa8ca7ef1aa8",
+   "titre": "Supermarchés : les pirates s’entraînent sur les frigos ?",
+   "lien": "https://www.zataz.com/supermarches-les-pirates-sentrainent-sur-les-frigos/",
+   "source": "Zataz",
+   "date": "2026-12-02T17:48:38+00:00",
+   "extrait": "Des pirates communiquent sur des équipements connectés des supermarchés. Faut-il craindre de nouveaux sabotages ?",
+   "tags": []
+  },
+  {
+   "id": "ff3d3451d1a1",
+   "titre": "NoName : débranchés de Telegram, les pirates rebondissent",
+   "lien": "https://www.zataz.com/noname-debranches-de-telegram-les-pirates-rebondissent/",
+   "source": "Zataz",
+   "date": "2026-12-02T17:21:55+00:00",
+   "extrait": "NoName perd ses canaux Telegram, réactive ses communications et accélère sa migration vers des réseaux décentralisés.",
+   "tags": []
+  },
+  {
+   "id": "9527c27fd7ec",
+   "titre": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T17:18:56+00:00",
+   "extrait": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "a911a84d232e",
    "titre": "Loyer de décembre, le piège du faux RIB",
@@ -3320,56 +3360,6 @@
     "Faille",
     "Fuite de données",
     "IA"
-   ]
-  },
-  {
-   "id": "9da47b8efcbb",
-   "titre": "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS",
-   "lien": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
-   "source": "The Hacker News",
-   "date": "2026-11-21T08:49:20+00:00",
-   "extrait": "Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on Android and iOS devices, but conceded that the protection…",
-   "tags": [
-    "IA",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "a3eac34b29cf",
-   "titre": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
-   "lien": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-   "source": "The Hacker News",
-   "date": "2026-11-21T08:49:13+00:00",
-   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "6c623452a14a",
-   "titre": "Bell Canada says 'agentic' hacker stole enterprise customer data",
-   "lien": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
-   "source": "BleepingComputer",
-   "date": "2026-11-20T18:51:43+00:00",
-   "extrait": "Bell Canada has confirmed that an \"agentic\" threat actor breached its systems on November 17, 2026, and stole enterprise customer data, including information from a system used to order and…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "6cc616c5c6e7",
-   "titre": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
-   "lien": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
-   "source": "The Hacker News",
-   "date": "2026-11-20T17:57:20+00:00",
-   "extrait": "Meta-owned WhatsApp has addressed security vulnerabilities, including one impacting its Android app that it suspects may have been exploited in connection with scam messages. The vulnerability…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Malware",
-    "Mobile"
    ]
   }
  ]
