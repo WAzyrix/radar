@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-02T16:05:43+00:00",
+ "maj": "2026-12-02T17:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,60 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "a911a84d232e",
+   "titre": "Loyer de décembre, le piège du faux RIB",
+   "lien": "https://www.zataz.com/loyer-de-decembre-le-piege-du-faux-rib/",
+   "source": "Zataz",
+   "date": "2026-12-02T17:00:31+00:00",
+   "extrait": "Un faux service comptable redirige des locataires et transmet un RIB pirate pour détourner leur loyer.",
+   "tags": []
+  },
+  {
+   "id": "893d4ad5b0e4",
+   "titre": "Iran : le Basij mise sur l’IA pour cartographier les quartiers",
+   "lien": "https://www.zataz.com/iran-le-basij-mise-sur-lia-pour-cartographier-les-quartiers/",
+   "source": "Zataz",
+   "date": "2026-12-02T16:35:10+00:00",
+   "extrait": "En Iran, le Basij mise sur l’IA et les mosquées pour organiser l’aide locale. Qui pourra consulter les données ?",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "0127c3a269bc",
+   "titre": "À Lyon, un faux prêtre créé par IA suscite des confidences",
+   "lien": "https://www.zataz.com/a-lyon-un-faux-pretre-cree-par-ia-suscite-des-confidences/",
+   "source": "Zataz",
+   "date": "2026-12-02T16:17:41+00:00",
+   "extrait": "À Lyon, un faux prêtre généré par IA affirme avoir veillé 4 000 mourants. Sa vidéo virale suscite de vraies confidences.",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "eec77e5451bc",
+   "titre": "pCloud confirms hackers accessed encrypted password vaults",
+   "lien": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T16:06:23+00:00",
+   "extrait": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "a3ec891cb2cd",
+   "titre": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+   "lien": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T15:30:43+00:00",
+   "extrait": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85…",
+   "tags": [
+    "Faille",
+    "Mobile"
+   ]
+  },
   {
    "id": "be3ee2adc242",
    "titre": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
@@ -168,6 +222,95 @@
    "extrait": "Du 1er au 24 décembre, Advent of CVE ouvre chaque jour une porte avec un défi de sécurité en deux parties tiré de CVE réelles, sans compte ni backend. Une seule porte est écrite pour l'instant, le…",
    "tags": [
     "Fuite de données"
+   ]
+  },
+  {
+   "id": "52d927c47638",
+   "titre": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
+   "source": "CERT-FR",
+   "date": "2026-12-02T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "95846bfe6313",
+   "titre": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
+   "source": "CERT-FR",
+   "date": "2026-12-02T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "20603299a3b1",
+   "titre": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
+   "source": "CERT-FR",
+   "date": "2026-12-02T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "4c85798986f0",
+   "titre": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
+   "source": "CERT-FR",
+   "date": "2026-12-02T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "ad7e70998def",
+   "titre": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
+   "source": "CERT-FR",
+   "date": "2026-12-02T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à l'intégrité des données et…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "b0297c18e81e",
+   "titre": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
+   "source": "CERT-FR",
+   "date": "2026-12-02T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Mattermost Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "e5ca9594fc23",
+   "titre": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
+   "source": "CERT-FR",
+   "date": "2026-12-02T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "bfd50a168a40",
+   "titre": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+   "source": "CERT-FR",
+   "date": "2026-12-02T00:00:00+00:00",
+   "extrait": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet…",
+   "tags": [
+    "CVE",
+    "Faille"
    ]
   },
   {
@@ -3227,150 +3370,6 @@
     "Faille",
     "Malware",
     "Mobile"
-   ]
-  },
-  {
-   "id": "0abe4221510a",
-   "titre": "Hackers use autonomous AI tool Cairn to find zero-day, take over server",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/",
-   "source": "BleepingComputer",
-   "date": "2026-11-20T17:30:00+00:00",
-   "extrait": "Threat actors used the open-source AI penetration-testing framework Cairn to find a previously unknown vulnerability in a medical imaging application. [...]",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "9dbbebdeb6a3",
-   "titre": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
-   "lien": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
-   "source": "The Hacker News",
-   "date": "2026-11-20T16:58:16+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control…",
-   "tags": [
-    "Malware",
-    "IA",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "98b23f564a8a",
-   "titre": "Actualités cybersécurité de la semaine du 16 novembre 2026",
-   "lien": "https://www.zataz.com/actualites-cybersecurite-de-la-semaine-du-16-novembre-2026/",
-   "source": "Zataz",
-   "date": "2026-11-20T16:09:30+00:00",
-   "extrait": "Retrouvez les actualités cybersécurité ZATAZ de la semaine du 16 novembre 2026 : fuite de données chez Maileva, amende de la CNIL et faux coursiers bancaires.",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "bbc19bb6f991",
-   "titre": "Vendor data breach exposes Chase, Visa, Mastercard customer info",
-   "lien": "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/",
-   "source": "BleepingComputer",
-   "date": "2026-11-20T15:58:06+00:00",
-   "extrait": "J.P. Morgan Chase warned it suffered a data breach after a cyberattack at a third-party service provider exposed customers' personal information and marketing data. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "6cf847cc4b90",
-   "titre": "NON, c’est NON. Sauf quand il réclame une rançon.",
-   "lien": "https://www.zataz.com/non-cest-non-sauf-quand-il-reclame-une-rancon/",
-   "source": "Zataz",
-   "date": "2026-11-20T15:53:02+00:00",
-   "extrait": "n0n revendique 179 fuites de données. Le maritime arrive en tête et un groupe pharmaceutique français est cité.",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "19cca4f1450a",
-   "titre": "Still tracking company passwords in spreadsheets? You’re flying blind.",
-   "lien": "https://www.bleepingcomputer.com/news/security/still-tracking-company-passwords-in-spreadsheets-youre-flying-blind/",
-   "source": "BleepingComputer",
-   "date": "2026-11-20T15:00:10+00:00",
-   "extrait": "Tracking company passwords in spreadsheets can leave IT administrators unaware of weak, reused, or compromised credentials stored and shared outside approved systems. NordPass explains how…",
-   "tags": []
-  },
-  {
-   "id": "f613d8c7a100",
-   "titre": "ARTEX, l'IA de piratage open source qui a figé la Commission européenne",
-   "lien": "https://korben.info/artex-lia-de-piratage-open-source-qui-a-fige-la-commission-europeenne.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-20T14:50:58+00:00",
-   "extrait": "La Commission européenne a reconnu le 19 novembre une campagne de piratage débutée le 22 octobre, qui a paralysé Sysper et MyPMO pendant plus de dix jours. Le CERT-EU pointe ARTEX, un outil open…",
-   "tags": [
-    "Fuite de données",
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "bba5164d8e6a",
-   "titre": "Panne à la NSA, données du DoJ en vente selon un pirate",
-   "lien": "https://www.zataz.com/panne-a-la-nsa-donnees-du-doj-en-vente-selon-un-pirate/",
-   "source": "Zataz",
-   "date": "2026-11-20T14:16:03+00:00",
-   "extrait": "La NSA confirme une panne de NSANet. ZATAZ repère une vente de données attribuées à la Justice américaine.",
-   "tags": []
-  },
-  {
-   "id": "c9d9ffeefd95",
-   "titre": "NoName revendique un accès aux caméras d’une salle de jeux",
-   "lien": "https://www.zataz.com/noname-revendique-un-acces-aux-cameras-dune-salle-de-jeux/",
-   "source": "Zataz",
-   "date": "2026-11-20T13:39:14+00:00",
-   "extrait": "NoName revendique un accès aux caméras d’une salle de jeux allemande et utilise la vidéosurveillance à des fins de propagande.",
-   "tags": []
-  },
-  {
-   "id": "d9a325150570",
-   "titre": "N-able says recent security breach led to major service outage",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/",
-   "source": "BleepingComputer",
-   "date": "2026-11-20T13:18:36+00:00",
-   "extrait": "N-able says attackers who breached one of its servers have caused a major outage affecting Mail Assure and SpamExperts Hosted Cloud services worldwide. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "ab075b0f8cec",
-   "titre": "Accès piratés à vendre comme des pains au chocolat",
-   "lien": "https://www.zataz.com/acces-pirates-a-vendre-comme-des-pains-au-chocolat/",
-   "source": "Zataz",
-   "date": "2026-11-20T12:30:18+00:00",
-   "extrait": "ZATAZ décrypte quatre offres d’accès piratés et les risques de fraude liés aux bases de données et aux clés SMS.",
-   "tags": []
-  },
-  {
-   "id": "5630a4223403",
-   "titre": "France Travail : 4,15 millions de nouvelles lignes en vente ?",
-   "lien": "https://www.zataz.com/france-travail-415-millions-de-nouvelles-lignes-en-vente/",
-   "source": "Zataz",
-   "date": "2026-11-20T12:25:52+00:00",
-   "extrait": "France Travail : deux fichiers de 4,15 millions de lignes sont proposés à la vente. ZATAZ retrace les fuites depuis 2021.",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "f80afcc47857",
-   "titre": "Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts",
-   "lien": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
-   "source": "The Hacker News",
-   "date": "2026-11-20T12:20:00+00:00",
-   "extrait": "A flaw in KVM, the hypervisor built into the Linux kernel, let researchers read about 127 GB of a cloud server's memory from inside a virtual machine of their own on DigitalOcean. On a shared…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Linux"
    ]
   }
  ]
