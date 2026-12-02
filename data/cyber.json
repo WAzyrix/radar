@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-02T14:05:45+00:00",
+ "maj": "2026-12-02T15:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "4eefd27f1967",
+   "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+   "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T13:30:23+00:00",
+   "extrait": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
   {
    "id": "40686c8f4e18",
    "titre": "WhatsApp blocks logins on iPhones running older iOS versions",
@@ -3358,17 +3370,6 @@
    "extrait": "Starting this week, Microsoft has begun automatically upgrading eligible devices that aren't managed by an IT department to Windows 11 26H2. [...]",
    "tags": [
     "Windows"
-   ]
-  },
-  {
-   "id": "4b9b928c39f1",
-   "titre": "Hell’s r00ts 2.0 : les vieux hackers n’ont pas dit leur dernier mot",
-   "lien": "https://www.zataz.com/hells-r00ts-2-0-les-vieux-hackers-nont-pas-dit-leur-dernier-mot/",
-   "source": "Zataz",
-   "date": "2026-11-20T12:05:59+00:00",
-   "extrait": "Avec Hell’s r00ts 2.0, Antoine Champagne ressuscite les pionniers du hacking dans un thriller cyber passionnant.",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
