@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-02T03:05:39+00:00",
+ "maj": "2026-12-02T03:39:16+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,11 +22,21 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "7051dafb1d4e",
+   "titre": "Huang showed \"willful blindness\" over national security risks, lawmaker says",
+   "lien": "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/",
+   "source": "CBS News",
+   "date": "2026-12-02T03:32:46+00:00",
+   "extrait": "The top Republicans on two key House committees suggested Tuesday they weren't satisfied with Nvidia CEO Jensen Huang's marathon closed-door interview on Capitol Hill.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
    "id": "d883601645b4",
    "titre": "Live Updates: Jensen Huang testifies; Schumer wins leadership vote",
    "lien": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
    "source": "CBS News",
-   "date": "2026-12-02T03:00:15+00:00",
+   "date": "2026-12-02T03:11:32+00:00",
    "extrait": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term. Follow live updates.",
    "tags": [
     "Politique"
@@ -34,11 +44,23 @@
    "zone": "usa"
   },
   {
+   "id": "a02980b98051",
+   "titre": "Chili : le site archéologique où sont entrés illégalement des sportifs français a été altéré, selon le gouvernement",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/02/chili-le-site-archeologique-ou-sont-entres-illegalement-des-sportifs-francais-a-ete-altere-selon-le-gouvernement_6817442_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-02T03:08:06+00:00",
+   "extrait": "Une inspection du site, qui abrite notamment le célèbre Géant de Tarapaca, dans le désert d’Atacama, a révélé des traces de passage humain dans des zones interdites d’accès, a annoncé le ministre de…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "aedddbaa0a51",
    "titre": "Warren Buffett, legendary investor and philanthropist, dies at 96",
    "lien": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/",
    "source": "CBS News",
-   "date": "2026-12-02T02:56:36+00:00",
+   "date": "2026-12-02T02:56:00+00:00",
    "extrait": "Warren Buffett was known for transforming Berkshire Hathaway into one of the world's most valuable companies and donating much of his wealth to charitable causes.",
    "tags": [],
    "zone": "usa"
@@ -62,16 +84,6 @@
    "source": "CBS News",
    "date": "2026-12-02T02:48:00+00:00",
    "extrait": "In 2011, Berkshire Hathaway founder Warren Buffett said he wanted his son Howard, a farmer with no college degree, to succeed him as non-executive chairman of the company. Warren Buffett has died at…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "7051dafb1d4e",
-   "titre": "Huang showed \"willful blindness\" over national security risks, lawmaker says",
-   "lien": "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/",
-   "source": "CBS News",
-   "date": "2026-12-02T02:42:31+00:00",
-   "extrait": "The top Republicans on two key House committees suggested Tuesday they weren't satisfied with Nvidia CEO Jensen Huang's marathon closed-door interview on Capitol Hill.",
    "tags": [],
    "zone": "usa"
   },
@@ -1507,6 +1519,16 @@
     "Politique"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "645b0635f6e3",
+   "titre": "Au Mali, deux homosexuels condamnés pour la première fois pour « actes contre nature »",
+   "lien": "https://www.lemonde.fr/afrique/article/2026/12/01/au-mali-deux-homosexuels-condamnes-pour-la-premiere-fois-pour-actes-contre-nature_6817262_3212.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T17:31:30+00:00",
+   "extrait": "Une peine d’un an de prison, dont six mois avec sursis, a été prononcée fin octobre à Bamako, contre deux jeunes hommes. Jamais la loi criminalisant l’homosexualité, adoptée en 2024, n’avait…",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "385f9b3b2578",
@@ -3354,30 +3376,6 @@
     "Climat"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "4d5fa4864ef6",
-   "titre": "French mother sentenced to 16 years for role as IS propagandist",
-   "lien": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-01T11:16:35+00:00",
-   "extrait": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "e298543fe50f",
-   "titre": "L'ONU dénonce de probables crimes contre l'humanité commis par Israël au Liban et appelle à une action internationale pour mettre fin à l'\"impunité\"",
-   "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/l-onu-denonce-de-probables-crimes-contre-l-humanite-commis-par-israel-au-liban-et-appelle-a-une-action-internationale-pour-mettre-fin-a-l-impunite_8308272.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-01T11:14:42+00:00",
-   "extrait": "L'ONU détaille aussi des attaques \"indiscriminées et ciblées\" du Hezbollah pro-iranien contre des civils dans le nord d'Israël, potentiellement constitutives selon elle de crimes de guerre.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
   }
  ]
 }
