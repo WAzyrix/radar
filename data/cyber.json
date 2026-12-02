@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-02T21:05:41+00:00",
+ "maj": "2026-12-02T22:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,27 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "7105b3705a3e",
+   "titre": "Mattel visé par une revendication de cyberextorsion",
+   "lien": "https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/",
+   "source": "Zataz",
+   "date": "2026-12-02T21:23:06+00:00",
+   "extrait": "n0n revendique des données de 29 salariés de Mattel. ZATAZ retrace les annonces et analyse 317 victimes de cyberextorsion.",
+   "tags": []
+  },
+  {
+   "id": "7505260436ac",
+   "titre": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "lien": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T21:06:22+00:00",
+   "extrait": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+   "tags": [
+    "Fuite de données",
+    "IA"
+   ]
+  },
   {
    "id": "6ac03b793036",
    "titre": "New TZRat Android malware silently livestreams victims’ screens",
@@ -3340,29 +3361,6 @@
    "extrait": "L'API de recherche du moteur français ibou se branche en quelques lignes de Python sur un agent IA ou sur une veille de nom. Coût mesuré, opérateurs qui marchent, et un index qui ne voit pas encore…",
    "tags": [
     "IA"
-   ]
-  },
-  {
-   "id": "4b6021947b3e",
-   "titre": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
-   "lien": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-   "source": "BleepingComputer",
-   "date": "2026-11-21T15:17:27+00:00",
-   "extrait": "The BADBOX malware found in a broad range of generic Android TV boxes has returned to large-scale ad-fraud operations following last year's disruptions. [...]",
-   "tags": [
-    "Malware",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "efef5bd50b96",
-   "titre": "FBI reportedly hacked again, this time targeting nationwide police database",
-   "lien": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
-   "source": "BleepingComputer",
-   "date": "2026-11-21T14:26:04+00:00",
-   "extrait": "FBI systems have reportedly been breached for the second time in two months, this time targeting the agency's National Crime Information Center (NCIC), which is used to share information between…",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
