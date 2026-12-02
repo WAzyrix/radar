@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-02T12:05:40+00:00",
+ "maj": "2026-12-02T13:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,27 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "40686c8f4e18",
+   "titre": "WhatsApp blocks logins on iPhones running older iOS versions",
+   "lien": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T13:05:42+00:00",
+   "extrait": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+   "tags": [
+    "Malware",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "25c7bcc60f8b",
+   "titre": "Test de l'Insta360 Toast, mini cadre photo E-Ink et cadeau de Noël impeccable",
+   "lien": "https://korben.info/test-de-linsta360-toast-mini-cadre-photo-e-ink-et-cadeau-de-noel-impeccable.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-02T12:07:43+00:00",
+   "extrait": "L'Insta360 Toast est un cadre photo de poche à écran E-Ink six couleurs de 3,7 pouces, pesant 43 g pour environ 5 mm d'épaisseur, avec jusqu'à 195 jours d'autonomie annoncés. Vendu 86 euros sur…",
+   "tags": []
+  },
   {
    "id": "f7c4262e9548",
    "titre": "HPE warns of hardcoded credentials in Networking COP platform",
@@ -3348,28 +3369,6 @@
    "extrait": "Avec Hell’s r00ts 2.0, Antoine Champagne ressuscite les pionniers du hacking dans un thriller cyber passionnant.",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "d9e0b261f408",
-   "titre": "The Path to AI Autonomy in the SOC",
-   "lien": "https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html",
-   "source": "The Hacker News",
-   "date": "2026-11-20T12:00:00+00:00",
-   "extrait": "Security leaders are about to hand AI agents a lot more authority. In a recent a16z survey of CISOs at organizations with more than 1,000 employees, 36% said they are comfortable today letting AI…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "6a744f24eada",
-   "titre": "F5 releases emergency patches for critical BIG-IP RCE flaws",
-   "lien": "https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/",
-   "source": "BleepingComputer",
-   "date": "2026-11-20T10:57:43+00:00",
-   "extrait": "US cybersecurity company F5 warned customers to patch five critical BIG-IP vulnerabilities that attackers can exploit to trigger denial-of-service (DoS) or gain remote code execution. [...]",
-   "tags": [
-    "Faille"
    ]
   }
  ]
