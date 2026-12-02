@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-02T06:05:41+00:00",
+ "maj": "2026-12-02T07:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "3a51881186ac",
+   "titre": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "lien": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "source": "The Hacker News",
+   "date": "2026-12-02T06:22:12+00:00",
+   "extrait": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing…",
+   "tags": [
+    "IA",
+    "Outil",
+    "Windows"
+   ]
+  },
+  {
+   "id": "83215f95e817",
+   "titre": "Advent of CVE - Le calendrier de l'Avent des hackers",
+   "lien": "https://korben.info/advent-of-cve.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-02T06:00:00+00:00",
+   "extrait": "Du 1er au 24 décembre, Advent of CVE ouvre chaque jour une porte avec un défi de sécurité en deux parties tiré de CVE réelles, sans compte ni backend. Une seule porte est écrite pour l'instant, le…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "b685aab28bc3",
    "titre": "Docker Sandboxes bug could leak AI API keys via malicious updates",
@@ -3351,27 +3375,6 @@
    "date": "2026-11-20T08:56:52+00:00",
    "extrait": "Pour la présidentielle 2027, l'Arcom applique aux grosses chaînes vidéo qui parlent de politique l'équité puis l'égalité du temps de parole des télés. Qui est visé, ce que ça impose aux chaînes…",
    "tags": []
-  },
-  {
-   "id": "1e4a73ccd547",
-   "titre": "Farcall - Un PC de 1981 qui s'ouvre dans votre terminal",
-   "lien": "https://korben.info/farcall-emulateur-dos-ssh.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-20T08:10:36+00:00",
-   "extrait": "Farcall émule le premier IBM PC et son 8088, écrit en Rust par un développeur qui voulait comprendre la machine. Son serveur SSH public sert FreeDOS, Zork ou NetHack dans le terminal. Ce que…",
-   "tags": []
-  },
-  {
-   "id": "f6c6f1898a5b",
-   "titre": "Faire tourner une RTX 5060 sous Windows 7, à vos risques et périls",
-   "lien": "https://korben.info/directx-12-windows-7-wddm2win7.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-20T07:55:56+00:00",
-   "extrait": "WDDM2Win7 porte WDDM 2 sur Windows 7 : RTX 5060, RX 9060 XT et DirectX 12 apparaissent sur les captures. Mais ce sont des pilotes non vérifiables sur un OS sans correctifs, donc machine de bidouille…",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
   }
  ]
 }
