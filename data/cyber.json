@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-02T19:05:41+00:00",
+ "maj": "2026-12-02T20:05:47+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,31 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "a496ac4bfbd0",
+   "titre": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T19:30:57+00:00",
+   "extrait": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+   "tags": [
+    "Fuite de données",
+    "IA",
+    "Outil",
+    "Linux"
+   ]
+  },
+  {
+   "id": "57a9850fb89b",
+   "titre": "Foxconn confirms security breach after hackers demand $15 million",
+   "lien": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T19:28:48+00:00",
+   "extrait": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "d062e01a5701",
    "titre": "Paramount : des pirates pakistanais revendiquent un vol de données",
@@ -3336,31 +3361,6 @@
    "date": "2026-11-21T11:53:07+00:00",
    "extrait": "A malicious webpage could extract a Meta Muse user's private conversations and stored memories from the assistant without triggering any approval prompt, researchers have shown. The same attack…",
    "tags": []
-  },
-  {
-   "id": "761885e6c02d",
-   "titre": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
-   "lien": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-   "source": "The Hacker News",
-   "date": "2026-11-21T11:05:53+00:00",
-   "extrait": "A malicious OpenPGP key with an unusually long user ID can trigger a critical memory bug in GPGME, the standard library that programs use to work with GnuPG. The GnuPG project warned yesterday that…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "16765aea3bd9",
-   "titre": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-   "lien": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-   "source": "The Hacker News",
-   "date": "2026-11-21T11:03:17+00:00",
-   "extrait": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "IA"
-   ]
   }
  ]
 }
