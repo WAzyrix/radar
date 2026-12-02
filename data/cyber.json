@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-02T22:05:41+00:00",
+ "maj": "2026-12-02T23:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "2ac7b8431027",
+   "titre": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+   "lien": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02T22:32:39+00:00",
+   "extrait": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "7105b3705a3e",
    "titre": "Mattel visé par une revendication de cyberextorsion",
@@ -3350,17 +3361,6 @@
     "Faille",
     "Fuite de données",
     "Windows"
-   ]
-  },
-  {
-   "id": "4aa0e4b7e3bc",
-   "titre": "J'ai testé l'API d'ibou",
-   "lien": "https://korben.info/ibou-api-recherche-tuto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-21T16:52:08+00:00",
-   "extrait": "L'API de recherche du moteur français ibou se branche en quelques lignes de Python sur un agent IA ou sur une veille de nom. Coût mesuré, opérateurs qui marchent, et un index qui ne voit pas encore…",
-   "tags": [
-    "IA"
    ]
   }
  ]
