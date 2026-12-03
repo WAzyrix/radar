@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-03T14:05:40+00:00",
+ "maj": "2026-12-03T15:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,50 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "47ce23f970db",
+   "titre": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+   "lien": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T15:01:11+00:00",
+   "extrait": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+   "tags": []
+  },
+  {
+   "id": "aee3105fdb0a",
+   "titre": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "lien": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T14:14:17+00:00",
+   "extrait": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+   "tags": [
+    "Fuite de données",
+    "Malware",
+    "Windows"
+   ]
+  },
+  {
+   "id": "91ce0a264489",
+   "titre": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "lien": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T14:13:09+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks…",
+   "tags": [
+    "Malware"
+   ]
+  },
+  {
+   "id": "515942f9a2e5",
+   "titre": "InvisiSpeech - Pour parler à une IA sans bruit",
+   "lien": "https://korben.info/invisispeech-puce-dentaire-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-03T13:46:41+00:00",
+   "extrait": "Des chercheurs de l'ETH Zurich ont mis au point un capteur de 4,5 g, clipsé contre une molaire, qui lit les mots qu'on articule avec la langue sans son audible pour commander une IA. Ce qu'il…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "63552b4885e7",
    "titre": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
@@ -3329,44 +3373,6 @@
    "tags": [
     "Faille"
    ]
-  },
-  {
-   "id": "e37cec1c0e28",
-   "titre": "Morfo sème des forêts par drone sur d'anciennes mines",
-   "lien": "https://korben.info/morfo-drones-restauration-forets.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-23T05:40:12+00:00",
-   "extrait": "Morfo largue par drone des capsules de graines sur des sols ravagés par les mines. En Guyane, le couvert végétal est passé de 0 à 81 % en quatre ans, mais sur une mine de bauxite au Brésil, le…",
-   "tags": []
-  },
-  {
-   "id": "099bf3d5fed4",
-   "titre": "On a trouvé l'adresse de 8 chefs d'entreprise sur 10 en moins de 10 minutes. Sans pirater quoi que ce soit. #sponso",
-   "lien": "https://korben.info/incogni-adresses.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-23T05:07:10+00:00",
-   "extrait": "Incogni a localisé en moins de 10 minutes l'adresse de 80 % des CEO testés dans la finance, via Google et des sites de recherche de personnes. Le rapport couvre plus de 2 400 entreprises cotées et…",
-   "tags": []
-  },
-  {
-   "id": "6bdca88f72f1",
-   "titre": "Ledger : un pirate piège d’autres pirates avec un faux fichier",
-   "lien": "https://www.zataz.com/ledger-un-pirate-piege-dautres-pirates-avec-un-faux-fichier/",
-   "source": "Zataz",
-   "date": "2026-11-23T01:31:54+00:00",
-   "extrait": "Sur un forum pirate, une prétendue nouvelle fuite de données Ledger dissimule un piège. ZATAZ a suivi la manœuvre.",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "697d7aa86804",
-   "titre": "Cyberattaque à Chambourcy : INC Ransom revendique l’attaque",
-   "lien": "https://www.zataz.com/cyberattaque-a-chambourcy-inc-ransom-revendique-lattaque/",
-   "source": "Zataz",
-   "date": "2026-11-23T00:36:24+00:00",
-   "extrait": "Cyberattaque à Chambourcy : INC Ransom revendique l'intrusion. ZATAZ révèle des documents de police municipale exposés.",
-   "tags": []
   }
  ]
 }
