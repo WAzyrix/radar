@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-03T08:19:38+00:00",
+ "maj": "2026-12-03T09:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "8788850c6e47",
+   "titre": "Spirited Drive - C'est le moment de ressortir votre CD de Need for Speed",
+   "lien": "https://korben.info/need-for-speed-se-natif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-03T08:38:01+00:00",
+   "extrait": "Spirited Drive fait tourner The Need for Speed Special Edition de 1996 en natif sur Mac, Windows et Linux, en trois modes dont un Restomod avec météo, nuit et la piste lunaire jamais sortie sur PC…",
+   "tags": [
+    "Linux",
+    "Windows"
+   ]
+  },
   {
    "id": "363403d277e8",
    "titre": "Microsoft: Recent Windows updates cause boot issues on some PCs",
@@ -3352,18 +3364,6 @@
    "extrait": "Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week. Some of…",
    "tags": [
     "IA"
-   ]
-  },
-  {
-   "id": "0be8ff22df4a",
-   "titre": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-   "lien": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-   "source": "The Hacker News",
-   "date": "2026-11-22T05:03:41+00:00",
-   "extrait": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it. Ghostscript is the interpreter that many Linux…",
-   "tags": [
-    "Faille",
-    "Linux"
    ]
   }
  ]
