@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-03T11:05:41+00:00",
+ "maj": "2026-12-03T12:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "0042b773395a",
+   "titre": "UK announces ransomware payment ban for public sector orgs",
+   "lien": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T11:33:14+00:00",
+   "extrait": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+   "tags": [
+    "Ransomware"
+   ]
+  },
   {
    "id": "52f54d8d9db3",
    "titre": "Microsoft: November Windows updates break Autodesk cloud sync",
@@ -3350,17 +3361,6 @@
    "source": "CERT-FR",
    "date": "2026-11-23T00:00:00+00:00",
    "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Synology. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "4e95a7a54502",
-   "titre": "Vulnérabilité dans Laravel (23 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1601/",
-   "source": "CERT-FR",
-   "date": "2026-11-23T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
    "tags": [
     "Faille"
    ]
