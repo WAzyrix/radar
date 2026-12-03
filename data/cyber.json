@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-03T20:05:46+00:00",
+ "maj": "2026-12-03T21:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "9f890f579048",
+   "titre": "Critical vBulletin flaw lets attackers run commands without logging in",
+   "lien": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T21:04:26+00:00",
+   "extrait": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "13f39e10910a",
    "titre": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
@@ -3369,17 +3380,6 @@
    "extrait": "A Peruvian call center operator was sentenced to eight years in prison for helping steal millions of dollars from over 30,000 Spanish-speaking US residents in a years-long government-impersonation…",
    "tags": [
     "Malware"
-   ]
-  },
-  {
-   "id": "fd3aba9f72c9",
-   "titre": "L’aquaponey, un drôle de cadeau de Noël qui fait réfléchir !",
-   "lien": "https://www.zataz.com/laquaponey-un-drole-de-cadeau-de-noel-qui-fait-reflechir/",
-   "source": "Zataz",
-   "date": "2026-11-23T11:53:31+00:00",
-   "extrait": "Un poney sous le sapin pour comprendre comment les algorithmes et l’IA donnent du crédit aux fausses informations.",
-   "tags": [
-    "IA"
    ]
   }
  ]
