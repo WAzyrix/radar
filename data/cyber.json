@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-03T05:05:43+00:00",
+ "maj": "2026-12-03T06:05:46+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,28 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "7713251e8a62",
+   "titre": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+   "lien": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T05:44:47+00:00",
+   "extrait": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "63a318386287",
+   "titre": "Cyberattaque à la BRED : une fuite de données confirmée",
+   "lien": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
+   "source": "Zataz",
+   "date": "2026-12-03T05:32:25+00:00",
+   "extrait": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "2ac7b8431027",
    "titre": "Osaic Wealth data breach impacts personal info of 3.3 million people",
@@ -3338,28 +3360,6 @@
    "date": "2026-11-21T18:34:10+00:00",
    "extrait": "PINT fait démarrer Windows NT 4.0 sur les Raspberry Pi 2, 3, 4 et Zero 2 W, avec Wi-Fi, son et Pinball rangé à sa place. Mais aucune image n'est fournie : il faut compiler avec des sources Windows…",
    "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "3c93589d1570",
-   "titre": "Plex lâche TheTVDB",
-   "lien": "https://korben.info/plex-abandonne-thetvdb.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-21T18:19:38+00:00",
-   "extrait": "Le 3 décembre, Plex ne récupère plus rien chez TheTVDB. Rien n'est effacé, mais l'ancien agent cesse de fonctionner, et les séries en cours suivies en ordre DVD ou absolu risquent de mal ranger…",
-   "tags": []
-  },
-  {
-   "id": "1e1dbef95d66",
-   "titre": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-   "lien": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-   "source": "BleepingComputer",
-   "date": "2026-11-21T18:01:58+00:00",
-   "extrait": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
     "Windows"
    ]
   }
