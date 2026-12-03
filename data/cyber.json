@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-03T10:05:41+00:00",
+ "maj": "2026-12-03T11:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,28 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "52f54d8d9db3",
+   "titre": "Microsoft: November Windows updates break Autodesk cloud sync",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T10:20:08+00:00",
+   "extrait": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+   "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "9523b59f2106",
+   "titre": "Vous venez de cliquer sur un lien de phishing, quoi faire maintenant ? #sponso",
+   "lien": "https://korben.info/vous-venez-de-cliquer-sur-un-lien-de-phishing.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-03T09:58:37+00:00",
+   "extrait": "Après un clic sur un lien de phishing, il faut cesser toute saisie, fermer le navigateur, couper le réseau en cas de téléchargement suspect, lancer un scan antivirus complet, puis changer les mots…",
+   "tags": [
+    "Malware"
+   ]
+  },
   {
    "id": "7314e865e7f2",
    "titre": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
@@ -3341,30 +3363,6 @@
    "extrait": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "9eb25df6c470",
-   "titre": "Vulnérabilité dans Mattermost Server (23 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1605/",
-   "source": "CERT-FR",
-   "date": "2026-11-23T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "e84afceb005f",
-   "titre": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
-   "source": "BleepingComputer",
-   "date": "2026-11-22T18:45:37+00:00",
-   "extrait": "GL.iNet has confirmed that hackers exploited a vulnerability in its cloud remote management services to install custom malware on customers' routers and KVM devices, with some affected users…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "Malware"
    ]
   }
  ]
