@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-03T17:05:39+00:00",
+ "maj": "2026-12-03T18:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,44 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "958f70a8eb98",
+   "titre": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "lien": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T17:43:10+00:00",
+   "extrait": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and…",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "a6e8cbd7c6ce",
+   "titre": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "lien": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T17:24:41+00:00",
+   "extrait": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key…",
+   "tags": [
+    "Jailbreak",
+    "Malware"
+   ]
+  },
+  {
+   "id": "e1d559ef09a5",
+   "titre": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "lien": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T17:04:49+00:00",
+   "extrait": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose…",
+   "tags": [
+    "Malware",
+    "IA",
+    "Outil",
+    "Windows"
+   ]
+  },
   {
    "id": "47ce23f970db",
    "titre": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
@@ -3339,38 +3377,6 @@
    "date": "2026-11-23T11:39:38+00:00",
    "extrait": "Spelunkr propose une trentaine de chaînes qui diffusent en continu des vidéos tirées de l'Internet Archive, avec films de monstres, dessins animés et VHS d'époque pubs comprises. Tous les…",
    "tags": []
-  },
-  {
-   "id": "97540c492b77",
-   "titre": "RDMA sur USB4 - Le cluster d'IA de Windows enfin possible",
-   "lien": "https://korben.info/rdma-usb4-windows-ia-locale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-23T11:23:25+00:00",
-   "extrait": "Microsoft prépare le RDMA sur USB4 dans Windows 11 pour faire tourner un gros modèle d'IA sur plusieurs PC reliés par câble. Mais la préversion exige test signing, Secure Boot coupé et une…",
-   "tags": [
-    "IA",
-    "Windows"
-   ]
-  },
-  {
-   "id": "a9d90efa97c5",
-   "titre": "Cyberespionnage en Bulgarie, 62 millions de pages volées",
-   "lien": "https://www.zataz.com/cyberespionnage-en-bulgarie-62-millions-de-pages-volees/",
-   "source": "Zataz",
-   "date": "2026-11-23T10:59:22+00:00",
-   "extrait": "La Bulgarie révèle cinq ans de cyberespionnage et le vol d’au moins 62 millions de pages.",
-   "tags": []
-  },
-  {
-   "id": "7e02f5c43391",
-   "titre": "Cleverbridge confirme un vol de données bancaires",
-   "lien": "https://www.zataz.com/cleverbridge-confirme-un-vol-de-donnees-bancaires/",
-   "source": "Zataz",
-   "date": "2026-11-23T10:51:12+00:00",
-   "extrait": "Cleverbridge confirme un vol de données de cartes bancaires. Une notification détaille les numéros, dates et CVV.",
-   "tags": [
-    "Fuite de données"
-   ]
   }
  ]
 }
