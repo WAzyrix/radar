@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-03T09:05:41+00:00",
+ "maj": "2026-12-03T10:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,41 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "7314e865e7f2",
+   "titre": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "lien": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T09:33:45+00:00",
+   "extrait": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
+  {
+   "id": "1d57e0dd38fe",
+   "titre": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "lien": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T09:08:34+00:00",
+   "extrait": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "b504084c2aeb",
+   "titre": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "lien": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T08:56:46+00:00",
+   "extrait": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in…",
+   "tags": [
+    "Fuite de données",
+    "IA"
+   ]
+  },
   {
    "id": "8788850c6e47",
    "titre": "Spirited Drive - C'est le moment de ressortir votre CD de Need for Speed",
@@ -3330,40 +3365,6 @@
     "Faille",
     "Fuite de données",
     "Malware"
-   ]
-  },
-  {
-   "id": "855a50efe0f3",
-   "titre": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
-   "lien": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-11-22T15:43:04+00:00",
-   "extrait": "E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers' payment card information, including credit card numbers and CVV security codes. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "2361e0929a29",
-   "titre": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-   "lien": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
-   "source": "BleepingComputer",
-   "date": "2026-11-22T15:15:25+00:00",
-   "extrait": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices. [...]",
-   "tags": [
-    "IA",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "78074d39dfa2",
-   "titre": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-   "lien": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-   "source": "The Hacker News",
-   "date": "2026-11-22T05:06:55+00:00",
-   "extrait": "Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week. Some of…",
-   "tags": [
-    "IA"
    ]
   }
  ]
