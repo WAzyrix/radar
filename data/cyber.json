@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-03T19:05:46+00:00",
+ "maj": "2026-12-03T20:05:46+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "13f39e10910a",
+   "titre": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "lien": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T19:21:39+00:00",
+   "extrait": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "Linux"
+   ]
+  },
   {
    "id": "958f70a8eb98",
    "titre": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
@@ -3368,15 +3381,6 @@
    "tags": [
     "IA"
    ]
-  },
-  {
-   "id": "1e49dfb2bfa5",
-   "titre": "Spelunkr - La télé où l'on ne choisit plus ce qui passe",
-   "lien": "https://korben.info/spelunkr-tv-internet-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-23T11:39:38+00:00",
-   "extrait": "Spelunkr propose une trentaine de chaînes qui diffusent en continu des vidéos tirées de l'Internet Archive, avec films de monstres, dessins animés et VHS d'époque pubs comprises. Tous les…",
-   "tags": []
   }
  ]
 }
