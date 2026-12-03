@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-03T22:05:41+00:00",
+ "maj": "2026-12-03T23:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "8d874a183ff4",
+   "titre": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+   "lien": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T22:14:03+00:00",
+   "extrait": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+   "tags": []
+  },
   {
    "id": "7545287f0d70",
    "titre": "American Bar Association battles AI-powered cyberattack",
@@ -3371,19 +3380,6 @@
    "tags": [
     "CVE",
     "Faille"
-   ]
-  },
-  {
-   "id": "33d65726f50e",
-   "titre": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
-   "lien": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-   "source": "The Hacker News",
-   "date": "2026-11-23T12:41:04+00:00",
-   "extrait": "Threat actors are exploiting a now-patched security flaw in ConnectWise ScreenConnect to target managed service provider (MSP) servers. The activity revolves around CVE-2026-84869 (CVSS score: 9.9)…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données"
    ]
   }
  ]

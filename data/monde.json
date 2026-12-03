@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-03T22:05:41+00:00",
+ "maj": "2026-12-03T23:05:40+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,16 +22,147 @@
  "erreurs": [],
  "articles": [
   {
-   "id": "d2bbbde29d07",
-   "titre": "5 major takeaways from Jensen Huang's Senate testimony today",
-   "lien": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
+   "id": "91357d3317b1",
+   "titre": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "lien": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-03T23:02:31+00:00",
+   "extrait": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "7b2c23fb658f",
+   "titre": "Présidentielle 2027 : \"Je serai présent sur la ligne de départ pour cette élection, quoi qu'il arrive\", assure Fabien Roussel sur France 2",
+   "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-03T22:59:53+00:00",
+   "extrait": "Le candidat PCF à la présidentielle a affirmé, jeudi, sur le plateau de France 2, qu'un \"candidat unique de la gauche, ça ne permet pas de gagner\".",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "844a7a17774b",
+   "titre": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+   "lien": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-03T22:59:13+00:00",
+   "extrait": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
+   "tags": [
+    "Santé"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "0c362e4c8f02",
+   "titre": "1 in 3 Americans skip medical care because of costs, survey finds",
+   "lien": "https://www.cbsnews.com/news/health-care-costs-gallup-west-health-survey/",
    "source": "CBS News",
-   "date": "2026-12-03T22:00:47+00:00",
-   "extrait": "Some lawmakers bluntly accused Jensen Huang of lying about Nvidia's chip sales in China, while others questioned his relationship with Alice Huang.",
+   "date": "2026-12-03T22:54:00+00:00",
+   "extrait": "Millions of Americans are forced into difficult trade-offs, such as cutting back on food or skipping bill payments, to afford health care, a recent poll suggests.",
+   "tags": [
+    "Santé"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "b776f8be02e8",
+   "titre": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
+   "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-03T22:50:28+00:00",
+   "extrait": "Fabien Roussel a estimé, jeudi, sur France 2, que \"celles et ceux qui s'apprêtent à voter\" pour lui ne sont ni des électeurs de Jean-Luc Mélenchon \"parce qu'ils ne se reconnaissent pas dans sa…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "e5ca5a0fa26f",
+   "titre": "Trump calls for strong investigation of Nvidia, but says Huang should be left alone if nothing found",
+   "lien": "https://www.cbsnews.com/video/trump-calls-for-strong-investigation-of-nvidia-but-says-huang-should-be-left-alone-if-nothing-found/",
+   "source": "CBS News",
+   "date": "2026-12-03T22:44:50+00:00",
+   "extrait": "President Trump kept close tabs on Nvidia CEO Jensen Huang's nearly four-hour-long hearing on Capitol Hill Thursday. CBS News' Weijia Jiang has more.",
    "tags": [
     "Politique"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "0e5dfcdac999",
+   "titre": "Recapping Nvidia CEO Jensen Huang's Senate testimony",
+   "lien": "https://www.cbsnews.com/video/recapping-nvidia-ceo-jensen-huangs-senate-testimony/",
+   "source": "CBS News",
+   "date": "2026-12-03T22:35:00+00:00",
+   "extrait": "Nvidia CEO Jensen Huang faced blistering questions from senators on both sides of the aisle Thursday as he testified about his affair with an alleged Chinese spy. Major Garrett anchors a special…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "43cadf5c8ce4",
+   "titre": "Un supporter marseillais mis en examen après des violences lors du match OM-Levski Sofia",
+   "lien": "https://www.franceinfo.fr/sports/foot/un-supporter-marseillais-mis-en-examen-apres-des-violences-lors-du-match-om-levski-sofia_8313360.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-03T22:30:13+00:00",
+   "extrait": "Le casier judiciaire de ce supporter interpellé et placé en garde à vue mardi comporte 16 mentions, \"notamment pour des faits de violences\", a précisé le parquet.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "8fedab73a475",
+   "titre": "Lawmakers fell short in questioning of Jensen Huang, tech writer says",
+   "lien": "https://www.cbsnews.com/video/lawmakers-fell-short-questioning-jensen-huang-tech-writer-says/",
+   "source": "CBS News",
+   "date": "2026-12-03T22:22:20+00:00",
+   "extrait": "Nvidia CEO Jensen Huang sat for a Senate hearing on Thursday, taking questions about his affair with an alleged Chinese spy. CBS News contributor Patrick McGee and Dan Ives, a partner at Yorkville…",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "7dac2d359bf9",
+   "titre": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "lien": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-03T22:21:29+00:00",
+   "extrait": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "ea735d22d1fe",
+   "titre": "Lutnick impeded probes into Nvidia chip smuggling, insiders say",
+   "lien": "https://www.cbsnews.com/video/howard-lutnick-nvidia-jensen-huang-commerce/",
+   "source": "CBS News",
+   "date": "2026-12-03T22:02:40+00:00",
+   "extrait": "Investigations into suspicious Nvidia chip exports last year were stymied by Commerce Secretary Howard Lutnick and his deputies, sources say. CBS News' Josh Boswell has more.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "c87da565e9b6",
+   "titre": "Carney abandons 2030 climate target as his major projects bill advances",
+   "lien": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-03T22:01:10+00:00",
+   "extrait": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+   "tags": [
+    "Politique",
+    "Climat"
+   ],
+   "zone": "monde"
   },
   {
    "id": "ab5fd6ea9b43",
@@ -42,6 +173,18 @@
    "extrait": "Au sommaire : \"Crans-Montana : un an après le drame\", \"Christophe, ce père qui n’abandonne jamais\", \"Maroc, les lions de l'X\".",
    "tags": [],
    "zone": "france"
+  },
+  {
+   "id": "d2bbbde29d07",
+   "titre": "5 major takeaways from Jensen Huang's Senate testimony today",
+   "lien": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
+   "source": "CBS News",
+   "date": "2026-12-03T22:00:00+00:00",
+   "extrait": "Some lawmakers bluntly accused Jensen Huang of lying about Nvidia's chip sales in China, while others questioned his relationship with Alice Huang.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
   },
   {
    "id": "798dd84f6e3e",
@@ -69,19 +212,6 @@
    "zone": "usa"
   },
   {
-   "id": "91357d3317b1",
-   "titre": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "lien": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-03T21:35:35+00:00",
-   "extrait": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-   "tags": [
-    "Politique",
-    "Tech"
-   ],
-   "zone": "monde"
-  },
-  {
    "id": "ce6929108e09",
    "titre": "Emmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants",
    "lien": "https://www.franceinfo.fr/environnement/energie/nucleaire/emmanuel-macron-annonce-trois-nouveaux-projets-de-petits-reacteurs-nucleaires-innovants_8313339.html#xtor=RSS-3-[lestitres]",
@@ -91,28 +221,6 @@
    "tags": [
     "Politique"
    ],
-   "zone": "france"
-  },
-  {
-   "id": "7b2c23fb658f",
-   "titre": "Présidentielle 2027 : \"Je serai présent sur la ligne de départ pour cette élection, quoi qu'il arrive\", assure Fabien Roussel sur France 2",
-   "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-03T21:14:22+00:00",
-   "extrait": "Le candidat PCF à la présidentielle a affirmé, jeudi, sur le plateau de France 2, qu'un \"candidat unique de la gauche, ça ne permet pas de gagner\".",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b776f8be02e8",
-   "titre": "Présidentielle 2027 : \"Un candidat unique à gauche ne permet pas de gagner”, affirme Fabien Roussel, qui promet d'être \"sur la ligne de départ\" en avril",
-   "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-03T21:08:04+00:00",
-   "extrait": "Fabien Roussel a estimé, jeudi, sur France 2, que \"celles et ceux qui s'apprêtent à voter\" pour lui ne sont ni des électeurs de Jean-Luc Mélenchon \"parce qu'ils ne se reconnaissent pas dans sa…",
-   "tags": [],
    "zone": "france"
   },
   {
@@ -247,18 +355,6 @@
    "extrait": "Today's high-yield savings accounts offer hefty returns on your deposits. Here's where your money belongs now.",
    "tags": [],
    "zone": "usa"
-  },
-  {
-   "id": "7dac2d359bf9",
-   "titre": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "lien": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-03T20:08:37+00:00",
-   "extrait": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
   },
   {
    "id": "6b36f6bf8a34",
@@ -696,6 +792,20 @@
    "zone": "monde"
   },
   {
+   "id": "5db4edf71b91",
+   "titre": "\"Complément d'enquête\". Dette : qui a coulé la France ?",
+   "lien": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/complement-d-enquete-dette-qui-a-coule-la-france_8280212.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-03T18:01:13+00:00",
+   "extrait": "Dans ce nouveau numéro de \"La guerre de l’info\", \"Complément d’enquête\" remonte le fil des décisions politiques qui ont conduit à l'explosion de la dette française : plus de 1 300 milliards d’euros…",
+   "tags": [
+    "Politique",
+    "Conflits",
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "394a0f5aa922",
    "titre": "Syrie : l'ex-général Bassam al-Hassan écroué en France dans l'affaire des attaques chimiques de 2013",
    "lien": "https://www.france24.com/fr/france/20261203-attaques-chimiques-syrie-2013-ex-g%C3%A9n%C3%A9ral-al-hassan-mis-examen-%C3%A9crou%C3%A9-france",
@@ -901,6 +1011,19 @@
    "zone": "france"
   },
   {
+   "id": "fe907ec76b88",
+   "titre": "En Israël, Gadi Eisenkot déjoue la révolte de Naftali Bennett et relance les tractations",
+   "lien": "https://www.france24.com/fr/moyen-orient/20261203-en-isra%C3%ABl-gadi-eisenkot-d%C3%A9joue-la-r%C3%A9volte-de-naftali-bennett-et-relance-les-tractations",
+   "source": "France 24",
+   "date": "2026-12-03T17:29:31+00:00",
+   "extrait": "Le parti du centriste Gadi Eisenkot s'est dit prêt, jeudi soir, à présenter un gouvernement \"dès que possible\", après avoir déjoué la rébellion de son allié Naftali Bennett. En parallèle, Gadi…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "8418fc3c9058",
    "titre": "Des pères toujours moins présents au quotidien que les mères selon l’Insee, une situation à rebours des représentations",
    "lien": "https://www.lemonde.fr/societe/article/2026/12/03/insee-a-rebours-des-representations-des-peres-toujours-moins-presents-au-quotidien-que-les-meres_6817929_3224.html",
@@ -1025,6 +1148,18 @@
     "Politique"
    ],
    "zone": "france"
+  },
+  {
+   "id": "508b7fd53e21",
+   "titre": "Arabie saoudite : le centre de Riyad touché pour la première fois par une frappe des Houthis",
+   "lien": "https://www.france24.com/fr/moyen-orient/20261203-arabie-saoudite-le-centre-de-riyad-touch%C3%A9-pour-la-premi%C3%A8re-fois-par-une-frappe-des-houthis",
+   "source": "France 24",
+   "date": "2026-12-03T17:03:35+00:00",
+   "extrait": "Jeudi matin, pour la première fois depuis que l'Arabie saoudite est intervenue en 2015 au Yémen, le centre de la capitale Riyad a été touché par les débris d'un missile attribué aux Houthis et…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
   },
   {
    "id": "91638432b2dd",
@@ -3305,136 +3440,6 @@
    "source": "Le Monde",
    "date": "2026-12-03T08:45:08+00:00",
    "extrait": "Le Fonds pour Paris, dédié depuis 2015 au financement de projets culturels et patrimoniaux, va être élargi aux questions de transition écologique comme la refonte de l’éclairage du célèbre monument…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "163407edb8ab",
-   "titre": "En Israël, un allié de Gadi Eisenkot lâché par tous ses députés après son refus d’un gouvernement minoritaire soutenu par une formation arabe",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/03/en-israel-un-allie-de-gadi-eisenkot-lache-par-tous-ses-deputes-apres-son-refus-d-un-gouvernement-minoritaire-soutenu-par-une-formation-arabe_6817845_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T08:42:55+00:00",
-   "extrait": "Les alliés de Naftali Bennett entament des discussions séparées avec Gadi Eisenkot, marquant une rupture inédite au sein de leur groupe parlementaire.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "02cfae0b6dcb",
-   "titre": "Les appels à manifester violemment le 19 décembre se multiplient sur les réseaux sociaux",
-   "lien": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/les-appels-a-manifester-violemment-le-19-decembre-se-multiplient-sur-les-reseaux-sociaux_8311125.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-03T08:39:17+00:00",
-   "extrait": "Les messages publiés et relayés dans les cortèges des manifestations de lycéens et étudiants font référence à la journée du 17 octobre, où de nombreux pillages avaient eu lieu en marge de la…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "79f6a6f644e0",
-   "titre": "\"La philosophie du programme de David Lisnard s'inscrit dans cette perspective de liberté\" dont \"notre pays a besoin\", selon le président du Medef",
-   "lien": "https://www.franceinfo.fr/elections/la-philosophie-du-programme-de-david-lisnard-s-inscrit-dans-cette-perspective-de-liberte-dont-notre-pays-a-besoin-selon-le-president-du-medef_8312337.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-03T08:28:58+00:00",
-   "extrait": "Patrick Martin estime sur France Inter que le candidat libéral, qui progresse dans les sondages, a de quoi séduire le patronat.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "8270569bfea1",
-   "titre": "Les élections professionnelles dans la fonction publique débutent, avec l'enjeu crucial de la hausse des salaires",
-   "lien": "https://www.franceinfo.fr/economie/syndicats/les-elections-professionnelles-dans-la-fonction-publique-debutent-avec-l-enjeu-crucial-de-la-hausse-des-salaires_8312325.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-03T08:20:39+00:00",
-   "extrait": "Près de six millions de fonctionnaires sont appelés à voter jeudi pour élire leurs représentants, comme tous les quatre ans. En pleine mobilisation sociale, tous les syndicats réclament avant toute…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "833435cc6276",
-   "titre": "L'Ukraine a lancé des centaines de drones vers la Russie, au lendemain de frappes meurtrières sur Kiev",
-   "lien": "https://www.franceinfo.fr/monde/russie/l-ukraine-a-lance-des-centaines-de-drones-vers-la-russie-apres-les-frappes-sanglantes-sur-kiev_8312262.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-03T08:12:20+00:00",
-   "extrait": "Le ministère russe de la Défense a annoncé avoir abattu 918 drones ukrainiens dans la nuit au-dessus d'une vingtaine de ses régions et de la Crimée annexée.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "27e940d609ca",
-   "titre": "L'Assemblée nationale vote l'autorisation, dans certains cas, du DPI-A, un dépistage des anomalies chromosomiques sur les embryons dans le cadre d'une PMA",
-   "lien": "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-03T08:11:47+00:00",
-   "extrait": "Ce test, appelé diagnostic préimplantatoire des aneuploïdies (DPI-A), consiste à vérifier qu'un embryon n'a pas un nombre anormal de chromosomes avant de l'implanter dans l'utérus.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "e0bf8409265a",
-   "titre": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
-   "lien": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-03T08:10:06+00:00",
-   "extrait": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "2f4ed39bc8a7",
-   "titre": "\"Ce serait incroyable\" que le cancer du sein soit reconnu comme maladie professionnelle, salue Sophie Lainault, première femme à avoir obtenu cette reconnaissance",
-   "lien": "https://www.franceinfo.fr/sante/ce-serait-incroyable-que-le-cancer-du-sein-soit-reconnu-comme-maladie-professionnelle-salue-sophie-lainault-premiere-femme-a-avoir-obtenu-cette-reconnaissance_8312292.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-03T08:06:36+00:00",
-   "extrait": "L'ancienne hôtesse de l’air espère beaucoup de la niche parlementaire du groupe écologiste. Le parti défend, dans l'hémicycle, une résolution visant à reconnaître le cancer du sein comme maladie…",
-   "tags": [
-    "Politique",
-    "Santé"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "054eec7ef48a",
-   "titre": "L’accord Trump-Poutine sur la livraison de gazole russe aux Etats-Unis tombe à l’eau",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/03/l-accord-trump-poutine-sur-la-livraison-de-gazole-russe-aux-etats-unis-tombe-a-l-eau_6817841_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T08:00:09+00:00",
-   "extrait": "Parti de Russie, fin octobre, pour livrer du gazole aux Etats-Unis, le pétrolier « Agioi-Fanendes » a quitté les eaux américaines, mercredi, faute d’avoir trouvé preneur pour sa cargaison. Le « deal…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9cf670fefa77",
-   "titre": "Israël : Naftali Bennett lâché par ses députés après avoir menacé de retirer son soutien à Eisenkot",
-   "lien": "https://www.france24.com/fr/moyen-orient/20261203-isra%C3%ABl-naftali-bennett-l%C3%A2ch%C3%A9-par-ses-d%C3%A9put%C3%A9s-apr%C3%A8s-avoir-menac%C3%A9-de-retirer-son-soutien-%C3%A0-eisenkot",
-   "source": "France 24",
-   "date": "2026-12-03T07:59:06+00:00",
-   "extrait": "L'ex-Premier ministre israélien Naftali Bennett, allié clé de Gadi Eisenkot, a été lâché jeudi par tous ses députés après avoir menacé, mercredi, de retirer à Eisenkot son soutien si le député…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "f2e46b5f0ab4",
-   "titre": "Inspecteur sanitaire : Tukaram Mundhe, le \"Philippe Etchebest indien\" fait trembler les restaurateurs et affole les réseaux sociaux",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/inspecteur-sanitaire-tukaram-mundhe-le-philippe-etchebest-indien-fait-trembler-les-restaurateurs-et-affole-les-reseaux-sociaux_8289167.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-03T07:46:39+00:00",
-   "extrait": "Suivi par plus de 4,5 millions de personnes sur Instagram, Tukaram Mundhe mène une campagne contre le manque d'hygiène dans les établissements alimentaires de l'État du Maharashtra. Ses méthodes…",
    "tags": [],
    "zone": "france"
   }
