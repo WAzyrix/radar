@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-03T16:05:42+00:00",
+ "maj": "2026-12-03T17:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -294,6 +294,105 @@
    "extrait": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque…",
    "tags": [
     "Fuite de données"
+   ]
+  },
+  {
+   "id": "60b088ee1511",
+   "titre": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
+   "source": "CERT-FR",
+   "date": "2026-12-03T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans FreeBSD. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "120f99aa3322",
+   "titre": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
+   "source": "CERT-FR",
+   "date": "2026-12-03T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "cb938ce89804",
+   "titre": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
+   "source": "CERT-FR",
+   "date": "2026-12-03T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Redmine. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "51b8c4551064",
+   "titre": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+   "source": "CERT-FR",
+   "date": "2026-12-03T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "4536fcf4e1a7",
+   "titre": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
+   "source": "CERT-FR",
+   "date": "2026-12-03T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Mitel indique que des…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "c64ac52a8ee6",
+   "titre": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
+   "source": "CERT-FR",
+   "date": "2026-12-03T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "e54677278214",
+   "titre": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
+   "source": "CERT-FR",
+   "date": "2026-12-03T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "56e9acedd46e",
+   "titre": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
+   "source": "CERT-FR",
+   "date": "2026-12-03T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Mattermost Desktop App. Elle permet à un attaquant de provoquer un déni de service à distance.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "ed2d157e2063",
+   "titre": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
+   "source": "CERT-FR",
+   "date": "2026-12-03T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une…",
+   "tags": [
+    "Faille"
    ]
   },
   {
@@ -697,13 +796,12 @@
   },
   {
    "id": "bfd50a168a40",
-   "titre": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+   "titre": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
    "source": "CERT-FR",
    "date": "2026-12-02T00:00:00+00:00",
-   "extrait": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet…",
+   "extrait": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants…",
    "tags": [
-    "CVE",
     "Faille"
    ]
   },
@@ -3272,106 +3370,6 @@
    "extrait": "Cleverbridge confirme un vol de données de cartes bancaires. Une notification détaille les numéros, dates et CVV.",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "0452c9eee496",
-   "titre": "BlackHat Sector : une IA offensive à louer pour 500 €",
-   "lien": "https://www.zataz.com/blackhat-sector-une-ia-offensive-a-louer-pour-500-e/",
-   "source": "Zataz",
-   "date": "2026-11-23T10:29:10+00:00",
-   "extrait": "BlackHat Sector commercialise une IA offensive après des cyberattaques revendiquées contre des sociétés françaises.",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "e0f084bdf6ed",
-   "titre": "Cyberattaque contre AAAEP : 585 000 personnes exposées ?",
-   "lien": "https://www.zataz.com/cyberattaque-contre-aaaep-585-000-personnes-exposees/",
-   "source": "Zataz",
-   "date": "2026-11-23T10:19:58+00:00",
-   "extrait": "AAAEP visée par BlackHatSect0r : 585 000 personnes potentiellement concernées, données psychotechniques et appels exposés.",
-   "tags": []
-  },
-  {
-   "id": "c918ff8aa5a9",
-   "titre": "Cambodge - Mon premier voyage en Asie",
-   "lien": "https://korben.info/cambodge-voyage-phnom-penh-francophonie.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-23T10:13:38+00:00",
-   "extrait": "Invité à Phnom Penh pour le Sommet de la Francophonie et FrancoTech, j'ai découvert un Cambodge facile à vivre, des gens adorables, et un sommet secoué par la lettre de Macron à Kagame. Premier…",
-   "tags": []
-  },
-  {
-   "id": "a0a0e9f9d895",
-   "titre": "BlackHatSect0r : phishing bancaire, extorsion et industrie",
-   "lien": "https://www.zataz.com/blackhatsect0r-phishing-bancaire-extorsion-et-industrie/",
-   "source": "Zataz",
-   "date": "2026-11-23T09:51:37+00:00",
-   "extrait": "BlackHatSect0r associe phishing bancaire, extorsion, destruction de sauvegardes et interfaces industrielles exposées.",
-   "tags": [
-    "Ransomware",
-    "Malware"
-   ]
-  },
-  {
-   "id": "31afdc96e80b",
-   "titre": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-   "lien": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-   "source": "The Hacker News",
-   "date": "2026-11-23T09:11:56+00:00",
-   "extrait": "Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (\"Idunno.AntiCsrf.dll\") following the discovery of a critical vulnerability…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "d0dd2916cf58",
-   "titre": "Microsoft confirms Windows printing issues affecting Forcepoint users",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-printing-issues-after-kb5132043-windows-hotpatch/",
-   "source": "BleepingComputer",
-   "date": "2026-11-23T09:11:15+00:00",
-   "extrait": "Microsoft confirmed printing issues on systems running Forcepoint DLP software after installing the KB5132043 November 2026 Windows 11 hotpatch. [...]",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "791422e9c323",
-   "titre": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
-   "lien": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
-   "source": "The Hacker News",
-   "date": "2026-11-23T09:04:08+00:00",
-   "extrait": "Hackers exploited a vulnerability in GL.iNet's GoodCloud remote management service to install malware on some customer routers and KVM devices, the maker of travel routers and remote-access KVM…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "Malware"
-   ]
-  },
-  {
-   "id": "80927b607c9d",
-   "titre": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
-   "lien": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
-   "source": "The Hacker News",
-   "date": "2026-11-23T08:24:15+00:00",
-   "extrait": "The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and communication…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "5d81d8091009",
-   "titre": "CISA flags critical Cisco RCE flaw as actively exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
-   "source": "BleepingComputer",
-   "date": "2026-11-23T07:44:19+00:00",
-   "extrait": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned federal agencies that attackers are now exploiting a recently patched critical Cisco Expressway vulnerability in the wild. [...]",
-   "tags": [
-    "Faille"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-03T16:05:42+00:00",
+ "maj": "2026-12-03T17:05:39+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,17 +22,374 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "8ad3a1420cf5",
+   "titre": "Bitcoin is tanking amid quantum computing risks. Here's why.",
+   "lien": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/",
+   "source": "CBS News",
+   "date": "2026-12-03T17:02:20+00:00",
+   "extrait": "Bitcoin tumbled to a two-year low on Thursday after a cybersecurity warning from the National Security Agency.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
    "id": "84a6d8d19588",
    "titre": "Watch Live: Nvidia's Huang testifies at Senate hearing",
    "lien": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
    "source": "CBS News",
-   "date": "2026-12-03T15:51:44+00:00",
+   "date": "2026-12-03T16:59:57+00:00",
    "extrait": "Nvidia CEO Jensen Huang is appearing before the Senate Banking Committee in his first public testimony about the AI chip scandal. Follow live updates.",
    "tags": [
     "Politique",
     "Tech"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "e745a7747be9",
+   "titre": "Iran claims more tankers hit sea mines in Strait of Hormuz",
+   "lien": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+   "source": "CBS News",
+   "date": "2026-12-03T16:58:26+00:00",
+   "extrait": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "973e45e43488",
+   "titre": "EN DIRECT, guerre en Ukraine : la Russie convoque les ambassadeurs français et britannique",
+   "lien": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-la-russie-convoque-les-ambassadeurs-francais-et-britannique_6816226_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-03T16:56:49+00:00",
+   "extrait": "Le porte-parole du Kremlin et le ministère de la défense russe ont affirmé jeudi que plusieurs pays européens préparaient l’annexion de l’exclave russe de Kaliningrad. Ces accusations font écho à…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "513191cd5130",
+   "titre": "Le PSG va déposer plainte contre X après des saluts nazis lors du match contre l'AS Rome",
+   "lien": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-va-deposer-plainte-contre-x-apres-des-saluts-nazis-lors-du-match-contre-l-as-rome_8313039.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-03T16:53:40+00:00",
+   "extrait": "Le club parisien affirme avoir identifié des saluts nazis dans le parcage des supporters italiens lors du match de Ligue des champions disputé au Parc des Princes, mercredi 25 novembre.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "9dc8649bbea3",
+   "titre": "Watch: Van Hollen questions Huang about relationship with Alice Huang, Megaspeed",
+   "lien": "https://www.cbsnews.com/video/watch-van-hollen-questions-huang-about-relationship-with-alice-huang-megaspeed/",
+   "source": "CBS News",
+   "date": "2026-12-03T16:50:36+00:00",
+   "extrait": "Sen. Chris Van Hollen questioned Nvidia CEO Jensen Huang about his relationship with Alice Huang and Megaspeed. Huang testified before the Senate Banking Committee on Thursday.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "7dac2d359bf9",
+   "titre": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "lien": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-03T16:49:43+00:00",
+   "extrait": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "1cdbab26bb3c",
+   "titre": "NSA urges tech industry to prep for \"post-quantum\" security threats",
+   "lien": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/",
+   "source": "CBS News",
+   "date": "2026-12-03T16:47:20+00:00",
+   "extrait": "America's adversaries are already harvesting encrypted data to decrypt it once quantum computing becomes available, National Security Agency warns.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "19af242b35b6",
+   "titre": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+   "lien": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-03T16:46:35+00:00",
+   "extrait": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "4229c52d979f",
+   "titre": "Quand Sarah Knafo, numéro deux de Reconquête !, éclipse Eric Zemmour, son compagnon et candidat à la présidentielle",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/03/quand-sarah-knafo-numero-deux-de-reconquete-eclipse-eric-zemmour-son-compagnon-et-candidat-a-la-presidentielle_6817919_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-03T16:45:04+00:00",
+   "extrait": "L’eurodéputée Sarah Knafo draine les foules et séduit la droite de David Lisnard, tandis qu’Eric Zemmour – dans la course à l’élection présidentielle de 2027, mais lâché par le groupe Bolloré – ne…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "52f40ad061b3",
+   "titre": "Attaques chimiques en Syrie : l'ex-général Bassam al-Hassan mis en examen en France pour \"complicité de crimes contre l'humanité\"",
+   "lien": "https://www.franceinfo.fr/monde/revolte-en-syrie/attaques-chimiques-en-syrie-l-ex-general-bassam-al-hassan-mis-en-examen-en-france-pour-complicite-de-crimes-contre-l-humanite_8313012.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-03T16:39:55+00:00",
+   "extrait": "L'ex-conseiller aux affaires stratégiques de Bachar al-Assad est soupçonné d'être impliqué dans des attaques au gaz sarin qui ont fait plus de 1 400 morts en août 2013 en Syrie.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "923530b98d86",
+   "titre": "Le Pentagone accuse la Chine d'avoir testé une nouvelle arme dans l'espace",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261203-le-pentagone-accuse-la-chine-d-avoir-test%C3%A9-une-nouvelle-arme-dans-l-espace",
+   "source": "France 24",
+   "date": "2026-12-03T16:38:35+00:00",
+   "extrait": "La Chine a récemment testé une nouvelle arme dans l'espace, un développement susceptible de \"menacer la sécurité nationale des États-Unis\", affirme un responsable du Pentagone.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "c16422bf086c",
+   "titre": "Senator lambasts Jensen Huang at Nvidia hearing: \"It seems you believe you are above the law\"",
+   "lien": "https://www.cbsnews.com/video/senator-lambasts-jensen-huang-at-nvidia-hearing-it-seems-you-believe-you-are-above-the-law/",
+   "source": "CBS News",
+   "date": "2026-12-03T16:36:32+00:00",
+   "extrait": "Democratic Sen. Jack Reed of Rhode Island blasted Nvidia CEO Jensen Huang at a Senate panel hearing, questioning Huang on his ability to tell the truth and probing whether President Trump had ever…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "68f6865488c0",
+   "titre": "Réchauffement climatique : 2026, l’année la plus chaude enregistrée en France, « préfigure l’avenir »",
+   "lien": "https://www.lemonde.fr/planete/article/2026/12/03/rechauffement-climatique-2026-l-annee-la-plus-chaude-enregistree-en-france-prefigure-l-avenir_6817918_3244.html",
+   "source": "Le Monde",
+   "date": "2026-12-03T16:34:24+00:00",
+   "extrait": "Sécheresse historique, humidité record, vagues de chaleur hors normes, incendies généralisés… Météo France et l’Office national des forêts ont dressé le bilan d’une année marquée par une multitude…",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "0ef65b60d62f",
+   "titre": "Rayman : le personnage culte du jeu vidéo de retour",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261203-rayman-le-personnage-culte-du-jeu-vid%C3%A9o-de-retour",
+   "source": "France 24",
+   "date": "2026-12-03T16:32:26+00:00",
+   "extrait": "Le studio français de jeux vidéo Ubisoft présente \"Rayman Legends Retold\", un nouvel opus centré sur son personnage emblématique né en 1995, alors que l'action du groupe a perdu près de 43% depuis…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "fcad9a7497c1",
+   "titre": "Liban : l’ONU accuse Israël de crimes de guerre, sans épargner le Hezbollah",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/03/liban-l-onu-accuse-israel-de-crimes-de-guerre-sans-epargner-le-hezbollah_6817915_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-03T16:30:07+00:00",
+   "extrait": "Dans un rapport publié le 1ᵉʳ décembre, le Haut-Commissariat des Nations unies aux droits de l’homme dénonce la « destruction systématique de villages entiers » et le « déplacement forcé » des…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "a1094429e4ff",
+   "titre": "Deux russes interpellés et expulsés pour avoir fait voler un drone au dessus des Invalides",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261203-deux-russes-interpell%C3%A9s-et-expuls%C3%A9s-pour-avoir-fait-voler-un-drone-au-dessus-des-invalides",
+   "source": "France 24",
+   "date": "2026-12-03T16:28:47+00:00",
+   "extrait": "Deux Russes ont été interpellés et expulsés après avoir fait voler un drone au dessus des Invalides à Paris, qui abrite des sites sensibles.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "f51ba529299e",
+   "titre": "What we know about the Senegal migrant boat tragedy",
+   "lien": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-03T16:26:47+00:00",
+   "extrait": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "672f90179fe9",
+   "titre": "Adrienne Kennedy, a trailblazing playwright, has died at 95",
+   "lien": "https://www.npr.org/2026/12/03/1186267326/adrienne-kennedy-obit",
+   "source": "NPR",
+   "date": "2026-12-03T16:20:55+00:00",
+   "extrait": "Kennedy was the critically revered author of two dozen plays, including Funnyhouse of a Negro. She wrote with a lyrical quality that dove deep into the subconscious underpinnings of race and gender.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "a927e0fb17b4",
+   "titre": "Jensen Huang reconnaît devant le Congrès américain que des puces Nvidia font l’objet d’une contrebande vers l’étranger",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/03/jensen-huang-reconnait-devant-le-congres-americain-que-des-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-etranger_6817913_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-03T16:18:48+00:00",
+   "extrait": "Le PDG de Nvidia est auditionné devant la commission bancaire du Sénat sur le scandale d’adultère, d’espionnage et de contrebande qui remue l’entreprise américaine de puces depuis plus d’un mois.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "39ec995b72ca",
+   "titre": "Watch: Warren grills Huang about Nvidia chips possibly being diverted to China",
+   "lien": "https://www.cbsnews.com/video/watch-warren-grills-huang-about-nvidia-chips-possibly-being-diverted-to-china/",
+   "source": "CBS News",
+   "date": "2026-12-03T16:17:42+00:00",
+   "extrait": "Sen. Elizabeth Warren grilled Nvidia CEO Jensen Huang about his past statements about Nvidia chips and whether any had been diverted to China. Huang appeared before the Senate Banking Committee on…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "fb7bfde82c74",
+   "titre": "Le bitcoin plonge à son plus bas niveau depuis août 2024, sur fond de craintes liées à des attaques informatiques par IA",
+   "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/le-bitcoin-plonge-a-son-plus-bas-niveau-depuis-aout-2024-sur-fond-de-craintes-liees-a-des-attaques-informatiques-par-ia_8312949.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-03T16:15:20+00:00",
+   "extrait": "Les autorités américaines ont appelé mercredi à moderniser \"rapidement\" les systèmes de chiffrement qui protègent les cryptomonnaies, pour faire face à d'éventuelles attaques informatiques…",
+   "tags": [
+    "Conflits",
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "1df1ea7bc6b8",
+   "titre": "La Grèce va construire un nouvel abri antiaérien à Athènes sur un ancien site olympique, le premier depuis plus de quatre-vingts ans",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/03/la-grece-va-construire-un-nouvel-abri-antiaerien-a-athenes-sur-un-ancien-site-olympique-le-premier-depuis-plus-de-quatre-vingts-ans_6817912_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-03T16:15:09+00:00",
+   "extrait": "La Grèce a procédé ces dernières années à une refonte de sa défense, et cette initiative s’inscrit, selon le ministre de la défense, dans la préparation préventive du pays, sans les associer à un…",
+   "tags": [
+    "Politique",
+    "Sport"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "e63e21d84231",
+   "titre": "Jensen Huang says Nvidia visits to Megaspeed data centers showed no evidence of chip smuggling",
+   "lien": "https://www.cbsnews.com/video/jensen-huang-says-nvidia-visits-to-megaspeed-data-centers-showed-no-evidence-of-chip-smuggling/",
+   "source": "CBS News",
+   "date": "2026-12-03T16:13:54+00:00",
+   "extrait": "Sen. Mike Rounds, a Republican from South Dakota, probed Nvidia CEO Jensen Huang on his knowledge of an investigation into Megaspeed. Huang faces criticism after his affair with a Megaspeed…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "bf02ee75a1d7",
+   "titre": "Vatican panel finds nuns and friars suffered abuse by superiors",
+   "lien": "https://www.cbsnews.com/news/vatican-commission-abuse-victims-nuns-friars/",
+   "source": "CBS News",
+   "date": "2026-12-03T16:07:14+00:00",
+   "extrait": "In a highly critical in-house report, the Vatican abuse prevention commission identified Catholic religious orders as a perfect storm of potential for abuse.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "5b1c3fef8177",
+   "titre": "Meet the sister choreographers behind the Rockettes' first new tap number in 20 years",
+   "lien": "https://www.cbsnews.com/video/meet-the-sister-choreographers-behind-the-rockettes-first-new-tap-number-in-20-years/",
+   "source": "CBS News",
+   "date": "2026-12-03T16:06:42+00:00",
+   "extrait": "Chloé and Maud Arnold, the viral duo of sister choreographers, join \"CBS Mornings\" to talk about producing the Radio City Rockettes' first new tap number in 20 years.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "aa0a283c674d",
+   "titre": "Big tech must \"develop additional capabilities\" to support U.S. national security, Jensen Huang says",
+   "lien": "https://www.cbsnews.com/video/big-tech-must-develop-additional-capabilities-to-support-us-national-security-jensen-huang-testifies/",
+   "source": "CBS News",
+   "date": "2026-12-03T16:06:22+00:00",
+   "extrait": "Sen. Mike Crapo, a Republican from Idaho, questioned Nvidia CEO Jensen Huang on chip smuggling to China and national security.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "c2b4cc1744ab",
+   "titre": "\"Adopt AI\" : Le sommet de l'IA pour les entreprises s'ouvre à Paris",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261203-adopt-ai-le-sommet-de-l-ia-pour-les-entreprises-s-ouvre-%C3%A0-paris",
+   "source": "France 24",
+   "date": "2026-12-03T16:02:45+00:00",
+   "extrait": "Nouveau sommet à Paris : \"Adopt IA\". Une manière d'encourager les entreprises à se mettre à l'IA.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "fdff56e2d8ff",
+   "titre": "Le quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", tacle Édouard Philippe",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261203-le-quinquennat-d-emmanuel-macron-sera-le-plus-rat%C3%A9-de-la-ve-r%C3%A9publique-tacle-%C3%A9douard-philippe",
+   "source": "France 24",
+   "date": "2026-12-03T16:00:58+00:00",
+   "extrait": "Le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", a jugé mercredi 2 décembre son ancien Premier ministre Edouard Philippe, qui regrette qu'on ait laissé \"les vannes…",
+   "tags": [
+    "Politique",
+    "Justice"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "d6e22deb1644",
+   "titre": "« L’audiovisuel public ne cantonne personne à une case, à un genre, à un exercice imposé »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/03/l-audiovisuel-public-ne-cantonne-personne-a-une-case-a-un-genre-a-un-exercice-impose_6817910_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-03T16:00:49+00:00",
+   "extrait": "Le bilan du service public de l’audiovisuel en faveur de l’inclusion et de la représentation des personnes en situation de handicap est fidèle à la promesse républicaine, font valoir, dans une…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "ca7ac0d5fb7a",
+   "titre": "Tillis calls on Senate Banking Committee to subpoena Lutnick for testimony on Nvidia",
+   "lien": "https://www.cbsnews.com/video/tillis-calls-on-senate-banking-committee-to-subpoena-lutnick-for-testimony-on-nvidia/",
+   "source": "CBS News",
+   "date": "2026-12-03T16:00:00+00:00",
+   "extrait": "Sen. Thom Tillis, a Republican from North Carolina, called for the Senate Banking Committee to subpoena Secretary of Commerce Howard Lutnick to codify his commitment to answer questions publicly on…",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "94aa7bf5d9da",
+   "titre": "Le Sénégal demande à TikTok de supprimer les contenus encourageant les départs de migrants",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261203-le-s%C3%A9n%C3%A9gal-demande-%C3%A0-tiktok-de-supprimer-les-contenus-encourageant-les-d%C3%A9parts-de-migrants",
+   "source": "France 24",
+   "date": "2026-12-03T15:58:11+00:00",
+   "extrait": "TikTok dans le viseur des autorités sénégalaises. La police a demandé à la plateforme de supprimer les contenus \"qui encouragent la migration irrégulière par voie maritime\" alors que des centaines…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "monde"
   },
   {
    "id": "4d0a701b47e5",
@@ -45,11 +402,21 @@
    "zone": "usa"
   },
   {
+   "id": "5a5a7c4f1857",
+   "titre": "Visualisez les régions où l'épidémie de grippe progresse",
+   "lien": "https://www.franceinfo.fr/sante/maladie/grippe/carte-visualisez-quelles-sont-les-premieres-regions-en-epidemie-de-grippe-ou-en-pre-epidemie_8312490.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-03T15:45:08+00:00",
+   "extrait": "Dans l'Hexagone, deux régions sont passées en \"épidémie\" de grippe, tandis que huit autres régions sont en \"pré-épidémie\".",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "0eefd793f32b",
    "titre": "Jensen Huang says he believes computers with Nvidia chips are being smuggled to China",
    "lien": "https://www.cbsnews.com/video/jensen-huang-says-he-believes-computers-with-nvidia-chips-are-being-smuggled-to-china/",
    "source": "CBS News",
-   "date": "2026-12-03T15:45:20+00:00",
+   "date": "2026-12-03T15:45:00+00:00",
    "extrait": "South Carolina Republican Sen. Tim Scott asked Nvidia CEO Jensen Huang about microchip smuggling to China. Huang faces intense scrutiny after his affair with a suspected Chinese spy. He testified…",
    "tags": [],
    "zone": "usa"
@@ -59,7 +426,7 @@
    "titre": "Harry and Meghan's request for publicly funded protection denied again",
    "lien": "https://www.cbsnews.com/news/prince-harry-meghan-request-taxpayer-funded-protection-denied-again/",
    "source": "CBS News",
-   "date": "2026-12-03T15:43:18+00:00",
+   "date": "2026-12-03T15:43:00+00:00",
    "extrait": "Despite their return to the U.K., Prince Harry and Meghan, the Duke and Duchess of Sussex, have again been denied an increase in taxpayer-funded security.",
    "tags": [
     "Économie"
@@ -80,16 +447,6 @@
    "zone": "usa"
   },
   {
-   "id": "e745a7747be9",
-   "titre": "Iran claims more tankers hit sea mines in Strait of Hormuz",
-   "lien": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-   "source": "CBS News",
-   "date": "2026-12-03T15:40:27+00:00",
-   "extrait": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "03d6d45d65f8",
    "titre": "Attentat de Trappes : des avocats de victimes et de leurs proches demandent aux élus RN de ne pas se rendre à l'hommage national prévu vendredi",
    "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/attentat-de-trappes-des-avocats-de-victimes-et-de-leurs-proches-demandent-aux-elus-rn-de-ne-pas-se-rendre-a-l-hommage-national-prevu-vendredi_8312883.html#xtor=RSS-3-[lestitres]",
@@ -98,6 +455,18 @@
    "extrait": "\"La présence de responsables du Rassemblement national, formation politique dont les thèses et la rhétorique participent, depuis des années, à la banalisation de l'idéologie d'extrême droite…",
    "tags": [],
    "zone": "france"
+  },
+  {
+   "id": "a57ce7f8cf76",
+   "titre": "Sénégal : TikTok responsable du drame migratoire de Bargny ?",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/le-rendez-vous-afrique/20261203-drame-%C3%A0-bargny-tiktok-responsable",
+   "source": "France 24",
+   "date": "2026-12-03T15:39:37+00:00",
+   "extrait": "Plusieurs jours après le naufrage d'une embarcation de migrants au large de la Mauritanie, le Sénégal demande à TikTok de supprimer les contenus \"qui encouragent la migration irrégulière par voie…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
   },
   {
    "id": "c2260859479c",
@@ -248,23 +617,11 @@
    "zone": "usa"
   },
   {
-   "id": "7dac2d359bf9",
-   "titre": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "lien": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-03T15:10:27+00:00",
-   "extrait": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
    "id": "5e15ea320b5f",
    "titre": "H.R. McMaster reacts to Rubio's warning that Ukraine war could spread: \"It's already happening\"",
    "lien": "https://www.cbsnews.com/video/hr-mcmaster-reacts-to-rubios-warning-ukraine-war-could-spread-its-already-happening/",
    "source": "CBS News",
-   "date": "2026-12-03T15:07:53+00:00",
+   "date": "2026-12-03T15:07:00+00:00",
    "extrait": "Russia's war in Ukraine is intensifying, renewing fears that the conflict could spread into other areas. Retired Lt. Gen. H.R. McMaster, a former adviser to President Trump, shares his perspective.",
    "tags": [
     "Politique",
@@ -597,6 +954,18 @@
    "date": "2026-12-03T14:00:05+00:00",
    "extrait": "En s’offrant la possibilité de refaçonner la carte électorale et de doubler le nombre de députés grâce à l’adoption d’une réforme constitutionnelle le 1ᵉʳ décembre, Narendra Modi verrouille un peu…",
    "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "8d6623028fb3",
+   "titre": "« Le droit de vote à 16 ans n’est pas une solution miracle »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/03/le-droit-de-vote-a-16-ans-n-est-pas-une-solution-miracle_6817887_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-03T14:00:05+00:00",
+   "extrait": "Revendication du mouvement lycéen, le droit de pouvoir voter dès l’âge de 16 ans s’inscrit dans la longue tradition d’émancipation par l’extension du suffrage universel. Mais l’impact d’un tel…",
+   "tags": [
+    "Politique"
+   ],
    "zone": "france"
   },
   {
@@ -1504,6 +1873,18 @@
    "zone": "france"
   },
   {
+   "id": "11da67386951",
+   "titre": "\"On va faire un business incroyable\" : Donald Trump veut installer une boutique dans la salle de bal en construction à la Maison Blanche",
+   "lien": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/on-va-faire-un-business-incroyable-donald-trump-veut-installer-une-boutique-dans-la-salle-de-bal-en-construction-a-la-maison-blanche_8295881.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-03T10:33:37+00:00",
+   "extrait": "Le président milliardaire veut créer une boutique à l'intérieur de cette salle de bal de 8 000 mètres carrés s'attirant de nouvelles critiques sur son projet fou estimé à plus de 200 millions de…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "0e8840110a4d",
    "titre": "Sénégal : Le deuil à Bargny après un nouveau drame migratoire",
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261203-s%C3%A9n%C3%A9gal-le-deuil-%C3%A0-bargny-apr%C3%A8s-un-nouveau-drame-migratoire",
@@ -2003,16 +2384,6 @@
    "zone": "france"
   },
   {
-   "id": "19af242b35b6",
-   "titre": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-   "lien": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-03T07:16:28+00:00",
-   "extrait": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
    "id": "e50affc23507",
    "titre": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
    "lien": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
@@ -2423,6 +2794,16 @@
    "zone": "france"
   },
   {
+   "id": "2db900e89164",
+   "titre": "Rémy Heitz, procureur général : « Sans garantie d’indépendance et d’impartialité des magistrats, il ne peut y avoir de confiance dans la justice »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/03/remy-heitz-procureur-general-sans-garantie-d-independance-et-d-impartialite-des-magistrats-il-ne-peut-y-avoir-de-confiance-dans-la-justice_6817821_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-03T05:00:31+00:00",
+   "extrait": "Le procureur général près la Cour de cassation estime, dans une tribune au « Monde », qu’une « règle d’or démocratique », à savoir la réforme constitutionnelle du statut des magistrats du parquet…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "b35520632a76",
    "titre": "Aux Etats-Unis, la Cour suprême se penche sur l’actuelle interdiction des fusils AR-15, des armes d’assaut utilisées dans plusieurs tueries de masse",
    "lien": "https://www.lemonde.fr/international/article/2026/12/03/etats-unis-la-cour-supreme-se-penche-sur-l-interdiction-des-fusils-ar-15-des-armes-d-assaut-utilisees-dans-plusieurs-tueries-de-masse_6817819_3210.html",
@@ -2799,18 +3180,6 @@
    "zone": "usa"
   },
   {
-   "id": "d2689152b902",
-   "titre": "Lutnick to give Senate testimony about Nvidia on December 17",
-   "lien": "https://www.cbsnews.com/video/commerce-secretary-to-testify-about-nvidia-on-december-17/",
-   "source": "CBS News",
-   "date": "2026-12-03T00:36:48+00:00",
-   "extrait": "Commerce Secretary Howard Lutnick will testify before the Senate about Nvidia on December 17 amid criticism of how his agency handled U.S. chip exports to China, writing on social media that he has…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "9055bb3754f6",
    "titre": "Affaire Nvidia : le ministre du commerce américain sera auditionné par le Congrès",
    "lien": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-le-ministre-du-commerce-americain-sera-auditionne-par-le-congres_6817705_3210.html",
@@ -2821,6 +3190,18 @@
     "Politique"
    ],
    "zone": "france"
+  },
+  {
+   "id": "d2689152b902",
+   "titre": "Lutnick to give Senate testimony about Nvidia on Dec. 17",
+   "lien": "https://www.cbsnews.com/video/commerce-secretary-to-testify-about-nvidia-on-december-17/",
+   "source": "CBS News",
+   "date": "2026-12-03T00:36:00+00:00",
+   "extrait": "Commerce Secretary Howard Lutnick will testify before the Senate about Nvidia on Dec. 17 amid criticism of how his agency handled U.S. chip exports to China, writing on social media that he has…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
   },
   {
    "id": "2ed41bd8d18d",
@@ -3044,379 +3425,6 @@
    "extrait": "Huang jokes about his recent firing; Fort Hood shooter's execution to move forward.",
    "tags": [],
    "zone": "usa"
-  },
-  {
-   "id": "eda6eef5c522",
-   "titre": "Joe Manchin on overhaul to permitting process for energy and infrastructure projects",
-   "lien": "https://www.cbsnews.com/video/joe-manchin-on-overhaul-to-permitting-process-for-energy-and-infrastructure-projects/",
-   "source": "CBS News",
-   "date": "2026-12-02T23:24:44+00:00",
-   "extrait": "President Trump is expected to sign into law a sweeping overhaul to the permitting process for energy and infrastructure projects. Former Sen. Joe Manchin joins \"The Takeout\" to discuss the…",
-   "tags": [
-    "Politique",
-    "Économie",
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "6454e731b150",
-   "titre": "En Espagne, Pedro Sanchez rattrapé par une enquête visant le PSOE",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/03/en-espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste_6817672_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-02T23:19:38+00:00",
-   "extrait": "Dans un rapport rendu public mercredi, la garde civile espagnole pointe le rôle du premier ministre sortant dans une présumée officine interférant dans les dossiers judiciaires concernant ses…",
-   "tags": [
-    "Politique",
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "682e19b6b171",
-   "titre": "Présidentielle 2027 : \"J'irai au bout de cette campagne\", assure Teddy Riner, qui dément tout retrait de sa candidature",
-   "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-02T23:10:48+00:00",
-   "extrait": "Depuis son entrée dans la course à l'Elysée, début novembre, le candidat a enchaîné les faux pas et les départs en série dans son équipe.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "038cdf2e9902",
-   "titre": "Senate approves bill to compel release of more Epstein files",
-   "lien": "https://www.cbsnews.com/news/epstein-files-senate-passes-bill-justice-department/",
-   "source": "CBS News",
-   "date": "2026-12-02T23:08:25+00:00",
-   "extrait": "The Senate approved a House-passed measure that would compel the Justice Department to release more files about late sex offender Jeffrey Epstein.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "1e84a67616de",
-   "titre": "Watch: Man steals $4,000 worth of Christmas trees from Boy Scouts troop",
-   "lien": "https://www.cbsnews.com/video/watch-man-steals-dozens-of-christmas-trees-worth-thousands-from-boy-scouts/",
-   "source": "CBS News",
-   "date": "2026-12-02T23:03:12+00:00",
-   "extrait": "A man was caught on camera stealing about 40 Christmas trees worth $4,000 from Portland, Oregon's, Boy Scouts Troop 351 on Saturday. Watch the CCTV footage.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "792489e5e953",
-   "titre": "What's on CBS News reporters' Spotify Wrapped this year?",
-   "lien": "https://www.cbsnews.com/video/whats-cbs-news-reporters-spotify-wrapped-this-year/",
-   "source": "CBS News",
-   "date": "2026-12-02T22:57:12+00:00",
-   "extrait": "The 2026 Spotify Wrapped stats were relesed on Wednesday, showing an annual overview of users' listening trends. CBS News reporter Jared Ochacher asks what the newsroom is listening to.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "d4e577b8600d",
-   "titre": "L'ex-général syrien Bassam al-Hassan, soupçonné de complicité de crimes contre l'humanité et de guerre, est arrivé en France et a été placé en rétention",
-   "lien": "https://www.franceinfo.fr/monde/revolte-en-syrie/l-ex-general-syrien-bassam-al-hassan-soupconne-de-complicite-de-crimes-contre-l-humanite-et-de-guerre-est-arrive-en-france-et-a-ete-place-en-retention_8311794.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-02T22:56:54+00:00",
-   "extrait": "Cet ancien conseiller de l'ex-président syrien Bachar Al-Assad est suspecté d'avoir joué un rôle dans les attaques chimiques contre la population syrienne en 2013.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "84836368b219",
-   "titre": "Supreme Court appears closely split over constitutionality of AR-15 bans",
-   "lien": "https://www.cbsnews.com/video/supreme-court-appears-closely-split-constitutionality-ar-15-bans/",
-   "source": "CBS News",
-   "date": "2026-12-02T22:54:13+00:00",
-   "extrait": "The Supreme Court heard arguments Wednesday about whether the Second Amendment protects the right to own assault weapons like the AR-15. The high court is also weighing the seizure of an Alaska…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "419961ba25ae",
-   "titre": "Former Pompeo adviser says Nvidia \"just can't plead ignorance\"",
-   "lien": "https://www.cbsnews.com/video/former-government-adviser-says-nvidia-just-cant-plead-ignorance/",
-   "source": "CBS News",
-   "date": "2026-12-02T22:48:00+00:00",
-   "extrait": "Nvidia CEO Jensen Huang will be back on Capitol Hill for public testimony Thursday after testifying behind closed doors before the leaders of the House Foreign Affairs Committee and House China…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "75b4c7bd3117",
-   "titre": "Israël : quelle coalition pour faire tomber Netanyahu ?",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261202-isra%C3%ABl-quelle-coalition-pour-faire-tomber-netanyahou",
-   "source": "France 24",
-   "date": "2026-12-02T22:46:49+00:00",
-   "extrait": "En Israël, les négociations pour former un gouvernement se poursuivent. Après plusieurs semaines d'intenses tractations, Gabi Eisenkot a annoncé des accords de coalition avec tous les membres de son…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "5db7954fe39f",
-   "titre": "Lead azide detonation in Iowa shows no toxic plume, says independent team",
-   "lien": "https://www.cbsnews.com/news/university-iowa-independent-sampling-lead-azide-detonation-army-explosion/",
-   "source": "CBS News",
-   "date": "2026-12-02T22:45:36+00:00",
-   "extrait": "Testing by the University of Iowa has detected no toxic plume from the detonation of a stockpile of lead azide in Iowa.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "1b723f8fa217",
-   "titre": "Une crise de dernière minute complique la voie de Gadi Eisenkot vers la formation d'un gouvernement en Israël",
-   "lien": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/une-crise-de-derniere-minute-complique-la-voie-de-gadi-eisenkot-vers-la-formation-d-un-gouvernement-en-israel_8311788.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-02T22:36:33+00:00",
-   "extrait": "L'ex-Premier ministre Naftali Bennett, allié clé de Gadi Eisenkot, a menacé de lui retirer son soutien s'il tentait de former un gouvernement dépendant de l'appui de la Liste unifiée, le principal…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "eeaea52c1871",
-   "titre": "U.S. rents expected to rise in 2027, after easing for several years",
-   "lien": "https://www.cbsnews.com/news/rent-housing-costs-2027-realtor/",
-   "source": "CBS News",
-   "date": "2026-12-02T22:35:00+00:00",
-   "extrait": "Renters are likely to face higher housing costs next year in many parts of the U.S., a new analysis found.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "50481c913eb3",
-   "titre": "Nvidia's Huang meets with top Democrat on House Intel panel",
-   "lien": "https://www.cbsnews.com/news/jensen-huang-meeting-jim-himes-intelligence-committee/",
-   "source": "CBS News",
-   "date": "2026-12-02T22:34:03+00:00",
-   "extrait": "Nvidia CEO Jensen Huang returned to Capitol Hill to meet with the top Democrat on the House Intelligence Committee, a meeting that drew the ire of the GOP chairman.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "b57c474aa7eb",
-   "titre": "Nvidia's top lawyer testifies on Capitol Hill, Huang to testify publicly Thursday",
-   "lien": "https://www.cbsnews.com/video/nvidia-ceo-jensen-huang-set-to-testify-publicly-thursday-before-senate/",
-   "source": "CBS News",
-   "date": "2026-12-02T22:33:00+00:00",
-   "extrait": "Tim Teter, general counsel for Nvidia, testified before lawmakers Wednesday in a closed-door session. Meanwhile, Nvidia CEO Jensen Huang is set to testify publicly on Thursday. CBS News' Nikole…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "c9ce1bb47bff",
-   "titre": "'No parent should have to fight this hard' says Nolan Wells' mother",
-   "lien": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation",
-   "source": "NPR",
-   "date": "2026-12-02T22:32:14+00:00",
-   "extrait": "Nolan Wells' parents, Elmore Wonsley and Christine Wells-Wonsley, say the initial investigation into the death of their 18-year-old son has left them with more questions than answers",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "5b1d54262dd1",
-   "titre": "Bots et ours libéral \"Grogneur\" : David Lisnard manipule-t-il les réseaux sociaux ?",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261202-bots-et-ours-lib%C3%A9ral-grogneur-david-lisnard-manipule-t-il-les-r%C3%A9seaux-sociaux",
-   "source": "France 24",
-   "date": "2026-12-02T22:15:00+00:00",
-   "extrait": "Depuis la mi-novembre, un ours en peluche cumule des centaines de milliers de vues en affirmant \"recadrer\" des responsables politiques. Baptisé \"Grogneur\", il utilise l'IA pour détourner de…",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "630126e576e7",
-   "titre": "De nouvelles frappes russes ont fait au moins 24 morts en Ukraine, dont dix à Kiev",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/huit-morts-dans-des-frappes-russes-a-kiev-et-sa-region-l-ambassade-d-allemagne-endommagee_8311467.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-02T22:12:00+00:00",
-   "extrait": "La Russie, qui pilonne l'Ukraine quasi quotidiennement depuis près de cinq ans, a intensifié ses attaques contre le pays voisin à l'approche de l'hiver.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "873fc467c9f6",
-   "titre": "Somalie : au cœur d'un pays ravagé par la guerre, le combat quotidien des familles pour se nourrir en pleine famine",
-   "lien": "https://www.franceinfo.fr/monde/afrique/somalie/somalie-au-c-ur-d-un-pays-ravage-par-la-guerre-le-combat-quotidien-des-familles-pour-se-nourrir-en-pleine-famine_8311773.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-02T22:08:10+00:00",
-   "extrait": "En Somalie, plus de 3 millions de personnes vivent dans des camps de déplacés, confrontées à la faim et à la précarité. Entre conflits armés, sécheresses répétées et manque de ressources, les…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "2acffce62c97",
-   "titre": "Incendie de Crans-Montana : les versions contradictoires des Moretti sur la mousse du Constellation",
-   "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-de-crans-montana-les-versions-contradictoires-des-moretti-sur-la-mousse-du-constellation_8311680.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-02T22:04:17+00:00",
-   "extrait": "Incendie de Crans-Montana : les versions contradictoires des Moretti sur la mousse du Constellation",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "ba798d1f7d52",
-   "titre": "The El Niño storms battering California's coast are a window into its climate future",
-   "lien": "https://www.npr.org/2026/12/02/nx-s1-6043186/the-el-nino-storms-battering-californias-coast-are-a-window-into-its-climate-future",
-   "source": "NPR",
-   "date": "2026-12-02T22:04:13+00:00",
-   "extrait": "Climate scientists say the unusually strong El Niño-driven storms battering California offer a glimpse into the future reality on a warming planet. But a 50 mile road trip along some of Southern…",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "fb4e1675e6fa",
-   "titre": "12/2: The Takeout with Major Garrett",
-   "lien": "https://www.cbsnews.com/video/120226-the-takeout-with-major-garrett/",
-   "source": "CBS News",
-   "date": "2026-12-02T22:00:00+00:00",
-   "extrait": "Jensen Huang prepares for public Senate testimony; Supreme Court hears arguments over AR-15 bans.",
-   "tags": [
-    "Politique",
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "5143049089d5",
-   "titre": "Warren Buffett, milliardaire atypique entre Wall Street et philanthropie",
-   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261202-warren-buffett-milliardaire-atypique-entre-wall-street-philanthropie",
-   "source": "France 24",
-   "date": "2026-12-02T21:58:45+00:00",
-   "extrait": "Le milliardaire américain Warren Buffett est mort mardi à 96 ans. Septième fortune mondiale, il s'est imposé à Wall Street par ses investissements à contre-courant. Son autre combat est moins connu…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "eeacbdd27610",
-   "titre": "Les organisations patronales demandent \"une trêve des manifestations\" jusqu'à la fin des fêtes de fin d'année pour \"laisser travailler\" les artisans, commerçants et restaurateurs",
-   "lien": "https://www.franceinfo.fr/economie/greve/greve/les-organisations-patronales-demandent-une-treve-des-manifestations-jusqu-a-la-fin-des-fetes-de-fin-d-annee-pour-laisser-travailler-les-artisans-commercants-et-restaurateurs_8311767.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-02T21:54:23+00:00",
-   "extrait": "Cet appel intervient au lendemain d'une nouvelle journée de mobilisation et tandis que des appels à manifester circulent pour le 19 décembre.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "9242dfbad87f",
-   "titre": "Présidentielle 2027 : Gabriel Attal tente de maintenir tant bien que mal sa campagne à flot",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-gabriel-attal-tente-de-maintenir-tant-bien-que-mal-sa-campagne-a-flot_6817611_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-02T21:17:41+00:00",
-   "extrait": "Face aux perspectives ténues d’une primaire de la droite et du centre et aux sondages défavorables qui posent la question de son éventuel retrait, le candidat Renaissance maintient la pression sur…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "d6a7f61c78e0",
-   "titre": "What made Warren Buffett, the \"Oracle of Omaha,\" a once-in-a-lifetime investor?",
-   "lien": "https://www.cbsnews.com/news/warren-buffett-investing-strategy/",
-   "source": "CBS News",
-   "date": "2026-12-02T21:12:00+00:00",
-   "extrait": "Buffett's Berkshire Hathaway returned 20% a year over the past six decades — almost double the S&P 500's performance. Here's how he did it.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "bddb46e6959d",
-   "titre": "Ballon d'Or africain : comme en 2025, le Marocain Achraf Hakimi sacré lors des CAF Awards",
-   "lien": "https://www.france24.com/fr/sports/20261202-ballon-or-africain-marocain-achraf-hakimi-caf-awards",
-   "source": "France 24",
-   "date": "2026-12-02T21:09:24+00:00",
-   "extrait": "Au terme des CAF Awards 2026, c'est Achraf Hakimi qui a remporté le titre de meilleur joueur africain, comme en 2025. Une décision logique au vu de la saison XXL entre Ligue des champions avec…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "4f41a5d779e7",
-   "titre": "Huit géants industriels européens s'engagent sur des projets \"pour gagner la course à l'IA\", annonce Emmanuel Macron",
-   "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/huit-geants-industriels-europeens-s-engagent-sur-des-projets-pour-gagner-la-course-a-l-ia-annonce-emmanuel-macron_8311716.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-02T21:06:55+00:00",
-   "extrait": "Les projets présentés par Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP et Siemens pourraient \"générer, à l'horizon 2030-2035, jusqu'à 150 milliards d'euros de PIB européen supplémentaire par…",
-   "tags": [
-    "Politique",
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "3ff29dff03e6",
-   "titre": "Donald Trump autorise l’aide militaire américaine à la Syrie, nouvelle étape dans le rétablissement des relations entre les deux pays",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/02/donald-trump-autorise-l-aide-militaire-americaine-a-la-syrie-nouvelle-etape-dans-le-retablissement-des-relations-entre-les-deux-pays_6817610_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-02T20:59:18+00:00",
-   "extrait": "Depuis l’arrivée au pouvoir du président syrien, Ahmed Al-Charaa, un ancien djihadiste devenu chef d’Etat après avoir renversé en quelques semaines Bachar Al-Assad, en décembre 2024, les Etats-Unis…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9f48f43b7131",
-   "titre": "Confusion as hundreds feared dead in boat incident off Mauritania",
-   "lien": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-02T20:42:41+00:00",
-   "extrait": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "2ec6f7f56b9c",
-   "titre": "Que faisait un drone au-dessus des Invalides ? Deux Russes arrêtés et expulsés pour avoir piloté l'engin",
-   "lien": "https://www.franceinfo.fr/internet/drones/que-faisait-un-drone-au-dessus-des-invalides-deux-russes-arretes-et-expulses-pour-avoir-pilote-l-engin_8311710.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-02T20:40:56+00:00",
-   "extrait": "Que faisait un drone au-dessus des Invalides, en plein Paris, la semaine dernière ? Outre le tombeau de Napoléon, le monument est un site sensible où travaillent des équipes chargées de protéger…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "235a34d8d43d",
-   "titre": "Les députés rejettent à nouveau le projet de budget de la Sécurité sociale en commission",
-   "lien": "https://www.franceinfo.fr/economie/budget/les-deputes-rejettent-a-nouveau-le-projet-de-budget-de-la-securite-sociale-en-commission_8311707.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-02T20:37:13+00:00",
-   "extrait": "Le texte doit être examiné en nouvelle lecture à partir de mardi en séance à l'Assemblée nationale. Son adoption pourrait passer par l'utilisation de l'article 49.3, pour la première fois de cette…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "6ee10540af3c",
-   "titre": "Un homme condamné à 30 ans de réclusion criminelle pour le féminicide de Sonia à Dunkerque en 2023",
-   "lien": "https://www.franceinfo.fr/faits-divers/justice-proces/un-homme-condamne-a-30-ans-de-reclusion-criminelle-pour-le-feminicide-de-sonia-a-dunkerque-en-2023_8311698.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-02T20:22:55+00:00",
-   "extrait": "L'homme de 44 ans est reconnu coupable d'avoir tué son ancienne compagne de 29 ans par étranglement en juin 2023. Il avait ensuite pris la fuite pour l'Italie avec sa fille aînée, déclenchant une…",
-   "tags": [],
-   "zone": "france"
   }
  ]
 }
