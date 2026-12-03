@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-03T21:05:41+00:00",
+ "maj": "2026-12-03T22:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,17 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "7545287f0d70",
+   "titre": "American Bar Association battles AI-powered cyberattack",
+   "lien": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T21:39:06+00:00",
+   "extrait": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
    "id": "9f890f579048",
    "titre": "Critical vBulletin flaw lets attackers run commands without logging in",
    "lien": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
@@ -36,7 +47,7 @@
   },
   {
    "id": "13f39e10910a",
-   "titre": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "titre": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
    "lien": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
    "source": "BleepingComputer",
    "date": "2026-12-03T19:21:39+00:00",
@@ -45,6 +56,32 @@
     "Faille",
     "Fuite de données",
     "Linux"
+   ]
+  },
+  {
+   "id": "bfc8b50758ad",
+   "titre": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "lien": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T18:23:43+00:00",
+   "extrait": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "8ec3d30069e3",
+   "titre": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "lien": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T17:45:35+00:00",
+   "extrait": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how…",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "IA"
    ]
   },
   {
@@ -3347,39 +3384,6 @@
     "CVE",
     "Faille",
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "759d50b40080",
-   "titre": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
-   "lien": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-   "source": "The Hacker News",
-   "date": "2026-11-23T12:28:09+00:00",
-   "extrait": "N-able yesterday disclosed a critical flaw it found while investigating the breach of its Mail Assure and SpamExperts Hosted Cloud, an email filtering service it runs for managed service providers…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "cc96923da82c",
-   "titre": "Courtiers en or piratés, dix personnes mises en examen",
-   "lien": "https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/",
-   "source": "Zataz",
-   "date": "2026-11-23T12:05:22+00:00",
-   "extrait": "Trois courtiers en métaux précieux piratés, des clients ciblés par de faux policiers et dix personnes mises en examen.",
-   "tags": []
-  },
-  {
-   "id": "f8665cc5b1ef",
-   "titre": "Call center operator gets 8 years for helping scam 30,000 Americans",
-   "lien": "https://www.bleepingcomputer.com/news/security/call-center-operator-gets-8-years-for-helping-scam-30-000-americans/",
-   "source": "BleepingComputer",
-   "date": "2026-11-23T12:02:23+00:00",
-   "extrait": "A Peruvian call center operator was sentenced to eight years in prison for helping steal millions of dollars from over 30,000 Spanish-speaking US residents in a years-long government-impersonation…",
-   "tags": [
-    "Malware"
    ]
   }
  ]
