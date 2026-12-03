@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-03T07:05:41+00:00",
+ "maj": "2026-12-03T08:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,40 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "363403d277e8",
+   "titre": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03T07:25:58+00:00",
+   "extrait": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+   "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "443d24a5841d",
+   "titre": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+   "lien": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T07:03:36+00:00",
+   "extrait": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "1390fd428f67",
+   "titre": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "lien": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T06:44:42+00:00",
+   "extrait": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
   {
    "id": "7713251e8a62",
    "titre": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
@@ -3330,37 +3364,6 @@
    "tags": [
     "Faille",
     "Linux"
-   ]
-  },
-  {
-   "id": "9f2af01a2aa9",
-   "titre": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-   "lien": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-   "source": "BleepingComputer",
-   "date": "2026-11-21T22:59:58+00:00",
-   "extrait": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "b8d569223a69",
-   "titre": "Apple - Londres ne peut plus cacher son injonction sur iCloud",
-   "lien": "https://korben.info/apple-porte-derobee-icloud-royaume-uni.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-21T19:40:41+00:00",
-   "extrait": "Le tribunal britannique des pouvoirs d'enquête confirme que le Home Office a remis à Apple une injonction technique, secret que même le chatbot de Google connaissait. Son contenu reste caché, la…",
-   "tags": []
-  },
-  {
-   "id": "d0f7084cd9be",
-   "titre": "Windows NT 4.0 sur un Raspberry Pi, c'est inutile donc indispensable",
-   "lien": "https://korben.info/pint-windows-nt-raspberry-pi.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-21T18:34:10+00:00",
-   "extrait": "PINT fait démarrer Windows NT 4.0 sur les Raspberry Pi 2, 3, 4 et Zero 2 W, avec Wi-Fi, son et Pinball rangé à sa place. Mais aucune image n'est fournie : il faut compiler avec des sources Windows…",
-   "tags": [
-    "Windows"
    ]
   }
  ]
