@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-03T12:05:40+00:00",
+ "maj": "2026-12-03T13:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,39 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "0d0febdc19ae",
+   "titre": "Tous les vieux guides d'interface rétro réunis sur un seul site !",
+   "lien": "https://korben.info/guides-style-interface-wichary.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-03T12:11:51+00:00",
+   "extrait": "Marcin Wichary a rassemblé les guides de style d'interface de la Lisa de 1980 jusqu'aux sites actuels d'Apple, d'Android et de Windows, en PDF, visionneuses Internet Archive et miroirs de minisites…",
+   "tags": [
+    "Windows",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "ce0c4fb6008b",
+   "titre": "Patches Take Weeks, Here's What to Do Until Then",
+   "lien": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+   "source": "The Hacker News",
+   "date": "2026-12-03T12:03:32+00:00",
+   "extrait": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and…",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "6a91d2bbc58a",
+   "titre": "La PlayStation en Lego démarre enfin pour de vrai !",
+   "lien": "https://korben.info/brickstation-playstation-lego.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-03T11:55:57+00:00",
+   "extrait": "BrickStation glisse un Raspberry Pi Zero 2 W à la place d'un bac du set Lego PlayStation : bouton Power qui allume, faux bruit de lecteur, jeux PS1 sur microSD. Ce que fait le kit, ce qu'il coûte…",
+   "tags": []
+  },
   {
    "id": "0042b773395a",
    "titre": "UK announces ransomware payment ban for public sector orgs",
@@ -3327,40 +3360,6 @@
    "source": "CERT-FR",
    "date": "2026-11-23T00:00:00+00:00",
    "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "39d3bcc791d5",
-   "titre": "Multiples vulnérabilités dans Microsoft Edge (23 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1603/",
-   "source": "CERT-FR",
-   "date": "2026-11-23T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "9d0380ff58d0",
-   "titre": "Multiples vulnérabilités dans Roundcube Webmail (23 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1602/",
-   "source": "CERT-FR",
-   "date": "2026-11-23T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Roundcube Webmail. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "cc9ad7c43894",
-   "titre": "Multiples vulnérabilités dans les produits Synology (23 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1607/",
-   "source": "CERT-FR",
-   "date": "2026-11-23T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Synology. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de…",
    "tags": [
     "Faille"
    ]
