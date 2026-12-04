@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-04T10:05:43+00:00",
+ "maj": "2026-12-04T11:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,27 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "05b2285dfdce",
+   "titre": "Hackers now exploiting critical Veeam flaws patched in August",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T10:50:25+00:00",
+   "extrait": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "2ce1bfce29ed",
+   "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "lien": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "source": "The Hacker News",
+   "date": "2026-12-04T09:56:39+00:00",
+   "extrait": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15…",
+   "tags": []
+  },
   {
    "id": "f1026d54089f",
    "titre": "Meta faces massive EU fine over Facebook, Instagram scam ads",
@@ -3363,28 +3384,6 @@
    "extrait": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "f1397973b7c6",
-   "titre": "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million",
-   "lien": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
-   "source": "BleepingComputer",
-   "date": "2026-11-23T20:54:51+00:00",
-   "extrait": "A threat actor breached the internal network of Korea Electric Power Corporation (KEPCO) and accessed two systems containing customer, employee, and contractor data. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "ad3d2932dda1",
-   "titre": "OpenRouter drops AI providers over leaked prompts and secrets",
-   "lien": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
-   "source": "BleepingComputer",
-   "date": "2026-11-23T20:00:20+00:00",
-   "extrait": "OpenRouter removed three AI providers from its platform after discovering that they had violated their stated data-handling policies and exposed sensitive data. [...]",
-   "tags": [
-    "IA"
    ]
   }
  ]
