@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-04T07:05:39+00:00",
+ "maj": "2026-12-04T08:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,41 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "924e41f241bd",
+   "titre": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "lien": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T07:37:14+00:00",
+   "extrait": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "d90d73473f8a",
+   "titre": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "lien": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-04T07:26:58+00:00",
+   "extrait": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company…",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "f826bc33c8c8",
+   "titre": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "lien": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-04T07:08:57+00:00",
+   "extrait": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the…",
+   "tags": [
+    "Ransomware"
+   ]
+  },
   {
    "id": "00eb51171ea8",
    "titre": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
@@ -3352,39 +3387,6 @@
    "tags": [
     "Fuite de données"
    ]
-  },
-  {
-   "id": "ca0d1bdeb307",
-   "titre": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-   "lien": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-   "source": "The Hacker News",
-   "date": "2026-11-23T15:10:48+00:00",
-   "extrait": "A stolen key. A trusted message. A routine update. None of these looks like the start of a major security problem. That's partly why they work. Attackers don't always need to break down a door…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "Outil"
-   ]
-  },
-  {
-   "id": "594a8d6fa697",
-   "titre": "AI Agents Are Creating a Shared Responsibility Gap",
-   "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/",
-   "source": "BleepingComputer",
-   "date": "2026-11-23T15:00:10+00:00",
-   "extrait": "AI agents operate across multiple platforms, creating security gaps when no single vendor can see or control their actions. Token Security examines the shared responsibility problem and explains how…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "54e312de8c9d",
-   "titre": "Ultrahuman Ring Pro - cette bague connectée a (presque) remplacé mon Apple Watch",
-   "lien": "https://korben.info/ultrahuman-ring-pro-cette-bague-connectee-a-presque-remplace-mon-apple-watch.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-23T13:51:39+00:00",
-   "extrait": "Testée pendant deux mois et demi, la Ring Pro d'Ultrahuman est une bague en titane à 499 euros avec boîtier de charge. Elle offre environ deux semaines d'autonomie, suit sommeil et récupération sans…",
-   "tags": []
   }
  ]
 }
