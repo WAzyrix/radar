@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-04T18:05:39+00:00",
+ "maj": "2026-12-04T19:05:45+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,16 +22,358 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "b321d7bd1124",
+   "titre": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "lien": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T19:04:22+00:00",
+   "extrait": "Trump's former national security adviser is sentenced to six months in prison.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "cab107a684f7",
+   "titre": "Judge allows Kennedy Center to close for 2 years for repairs",
+   "lien": "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/",
+   "source": "CBS News",
+   "date": "2026-12-04T18:54:55+00:00",
+   "extrait": "The Kennedy Center's Board of Trustees had voted again in September to close the performing arts institution's main building for two years for repairs.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "a4992af4a9ae",
+   "titre": "A Cuba, un avion lâche des tracts à La Havane appelant à l’« indépendance du peuple cubain »",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/04/a-cuba-un-avion-lache-des-tracts-a-la-havane-appelant-a-l-independance-du-peuple-cubain_6818297_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T18:50:38+00:00",
+   "extrait": "Le président Miguel Diaz-Canel a dénoncé une « provocation contre-révolutionnaire », au moment où les relations entre La Havane et Washington connaissent un vif regain de tensions.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "df8d611b66dc",
+   "titre": "Le militant pro-palestinien suédois Andreas Malm interpellé à Paris et expulsé à Stockholm",
+   "lien": "https://www.france24.com/fr/france/20261204-militant-propalestinien-suedois-andreas-malm-interpellation-paris-france-expulsion-stockholm-laurent-nunez",
+   "source": "France 24",
+   "date": "2026-12-04T18:48:45+00:00",
+   "extrait": "Le militant suédois anticapitaliste et propalestinien Andreas Malm, figure majeure de l'écologie radicale, a été expulsé de France vers la Suède vendredi, après son interpellation la veille à Paris…",
+   "tags": [
+    "Politique",
+    "Justice"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "510634679c11",
+   "titre": "U.S. labor market unexpectedly shed 6,000 jobs in November",
+   "lien": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
+   "source": "CBS News",
+   "date": "2026-12-04T18:47:54+00:00",
+   "extrait": "The latest jobs report signals that employers may be starting to hit the brakes on hiring as they grapple with elevated interest rates and inflation.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "b485297226b9",
+   "titre": "Ex-Trump adviser John Bolton sentenced to 6 months in prison for mishandling classified docs",
+   "lien": "https://www.cbsnews.com/video/ex-trump-adviser-john-bolton-sentenced-to-6-months-in-prison-for-mishandling-classified-docs/",
+   "source": "CBS News",
+   "date": "2026-12-04T18:45:15+00:00",
+   "extrait": "Ex-Trump adviser John Bolton was sentenced to six months in prison Friday after pleading guilty to one count of retaining classified information for a book earlier this year. CBS News' Katrina…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "d6bd425aa454",
+   "titre": "Deux ans après sa terrible chute, Cyprien Sarrazin se fait peur pour son retour et abandonne la descente de Beaver Creek",
+   "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/deux-ans-apres-sa-terrible-chute-cyprien-sarrazin-se-fait-peur-pour-son-retour-et-abandonne-la-descente-de-beaver-creek_8313003.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T18:44:33+00:00",
+   "extrait": "Le skieur français de 32 ans a effectué son retour à la compétition, vendredi, aux Etats-Unis, sur la première descente de la saison de Coupe du monde, qu'il n'a pas terminé, après avoir évité de…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "158392e4fa07",
+   "titre": "Leaflets demanding free elections dropped over Cuba, angering Havana",
+   "lien": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/",
+   "source": "CBS News",
+   "date": "2026-12-04T18:39:10+00:00",
+   "extrait": "Witnesses said they saw two planes flying over the Cuban capital as people and security officials gathered near the island's Capitol.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "4c48782c5d96",
+   "titre": "Fumer du cannabis est \"probablement cancérogène\", selon une étude de l'OMS",
+   "lien": "https://www.franceinfo.fr/sante/fumer-du-cannabis-est-probablement-cancerogene-selon-une-etude-de-l-oms_8315280.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T18:39:10+00:00",
+   "extrait": "Le cannabis fumé n'avait jusqu'à présent jamais fait l'objet d'une évaluation de son éventuel danger par le Centre international de recherche sur le cancer.",
+   "tags": [
+    "Santé"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "a68d5aafa4c8",
+   "titre": "Bolton sentenced to 6 months and supervised release",
+   "lien": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
+   "source": "CBS News",
+   "date": "2026-12-04T18:38:26+00:00",
+   "extrait": "John Bolton, a former Trump national security adviser, was sentenced Friday after pleading guilty to retaining classified information. Prosecutors had asked for a five-year prison term.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "cdb3a0cfbe62",
+   "titre": "Latest news on Nvidia as CBS News probe finds \"core\" partner is part-owned by China",
+   "lien": "https://www.cbsnews.com/video/latest-news-on-nvidia-as-cbs-news-probe-finds-core-partner-is-part-owned-by-china/",
+   "source": "CBS News",
+   "date": "2026-12-04T18:36:29+00:00",
+   "extrait": "One of Nvidia's self-described \"core strategic partners\" is partly owned by the Chinese government, has links to the Chinese military and works with four blacklisted Chinese entities, a CBS News…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "27c5d4d59ec1",
+   "titre": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "lien": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T18:34:47+00:00",
+   "extrait": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "dfe69008c70f",
+   "titre": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "lien": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T18:33:59+00:00",
+   "extrait": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+   "tags": [
+    "Économie",
+    "Tech"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "4be610c6db06",
+   "titre": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T18:30:17+00:00",
+   "extrait": "En novembre, le chômage a baissé outre-Atlantique pour s’établir à 4 %, malgré la destruction de 6 000 emplois, selon le bureau des statistiques du travail.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "a956565ecab1",
+   "titre": "Dans les Hautes-Alpes, une élection annulée à cause d’un deepfake",
+   "lien": "https://www.lemonde.fr/pixels/article/2026/12/04/dans-les-hautes-alpes-une-election-annulee-a-cause-d-un-deepfake_6818295_4408996.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T18:30:13+00:00",
+   "extrait": "Le Conseil d’Etat a jugé qu’une vidéo générée par l’intelligence artificielle avait fait basculer l’élection municipale dans la commune de Vars : moins en raison de sa nature que de la manière dont…",
+   "tags": [
+    "Politique",
+    "Justice",
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "9a8d47159362",
+   "titre": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+   "lien": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+   "source": "CBS News",
+   "date": "2026-12-04T18:29:50+00:00",
+   "extrait": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "57f1bb62975a",
+   "titre": "Understanding the NSA's quantum computing security warning",
+   "lien": "https://www.cbsnews.com/video/understanding-the-nsas-quantum-computing-security-warning/",
+   "source": "CBS News",
+   "date": "2026-12-04T18:28:59+00:00",
+   "extrait": "The National Security Agency advised stronger cybersecurity measures due to AI advances that could exploit weaknesses. Andrew Boyd, the former director of the CIA's Center for Cyber Intelligence and…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "77b03eeb317e",
+   "titre": "Le Parlement adopte une loi favorisant les \"réparations résilientes\" après une catastrophe naturelle",
+   "lien": "https://www.franceinfo.fr/politique/parlement-francais/le-parlement-adopte-une-loi-favorisant-les-reparations-resilientes-apres-une-catastrophe-naturelle_8315241.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T18:28:25+00:00",
+   "extrait": "\"Les indemnisations pourront financer des travaux plus résistants, au-delà du coût de la réparation à l'identique\", a détaillé le député PS Fabrice Barusseau, auteur du texte.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "cbe6a091e3bb",
+   "titre": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "lien": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T18:24:10+00:00",
+   "extrait": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "c3b92b8652ed",
    "titre": "Christine Lagarde élue présidente du Forum économique mondial",
    "lien": "https://www.franceinfo.fr/economie/davos/christine-lagarde-elue-presidente-du-forum-economique-mondial_8315262.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
-   "date": "2026-12-04T17:50:51+00:00",
+   "date": "2026-12-04T18:20:37+00:00",
    "extrait": "Le conseil d'administration a voté à l'unanimité en sa faveur pour lui proposer de prendre la présidence de l'organisation, a affirmé le Forum économique mondial.",
    "tags": [
     "Politique"
    ],
    "zone": "france"
+  },
+  {
+   "id": "21a6cb4d8951",
+   "titre": "Five killed in explosion at Russian nuclear centre, officials say",
+   "lien": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T18:19:52+00:00",
+   "extrait": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "343e1398f999",
+   "titre": "Guide dog program is using AI to train adorable puppies",
+   "lien": "https://www.cbsnews.com/video/this-guide-dog-program-is-using-ai-to-train-puppies/",
+   "source": "CBS News",
+   "date": "2026-12-04T18:18:58+00:00",
+   "extrait": "An AI tool is helping train city-ready guide dogs at Lighthouse Labs. CBS News' Anna Schecter has more on this.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "c1017519f0d4",
+   "titre": "Présidentielle 2027 : les candidats s’accordent sur le besoin d’une IA « souveraine », malgré quelques divergences",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T18:17:59+00:00",
+   "extrait": "Marine Le Pen, Bruno Retailleau, Gabriel Attal, Edouard Philippe et Raphaël Glucksmann ont débattu d’intelligence artificielle sur BFM-TV, vendredi 4 décembre, à l’occasion du rendez-vous Adopt AI…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "14f3e108cc92",
+   "titre": "Trois hommes mis en examen dans l'enquête sur Brixhub, un moteur de recherche illicite qui revend des données personnelles volées",
+   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-franceinfo-trois-hommes-mis-en-examen-dans-l-enquete-sur-brixhub-un-moteur-de-recherche-illicite-qui-revend-des-donnees-personnelles-volees_8315079.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T18:06:02+00:00",
+   "extrait": "Quatre hommes de 15 à 21 ans ont été interpellés fin novembre. Le site prétend détenir des données personnelles de plusieurs millions de personnes, généralement issues de piratages, ce qui rend son…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "0385d7123c5c",
+   "titre": "Rabbi explains the deep meaning behind Hanukkah, the \"festival of lights\"",
+   "lien": "https://www.cbsnews.com/video/rabbi-explains-the-deeper-meaning-of-hanukkah/",
+   "source": "CBS News",
+   "date": "2026-12-04T18:04:21+00:00",
+   "extrait": "Rabbi Rick Jacobs explains the meaning and history behind Hanukkah.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "84d8adf70cca",
+   "titre": "Fanny J, la diva du zouk",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/l%C3%A9gendes-urbaines/20261204-fanny-j-la-diva-du-zouk",
+   "source": "France 24",
+   "date": "2026-12-04T18:00:42+00:00",
+   "extrait": "Rendez-vous avec la chanteuse guyanaise Fanny J, à l'occasion de l'annonce de son concert à la Plénitude Arena de Paris qui réunira 40 000 personnes le 12 novembre 2027. Reine incontestée du zouk…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "cd260c4475e5",
+   "titre": "« Nous ferons le ménage dans le corps préfectoral » : tensions entre LFI et les préfets après l’interdiction d’une conférence du député Raphaël Arnault",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/04/nous-ferons-le-menage-dans-le-corps-prefectoral-tensions-entre-lfi-et-les-prefets-apres-l-interdiction-d-une-conference-du-depute-raphael-arnault_6818290_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T18:00:03+00:00",
+   "extrait": "Des membres de la préfectorale sont sortis de leur traditionnelle réserve pour dénoncer des propos de l’élu « insoumis » de Seine-Saint-Denis Thomas Portes contre le préfet des Hauts-de-Seine…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "53b05ea99475",
+   "titre": "Andreas Malm, militant anticapitaliste et propalestinien, expulsé de France vers la Suède",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/04/andreas-malm-militant-anticapitaliste-et-pro-palestinien-expulse-de-france-vers-la-suede_6818289_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T17:58:13+00:00",
+   "extrait": "L’universitaire, interpellé et placé en retenue pour vérification de ses droits au séjour jeudi 3 décembre à Paris, « est dans l’avion qui le ramène en Suède », a fait savoir, vendredi, le ministre…",
+   "tags": [
+    "Politique",
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "4f550903c614",
+   "titre": "Ebola en RDC : la résistance communautaire envers la riposte reste forte à Beni",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261204-ebola-en-rdc-la-r%C3%A9sistance-communautaire-envers-la-riposte-reste-forte-%C3%A0-beni",
+   "source": "France 24",
+   "date": "2026-12-04T17:53:58+00:00",
+   "extrait": "🇨🇩 En RDC, Ebola continue de faire des ravages, avec plus de 6 000 morts. Dans l'Est du pays, les équipes médicales peinent à contenir l'épidémie. Alors qu'un nouveau vaccin est actuellement à…",
+   "tags": [
+    "Santé"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "32b688ce9176",
+   "titre": "Dernier souvenir, situation en France : la soeur de Pengo Bossio Wangi prend la parole sur France 24",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261204-dernier-souvenir-situation-en-france-soeur-pengo-bossio-wangi-prend-parole-france-24",
+   "source": "France 24",
+   "date": "2026-12-04T17:46:26+00:00",
+   "extrait": "Ritsia Brou, la soeur de Pengo Bossio Wangi, victime de l'attentat raciste de Trappes, était l'invitée de Nabia Makhloufi dans Autour du Monde. Elle s'est remémoré son dernier souvenir avec son…",
+   "tags": [],
+   "zone": "monde"
   },
   {
    "id": "86887f0c1fce",
@@ -80,41 +422,6 @@
    "zone": "france"
   },
   {
-   "id": "158392e4fa07",
-   "titre": "Leaflets demanding free elections dropped over Cuba, angering Havana",
-   "lien": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/",
-   "source": "CBS News",
-   "date": "2026-12-04T17:41:03+00:00",
-   "extrait": "Witnesses said they saw two planes flying over the Cuban capital as people and security officials gathered near the island's Capitol.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "9a8d47159362",
-   "titre": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
-   "lien": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-   "source": "CBS News",
-   "date": "2026-12-04T17:41:01+00:00",
-   "extrait": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "77b03eeb317e",
-   "titre": "Le Parlement adopte une loi favorisant les \"réparations résilientes\" après une catastrophe naturelle",
-   "lien": "https://www.franceinfo.fr/politique/parlement-francais/le-parlement-adopte-une-loi-favorisant-les-reparations-resilientes-apres-une-catastrophe-naturelle_8315241.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T17:40:42+00:00",
-   "extrait": "\"Les indemnisations pourront financer des travaux plus résistants, au-delà du coût de la réparation à l'identique\", a détaillé le député PS Fabrice Barusseau, auteur du texte.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
    "id": "b3cde01a09a0",
    "titre": "20 ans de France 24 : dans les coulisses des Observateurs",
    "lien": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261204-20-ans-de-france-24-dans-les-coulisses-des-observateurs",
@@ -151,18 +458,6 @@
    "zone": "usa"
   },
   {
-   "id": "27c5d4d59ec1",
-   "titre": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-   "lien": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T17:30:48+00:00",
-   "extrait": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
    "id": "4b62986eb1f6",
    "titre": "Le gouvernement lance le premier programme national de recherche sur la prévention en santé : « Nombre de maladies pourraient être évitées ou traitées plus tôt »",
    "lien": "https://www.lemonde.fr/sciences/article/2026/12/04/le-gouvernement-lance-le-premier-programme-national-de-recherche-sur-la-prevention-en-sante-nombre-de-maladies-pourraient-etre-evitees-ou-traitees-plus-tot_6818284_1650684.html",
@@ -188,18 +483,6 @@
     "Justice"
    ],
    "zone": "france"
-  },
-  {
-   "id": "cab107a684f7",
-   "titre": "Judge allows Kennedy Center to close for 2 years for repairs",
-   "lien": "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/",
-   "source": "CBS News",
-   "date": "2026-12-04T17:28:28+00:00",
-   "extrait": "The Kennedy Center's Board of Trustees had voted again in September to close the performing arts institution's main building for two years for repairs.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
   },
   {
    "id": "f5c703fd4666",
@@ -243,18 +526,6 @@
    "extrait": "While the federal minimum wage remains stuck at 2009 levels, some U.S. states, counties and cities are raising their baseline hourly pay in 2027.",
    "tags": [],
    "zone": "usa"
-  },
-  {
-   "id": "14f3e108cc92",
-   "titre": "Trois hommes mis en examen dans l'enquête sur Brixhub, un moteur de recherche illicite qui revend des données personnelles volées",
-   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-franceinfo-trois-hommes-mis-en-examen-dans-l-enquete-sur-brixhub-un-moteur-de-recherche-illicite-qui-revend-des-donnees-personnelles-volees_8315079.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T17:18:43+00:00",
-   "extrait": "Quatre hommes de 15 à 21 ans ont été interpellés fin novembre. Le site prétend détenir des données personnelles de plusieurs millions de personnes, généralement issues de piratages, ce qui rend son…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
   },
   {
    "id": "824d3251b38f",
@@ -367,19 +638,6 @@
    "extrait": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on…",
    "tags": [],
    "zone": "usa"
-  },
-  {
-   "id": "dfe69008c70f",
-   "titre": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-   "lien": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T17:01:21+00:00",
-   "extrait": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-   "tags": [
-    "Économie",
-    "Tech"
-   ],
-   "zone": "monde"
   },
   {
    "id": "9a7584aba5ec",
@@ -582,7 +840,7 @@
   },
   {
    "id": "4aa3b5bec4db",
-   "titre": "EN DIRECT, guerre en Ukraine : Paris et Londres appellent Moscou à mettre fin à ses « manœuvres dilatoires flagrantes » et à s’engager dans des discussions",
+   "titre": "EN DIRECT, guerre en Ukraine : Paris et Londres dénoncent une « manœuvre » de Moscou et appellent la Russie à s’engager sérieusement dans les négociations de paix",
    "lien": "https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-paris-et-londres-appellent-moscou-a-mettre-fin-a-ses-man-uvres-dilatoires-flagrantes-et-a-s-engager-dans-des-discussions_6816226_3210.html",
    "source": "Le Monde",
    "date": "2026-12-04T16:30:49+00:00",
@@ -652,7 +910,7 @@
    "titre": "Forensics student jailed for life for murder copying \"Dexter\" TV show",
    "lien": "https://www.cbsnews.com/news/dexter-murder-benjamin-day-maria-saceanu/",
    "source": "CBS News",
-   "date": "2026-12-04T16:16:37+00:00",
+   "date": "2026-12-04T16:16:00+00:00",
    "extrait": "British college student Benjamin Day was jailed for life for murdering Maria Saceanu in a scene emulating the TV series \"Dexter.\"",
    "tags": [],
    "zone": "usa"
@@ -682,18 +940,6 @@
    "zone": "usa"
   },
   {
-   "id": "cbe6a091e3bb",
-   "titre": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "lien": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T16:09:39+00:00",
-   "extrait": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
    "id": "f66574118ae8",
    "titre": "Russia slams Ukraine with fiery drone attacks",
    "lien": "https://www.cbsnews.com/video/russia-slams-ukraine-with-fiery-drone-attacks/",
@@ -702,18 +948,6 @@
    "extrait": "Another winter of war looms for Ukraine as Russia's war continues. Ramy Inocencio has the latest.",
    "tags": [
     "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "510634679c11",
-   "titre": "U.S. labor market unexpectedly shed 6,000 jobs in November",
-   "lien": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
-   "source": "CBS News",
-   "date": "2026-12-04T16:05:46+00:00",
-   "extrait": "The latest jobs report signals that employers may be starting to hit the brakes on hiring as they grapple with elevated interest rates and inflation.",
-   "tags": [
-    "Économie"
    ],
    "zone": "usa"
   },
@@ -768,6 +1002,16 @@
    "source": "Le Monde",
    "date": "2026-12-04T16:00:11+00:00",
    "extrait": "Mû par un devoir de transmission quant à la tradition musicale mandingue, le joueur de kora malien de 58 ans a attendu l’âge de la sagesse pour rendre hommage à feu son père, le griot Djelimady…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "9107b38f98e4",
+   "titre": "Bonjour, vous avez quinze nouvelles demi-sœurs : comment un test ADN a fait basculer des vies",
+   "lien": "https://www.lemonde.fr/intimites/article/2026/12/04/bonjour-vous-avez-quinze-nouvelles-demi-s-urs-comment-un-test-adn-a-fait-basculer-des-vies_6818269_6190330.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T16:00:00+00:00",
+   "extrait": "Dans un livre récit, la journaliste Bérangère Lepetit relate l’histoire de femmes qui ont appris avoir le même géniteur, un donneur inconnu. Qu’est-ce qu’une famille ? Comment faire la part entre…",
    "tags": [],
    "zone": "france"
   },
@@ -848,16 +1092,6 @@
     "Politique"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "21a6cb4d8951",
-   "titre": "Five killed in explosion at Russian nuclear centre, officials say",
-   "lien": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T15:41:38+00:00",
-   "extrait": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-   "tags": [],
-   "zone": "monde"
   },
   {
    "id": "e1b449dc6687",
@@ -2158,18 +2392,6 @@
    "zone": "france"
   },
   {
-   "id": "a68d5aafa4c8",
-   "titre": "John Bolton, Trump aide-turned-critic, faces sentencing today",
-   "lien": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
-   "source": "CBS News",
-   "date": "2026-12-04T11:00:01+00:00",
-   "extrait": "John Bolton, a former Trump national security adviser, will be sentenced Friday after pleading guilty to retaining classified information. Prosecutors are asking for a five-year prison term.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "31da097c2666",
    "titre": "Would filling space with orbital data centers ruin the night sky?",
    "lien": "https://www.cbsnews.com/news/orbital-data-centers-spacex-sky-costs/",
@@ -3232,218 +3454,6 @@
    "extrait": "Alors que l'hommage national aux victimes de l'attentat d'octobre 2026 se tient vendredi aux Invalides, l'unique policière municipale de La Verrière, Christelle, revient sur son intervention le jour…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "390e62d479b2",
-   "titre": "Allemagne : « L’AfD expose un programme éducatif et culturel explicitement basé sur un discours nazi de 1933 »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/04/allemagne-l-afd-expose-un-programme-educatif-et-culturel-explicitement-base-sur-un-discours-nazi-de-1933_6818189_3232.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T05:30:03+00:00",
-   "extrait": "Le philosophe Emmanuel Faye alerte, dans une tribune au « Monde », sur la politique culturelle que promeut, dans un nouveau livre, Hans-Thomas Tillschneider, tête pensante du parti d’extrême droite…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "6de3ff515d11",
-   "titre": "\"Mon plus grand regret, c'est de ne pas avoir réussi à mettre le trail au programme olympique\" : Edgar Grospiron dresse son bilan, trois mois après sa démission du Cojop",
-   "lien": "https://www.franceinfo.fr/les-jeux-olympiques/alpes-francaises-2030/entretien-mon-plus-grand-regret-c-est-de-ne-pas-avoir-reussi-a-mettre-le-trail-au-programme-olympique-edgar-grospiron-dresse-son-bilan-trois-mois-apres-sa-demission-du-cojop_8313093.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T05:30:02+00:00",
-   "extrait": "Le champion olympique de ski de bosses 1992 revient sur ses 18 mois à la tête du Cojop, trois mois après sa démission.",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "eb6382d0cc3b",
-   "titre": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-   "lien": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T05:10:30+00:00",
-   "extrait": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "334fa49faa1a",
-   "titre": "\"Alice\" : la première réalisatrice de l'histoire ressuscitée dans une captivante fresque sur les débuts du 7e art",
-   "lien": "https://www.franceinfo.fr/culture/series/alice-la-premiere-realisatrice-de-l-histoire-ressuscitee-dans-une-captivante-fresque-sur-les-debuts-du-7e-art_8311107.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T05:10:02+00:00",
-   "extrait": "Bérénice Bejo incarne Alice Guy dans une série qui retrace le destin hors du commun de cette pionnière du cinéma longtemps oubliée.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "2d5104e13597",
-   "titre": "Aux îles Shetland, en Ecosse, les marins déçus du Brexit dénoncent la perte de leurs zones de pêche ancestrales",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/aux-iles-shetland-en-ecosse-les-marins-decus-du-brexit-denoncent-la-perte-de-leurs-zones-de-peche-ancestrales_6818186_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T05:00:35+00:00",
-   "extrait": "L’archipel écossais comptait sur le Brexit pour reprendre le contrôle de ses eaux. Mais dix ans plus tard, les pêcheurs shetlandais se disent envahis par les navires français, espagnols et norvégiens.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "a9fccc95b63b",
-   "titre": "A la recherche de « Monsieur 027 », le figurant aux 660 films",
-   "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/04/a-la-recherche-de-monsieur-027-le-figurant-aux-660-films_6818185_4500055.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T05:00:32+00:00",
-   "extrait": "Fine moustache, cheveux lustrés et smoking… l’élégante silhouette apparaît dans des centaines de longs-métrages, entre 1929 et 1967. Dans un livre et un documentaire, Christophe Bier rend son…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "587f3ded8f71",
-   "titre": "Au gouvernement, le bilan très critiqué d’Aurore Bergé en matière de lutte contre le racisme",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/04/au-gouvernement-le-bilan-tres-critique-d-aurore-berge-en-matiere-de-lutte-contre-le-racisme_6818187_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T05:00:27+00:00",
-   "extrait": "Des acteurs du secteur reprochent à la ministre déléguée chargée de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations ses prises de position sur CNews, sa…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "5977bce1a93c",
-   "titre": "Comment la fonte de la banquise arctique affecte les rendements de blé en Europe",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/12/04/comment-la-fonte-de-la-banquise-arctique-affecte-les-rendements-de-ble-en-europe_6818183_1650684.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T05:00:20+00:00",
-   "extrait": "Une étude révèle comment le recul de la glace de mer de Barents à la fin de l’hiver est associé à une hausse très nette des récoltes de blé en Europe de l’Est, mais à leur légère baisse en Europe de…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "59f4f811f72f",
-   "titre": "Cumul d’activités : un agent du Samusocial de Marseille révoqué pour avoir exercé comme médium et masseur pour hommes",
-   "lien": "https://www.lemonde.fr/vie-au-travail/article/2026/12/04/cumul-d-activites-un-agent-du-samusocial-de-marseille-revoque-pour-avoir-exerce-comme-medium-et-masseur-pour-hommes_6818179_6768900.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T05:00:05+00:00",
-   "extrait": "Un fonctionnaire qui veut faire passer son activité de voyance pour une œuvre de l’esprit doit prouver qu’elle est « originale », juge le tribunal administratif. Cette décision rappelle que…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9f31aee91316",
-   "titre": "La chute de l’ambassadeur de France en Centrafrique, rattrapé par un scandale sexuel",
-   "lien": "https://www.lemonde.fr/afrique/article/2026/12/04/la-chute-de-l-ambassadeur-de-france-en-centrafrique-rattrape-par-un-scandale-sexuel_6818181_3212.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T05:00:04+00:00",
-   "extrait": "Bruno Foucher, diplomate chevronné, avait été épinglé dans « Le Canard enchaîné » pour avoir reçu des jeunes femmes dans sa résidence de l’ambassade de France à Bangui. Il a été rappelé à Paris et…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "22c1b12bff16",
-   "titre": "Investir dans les résidences étudiantes, seniors ou les Ehpad, un placement risqué et qui peut s’avérer peu rentable",
-   "lien": "https://www.lemonde.fr/argent/article/2026/12/04/investir-dans-les-residences-etudiantes-seniors-ou-les-ehpad-un-placement-risque-et-qui-peut-s-averer-peu-rentable_6818180_1657007.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T05:00:04+00:00",
-   "extrait": "Très dépendants de l’exploitant de la résidence, les investisseurs subissent souvent des baisses de loyer forcées qui diminuent l’intérêt de l’opération.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "bab105bccece",
-   "titre": "Pourquoi le résultat de l'appel d'offres de la Ligue 1 est un moment charnière pour le football français",
-   "lien": "https://www.franceinfo.fr/sports/foot/ligue-1/pourquoi-le-resultat-de-l-appel-d-offres-de-la-ligue-1-est-un-moment-charniere-pour-le-football-francais_8312604.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T05:00:03+00:00",
-   "extrait": "La décision sur l'appel d'offres concernant les droits TV de la Ligue 1 sur la période 2027-2032 est attendue pour 19 heures vendredi.",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "f6a2397a543a",
-   "titre": "\"Je ne vous dirai pas qui étaient mes monstres, ce n'est pas la peine d'insister\" : Jean-Pierre Jeunet de retour au cinéma avec \"Changer l'eau des fleurs\"",
-   "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/entretien-je-ne-vous-dirai-pas-qui-etaient-mes-monstres-ce-n-est-pas-la-peine-d-insister-jean-pierre-jeunet-de-retour-au-cinema-avec-changer-l-eau-des-fleurs_8310885.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T05:00:02+00:00",
-   "extrait": "Le réalisateur du \"Fabuleux Destin d'Amélie Poulain\" signe un nouveau film sur le deuil porté par Leïla Bekhti et Melvil Poupaud.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "1c8c0fe87439",
-   "titre": "\"On me répétait que ça ne marcherait jamais\" : on vous raconte la naissance en 1987 du Téléthon, qui a bien failli ne jamais voir le jour",
-   "lien": "https://www.franceinfo.fr/societe/telethon/on-me-repetait-que-ca-ne-marcherait-jamais-on-vous-raconte-la-naissance-en-1987-du-telethon-qui-a-bien-failli-ne-jamais-voir-le-jour_8310732.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T04:50:51+00:00",
-   "extrait": "Artistes, malades, bénévoles, chercheurs... Des milliers de personnes se mobilisent vendredi et samedi pour la 40e édition du Téléthon. L'occasion de revenir sur la genèse de l'événement, il y a 39…",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "f8244ee8a38a",
-   "titre": "Pengo Bossio Wangi, Samba Coulibaly… Qui sont les victimes de l'attentat raciste de Trappes et La Verrière, auxquelles Sébastien Lecornu rend hommage ?",
-   "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/pengo-bossio-wangi-samba-coulibaly-qui-sont-les-victimes-de-l-attentat-raciste-de-trappes-et-la-verriere-auxquelles-sebastien-lecornu-rend-hommage_8309586.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T04:49:00+00:00",
-   "extrait": "Le Parquet national antiterroriste recense trente victimes : un mort, sept blessés et 22 personnes qui n'ont pas été touchées physiquement, mais qui ont été visées par le tireur le 23 octobre, dans…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9b16ba94fadb",
-   "titre": "Comment la \"guerre des ponts\" entre la Russie et l'Ukraine secoue les stratégies des deux pays et le quotidien des habitants",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-la-guerre-des-ponts-entre-la-russie-et-l-ukraine-secoue-les-strategies-des-deux-pays-et-le-quotidien-des-habitants_8311197.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T04:43:02+00:00",
-   "extrait": "Les attaques contre ces infrastructures se sont multipliées ces derniers mois dans les deux pays. Les conséquences certaines dans l'acheminement du matériel militaire se doublent d'une inquiétude et…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "1ff5ba72741e",
-   "titre": "Jordan Bardella pris à partie par des manifestants à la Guadeloupe",
-   "lien": "https://www.lemonde.fr/outre-mer/article/2026/12/04/guadeloupe-des-manifestants-tentent-d-empecher-jordan-bardella-de-se-rendre-sur-un-plateau-de-television_6818178_1840826.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T04:41:21+00:00",
-   "extrait": "Près de 50 personnes, parmi lesquelles des militants de La France insoumise, ont encerclé, jeudi, les voitures du président du Rassemblement national et de son équipe, à Pointe-à-Pitre, alors qu’il…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "58a61b4d00be",
-   "titre": "« André Malraux, un ministre de la culture médiocre mais d’une brûlante actualité à cinq mois de la présidentielle »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/04/andre-malraux-un-ministre-de-la-culture-mediocre-mais-d-une-brulante-actualite-a-cinq-mois-de-la-presidentielle_6818177_3232.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T04:40:04+00:00",
-   "extrait": "Alors que l’on commémore les 50 ans de la mort d’André Malraux, il est utile de se retourner sur les ambitions du premier ministre de la culture de la Vᵉ République, qui souhaitait aider autant la…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "d191860275e4",
-   "titre": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-   "lien": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T04:38:48+00:00",
-   "extrait": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
-   "tags": [],
-   "zone": "monde"
   }
  ]
 }

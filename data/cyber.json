@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-04T18:05:39+00:00",
+ "maj": "2026-12-04T19:05:45+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "7697a23da5fa",
+   "titre": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "lien": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T18:09:49+00:00",
+   "extrait": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to…",
+   "tags": []
+  },
   {
    "id": "7609e1ac9654",
    "titre": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -3367,15 +3376,6 @@
    "tags": [
     "Fuite de données"
    ]
-  },
-  {
-   "id": "1f75de46df51",
-   "titre": "Police disrupt 57 illegal streaming services with 7.3 million visits",
-   "lien": "https://www.bleepingcomputer.com/news/security/police-disrupt-57-illegal-streaming-services-with-73-million-visits/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T15:10:10+00:00",
-   "extrait": "Law enforcement authorities from 11 countries have disrupted 57 illegal streaming services that operated hundreds of websites and drew over 7.3 million visits each year. [...]",
-   "tags": []
   }
  ]
 }
