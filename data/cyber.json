@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-04T11:05:39+00:00",
+ "maj": "2026-12-04T12:05:48+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,39 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "452af4b44305",
+   "titre": "L’UE sanctionne NoName057(16) et la Social Design Agency",
+   "lien": "https://www.zataz.com/lue-sanctionne-noname05716-et-la-social-design-agency/",
+   "source": "Zataz",
+   "date": "2026-12-04T11:50:03+00:00",
+   "extrait": "L’UE sanctionne NoName057(16), la Social Design Agency et 30 personnes pour cyberattaques et ingérences russes.",
+   "tags": []
+  },
+  {
+   "id": "6b07480ef2f1",
+   "titre": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "lien": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "source": "The Hacker News",
+   "date": "2026-12-04T11:36:14+00:00",
+   "extrait": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents'…",
+   "tags": [
+    "IA",
+    "Outil"
+   ]
+  },
+  {
+   "id": "2bfe74fb19d5",
+   "titre": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "lien": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "source": "The Hacker News",
+   "date": "2026-12-04T11:01:47+00:00",
+   "extrait": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing…",
+   "tags": [
+    "IA",
+    "Outil"
+   ]
+  },
   {
    "id": "05b2285dfdce",
    "titre": "Hackers now exploiting critical Veeam flaws patched in August",
@@ -3349,39 +3382,6 @@
    "source": "CERT-FR",
    "date": "2026-11-24T00:00:00+00:00",
    "extrait": "Une vulnérabilité a été découverte dans Google Chrome. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "6344e304c12b",
-   "titre": "Multiples vulnérabilités dans OpenSSL (24 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/",
-   "source": "CERT-FR",
-   "date": "2026-11-24T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "673a6532c42f",
-   "titre": "Vulnérabilité dans les produits F5 (24 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
-   "source": "CERT-FR",
-   "date": "2026-11-24T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans les produits F5. Elle permet à un attaquant de provoquer un déni de service à distance.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "1f9de0efb74d",
-   "titre": "Multiples vulnérabilités dans Traefik (24 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
-   "source": "CERT-FR",
-   "date": "2026-11-24T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement…",
    "tags": [
     "Faille"
    ]
