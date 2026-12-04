@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-04T12:05:48+00:00",
+ "maj": "2026-12-04T13:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,50 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "a2bf04cb1348",
+   "titre": "OpenEMR healthcare software bugs exploited for credential theft",
+   "lien": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T13:05:24+00:00",
+   "extrait": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "ffae6a2508c5",
+   "titre": "Fuite de données : le champagne piraté avant Noël ?",
+   "lien": "https://www.zataz.com/fuite-de-donnees-le-champagne-pirate-avant-noel/",
+   "source": "Zataz",
+   "date": "2026-12-04T12:45:03+00:00",
+   "extrait": "Chimera revendique une fuite de données de Champagne.fr avant Noël. La piste Angel_Batista reste à confirmer.",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "12df1c3fee21",
+   "titre": "BlackHatSect0r et DXQRTXX : la Belgique et le Canada dans le viseur",
+   "lien": "https://www.zataz.com/blackhatsect0r-et-dxqrtxx-la-belgique-et-le-canada-dans-le-viseur/",
+   "source": "Zataz",
+   "date": "2026-12-04T12:28:44+00:00",
+   "extrait": "BlackHatSect0r et DXQRTXX : plus d'un million de fiches revendiquées en Belgique et des systèmes industriels ciblés au Canada.",
+   "tags": []
+  },
+  {
+   "id": "ee7a72690946",
+   "titre": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "lien": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "source": "The Hacker News",
+   "date": "2026-12-04T12:02:04+00:00",
+   "extrait": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an…",
+   "tags": [
+    "Fuite de données",
+    "Malware",
+    "Outil"
+   ]
+  },
   {
    "id": "452af4b44305",
    "titre": "L’UE sanctionne NoName057(16) et la Social Design Agency",
@@ -3340,50 +3384,6 @@
     "Faille",
     "Fuite de données",
     "IA"
-   ]
-  },
-  {
-   "id": "ebab932d0fd8",
-   "titre": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
-   "source": "CERT-FR",
-   "date": "2026-11-24T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "72a3a11e06c0",
-   "titre": "Vulnérabilité dans Laravel (24 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/",
-   "source": "CERT-FR",
-   "date": "2026-11-24T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "025bf88ba5e1",
-   "titre": "Multiples vulnérabilités dans les produits Elastic (24 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
-   "source": "CERT-FR",
-   "date": "2026-11-24T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "07c1d6cc1c0d",
-   "titre": "Vulnérabilité dans Google Chrome (24 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
-   "source": "CERT-FR",
-   "date": "2026-11-24T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Google Chrome. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
-   "tags": [
-    "Faille"
    ]
   }
  ]
