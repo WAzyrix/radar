@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-04T19:05:45+00:00",
+ "maj": "2026-12-04T20:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "53cd409a3d55",
+   "titre": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "lien": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T19:18:19+00:00",
+   "extrait": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "7697a23da5fa",
    "titre": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
@@ -3362,17 +3375,6 @@
    "source": "BleepingComputer",
    "date": "2026-11-24T16:22:44+00:00",
    "extrait": "The European Commission, the European Union's main executive body, has confirmed that attackers breached its EU Academy online learning hub and stole the personal data of an undisclosed number of…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "5ba708d91b20",
-   "titre": "Hackers compromise Check Point Servers in 22 organizations",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T16:15:23+00:00",
-   "extrait": "Threat actors have exploited multiple vulnerabilities to compromise two dozen Check Point Security management servers in an ongoing campaign targeting 22 organizations. [...]",
    "tags": [
     "Fuite de données"
    ]
