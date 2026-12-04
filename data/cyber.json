@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-04T21:13:27+00:00",
+ "maj": "2026-12-04T22:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "524e2ebfc037",
+   "titre": "G.SKILL website hacked to distribute malware in software downloads",
+   "lien": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T21:56:42+00:00",
+   "extrait": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows…",
+   "tags": [
+    "Fuite de données",
+    "Malware",
+    "Windows"
+   ]
+  },
   {
    "id": "53cd409a3d55",
    "titre": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
@@ -3364,17 +3377,6 @@
    "source": "BleepingComputer",
    "date": "2026-11-24T16:30:19+00:00",
    "extrait": "The ShinyHunters extortion gang claims to have returned in posts on a new data leak site after a series of arrests over the past two months targeting alleged members. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "cad292c7e46b",
-   "titre": "European Commission confirms data theft in EU Academy breach",
-   "lien": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T16:22:44+00:00",
-   "extrait": "The European Commission, the European Union's main executive body, has confirmed that attackers breached its EU Academy online learning hub and stole the personal data of an undisclosed number of…",
    "tags": [
     "Fuite de données"
    ]
