@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-04T01:05:46+00:00",
+ "maj": "2026-12-04T02:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "c7c62d4ce62d",
+   "titre": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "lien": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T01:08:48+00:00",
+   "extrait": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+   "tags": [
+    "Fuite de données",
+    "IA",
+    "Outil"
+   ]
+  },
   {
    "id": "8d874a183ff4",
    "titre": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
@@ -3368,18 +3381,6 @@
    "extrait": "Microsoft is working to fix a long-standing Windows issue that has been causing significant audio quality drops for Bluetooth headphone users. [...]",
    "tags": [
     "Windows"
-   ]
-  },
-  {
-   "id": "cb673b121b80",
-   "titre": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
-   "lien": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-   "source": "The Hacker News",
-   "date": "2026-11-23T13:22:20+00:00",
-   "extrait": "A critical security flaw has been disclosed in the popular binary-parser library that could allow an attacker who controls parser definitions to execute arbitrary code. The vulnerability, tracked as…",
-   "tags": [
-    "CVE",
-    "Faille"
    ]
   }
  ]
