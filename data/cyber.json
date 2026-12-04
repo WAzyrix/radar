@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-04T16:05:40+00:00",
+ "maj": "2026-12-04T17:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "7609e1ac9654",
+   "titre": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "lien": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "source": "The Hacker News",
+   "date": "2026-12-04T16:16:11+00:00",
+   "extrait": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities…",
+   "tags": [
+    "Fuite de données",
+    "Malware"
+   ]
+  },
   {
    "id": "d6490d0fccd4",
    "titre": "Cyber actualités ZATAZ de la semaine",
@@ -3364,18 +3376,6 @@
    "date": "2026-11-24T15:10:10+00:00",
    "extrait": "Law enforcement authorities from 11 countries have disrupted 57 illegal streaming services that operated hundreds of websites and drew over 7.3 million visits each year. [...]",
    "tags": []
-  },
-  {
-   "id": "a903b208e0b0",
-   "titre": "From Vulnerability Noise to Resilience: Rethinking Security in the AI Era",
-   "lien": "https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T15:01:11+00:00",
-   "extrait": "AI-driven development is adding complexity to software supply chains, leaving security teams overwhelmed by vulnerabilities that may pose little actual risk. RapidFort explains how runtime…",
-   "tags": [
-    "Faille",
-    "IA"
-   ]
   }
  ]
 }
