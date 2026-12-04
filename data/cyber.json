@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-04T15:05:40+00:00",
+ "maj": "2026-12-04T16:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,24 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "d6490d0fccd4",
+   "titre": "Cyber actualités ZATAZ de la semaine",
+   "lien": "https://www.zataz.com/cyber-actualites-zataz-de-la-semaine/",
+   "source": "Zataz",
+   "date": "2026-12-04T15:55:37+00:00",
+   "extrait": "Actus de la semaine : De la BRED au Comité Champagne, en passant par un CHU, plusieurs cyberattaques ont exposé des données bancaires, médicales ou professionnelles.",
+   "tags": []
+  },
+  {
+   "id": "2a72b993c877",
+   "titre": "Chiffrement post-quantique : pourquoi accélérer ?",
+   "lien": "https://www.zataz.com/chiffrement-post-quantique-pourquoi-accelerer/",
+   "source": "Zataz",
+   "date": "2026-12-04T15:28:48+00:00",
+   "extrait": "Il y a une dizaine d’années, j’évoquais sur ZATAZ l’avenir du chiffrement bancaire. Aujourd’hui, la NSA et huit géants de la tech pressent les organisations d’accélérer leur transition. Le 2…",
+   "tags": []
+  },
   {
    "id": "23bfdd1f01f9",
    "titre": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
@@ -3357,32 +3375,6 @@
    "tags": [
     "Faille",
     "IA"
-   ]
-  },
-  {
-   "id": "230a967c24e6",
-   "titre": "McDonald's Japan data breach exposes customer location information",
-   "lien": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T14:09:37+00:00",
-   "extrait": "McDonald's Japan, the fast-food giant's Japanese subsidiary, has disclosed a data breach after attackers accessed a database containing sensitive information for users of the company's official…",
-   "tags": [
-    "Fuite de données",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "e94ac3e9d520",
-   "titre": "New Shirudo tool uses AI to shield unpatched Linux systems from exploits",
-   "lien": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T13:34:23+00:00",
-   "extrait": "OpenAI and Cisco launched an open-source Linux security tool named Shirudo that deploys temporary runtime protections to block vulnerability exploitation while administrators prepare and roll out…",
-   "tags": [
-    "Faille",
-    "IA",
-    "Outil",
-    "Linux"
    ]
   }
  ]

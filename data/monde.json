@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-04T15:05:40+00:00",
+ "maj": "2026-12-04T16:05:40+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,8 +19,378 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "France 24"
+ ],
  "articles": [
+  {
+   "id": "510634679c11",
+   "titre": "U.S. labor market unexpectedly shed 6,000 jobs in November",
+   "lien": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
+   "source": "CBS News",
+   "date": "2026-12-04T16:05:46+00:00",
+   "extrait": "The latest jobs report signals that employers may be starting to hit the brakes on hiring as they grapple with elevated interest rates and inflation.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "83827c299216",
+   "titre": "Forensics student jailed for life for murder copying \"Dexter\" TV show",
+   "lien": "https://www.cbsnews.com/news/dexter-murder-benjamin-day-maria-saceanu/",
+   "source": "CBS News",
+   "date": "2026-12-04T16:04:58+00:00",
+   "extrait": "British college student Benjamin Day was jailed for life for murdering Maria Saceanu in a scene emulating the TV series \"Dexter.\"",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "c2d1d446d2c3",
+   "titre": "Massive storm moves east after causing flash floods",
+   "lien": "https://www.cbsnews.com/video/massive-storm-moves-east-after-causing-flash-floods/",
+   "source": "CBS News",
+   "date": "2026-12-04T16:03:00+00:00",
+   "extrait": "Two massive storm systems are pummeling the South and Southwest. Jason Allen and Rob Marciano have more.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f63757020296",
+   "titre": "ICE weakened training protocols as it ramped up hiring, report finds",
+   "lien": "https://www.cbsnews.com/news/ice-weakened-training-requirements-new-recruits/",
+   "source": "CBS News",
+   "date": "2026-12-04T16:01:00+00:00",
+   "extrait": "ICE slashed training for thousands of newly hired deportation officers as it expanded its workforce, according to a federal watchdog report.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "f5c703fd4666",
+   "titre": "This week on \"Sunday Morning\" (Dec. 6)",
+   "lien": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/",
+   "source": "CBS News",
+   "date": "2026-12-04T16:00:35+00:00",
+   "extrait": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "6b7a1e7acd91",
+   "titre": "China surpasses U.S. in military equipment spending, report says",
+   "lien": "https://www.cbsnews.com/news/china-military-spending-report/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:57:21+00:00",
+   "extrait": "China's annual spending on military equipment has outstripped America's, a new report from a Washington, D.C.-based defense consultancy says.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "9a8d47159362",
+   "titre": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+   "lien": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:56:41+00:00",
+   "extrait": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "815c8fe80e1d",
+   "titre": "En grève jusqu'en février, les pompiers professionnels manifestent devant les préfectures",
+   "lien": "https://www.franceinfo.fr/societe/mobilisation-des-pompiers/en-greve-jusqu-en-fevrier-les-pompiers-professionnels-manifestent-devant-les-prefectures_8314833.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T15:56:07+00:00",
+   "extrait": "Ils réclament des améliorations de leurs conditions de travail et davantage de moyens, notamment un financement pérenne des services départementaux d'incendie et de secours (Sdis).",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "a81770506aa5",
+   "titre": "Nvidia \"core strategic partner\" has links to Chinese military",
+   "lien": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:50:38+00:00",
+   "extrait": "Nvidia \"core\" partner works with four blacklisted Chinese entities, a CBS News investigation reveals.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "01915050bf40",
+   "titre": "On a retracé l'itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T15:50:03+00:00",
+   "extrait": "La diffusion d'une fausse conversation téléphonique entre Emmanuel Macron et le Premier ministre britannique Andy Burnham provoque de vives tensions diplomatiques entre Paris, Londres et Moscou…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "8d39510f33eb",
+   "titre": "Wife seeks details after husband went overboard on cruise",
+   "lien": "https://www.cbsnews.com/news/leo-conlon-royal-caribbean-cruise-overboard/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:49:05+00:00",
+   "extrait": "Leo Conlon, 40, was a firefighter on an anniversary trip with his wife, their two children and extended family when he went overboard.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "d2bbbde29d07",
+   "titre": "5 major takeaways from Jensen Huang's Senate testimony",
+   "lien": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:46:29+00:00",
+   "extrait": "Some lawmakers bluntly accused Jensen Huang of lying about Nvidia's chip sales in China, while others questioned his relationship with Alice Huang.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "cc13e028a7bc",
+   "titre": "GameStop auction of $14,000 gaming vault hits $100M",
+   "lien": "https://www.cbsnews.com/news/gamestop-game-informer-vault-ebay-auction/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:46:19+00:00",
+   "extrait": "According to GameStop, the collection includes vintage video games, consoles, life-size character statues, memorabilia and more.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "7b8fa32365a6",
+   "titre": "Bartabas et son cheval Tzar, un pas de deux intime sur la pointe des sabots",
+   "lien": "https://www.lemonde.fr/culture/article/2026/12/04/bartabas-et-son-cheval-tzar-un-pas-de-deux-intime-sur-la-pointe-des-sabots_6818264_3246.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T15:45:06+00:00",
+   "extrait": "Dans la nouvelle pièce, « Tombeau pour un cheval d’orgueil », le cavalier et sa monture offrent un corps-à-corps qui résonne comme une conversation, une confidence.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "65e1c701a061",
+   "titre": "Violences dans le périscolaire à Paris : 281 animateurs ont été suspendus depuis début 2026, dont 108 pour suspicions de faits sexuels",
+   "lien": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/violences-dans-le-periscolaire-a-paris-281-animateurs-ont-ete-suspendus-depuis-debut-2026-dont-108-pour-suspicions-de-faits-sexuels_8314968.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T15:43:49+00:00",
+   "extrait": "Le précédent bilan, à la fin août, faisait état de 195 suspensions dont 74 pour violences sexuelles, a rappelé, lors d'une conférence de presse, le maire de la capitale.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "99a3d260fcb5",
+   "titre": "ICE reduced training requirements for new agents during immigration crackdown, watchdog claims",
+   "lien": "https://www.cbsnews.com/video/ice-reduced-training-requirements-for-new-agents-during-immigration-crackdown-watchdog-claims/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:43:42+00:00",
+   "extrait": "Investigators say that new recruits at U.S. Immigration and Customs Enforcement received less training, affecting their readiness during President Trump's immigration crackdown. CBS News' Nicole…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "21a6cb4d8951",
+   "titre": "Five killed in explosion at Russian nuclear centre, officials say",
+   "lien": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T15:41:38+00:00",
+   "extrait": "Emergency officials say there is \"no threat\" after the incident at a nuclear research and development facility.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "e1b449dc6687",
+   "titre": "Family demands answers after firefighter dad disappears during cruise",
+   "lien": "https://www.cbsnews.com/video/family-demands-answers-after-firefighter-dad-disappears-during-cruise/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:39:52+00:00",
+   "extrait": "A family is demanding to see security footage after they were told Leo Conlon, 40, had fallen off the cruise ship he and his family were vacationing on.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "d7bbeeee0796",
+   "titre": "Huge miss in latest jobs report",
+   "lien": "https://www.cbsnews.com/video/huge-miss-in-latest-jobs-report/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:38:08+00:00",
+   "extrait": "The latest jobs report shows the U.S. shed 6,000 in November, a surprising result following a prediction that 90,000 new jobs would be added. CBS News' Jill Schlesinger has more.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "8b13e6ad2c0d",
+   "titre": "Les Européens vont renforcer les sanctions contre la \"flotte fantôme\" russe",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-europeens-vont-renforcer-les-sanctions-contre-la-flotte-fantome-russe_8314713.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T15:37:14+00:00",
+   "extrait": "Grâce à des navires étrangers, Moscou réussit à contourner les embargos occidentaux sur l'achat de son pétrole. Et finance ainsi l'effort de guerre en Ukraine.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "6016a79dcb59",
+   "titre": "En « colère », les pompiers professionnels manifestent devant les préfectures",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/04/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures_6818261_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T15:37:11+00:00",
+   "extrait": "Estimant que le gouvernement n’a pas répondu à leurs revendications, les pompiers professionnels ont participé à une nouvelle journée de mobilisation. Ils réclament des améliorations de leurs…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "2c48b400b8d2",
+   "titre": "Bipartisan outrage over Jensen Huang may sway Trump's support",
+   "lien": "https://www.cbsnews.com/video/bipartisan-outrage-over-jensen-huang-may-sway-trumps-support/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:34:44+00:00",
+   "extrait": "Senators grilled Nvidia CEO Jensen Huang in a public hearing, asking him how his company's chips were smuggled to China. Jo Ling Kent and Ed O'Keefe have more.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "0fbcb9dbb546",
+   "titre": "Remembering Oscar-winning actor Michael Caine",
+   "lien": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+   "source": "NPR",
+   "date": "2026-12-04T15:33:28+00:00",
+   "extrait": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including Alfie, The Ipcress File and The Dark Knight Batman films. Originally broadcast in 1992 and 2010.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "59193e995b8e",
+   "titre": "Woman detained by ICE with dad at Seattle airport: \"I was terrified\"",
+   "lien": "https://www.cbsnews.com/news/woman-detained-ice-seattle-airport-caught-on-video-i-was-terrified/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:32:08+00:00",
+   "extrait": "The woman said her family had noticed that two men in regular clothes appeared to be tailing them through the terminal but had no idea who they were.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "a3923e507025",
+   "titre": "SpaceX launches 2 Canadian Earth observation satellites",
+   "lien": "https://www.cbsnews.com/news/spacex-launch-satellites-canadian-earth-observation-stations/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:29:04+00:00",
+   "extrait": "The MDA Space \"Chorus\" satellites, working with another already in orbit, will monitor environmental change and human activity on land and sea.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "ddb6d7fd9a83",
+   "titre": "Eye Opener: Jensen Huang testifies before Senate committee",
+   "lien": "https://www.cbsnews.com/video/eye-opener-jensen-huang-testifies-before-senate-committee/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:26:55+00:00",
+   "extrait": "Jensen Huang testified in a public Senate hearing, plus a monster storm is moving east. All that and all that matters in today's Eye Opener.",
+   "tags": [
+    "Politique",
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "e04bde5cbe87",
+   "titre": "\"J'espère que tu vas bien\" : les utilisateurs de Spotify recherchent leurs \"jumeaux musicaux\" ukrainiens et s'inquiètent pour leur sécurité",
+   "lien": "https://www.franceinfo.fr/culture/musique/j-espere-que-tu-vas-bien-les-utilisateurs-de-spotify-recherchent-leurs-jumeaux-musicaux-ukrainiens-et-s-inquietent-pour-leur-securite_8314875.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T15:24:00+00:00",
+   "extrait": "Le \"Wrapped 2026\" de la plateforme de streaming musical Spotify propose une nouvelle fonctionnalité, celle de découvrir son \"jumeau musical\". Dans cet article, le média public ukrainien Suspilne…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "5a534ad28904",
+   "titre": "The 5 best checking accounts of December 2026",
+   "lien": "https://www.cbsnews.com/moneywatch/banking/checking-accounts/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:23:16+00:00",
+   "extrait": "The best checking accounts offer bonuses, competitive rates and low fees. These are some the best options available.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "1d8805cbc4e1",
+   "titre": "Woman said her firefighter husband took his own life. Then she was charged with his death.",
+   "lien": "https://www.cbsnews.com/video/woman-said-her-firefighter-husband-took-his-own-life-then-she-was-charged-with-his-death/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:17:05+00:00",
+   "extrait": "A firefighter's wife said he took his own life, so officials honed in on the evidence. Erin Moriarty has more on this \"48 Hours\" case.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "b884d1e3a841",
+   "titre": "Iran claims sea mines struck oil tankers in Strait of Hormuz",
+   "lien": "https://www.cbsnews.com/video/iran-claims-sea-mines-struck-oil-tankers-in-strait-of-hormuz-causing-fires/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:10:05+00:00",
+   "extrait": "Iran is claiming a series of attacks on oil tankers in the Strait of Hormuz. Retired U.S. Navy Vice Admiral Robert Murrett joins with more insight.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "81db2f92a568",
+   "titre": "Au GIEC, le blocage reste total sur le calendrier de publication des rapports phares sur le réchauffement climatique",
+   "lien": "https://www.lemonde.fr/planete/article/2026/12/04/au-giec-le-blocage-reste-total-sur-le-calendrier-de-publication-des-rapports-phares-sur-le-rechauffement-climatique_6818259_3244.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T15:08:37+00:00",
+   "extrait": "Réunis lors d’une session extraordinaire, les pays membres de cet organe onusien sont parvenus à adopter, vendredi 4 décembre, un budget permettant la poursuite des activités du groupe d’experts au…",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "cbe6a091e3bb",
+   "titre": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "lien": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T15:08:12+00:00",
+   "extrait": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "16c04abb39b3",
+   "titre": "High-yield savings accounts: Best rates and top picks of December 2026",
+   "lien": "https://www.cbsnews.com/moneywatch/banking/best-high-yield-savings-account/",
+   "source": "CBS News",
+   "date": "2026-12-04T15:06:00+00:00",
+   "extrait": "Today's high-yield savings accounts offer hefty returns on your deposits. Here's where your money belongs now.",
+   "tags": [],
+   "zone": "usa"
+  },
   {
    "id": "6a67300dcb1e",
    "titre": "Russian officials say fire at nuclear research facility kills 5",
@@ -28,6 +398,50 @@
    "source": "CBS News",
    "date": "2026-12-04T15:03:17+00:00",
    "extrait": "Russian authorities say \"an emergency occurred,\" causing a deadly fire at a secretive nuclear facility that developed the Soviet Union's first atomic bomb.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "cae4b8694b72",
+   "titre": "Génocide des Rohingya : « Pour la Cour internationale de justice, une menace armée ou terroriste “n’exclut pas” l’intention génocidaire »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/04/genocide-des-rohingya-pour-la-cour-internationale-de-justice-une-menace-armee-ou-terroriste-n-exclut-pas-l-intention-genocidaire_6818257_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T15:00:08+00:00",
+   "extrait": "En reconnaissant la Birmanie coupable d’un génocide, la CIJ a rendu un arrêt qui pourra appuyer les incriminations envers Israël dans la guerre menée contre le Hamas dans la bande de Gaza…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "9258767a0126",
+   "titre": "Les « entreprises de l’arrière » profitent de la montée en cadence de l’industrie de la défense",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/les-entreprises-de-l-arriere-profitent-de-la-montee-en-cadence-de-l-industrie-de-la-defense_6818258_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T15:00:05+00:00",
+   "extrait": "Logistique, distribution, outillage… de nombreux secteurs voient leur activité augmenter sous l’effet de la hausse des commandes d’armements. Certains produits, d’apparence anodine, deviennent même…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "30e89647b2de",
+   "titre": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "lien": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T14:59:42+00:00",
+   "extrait": "Economists had expected the economy to add 90,000 in the month.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "12fa2ad7a282",
+   "titre": "Key takeaways from Jensen Huang's Nvidia hearing that infuriated lawmakers",
+   "lien": "https://www.cbsnews.com/video/key-takeaways-from-jensen-huangs-nvidia-hearing-that-infuriated-lawmakers/",
+   "source": "CBS News",
+   "date": "2026-12-04T14:59:17+00:00",
+   "extrait": "Nvidia CEO Jensen Huang's testimony was contradictory at times and appeared to frustrate Republican and Democratic lawmakers on Capitol Hill, CBS News' Jo Ling Kent and Ed O'Keefe report. Also…",
    "tags": [],
    "zone": "usa"
   },
@@ -66,6 +480,18 @@
    "zone": "usa"
   },
   {
+   "id": "4db57cad1eb4",
+   "titre": "Two people and dog rescued from fast moving floodwaters in Arizona",
+   "lien": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T14:52:51+00:00",
+   "extrait": "Video shows firefighters extending a ladder over the rushing floodwaters as the vehicles occupants escaped through the sunroof.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "c7d70bb8b940",
    "titre": "Ce que l'on sait de l'incendie qui a fait cinq morts sur un site nucléaire en Russie",
    "lien": "https://www.franceinfo.fr/monde/russie/ce-que-l-on-sait-de-l-incendie-qui-a-fait-cinq-morts-sur-un-site-nucleaire-en-russie_8313993.html#xtor=RSS-3-[lestitres]",
@@ -101,6 +527,18 @@
    "tags": [
     "Politique",
     "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "ba97bcd16fd7",
+   "titre": "Au Liban, de nouvelles manifestations du Hezbollah marquées par des échauffourées",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/04/au-liban-de-nouvelles-manifestations-du-hezbollah-marquees-par-des-echauffourees_6818255_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T14:48:06+00:00",
+   "extrait": "Le mouvement pro-iranien dénonce la décision du gouvernement de confier à la plus haute juridiction du pays une affaire de saisie d’une demi-tonne d’explosif lui appartenant.",
+   "tags": [
+    "Politique"
    ],
    "zone": "france"
   },
@@ -147,18 +585,6 @@
    "zone": "monde"
   },
   {
-   "id": "cbe6a091e3bb",
-   "titre": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "lien": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T14:36:12+00:00",
-   "extrait": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
    "id": "ad804550d316",
    "titre": "🎉 France 24 fête ses 20 ans cette semaine !",
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261204-%F0%9F%8E%89-france-24-f%C3%AAte-ses-20-ans-cette-semaine",
@@ -202,19 +628,6 @@
    "extrait": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
    "tags": [
     "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "9a8d47159362",
-   "titre": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
-   "lien": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-   "source": "CBS News",
-   "date": "2026-12-04T14:22:03+00:00",
-   "extrait": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-   "tags": [
-    "Politique",
-    "Conflits"
    ],
    "zone": "usa"
   },
@@ -284,18 +697,6 @@
     "Conflits"
    ],
    "zone": "france"
-  },
-  {
-   "id": "510634679c11",
-   "titre": "U.S. labor market unexpectedly shed 6,000 jobs in November",
-   "lien": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
-   "source": "CBS News",
-   "date": "2026-12-04T14:16:00+00:00",
-   "extrait": "The latest jobs report signals that employers may be starting to hit the brakes on hiring as they grapple with elevated interest rates and inflation.",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "usa"
   },
   {
    "id": "d1e859106a5b",
@@ -476,18 +877,8 @@
    "titre": "Why seniors should reconsider their life insurance options now",
    "lien": "https://www.cbsnews.com/news/life-insurance-for-seniors-why-reconsider-options-now/",
    "source": "CBS News",
-   "date": "2026-12-04T13:38:17+00:00",
+   "date": "2026-12-04T13:38:00+00:00",
    "extrait": "There are multiple reasons why seniors should reconsider their life insurance options right now. Here are three.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "b6c4dc541a71",
-   "titre": "What happens if your travel insurance claim is denied?",
-   "lien": "https://www.cbsnews.com/news/what-happens-if-your-travel-insurance-claim-is-denied/",
-   "source": "CBS News",
-   "date": "2026-12-04T13:37:30+00:00",
-   "extrait": "A denied travel insurance claim can be costly, but there may be ways to challenge the insurer's decision.",
    "tags": [],
    "zone": "usa"
   },
@@ -502,6 +893,16 @@
    "zone": "monde"
   },
   {
+   "id": "b6c4dc541a71",
+   "titre": "What happens if your travel insurance claim is denied?",
+   "lien": "https://www.cbsnews.com/news/what-happens-if-your-travel-insurance-claim-is-denied/",
+   "source": "CBS News",
+   "date": "2026-12-04T13:37:00+00:00",
+   "extrait": "A denied travel insurance claim can be costly, but there may be ways to challenge the insurer's decision.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
    "id": "df56cd95bd0b",
    "titre": "Malgré un nouveau record du monde de Léon Marchand, les Français prennent l'argent sur le relais 4x200 mètres nage libre aux Mondiaux en petit bassin",
    "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/malgre-un-nouveau-record-du-monde-de-leon-marchand-les-francais-prennent-l-argent-sur-le-relais-4x200-metres-nage-libre-aux-mondiaux-en-petit-bassin_8314239.html#xtor=RSS-3-[lestitres]",
@@ -510,6 +911,19 @@
    "extrait": "Le quadruple champion olympique, Maxime Grousset, Sauveur Cristofini et Roman Fuchs ont été seulement battus par les Américains, vendredi.",
    "tags": [
     "Sport"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "ed45ae54f3c4",
+   "titre": "Budget 2027 : David Amiel affirme qu’une loi spéciale serait « une catastrophe économique, sociale et financière »",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/04/budget-2027-david-amiel-affirme-qu-une-loi-speciale-serait-une-catastrophe-economique-sociale-et-financiere_6818246_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T13:36:07+00:00",
+   "extrait": "Le ministre chargé des comptes publics, David Amiel, soutien de Gabriel Attal, a également appelé à une coalition allant du centre gauche à la droite pour éviter un duel RN-LFI à l’élection…",
+   "tags": [
+    "Politique",
+    "Économie"
    ],
    "zone": "france"
   },
@@ -579,18 +993,20 @@
    "lien": "https://www.lemonde.fr/societe/article/2026/12/04/denis-jacob-ex-syndicaliste-policier-certains-policiers-ont-le-sentiment-qu-ils-sont-au-dessus-de-la-loi-et-qu-ils-peuvent-tout-se-permettre_6818245_3224.html",
    "source": "Le Monde",
    "date": "2026-12-04T13:30:05+00:00",
-   "extrait": "Cet ancien policier et responsable syndical estime que la radicalité des discours de l’extrême droite et de certains syndicats comme Alliance, qu’il a cofondé avant d’en partir, « dessert…",
+   "extrait": "Cet ancien policier et responsable syndical estime, dans un entretien au « Monde », que la radicalité des discours de l’extrême droite et de certains syndicats comme Alliance, qu’il a cofondé avant…",
    "tags": [],
    "zone": "france"
   },
   {
-   "id": "21a6cb4d8951",
-   "titre": "Five killed in explosives accident at Russian nuclear centre, officials say",
-   "lien": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "id": "b43160d56f3a",
+   "titre": "Wall Street to launch all-night share trading",
+   "lien": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-04T13:27:11+00:00",
-   "extrait": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov.",
-   "tags": [],
+   "date": "2026-12-04T13:26:00+00:00",
+   "extrait": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+   "tags": [
+    "Tech"
+   ],
    "zone": "monde"
   },
   {
@@ -615,11 +1031,11 @@
   },
   {
    "id": "6589f428eae9",
-   "titre": "EN DIRECT, guerre en Ukraine : les réactions diplomatiques après les affirmations de la Russie, qui soutient la « véracité » de la conversation Macron-Burnham, pourtant discréditée par des spécialistes de la désinformation",
+   "titre": "EN DIRECT, guerre en Ukraine : les réactions diplomatiques à la diffusion d’un échange entre Emmanuel Macron et Andy Burnham, qualifié de « faux grossier » par Paris et Londres",
    "lien": "https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-globalement-l-effet-drapeau-continue-a-operer-et-les-ukrainiens-restent-soudes-notre-reporter-de-retour-d-ukraine-repond-a-vos-questions_6816226_3210.html",
    "source": "Le Monde",
    "date": "2026-12-04T13:19:38+00:00",
-   "extrait": "« On ne voit pas comment négocier avec les Européens », a dit le porte-parole du Kremlin, en évoquant ce document, pourtant dénoncé comme un « faux grossier » par la France, le Royaume-Uni. Moscou a…",
+   "extrait": "Le Kremlin a dit ne pas croire aux démentis de Paris et de Londres, et « ne voit pas comment négocier » avec les Européens après sa diffusion. Malgré ses affirmations assurant que le document est «…",
    "tags": [
     "Politique",
     "Conflits"
@@ -808,18 +1224,6 @@
    "zone": "france"
   },
   {
-   "id": "d2bbbde29d07",
-   "titre": "5 major takeaways from Jensen Huang's Senate testimony",
-   "lien": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
-   "source": "CBS News",
-   "date": "2026-12-04T12:19:00+00:00",
-   "extrait": "Some lawmakers bluntly accused Jensen Huang of lying about Nvidia's chip sales in China, while others questioned his relationship with Alice Huang.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "cb055e503dd3",
    "titre": "Pas de médaille pour Mary-Ambre Moluh et Lysander Osman sur 50 m dos, Maxime Grousset envoie un message aux Mondiaux de natation en petit bassin",
    "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/pas-de-medaille-pour-mary-ambre-moluh-et-lysander-osman-sur-50-metres-dos-aux-mondiaux-de-natation-en-petit-bassin_8314197.html#xtor=RSS-3-[lestitres]",
@@ -931,6 +1335,16 @@
    "tags": [
     "Politique"
    ],
+   "zone": "usa"
+  },
+  {
+   "id": "d6f4689c7df7",
+   "titre": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+   "lien": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+   "source": "NPR",
+   "date": "2026-12-04T11:42:37+00:00",
+   "extrait": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
+   "tags": [],
    "zone": "usa"
   },
   {
@@ -3049,426 +3463,6 @@
     "Politique"
    ],
    "zone": "france"
-  },
-  {
-   "id": "36d118c14eba",
-   "titre": "NSA warns agencies to strengthen defenses amid AI, quantum computing threats",
-   "lien": "https://www.cbsnews.com/video/nsa-warns-agencies-to-strengthen-defenses-amid-ai-quantum-computing-threats/",
-   "source": "CBS News",
-   "date": "2026-12-03T21:06:46+00:00",
-   "extrait": "The National Security Agency is urging government agencies to strengthen their cybersecurity defenses amid AI advances that could expose encryption weaknesses. CBS News' Nicole Sganga reports.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "bdab7c0490cb",
-   "titre": "Le tableau « Boulevard vu d’en haut » de Caillebotte, trésor national, exposé au Musée d’Orsay",
-   "lien": "https://www.lemonde.fr/culture/article/2026/12/03/le-tableau-boulevard-vu-d-en-haut-de-caillebotte-tresor-national-expose-au-musee-d-orsay_6817950_3246.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T21:06:02+00:00",
-   "extrait": "Ce tableau a été acquis grâce au mécénat de la Société générale, car « cette œuvre fait écho » à l’histoire de la banque, qui a établi son siège en 1912 dans cet immeuble, a affirmé Slawomir Krupa…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "b6b03c65d8df",
-   "titre": "Présidentielle 2027 : le phénomène Lisnard siphonne la droite du Sud-Est",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-phenomene-lisnard-siphonne-la-droite-du-sud-est_6817948_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T21:04:54+00:00",
-   "extrait": "A Salon-de-Provence, dans les Bouches-du-Rhône, David Lisnard, maire de Cannes et candidat à l’élection présidentielle de 2027, a reçu le soutien d’une quarantaine de maires et a tenu une conférence…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "d11aaef266c4",
-   "titre": "Edouard Philippe écarte l'hypothèse d'un retrait de la présidentielle 2027",
-   "lien": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-03T21:02:59+00:00",
-   "extrait": "Malgré des sondages en baisse, la montée de David Lisnard dans les sondages et l'impatience de certains cadres d'Horizons, Édouard Philippe exclut de quitter la course à la présidentielle, a-t-il…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "1e63c4bb368a",
-   "titre": "Les crédits des Monuments nationaux vont augmenter jusqu'à 12 millions d'euros par an d'ici 2029 pour s'adapter au changement climatique",
-   "lien": "https://www.franceinfo.fr/environnement/crise-climatique/les-credits-des-monuments-nationaux-vont-augmenter-jusqu-a-12-millions-d-euros-par-an-d-ici-2029-pour-s-adapter-au-changement-climatique_8313300.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-03T20:45:51+00:00",
-   "extrait": "Montée des eaux, sécheresses ou encore les fissures menacent déjà l'ensemble des 110 sites gérés par l'institution des Monuments nationaux, révèle un rapport présenté jeudi par la présidente de…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "1cdbab26bb3c",
-   "titre": "NSA urges tech industry to prep for \"post-quantum\" security threats",
-   "lien": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/",
-   "source": "CBS News",
-   "date": "2026-12-03T20:34:00+00:00",
-   "extrait": "America's adversaries are already harvesting encrypted data to decrypt it once quantum computing becomes available, National Security Agency warns.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "c42a0ba2b7a6",
-   "titre": "Projet de loi de protection des enfants : la commission mixte paritaire entérine une imprescriptibilité des crimes sexuels",
-   "lien": "https://www.lemonde.fr/societe/article/2026/12/03/projet-de-loi-de-protection-des-enfants-la-commission-mixte-paritaire-enterine-une-imprescriptibilite-des-crimes-sexuels_6817947_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T20:30:04+00:00",
-   "extrait": "Sénateurs et députés se sont mis d’accord sur une version du texte sur la protection des enfants rendant imprescriptibles les crimes sexuels sur les mineurs. Le projet de loi étend par ailleurs le…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "1199d3f21d9f",
-   "titre": "Attentat de Trappes : les victimes refusent que le RN participe à l'hommage national",
-   "lien": "https://www.france24.com/fr/france/20261203-attentat-de-trappes-les-victimes-refusent-que-le-rn-participe-%C3%A0-l-hommage-national",
-   "source": "France 24",
-   "date": "2026-12-03T20:19:35+00:00",
-   "extrait": "Alors que le Rassemblement national doit être représenté par la présidente du groupe au Sénat, Edwige Diaz, et par le député Kévin Mauvieux, lors de l'hommage national qui sera rendu aux Invalides…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "1a3f427ba764",
-   "titre": "What to know about the bipartisan permitting reform law",
-   "lien": "https://www.cbsnews.com/news/baaja-bill-vote-permitting-reform-house/",
-   "source": "CBS News",
-   "date": "2026-12-03T20:16:15+00:00",
-   "extrait": "President Trump signed the bipartisan law — designed to speed up approvals for both renewable and fossil fuel projects — on Thursday, after it pitted unions and the clean energy industry against…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "a5fb7eaa37a0",
-   "titre": "Trump signs bipartisan bill aimed at boosting energy projects",
-   "lien": "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/",
-   "source": "CBS News",
-   "date": "2026-12-03T20:10:00+00:00",
-   "extrait": "The bipartisan legislation is the biggest overhaul in decades to the delay-plagued process for federal energy and infrastructure projects.",
-   "tags": [
-    "Politique",
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "16c04abb39b3",
-   "titre": "High-yield savings accounts: Best rates and top picks of December 2026",
-   "lien": "https://www.cbsnews.com/moneywatch/banking/best-high-yield-savings-account/",
-   "source": "CBS News",
-   "date": "2026-12-03T20:08:41+00:00",
-   "extrait": "Today's high-yield savings accounts offer hefty returns on your deposits. Here's where your money belongs now.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "6b36f6bf8a34",
-   "titre": "Présidentielle 2027 : des députés saisissent la justice après l’appel de Mathilde Panot aux jeunes à convaincre leurs grands-parents de voter pour Jean-Luc Mélenchon",
-   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-des-deputes-saisissent-la-justice-apres-l-appel-de-mathilde-panot-aux-jeunes-a-convaincre-leurs-grands-parents-de-voter-pour-jean-luc-melenchon_6817946_6205049.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T20:04:30+00:00",
-   "extrait": "Une quarantaine de députés du bloc central, de la droite et du groupe indépendant LIOT ont saisi la justice, estimant que les propos de Mme Panot pourraient relever d’une tentative d’influencer un…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "659ffa4a3326",
-   "titre": "Sénégal : deuil à Bargny, ville de départ des bateaux de migrants morts en mer",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261203-s%C3%A9n%C3%A9gal-deuil-%C3%A0-bargny-ville-de-d%C3%A9part-des-bateaux-de-migrants-morts-en-mer",
-   "source": "France 24",
-   "date": "2026-12-03T20:04:17+00:00",
-   "extrait": "Le drame pourrait être l'un des plus meurtriers de l'histoire récente de l'émigration sénégalaise. Une pirogue partie de Bargny, à une trentaine de kilomètres de Dakar, pour rejoindre l'Europe, a…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "56bacb5e6aec",
-   "titre": "Mayor of Mexican \"Hamptons\" arrested in extortion probe",
-   "lien": "https://www.cbsnews.com/news/mayors-mexico-arrested-extortion-operation-swarm/",
-   "source": "CBS News",
-   "date": "2026-12-03T19:59:03+00:00",
-   "extrait": "Among those arrested was Michelle Nunez, mayor of the tourist town of Valle de Bravo, a weekend retreat for the capital's elite.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "14dd023d1e57",
-   "titre": "Les Ecologistes obtiennent quatre succès à l’Assemblée nationale sur le cancer du sein, les réparations liées à l’esclavage, le pouvoir d’achat et l’indemnisation des dégâts de la sécheresse",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/03/les-ecologistes-obtiennent-quatre-succes-a-l-assemblee-nationale-sur-le-cancer-du-sein-les-reparations-liees-a-l-esclavage-le-pouvoir-d-achat-et-l-indemnisation-des-degats-de-la-secheresse_6817895_823449.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T19:57:13+00:00",
-   "extrait": "Les députés écologistes ont en revanche retirer deux de leur proposition à l’occasion de leur niche parlementaire en raison du risque d’obstruction, l’un visant à créer un congé climatique, et…",
-   "tags": [
-    "Politique",
-    "Économie",
-    "Santé"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9adab90f626e",
-   "titre": "Telegram announcing Pearl Harbor attack recovered 85 years later",
-   "lien": "https://www.cbsnews.com/news/pearl-harbor-telegram-alert-recovered-display-national-archives/",
-   "source": "CBS News",
-   "date": "2026-12-03T19:45:08+00:00",
-   "extrait": "The message sent from Pearl Harbor to Washington, D.C., is just nine words long and marked \"URGENT.\"",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "3d9382f065b0",
-   "titre": "Pourquoi Air France-KLM change de nom et devient Aravel Group",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/03/pourquoi-air-france-klm-change-de-nom-et-devient-aravel-group_6817945_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T19:45:07+00:00",
-   "extrait": "L’entreprise franco-néerlandaise a révélé, jeudi 3 décembre, la nouvelle appellation de sa holding de tête, qui fait référence à la mythique Caravelle et évoque l’« art du voyage » (« art of travel…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "c66029a61f98",
-   "titre": "Senate Banking Committee authorizes subpoena to Howard Lutnick",
-   "lien": "https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/",
-   "source": "CBS News",
-   "date": "2026-12-03T19:44:38+00:00",
-   "extrait": "Howard Lutnick is expected to appear before the committee on Dec. 17 to answer questions about Nvidia.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "84a6d8d19588",
-   "titre": "Nvidia's Huang grilled by senators at tense hearing on chip scandal",
-   "lien": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
-   "source": "CBS News",
-   "date": "2026-12-03T19:40:36+00:00",
-   "extrait": "Nvidia CEO Jensen Huang faced blistering questions from senators of both parties in his first public testimony about the scandal that has engulfed his company.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "41b787bd4299",
-   "titre": "Refus de mariage : fronde à l’Association des maires de France après le soutien de son président, David Lisnard, à Robert Ménard",
-   "lien": "https://www.lemonde.fr/societe/article/2026/12/03/refus-de-mariage-fronde-a-l-association-des-maires-de-france-apres-le-soutien-de-son-president-david-lisnard-a-robert-menard_6817943_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T19:36:57+00:00",
-   "extrait": "Le maire de Béziers a été condamné par la justice le 1ᵉʳ décembre pour avoir refusé de procéder à un mariage dans lequel un conjoint était en situation irrégulière. L’AMF a publié, sans concertation…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "5a534ad28904",
-   "titre": "The 5 best checking accounts of December 2026",
-   "lien": "https://www.cbsnews.com/moneywatch/banking/checking-accounts/",
-   "source": "CBS News",
-   "date": "2026-12-03T19:26:00+00:00",
-   "extrait": "The best checking accounts offer bonuses, competitive rates and low fees. These are some the best options available.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "b840d20fe3ae",
-   "titre": "Warren tears into Jensen Huang, says Congress will stop Nvidia from endangering national security",
-   "lien": "https://www.cbsnews.com/video/warren-tears-into-jensen-huang-says-congress-will-stop-nvidia-from-endangering-national-security/",
-   "source": "CBS News",
-   "date": "2026-12-03T19:17:15+00:00",
-   "extrait": "Sen. Elizabeth Warren had a fiery closing line of questioning during Jensen Huang's Senate Banking Committee hearing, vowing that Congress will stop Nvidia from \"endangering our national security.\"",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "238d935714d1",
-   "titre": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-   "lien": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-   "source": "NPR",
-   "date": "2026-12-03T19:17:02+00:00",
-   "extrait": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
-   "tags": [
-    "Politique",
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "f69c5ebe849c",
-   "titre": "Breaking down Jensen Huang's testimony about national security",
-   "lien": "https://www.cbsnews.com/video/breaking-down-jensen-huangs-testimony-about-national-security/",
-   "source": "CBS News",
-   "date": "2026-12-03T19:16:33+00:00",
-   "extrait": "Nvidia CEO Jensen Huang testified before the Senate Banking Committee on Thursday, facing questions about how his affair with an alleged Chinese spy may have impacted national security. CBS News'…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "79e6a29c5f8f",
-   "titre": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-   "lien": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-03T19:10:57+00:00",
-   "extrait": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "16763398c83e",
-   "titre": "Présidentielle 2027 : le ralliement de Bouamrane à Glucksmann, une portée plus symbolique qu’électorale",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-ralliement-de-bouamrane-a-glucksmann-une-portee-plus-symbolique-qu-electorale_6817942_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T19:00:09+00:00",
-   "extrait": "Le maire socialiste de Saint-Ouen (Seine-Saint-Denis), Karim Bouamrane, a retiré jeudi sa candidature à l’élection présidentielle pour soutenir le candidat social-démocrate.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "fb2844f5b13d",
-   "titre": "Comment Montpellier s’est imposée comme le laboratoire incontournable du jeu vidéo français, de « Rayman » à « Clair Obscur : Expedition 33 »",
-   "lien": "https://www.lemonde.fr/pixels/article/2026/12/03/comment-montpellier-s-est-imposee-comme-le-laboratoire-incontournable-du-jeu-video-francais-de-rayman-a-clair-obscur-expedition-33_6817941_4408996.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T19:00:09+00:00",
-   "extrait": "« Clair Obscur : Expedition 33 », « Stray » ou « Cairn »… Ces récents succès confirment que Montpellier est un bastion créatif du jeu vidéo tricolore. Une histoire née il y a trente ans avec «…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "f4464cd46c2f",
-   "titre": "En Birmanie, la junte militaire continue de mener des frappes aériennes sans « se soucier des dommages infligés aux populations civiles »",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/03/en-birmanie-la-junte-militaire-continue-de-mener-des-frappes-aeriennes-sans-se-soucier-des-dommages-infliges-aux-populations-civiles_6817940_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T19:00:09+00:00",
-   "extrait": "En dépit de sa condamnation par la Cour internationale de justice, qui reconnaît la responsabilité de l’Etat birman dans le génocide des Rohingya, le régime de Min Aung Hlaing poursuit sa campagne…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "240e1c148666",
-   "titre": "Frais de campagne du RN : Frédéric Chatillon et Axel Loustau, soupçonnés d’avoir gonflé des factures de leurs prestations, placés en garde à vue",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/03/frais-de-campagnes-du-rn-frederic-chatillon-et-axel-loustau-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations-places-en-garde-a-vue_6817939_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T18:57:42+00:00",
-   "extrait": "Les deux anciens amis néofascistes de Marine Le Pen sont soupçonnés d’avoir surfacturé leurs services d’impression au Rassemblement national, afin de maximiser la somme remboursée par l’Etat.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "7624e547ca3f",
-   "titre": "What to know as Nvidia CEO Jensen Huang wraps Senate testimony",
-   "lien": "https://www.cbsnews.com/video/what-to-know-as-jensen-huang-wraps-testimony-before-senate/",
-   "source": "CBS News",
-   "date": "2026-12-03T18:54:51+00:00",
-   "extrait": "Nvidia CEO Jensen Huang faced combative questioning from members of the Senate Banking Committee Thursday, with many portions of the hearing focused on his extramarital affair with Alice Huang, an…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "91ebe589a2fc",
-   "titre": "China seeks to regulate relationships between humans and robots",
-   "lien": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-03T18:53:03+00:00",
-   "extrait": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "b638fcffaad9",
-   "titre": "Best CD rates of December 2026: Up to 5.00% APY",
-   "lien": "https://www.cbsnews.com/moneywatch/banking/cd-rates/",
-   "source": "CBS News",
-   "date": "2026-12-03T18:51:00+00:00",
-   "extrait": "Want to open a CD account this month? These are the best interest rates to know right now.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "5256a530d38e",
-   "titre": "Ethiopia backs plans for Prime Minister Abiy to become president",
-   "lien": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-03T18:50:25+00:00",
-   "extrait": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "fb0e9c7dbefd",
-   "titre": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-   "lien": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-03T18:48:17+00:00",
-   "extrait": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "4356d76bf419",
-   "titre": "Niger : sanctions contre des sociétés pétrolières chinoises",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261203-niger-sanctions-contre-des-soci%C3%A9t%C3%A9s-p%C3%A9troli%C3%A8res-chinoises",
-   "source": "France 24",
-   "date": "2026-12-03T18:39:58+00:00",
-   "extrait": "🇳🇪 Niamey durcit le ton face aux entreprises chinoises du secteur pétrolier. Les autorités nigériennes ont annoncé une série de sanctions contre certaines d'entre elles. En cause, des relations…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "5a6291c66bf3",
-   "titre": "Watch: Senate authorizes subpoena for Lutnick to testify publicly",
-   "lien": "https://www.cbsnews.com/video/watch-senate-authorizes-subpoena-to-compel-lutnick-to-testify-publicly/",
-   "source": "CBS News",
-   "date": "2026-12-03T18:35:07+00:00",
-   "extrait": "The Senate Banking Committee on Thursday authorized a subpoena to compel Commerce Secretary Howard Lutnick to testify publicly about the Nvidia scandal in the event he doesn't appear before the…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "0dfe35677a19",
-   "titre": "Jensen Huang says Trump administration didn't offer protections from an SEC investigation",
-   "lien": "https://www.cbsnews.com/video/jensen-huang-says-trump-administration-didnt-offer-protection-from-an-sec-probe/",
-   "source": "CBS News",
-   "date": "2026-12-03T18:33:21+00:00",
-   "extrait": "Democratic Sen. Angela Alsobrooks of Maryland pressed Nvidia CEO Jensen Huang on whether the Trump administration offered any protections to him or his company against a U.S. Securities and Exchange…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
   }
  ]
 }
