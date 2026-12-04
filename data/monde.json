@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-04T09:05:39+00:00",
+ "maj": "2026-12-04T10:05:43+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,37 +22,229 @@
  "erreurs": [],
  "articles": [
   {
-   "id": "21a6cb4d8951",
-   "titre": "Five reported dead in serious incident at Russian nuclear centre",
-   "lien": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T09:00:43+00:00",
-   "extrait": "A key research facility in the closed town of Sarov has reported an accident, but local officials say there is no cause for concern.",
+   "id": "2aaba4c63f68",
+   "titre": "Un incendie sur un site nucléaire russe a fait cinq morts, selon les services de secours",
+   "lien": "https://www.franceinfo.fr/monde/russie/direct-incendie-sur-un-site-nucleaire-russe-l-incident-a-fait-cinq-morts-selon-les-services-de-secours_8313933.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T09:56:13+00:00",
+   "extrait": "Cet incident \"ne présente aucune menace pour la population ni pour l'environnement, et ses conséquences ont été éliminées\", a déclaré Rosatom.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "9abb1459938c",
+   "titre": "Hakimi Ballon d'Or africain, drame migratoire au Sénégal, 6 000 morts d'Ebola en RD Congo : l'hebdo Afrique",
+   "lien": "https://www.france24.com/fr/afrique/20261204-hakimi-ballon-d-or-africain-drame-migratoire-s%C3%A9n%C3%A9gal-6-000-morts-ebola-rd-congo-l-hebdo-afrique",
+   "source": "France 24",
+   "date": "2026-12-04T09:52:16+00:00",
+   "extrait": "",
    "tags": [],
    "zone": "monde"
   },
   {
+   "id": "34fe24a386ed",
+   "titre": "\"La décence aurait été de ne pas inviter\" les représentants du RN à l'hommage national, estime Grégory Abelli, directeur général de SOS Racisme",
+   "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/presence-du-rn-a-l-hommage-aux-victimes-de-l-attentat-raciste-de-trappes-la-decence-aurait-ete-de-ne-pas-les-inviter-estime-gregory-abelli-directeur-general-de-sos-racisme_8313972.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T09:51:23+00:00",
+   "extrait": "Invité de franceinfo vendredi 4 décembre, Grégory Abelli, directeur général de SOS Racisme, s'est exprimé sur la présence de représentants du Rassemblement national à l'hommage aux victimes de…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "5472bfe4c01b",
+   "titre": "Affaire Nvidia : Jensen Huang admet que des puces ont été exportées clandestinement",
+   "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261204-affaire-nvidia-jensen-huang-admet-puces-export%C3%A9es-clandestinement-chine-%C3%A9tats-unis-trump-congr%C3%A8s",
+   "source": "France 24",
+   "date": "2026-12-04T09:45:51+00:00",
+   "extrait": "Le fondateur de Nvidia, Jensen Huang, a été entendu jeudi par le Congrès américain après le scandale d'adultère et d'espionnage. Des élus démocrates et républicains l'ont accusé d'avoir compromis la…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "6a12ee39c72f",
+   "titre": "Un dispositif de sécurité \"extrêmement important\" déployé à Vannes pour garantir la tenue d'un banquet du Canon français et la liberté de manifester, annonce le préfet",
+   "lien": "https://www.franceinfo.fr/faits-divers/un-dispositif-de-securite-extremement-important-deploye-a-vannes-pour-garantir-la-tenue-d-un-banquet-du-canon-francais-et-la-liberte-de-manifester-annonce-le-prefet_8313981.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T09:43:46+00:00",
+   "extrait": "La manifestation sera autorisée uniquement sous forme de rassemblement \"statique\", à bonne distance du lieu du banquet, mais pas de défilé comme initialement demandé par les organisateurs.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "7b78df38aec6",
+   "titre": "Morning news brief",
+   "lien": "https://www.npr.org/2026/12/04/nx-s1-6060041/morning-news-brief",
+   "source": "NPR",
+   "date": "2026-12-04T09:42:53+00:00",
+   "extrait": "Nvidia CEO Jensen Huang faced extensive questions during a contentious Senate hearing, NSA warns AI labs have discovered a potential threat to encryption, fears grow that U.S.-Iran war is expanding.",
+   "tags": [
+    "Politique",
+    "Conflits",
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "5f8a4fe2c243",
-   "titre": "Attentat raciste de Trappes et La Verrière : suivez l'hommage national aux victimes présidé par Sébastien Lecornu",
+   "titre": "Hommage aux victimes de l'attentat de Trappes et La Verrière : \"Aimer la France oblige à regarder en face le racisme qui tue en France\", déclare Sébastien Lecornu",
    "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-suivez-la-ceremonie-d-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-presidee-par-sebastien-lecornu_8312757.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
-   "date": "2026-12-04T09:00:13+00:00",
-   "extrait": "La mère de Pengo Bossio Wangi, tué lors de l'attaque, doit s'exprimer au début de l'hommage, avant un discours de Sébastien Lecornu.",
+   "date": "2026-12-04T09:35:44+00:00",
+   "extrait": "Des décorations seront remises aux victimes et aux secouristes après le discours du Premier ministre.",
    "tags": [
-    "Conflits"
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "e573c36e631b",
+   "titre": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+   "lien": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T09:35:40+00:00",
+   "extrait": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "c6c93b245c9e",
+   "titre": "Une équipe de voleurs de marchandises démantelée, quatre personnes mises en examen en Île-de-France",
+   "lien": "https://www.franceinfo.fr/faits-divers/une-equipe-de-voleurs-de-marchandises-demantelee-quatre-personnes-mises-en-examen-en-ile-de-france_8313975.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T09:34:30+00:00",
+   "extrait": "Les malfaiteurs ont visé notamment des palettes de parfums et cosmétiques dans des entrepôts, pour un préjudice total de plus de 900 000 euros.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "4555bb2045f6",
+   "titre": "Liquidation de NovAsco, ex-Ascometal : 466 licenciés réclament à leur ex-actionnaire entre 20 000 et 40 000 euros de préjudice",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/liquidation-de-novasco-ex-ascometal-466-licencies-reclament-a-leur-ex-actionnaire-entre-20-000-et-40-000-euros-de-prejudice_6818207_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T09:30:09+00:00",
+   "extrait": "Licenciés il y a un an, 466 salariés de l’entreprise assignent en justice le fonds britannique qui les a abandonnés pour promesses non tenues, dans une démarche collective inédite. Ils espèrent que…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "319ca2873257",
+   "titre": "Budget 2027 : Sébastien Lecornu promet des « annonces importantes », lundi, pour répondre à la colère des lycéens et des étudiants",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-lundi-pour-repondre-a-la-colere-des-lyceens-et-etudiants_6818206_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T09:22:45+00:00",
+   "extrait": "Afin de tenter d’apaiser la mobilisation, le gouvernement avait déjà annoncé fin octobre la création de 20 000 places dans l’enseignement supérieur, le remplacement de Parcoursup et des créations de…",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "21a6cb4d8951",
+   "titre": "Five dead in serious incident at Russian nuclear centre, officials say",
+   "lien": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-04T09:21:24+00:00",
+   "extrait": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "fa9504089ea6",
+   "titre": "Joyeux anniversaire France 24 : vingt ans de reportages, d'analyses et de débats",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261204-joyeux-anniversaire-france-24-vingt-ans-de-reportages-d-analyses-et-de-d%C3%A9bats",
+   "source": "France 24",
+   "date": "2026-12-04T09:19:46+00:00",
+   "extrait": "France 24 fête ses vingt ans ! Depuis deux décennies, nos équipes vous informent aux quatre coins du monde, 24 heures sur 24, en quatre langues : français, anglais, arabe et espagnol. En vingt ans…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "6b66d758361a",
+   "titre": "Violences du 17 octobre : la commission d’enquête parlementaire fragilisée par les tensions politiques",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/04/violences-du-17-octobre-la-commission-d-enquete-parlementaire-fragilisee-par-les-tensions-politiques_6818205_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T09:16:33+00:00",
+   "extrait": "La présence des députés socialistes, écologistes, mais aussi du bloc central décroît au fil des semaines alors que les députés de LFI ont fait de cette commission un autre terrain d’affrontement…",
+   "tags": [
+    "Justice"
    ],
    "zone": "france"
   },
   {
    "id": "3a8a8da1605f",
-   "titre": "La France convoque à son tour le chargé d'affaires russe après les mesures de la Russie contre l'ambassadeur français, en lien avec la fuite d'un faux document",
+   "titre": "La France convoque à son tour le chargé d'affaires russe après les mesures de la Russie contre l'ambassadeur français",
    "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
-   "date": "2026-12-04T08:53:16+00:00",
-   "extrait": "La présidence française a qualifié de \"propagande russe\" ce document, qui prête à Emmanuel Macron l'intention de prolonger la guerre en Ukraine \"au moins jusqu'en 2029\".",
+   "date": "2026-12-04T09:10:40+00:00",
+   "extrait": "Le Kremlin s'est ému jeudi de la diffusion d'une prétendue transcription d'un échange entre Emmanuel Macron et Andy Burnham. L'Elysée a qualifié le document de \"faux grossier\".",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "cb65f32dbbc9",
+   "titre": "La dette est \"un mal français qui ne date pas des dix dernières années\" : Roland Lescure, ministre de l'Economie, dans les fauteuils rouges de \"Complément d'enquête\"",
+   "lien": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/video-dans-les-fauteuils-rouges-de-complement-d-enquete-roland-lescure-ministre-de-l-economie-et-des-finances_8313087.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T09:02:47+00:00",
+   "extrait": "Après son numéro du 3 décembre intitulé \"Dette : qui a coulé la France ?\", \"Complément d'enquête\" recevait l'actuel \"monsieur Dette\" du gouvernement, l'un des successeurs de Bruno Le Maire à Bercy…",
    "tags": [
     "Politique",
-    "Conflits"
+    "Économie",
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "912c4e352131",
+   "titre": "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T09:00:05+00:00",
+   "extrait": "La candidate du Rassemblement national prône en cas de victoire une sortie du commandement militaire intégré de l’Alliance atlantique, alors que son rival de La France insoumise se fixe toujours…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "59108abccb3e",
+   "titre": "Crans-Montana : faux en écriture ? Blanchiment d'argent ? Défaillance des contrôles de sécurité ? Les questions des responsabilités se posent un an après le drame",
+   "lien": "https://www.franceinfo.fr/replay-magazine/france-2/envoye-special/video-crans-montana-faux-en-ecriture-blanchiment-d-argent-defaillance-des-controles-de-securite-les-questions-des-responsabilites-se-posent-un-an-apres-le-drame_8312829.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T08:54:31+00:00",
+   "extrait": "Près d'un an après l'incendie de Crans-Montana, \"Envoyé spécial\" fait le point sur certaines questions posées par l'enquête visant les propriétaires du bar \"Le Constellation\", Jacques et Jessica…",
+   "tags": [
+    "Climat",
+    "Justice",
+    "Sport"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "4925da0fd246",
+   "titre": "\"Je pense qu'il y aura un certain vertige\", confie Ariane Mnouchkine avant de laisser en septembre la direction du Théâtre du Soleil à Simon Abkarian",
+   "lien": "https://www.franceinfo.fr/culture/spectacles/theatre/je-pense-qu-il-y-aura-un-certain-vertige-confie-ariane-mnouchkine-avant-de-laisser-en-septembre-la-direction-du-theatre-du-soleil-a-simon-abkarian_8313930.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T08:53:28+00:00",
+   "extrait": "\"Simon est un enfant de la maison. Il va être entouré d'une capitainerie de six personnes\", précise la metteuse en scène, vendredi sur France Inter.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "3f0c7064a2a0",
+   "titre": "Les modèles d'IA avancés pourraient craquer le cryptage de nos données bien plus tôt que prévu, alertent des agences américaines",
+   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-modeles-d-ia-avances-pourraient-craquer-le-cryptage-de-nos-donnees-bien-plus-tot-que-prevu-alertent-des-agences-americaines_8313852.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T08:52:11+00:00",
+   "extrait": "Des agences de sécurité nationale américaines, dont la NSA, ont lancé une alerte très inhabituelle sur les progrès de l’intelligence artificielle, qui pourrait mettre en danger nos données les plus…",
+   "tags": [
+    "Tech"
    ],
    "zone": "france"
   },
@@ -93,7 +285,7 @@
   },
   {
    "id": "5b46ee30d082",
-   "titre": "L'état de Ramatou \"s'améliore\", mais la petite fille gravement blessée par balles à La Verrière ne sera pas présente à l'hommage national",
+   "titre": "L'état de Ramatou \"s'améliore\", mais la petite fille gravement blessée par balles à La Verrière n'est pas présente à l'hommage national",
    "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/l-etat-de-ramatou-s-ameliore-mais-la-petite-fille-de-11-ans-gravement-blessee-par-balles-dans-l-attentat-raciste-dans-les-yvelines-ne-sera-pas-presente-a-l-hommage-national_8313897.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-04T08:25:46+00:00",
@@ -126,6 +318,28 @@
    "zone": "france"
   },
   {
+   "id": "10888be2077e",
+   "titre": "\"On n'invite pas les bourreaux\" : le maire de Trappes dénonce la présence annoncée du RN à l'hommage national aux victimes de l'attentat raciste des Yvelines",
+   "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/on-n-invite-pas-les-bourreaux-le-maire-de-trappes-denonce-la-presence-annoncee-du-rn-a-l-hommage-national-aux-victimes-de-l-attentat-raciste-des-yvelines_8313879.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-04T08:10:19+00:00",
+   "extrait": "\"On n'invite pas ceux qui ont été les complices idéologiques du terroriste\", fustige Ali Rabeh, vendredi sur franceinfo. L'élu \"regrette\" que l'hommage national aux victimes ne soit pas présidé par…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "748b229ca5b4",
+   "titre": "La fermeture de la MJC de Persan, loin d’être un cas isolé, illustre la menace qui pèse sur ces lieux de culture",
+   "lien": "https://www.lemonde.fr/culture/article/2026/12/04/la-fermeture-de-la-mjc-de-persan-loin-d-etre-un-cas-isole-illustre-la-menace-qui-pese-sur-ces-lieux-de-culture_6818200_3246.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T08:00:08+00:00",
+   "extrait": "Annoncée brutalement en septembre par la mairie pour des raisons économiques, la fermeture, au 31 décembre, de l’institution implantée depuis soixante et un ans dans cette banlieue ouvrière du…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "273176f284e9",
    "titre": "A Fos-sur-Mer, un terminal méthanier à l’heure de la crise énergétique",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/04/a-fos-sur-mer-un-terminal-methanier-a-l-heure-de-la-crise-energetique_6818199_3234.html",
@@ -136,14 +350,27 @@
    "zone": "france"
   },
   {
+   "id": "1738b6f0f789",
+   "titre": "Dans la police, des élections professionnelles sous haute tension",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/04/dans-la-police-des-elections-professionnelles-sous-haute-tension_6818198_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T08:00:03+00:00",
+   "extrait": "Les policiers votent entre les 3 et 10 décembre dans le cadre des élections dans la fonction publique. Le scrutin se tient dans un contexte difficile avec le mouvement lycéen et social qui…",
+   "tags": [
+    "Politique",
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "b11439d7effb",
-   "titre": "Attentat raciste dans les Yvelines : un hommage national aux victimes organisé aux Invalides",
+   "titre": "Attentat de Trappes : \"Aimer la France oblige à regarder en face le racisme qui tue\", dit Lecornu",
    "lien": "https://www.france24.com/fr/france/20261204-attentat-raciste-dans-yvelines-hommage-national-victimes-organis%C3%A9-invalides-s%C3%A9bastien-lecornu-trappes",
    "source": "France 24",
    "date": "2026-12-04T07:53:55+00:00",
-   "extrait": "Un hommage national aux victimes de l'attentat raciste de Trappes, survenu le 23 octobre, est organisé vendredi aux Invalides, à Paris. Le Premier ministre, Sébastien Lecornu, préside la cérémonie…",
+   "extrait": "Un hommage national a été rendu aux victimes de l'attentat raciste de Trappes et La Verrière, vendredi, dans la cour des Invalides, en présence de trois victimes et de leurs familles. \"Il a été…",
    "tags": [
-    "Politique"
+    "Conflits"
    ],
    "zone": "monde"
   },
@@ -348,14 +575,12 @@
   },
   {
    "id": "9cb689deda54",
-   "titre": "EN DIRECT, hommage aux victimes de l’attentat raciste de Trappes : la cérémonie a débuté aux Invalides",
+   "titre": "EN DIRECT, hommage aux victimes de l’attentat raciste de Trappes : « Nous n’avons pas le droit de nous habituer à la haine, à la violence », dit Sébastien Lecornu",
    "lien": "https://www.lemonde.fr/societe/live/2026/12/04/en-direct-hommage-aux-victimes-de-l-attentat-raciste-de-trappes-suivez-la-ceremonie-dans-la-cour-des-invalides-a-partir-de-10-heures_6818195_3224.html",
    "source": "Le Monde",
    "date": "2026-12-04T07:04:10+00:00",
-   "extrait": "Pengo Bossio Wangi, un Français noir de 26 ans, a été tué et sept autres personnes blessées, le 23 octobre, à Trappes et à La Verrière. Les victimes et leurs familles, ainsi que le maire, ont…",
-   "tags": [
-    "Politique"
-   ],
+   "extrait": "Pengo Bossio Wangi, un Français noir de 26 ans, a été tué et sept autres personnes blessées, le 23 octobre, à Trappes et à La Verrière. Des élus du RN sont présents aux Invalides, malgré les…",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -536,6 +761,18 @@
    "zone": "france"
   },
   {
+   "id": "390e62d479b2",
+   "titre": "Allemagne : « L’AfD expose un programme éducatif et culturel explicitement basé sur un discours nazi de 1933 »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/04/allemagne-l-afd-expose-un-programme-educatif-et-culturel-explicitement-base-sur-un-discours-nazi-de-1933_6818189_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T05:30:03+00:00",
+   "extrait": "Le philosophe Emmanuel Faye alerte, dans une tribune au « Monde », sur la politique culturelle que promeut, dans un nouveau livre, Hans-Thomas Tillschneider, tête pensante du parti d’extrême droite…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "6de3ff515d11",
    "titre": "\"Mon plus grand regret, c'est de ne pas avoir réussi à mettre le trail au programme olympique\" : Edgar Grospiron dresse son bilan, trois mois après sa démission du Cojop",
    "lien": "https://www.franceinfo.fr/les-jeux-olympiques/alpes-francaises-2030/entretien-mon-plus-grand-regret-c-est-de-ne-pas-avoir-reussi-a-mettre-le-trail-au-programme-olympique-edgar-grospiron-dresse-son-bilan-trois-mois-apres-sa-demission-du-cojop_8313093.html#xtor=RSS-3-[lestitres]",
@@ -592,16 +829,6 @@
    "zone": "france"
   },
   {
-   "id": "9f31aee91316",
-   "titre": "La chute de l’ambassadeur de France en Centrafrique, rattrapé par un scandale sexuel",
-   "lien": "https://www.lemonde.fr/afrique/article/2026/12/04/la-chute-de-l-ambassadeur-de-france-en-centrafrique-rattrape-par-un-scandale-sexuel_6818181_3212.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T05:00:09+00:00",
-   "extrait": "Bruno Foucher, diplomate chevronné, avait été épinglé dans « Le Canard enchaîné » pour avoir reçu des jeunes femmes dans sa résidence de l’ambassade de France à Bangui. Il a été rappelé à Paris et…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
    "id": "59f4f811f72f",
    "titre": "Cumul d’activités : un agent du Samusocial de Marseille révoqué pour avoir exercé comme médium et masseur pour hommes",
    "lien": "https://www.lemonde.fr/vie-au-travail/article/2026/12/04/cumul-d-activites-un-agent-du-samusocial-de-marseille-revoque-pour-avoir-exerce-comme-medium-et-masseur-pour-hommes_6818179_6768900.html",
@@ -611,6 +838,16 @@
    "tags": [
     "Justice"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "9f31aee91316",
+   "titre": "La chute de l’ambassadeur de France en Centrafrique, rattrapé par un scandale sexuel",
+   "lien": "https://www.lemonde.fr/afrique/article/2026/12/04/la-chute-de-l-ambassadeur-de-france-en-centrafrique-rattrape-par-un-scandale-sexuel_6818181_3212.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T05:00:04+00:00",
+   "extrait": "Bruno Foucher, diplomate chevronné, avait été épinglé dans « Le Canard enchaîné » pour avoir reçu des jeunes femmes dans sa résidence de l’ambassade de France à Bangui. Il a été rappelé à Paris et…",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -697,11 +934,11 @@
   },
   {
    "id": "d191860275e4",
-   "titre": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+   "titre": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
    "lien": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-04T04:38:48+00:00",
-   "extrait": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+   "extrait": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
    "tags": [],
    "zone": "monde"
   },
@@ -1186,7 +1423,7 @@
   },
   {
    "id": "844a7a17774b",
-   "titre": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+   "titre": "The Taliban didn't ban the use of women's names - but it's complicated",
    "lien": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-03T22:59:13+00:00",
@@ -3231,245 +3468,6 @@
    "extrait": "The Justice Department is refusing to make public the legal analysis that determined President Trump could accept a luxury jumbo jet from the Qatari government, now in use as Air Force One.",
    "tags": [
     "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "e17fea0863f7",
-   "titre": "The Trump administration is calling for changes to school lunches. Here's what that means.",
-   "lien": "https://www.cbsnews.com/video/the-trump-administration-is-calling-for-changes-to-school-lunches-heres-what-that-means/",
-   "source": "CBS News",
-   "date": "2026-12-03T14:07:08+00:00",
-   "extrait": "The Trump administration has proposed new regulations for school lunches that would overhaul current menus. Nutritionist Keri Glassman breaks it down.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "9215e70c1c54",
-   "titre": "À la frontière irano-irakienne, le commerce sous pression",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/focus/20261203-%C3%A0-la-fronti%C3%A8re-irano-irakienne-le-commerce-sous-pression",
-   "source": "France 24",
-   "date": "2026-12-03T14:07:07+00:00",
-   "extrait": "L'économie irakienne est fragilisée par neuf mois d'arrêt presque total de ses exportations pétrolières via le détroit d'Ormuz. Malgré une reprise progressive, les pertes pour 2026 sont estimées à…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "3c3809a3a79b",
-   "titre": "Température inédite, sécheresse extrême, incendies généralisés... Météo-France dresse le bilan climatique de l'année 2026",
-   "lien": "https://www.franceinfo.fr/environnement/crise-climatique/temperature-inedite-secheresse-extreme-incendies-generalises-meteo-france-dresse-le-bilan-climatique-de-l-annee-2026_8312478.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-03T14:05:41+00:00",
-   "extrait": "L'année qui se referme, marquée par une température moyenne de 15°C sur le territoire français, a vu les conséquences du réchauffement climatique se multiplier.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "741ec0128fca",
-   "titre": "En Espagne, les prisons concentrent de plus en plus de personnes souffrant de troubles mentaux, 40 ans après la fermeture des asiles",
-   "lien": "https://www.franceinfo.fr/monde/espagne/en-espagne-les-prisons-concentrent-de-plus-en-plus-de-personnes-souffrant-de-troubles-mentaux-40-ans-apres-la-fermeture-des-asiles_8312766.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-03T14:04:42+00:00",
-   "extrait": "Conséquence de la fermeture des asiles, les prisons espagnoles accueillent aujourd’hui un nombre croissant de détenus atteints de troubles mentaux graves. Cela entraîne des défaillances systémiques…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "7c6f4429028d",
-   "titre": "Donald Trump dément toute intention de renvoyer son ministre de la défense, Pete Hegseth, après un article du « Washington Post »",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/03/donald-trump-dement-toute-intention-de-renvoyer-son-ministre-de-la-defense-pete-hegseth-apres-un-article-du-washington-post_6817888_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T14:03:42+00:00",
-   "extrait": "« Pete est un “dur à cuire” », a écrit le président américain à propos de M. Hegseth, actuellement sous le feu des critiques, notamment pour sa gestion de la guerre en Iran.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "2aa9576e1a8b",
-   "titre": "Fort Hood shooter to be executed Saturday, Army says",
-   "lien": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/",
-   "source": "CBS News",
-   "date": "2026-12-03T14:03:29+00:00",
-   "extrait": "The execution of Nidal Hasan is set to take place on Saturday, the U.S. Army announced hours after a three-judge appellate panel cleared the way, for now, for his execution by firing squad.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "565bcf8233c9",
-   "titre": "Rumeur « d’ingérences étrangères » favorables à David Lisnard : le poison du soupçon",
-   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/rumeur-d-ingerences-etrangeres-favorables-a-david-lisnard-le-poison-du-soupcon_6817886_6205049.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T14:00:09+00:00",
-   "extrait": "Le candidat de Nouvelle Energie à l’élection présidentielle a saisi l’Arcom, après des propos d’un journaliste de France Inter relayant des accusations d’ingérences étrangères bénéficiant à sa…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "6066c1d791d5",
-   "titre": "L’Inde, plus grande démocratie du monde, n’est plus que l’ombre d’elle-même après la dernière réforme électorale",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/03/l-inde-plus-grande-democratie-du-monde-n-est-plus-que-l-ombre-d-elle-meme-apres-la-derniere-reforme-electorale_6817885_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T14:00:05+00:00",
-   "extrait": "En s’offrant la possibilité de refaçonner la carte électorale et de doubler le nombre de députés grâce à l’adoption d’une réforme constitutionnelle le 1ᵉʳ décembre, Narendra Modi verrouille un peu…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "8d6623028fb3",
-   "titre": "Droit de vote à 16 ans : « Il n’existe aucune raison valable de le refuser mais ce n’est pas une solution miracle »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/03/le-droit-de-vote-a-16-ans-n-est-pas-une-solution-miracle_6817887_3232.html",
-   "source": "Le Monde",
-   "date": "2026-12-03T14:00:05+00:00",
-   "extrait": "Revendication du mouvement lycéen, l’abaissement de l’âge du vote s’inscrit dans la longue tradition d’émancipation par l’extension du suffrage universel. Mais l’impact d’un tel abaissement de la…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "0becb8d879ac",
-   "titre": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
-   "lien": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-03T13:58:20+00:00",
-   "extrait": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "dc21103256a2",
-   "titre": "Botswana investigates deaths of over 40 elephants after water pump failure",
-   "lien": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-03T13:56:25+00:00",
-   "extrait": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "473bd0f916ec",
-   "titre": "Eisenkot has mere days to form a new Israeli government",
-   "lien": "https://www.cbsnews.com/video/eisenkot-days-israel-government/",
-   "source": "CBS News",
-   "date": "2026-12-03T13:56:00+00:00",
-   "extrait": "Israeli opposition leader Gadi Eisenkot has only a few more days to form a new government. \"The Mossad Files\" podcast host Dan Raviv shares his insights.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "9baf458e8ab1",
-   "titre": "DOJ refuses to make legal memo public on Trump's Qatari-gifted Air Force One jet",
-   "lien": "https://www.cbsnews.com/video/doj-trump-qatari-gifted-air-force-one-jet/",
-   "source": "CBS News",
-   "date": "2026-12-03T13:53:00+00:00",
-   "extrait": "The Justice Department is withholding the legal memo that determined that President Trump could accept a jet from Qatar. CBS News' Aaron Navarro has more.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "9cb96c27f17e",
-   "titre": "\"Des propos misogynes et orduriers\" : il se passe quelque chose avec les vieux tweets de David Lisnard, relayés en masse par le RN",
-   "lien": "https://www.franceinfo.fr/politique/david-lisnard/des-propos-misogynes-et-orduriers-il-se-passe-quelque-chose-avec-les-vieux-tweets-de-david-lisnard-relayes-en-masse-par-le-rn_8312466.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-03T13:52:12+00:00",
-   "extrait": "Des messages postés il y a une quinzaine d'années par le candidat à la présidentielle, notamment à propos de Marine Le Pen, ont été repartagés par des internautes et par des adversaires politiques.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "046886f48b1b",
-   "titre": "Race to form new Israeli governing coalition hit by ultimatum",
-   "lien": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-03T13:51:18+00:00",
-   "extrait": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "f73c137bd4d3",
-   "titre": "Fort Hood shooter asks Supreme Court to pause execution by firing squad",
-   "lien": "https://www.cbsnews.com/video/fort-hood-shooter-files-emergency-appeal-for-stay-of-execution-firing-squad/",
-   "source": "CBS News",
-   "date": "2026-12-03T13:50:51+00:00",
-   "extrait": "Lawyers for Nidal Hasan, the convicted Fort Hood shooter, have filed an emergency appeal with the Supreme Court, seeking a stay of execution. CBS News legal reporter Katrina Kaufman explains.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "55c1a90b0091",
-   "titre": "Breaking down the Supreme Court AR-15 ban arguments",
-   "lien": "https://www.cbsnews.com/video/breaking-down-the-supreme-court-ar-15-ban-arguments/",
-   "source": "CBS News",
-   "date": "2026-12-03T13:50:07+00:00",
-   "extrait": "The Supreme Court heard arguments Wednesday over a ban on AR-15 rifles. Jan Crawford reports.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "d1d44a0b2818",
-   "titre": "Nvidia lawyer contradicted Huang in interview, GOP chairman says",
-   "lien": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/",
-   "source": "CBS News",
-   "date": "2026-12-03T13:45:18+00:00",
-   "extrait": "Nvidia general counsel Tim Teter testified that CEO Jensen Huang's alleged paramour — an accused Chinese intelligence asset — asked Huang for a job at the company, a House Democrat said.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "d94c6af86dd1",
-   "titre": "Read Nvidia CEO Jensen Huang's opening statement to the Senate",
-   "lien": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
-   "source": "CBS News",
-   "date": "2026-12-03T13:44:00+00:00",
-   "extrait": "Nvidia CEO Jensen Huang is planning to tell senators Thursday that the firm didn't knowingly sell advanced AI chips to any companies that diverted them to China, while vowing to \"get to the bottom…",
-   "tags": [
-    "Politique",
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "c5547f98b730",
-   "titre": "Pentagon defends handling of strike that killed 6 soldiers",
-   "lien": "https://www.cbsnews.com/news/pentagon-report-kuwait-iran-drone-strike-that-killed-6-soldiers/",
-   "source": "CBS News",
-   "date": "2026-12-03T13:43:49+00:00",
-   "extrait": "CBS News has obtained the Army's nearly 400-page, heavily redacted report on the deadliest attack on U.S. forces since the start of the Iran war.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "c166cfd8ed06",
-   "titre": "Army defends effort to prevent \"loss of life\" in Kuwait attack that killed 6 service members",
-   "lien": "https://www.cbsnews.com/video/army-defends-effort-to-prevent-loss-of-life-in-kuwait-attack-that-killed-6-service-members/",
-   "source": "CBS News",
-   "date": "2026-12-03T13:42:20+00:00",
-   "extrait": "The Army is defending its efforts to \"prevent injury and loss of life\" nine months after the deadly attack by Iran on a U.S. outpost in Kuwait.",
-   "tags": [
-    "Conflits"
    ],
    "zone": "usa"
   }
