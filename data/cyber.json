@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-04T14:05:41+00:00",
+ "maj": "2026-12-04T15:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "23bfdd1f01f9",
+   "titre": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "lien": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T15:00:10+00:00",
+   "extrait": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical…",
+   "tags": [
+    "Fuite de données",
+    "IA"
+   ]
+  },
+  {
+   "id": "1d8e19e4666e",
+   "titre": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04T14:15:23+00:00",
+   "extrait": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+   "tags": [
+    "Fuite de données",
+    "Malware"
+   ]
+  },
   {
    "id": "a2bf04cb1348",
    "titre": "OpenEMR healthcare software bugs exploited for credential theft",
@@ -225,6 +249,144 @@
     "Fuite de données",
     "IA",
     "Outil"
+   ]
+  },
+  {
+   "id": "ba4c9e150e7f",
+   "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+   "source": "CERT-FR",
+   "date": "2026-12-04T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la…",
+   "tags": [
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "b0b186855b94",
+   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
+   "source": "CERT-FR",
+   "date": "2026-12-04T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la…",
+   "tags": [
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "fa1a797e98da",
+   "titre": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+   "source": "CERT-FR",
+   "date": "2026-12-04T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "355ab53bfd64",
+   "titre": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
+   "source": "CERT-FR",
+   "date": "2026-12-04T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "2f5d1d469b83",
+   "titre": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
+   "source": "CERT-FR",
+   "date": "2026-12-04T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "524492dfad77",
+   "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
+   "source": "CERT-FR",
+   "date": "2026-12-04T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une…",
+   "tags": [
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "1945bda55832",
+   "titre": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+   "source": "CERT-FR",
+   "date": "2026-12-04T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Synology DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "f2fe72bbacf8",
+   "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
+   "source": "CERT-FR",
+   "date": "2026-12-04T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une…",
+   "tags": [
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "fa28d3f87a4d",
+   "titre": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
+   "source": "CERT-FR",
+   "date": "2026-12-04T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Synacor Zimbra Collaboration. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "6808ee1b4202",
+   "titre": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
+   "source": "CERT-FR",
+   "date": "2026-12-04T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Shibboleth Identity Provider. Elles permettent à un attaquant de provoquer une falsification de requêtes côté serveur (SSRF).",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "3c27d9ce8dac",
+   "titre": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
+   "source": "CERT-FR",
+   "date": "2026-12-04T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et une injection de code indirecte à distance…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "a70f87be1ea0",
+   "titre": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+   "source": "CERT-FR",
+   "date": "2026-12-04T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité CVE-2026-139934 est activement…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Windows"
    ]
   },
   {
@@ -3221,169 +3383,6 @@
     "IA",
     "Outil",
     "Linux"
-   ]
-  },
-  {
-   "id": "db22ce6bdf49",
-   "titre": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-   "lien": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-   "source": "The Hacker News",
-   "date": "2026-11-24T13:28:26+00:00",
-   "extrait": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "0c4445d4ccaf",
-   "titre": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
-   "lien": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
-   "source": "The Hacker News",
-   "date": "2026-11-24T13:28:21+00:00",
-   "extrait": "A threat cluster previously assessed to be affiliated with the ShinyHunters extortion crew may have rebranded and continued operations under a new name called INCEPTION, according to Okta's Threat…",
-   "tags": [
-    "Fuite de données",
-    "Malware"
-   ]
-  },
-  {
-   "id": "6085ef54790f",
-   "titre": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
-   "lien": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
-   "source": "The Hacker News",
-   "date": "2026-11-24T12:42:09+00:00",
-   "extrait": "Pinning GitHub Actions to an exact version of their code, known as SHA pinning, has become the go-to defense against software supply chain attacks. Attackers have already found a way around it. In…",
-   "tags": [
-    "Fuite de données",
-    "Outil"
-   ]
-  },
-  {
-   "id": "bb2efaa9d0e6",
-   "titre": "Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity",
-   "lien": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html",
-   "source": "The Hacker News",
-   "date": "2026-11-24T12:02:00+00:00",
-   "extrait": "A quirk in how the .NET Framework loads a program file let a local attacker run untrusted code past two separate protections on Windows built to block it, Google Project Zero researcher James…",
-   "tags": [
-    "CVE",
-    "Windows"
-   ]
-  },
-  {
-   "id": "bb2aa84be511",
-   "titre": "2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk",
-   "lien": "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
-   "source": "The Hacker News",
-   "date": "2026-11-24T12:01:54+00:00",
-   "extrait": "What if your biggest SOC budget problem isn't how much you spend, but how much analyst time you lose? According to ANY.RUN's estimates, SOC teams could recover 450 analyst hours per 1,000…",
-   "tags": []
-  },
-  {
-   "id": "9436fc5b47f7",
-   "titre": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
-   "lien": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-   "source": "The Hacker News",
-   "date": "2026-11-24T10:44:49+00:00",
-   "extrait": "Norway's National Security Authority (NSM) has disclosed that it became aware of a security vulnerability in Microsoft's Azure API Management (APIM) that has affected multiple businesses in the…",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "2ea756a796ab",
-   "titre": "dumbtv - Le Fire TV sans pub ni mouchard (et sans root)",
-   "lien": "https://korben.info/dumbtv.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-24T09:21:56+00:00",
-   "extrait": "dumbtv désactive par ADB les pubs, la télémétrie et l'empreinte d'écran d'un Fire TV sous Fire OS, pose un filtre DNS local et un accueil sans pub, et tout s'annule d'une commande. Les nouveaux…",
-   "tags": []
-  },
-  {
-   "id": "91fa0e8a1d97",
-   "titre": "Ladybird - Vous pouvez enfin installer ce navigateur indépendant",
-   "lien": "https://korben.info/ladybird-premiere-alpha.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-24T09:04:43+00:00",
-   "extrait": "La première alpha de Ladybird s'installe sans compiler sur Mac Apple Silicon et Linux. Essai sur Mac mini, ce qui marche, ce qui casse, le bond d'octobre, et pourquoi le garder à l'écart de vos…",
-   "tags": [
-    "Linux"
-   ]
-  },
-  {
-   "id": "06ddd1a68807",
-   "titre": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-   "lien": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-   "source": "The Hacker News",
-   "date": "2026-11-24T08:34:20+00:00",
-   "extrait": "A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "48fdfa7f5160",
-   "titre": "Stalwart - Lâcher Exchange sans toucher à Outlook",
-   "lien": "https://korben.info/stalwart-remplace-exchange.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-24T08:12:14+00:00",
-   "extrait": "Stalwart 1.2.0, serveur mail libre, parle désormais MAPI over HTTP, EWS et ActiveSync : Outlook classique, Apple Mail et les apps mail des smartphones s'y branchent comme sur un Exchange. Voici ce…",
-   "tags": [
-    "Mobile"
-   ]
-  },
-  {
-   "id": "fe25bdb8cd40",
-   "titre": "Shirudo - Quand l'IA fabrique des boucliers pour Linux",
-   "lien": "https://korben.info/shirudo-openai-cisco-ebpf.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-24T07:38:51+00:00",
-   "extrait": "OpenAI et Cisco publient Shirudo, qui pose des boucliers signés sur un Linux en marche le temps du vrai correctif. La démo Java4Shell sur Elasticsearch passe pourtant par un agent Java injecté à…",
-   "tags": [
-    "Faille",
-    "IA",
-    "Linux"
-   ]
-  },
-  {
-   "id": "803705763267",
-   "titre": "J'ai testé la migration de VMware vers Vates VMS #sponso",
-   "lien": "https://korben.info/migration-vmware-vates-vms-v2v.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-24T06:23:35+00:00",
-   "extrait": "J'ai déménagé une VM Ubuntu d'un ESXi 7 vers XCP-ng avec l'import V2V de Xen Orchestra 6.10, en deux passes et chrono en main. Résultat : à peine plus de deux minutes de coupure, un piège réseau à…",
-   "tags": [
-    "Linux"
-   ]
-  },
-  {
-   "id": "a0a25e5ec068",
-   "titre": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
-   "lien": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-   "source": "The Hacker News",
-   "date": "2026-11-24T06:02:57+00:00",
-   "extrait": "OpenAI and Cisco have teamed up to launch Shirudo (meaning \"shield\" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend systems without downtime. \"It…",
-   "tags": [
-    "Faille",
-    "IA",
-    "Outil",
-    "Linux"
-   ]
-  },
-  {
-   "id": "14a00d8221c4",
-   "titre": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-   "lien": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-11-24T06:02:45+00:00",
-   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données",
-    "IA"
    ]
   }
  ]
