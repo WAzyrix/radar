@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-04T04:05:41+00:00",
+ "maj": "2026-12-04T05:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,20 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "00eb51171ea8",
+   "titre": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "lien": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "source": "The Hacker News",
+   "date": "2026-12-04T04:19:14+00:00",
+   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données",
+    "Linux"
+   ]
+  },
   {
    "id": "c7c62d4ce62d",
    "titre": "DoorDash discloses data breach caused by AI-powered cyberattack",
@@ -3371,17 +3385,6 @@
    "date": "2026-11-23T13:51:39+00:00",
    "extrait": "Testée pendant deux mois et demi, la Ring Pro d'Ultrahuman est une bague en titane à 499 euros avec boîtier de charge. Elle offre environ deux semaines d'autonomie, suit sommeil et récupération sans…",
    "tags": []
-  },
-  {
-   "id": "4be13f5936ea",
-   "titre": "Microsoft testing fix for Windows 11 Bluetooth audio quality drops",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-fix-for-windows-11-bluetooth-audio-quality-drops/",
-   "source": "BleepingComputer",
-   "date": "2026-11-23T13:28:45+00:00",
-   "extrait": "Microsoft is working to fix a long-standing Windows issue that has been causing significant audio quality drops for Bluetooth headphone users. [...]",
-   "tags": [
-    "Windows"
-   ]
   }
  ]
 }
