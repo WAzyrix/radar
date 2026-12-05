@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-05T20:05:38+00:00",
+ "maj": "2026-12-05T20:56:12+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -26,9 +26,76 @@
    "titre": "US military executes Fort Hood attacker by firing squad",
    "lien": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-05T20:02:03+00:00",
+   "date": "2026-12-05T20:56:05+00:00",
    "extrait": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
    "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "4376759ef0b0",
+   "titre": "Fort Hood gunman Nidal Hasan executed by firing squad",
+   "lien": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
+   "source": "CBS News",
+   "date": "2026-12-05T20:47:16+00:00",
+   "extrait": "Nidal Hasan, who killed 13 people and wounded dozens more in a 2009 mass shooting at the Fort Hood Army post in Texas, was executed on Saturday.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "f5c703fd4666",
+   "titre": "This week on \"Sunday Morning\" (Dec. 6)",
+   "lien": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/",
+   "source": "CBS News",
+   "date": "2026-12-05T20:39:07+00:00",
+   "extrait": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "c3fae714f81b",
+   "titre": "Soldiers told to film multiple angles of Nidal Hassan execution",
+   "lien": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hassan-execution-soldiers-filming/",
+   "source": "CBS News",
+   "date": "2026-12-05T20:33:58+00:00",
+   "extrait": "Defense Secretary Pete Hegseth plans to post an edited version of Fort Hood shooter Nidal Hasan's firing squad execution on social media.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "2e85b3299bc6",
+   "titre": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "lien": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T20:30:55+00:00",
+   "extrait": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "72a3234dbc8c",
+   "titre": "Royaume-Uni : trois migrants sont morts en deux jours, lors de tentatives de traversées de la Manche",
+   "lien": "https://www.france24.com/fr/france/20261205-royaume-uni-trois-migrants-sont-morts-en-deux-jours-lors-de-tentatives-de-travers%C3%A9es-de-la-manche",
+   "source": "France 24",
+   "date": "2026-12-05T20:17:25+00:00",
+   "extrait": "Deux hommes ont été retrouvés morts après avoir tenté de rallier le Royaume-Uni à l'aide d'une petite embarcation, a fait savoir la police britannique, au lendemain du décès d'une fillette.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "4586a994d708",
+   "titre": "Greece tax site temporarily taken offline over cyber-attack",
+   "lien": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T20:16:36+00:00",
+   "extrait": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+   "tags": [
+    "Économie",
     "Conflits"
    ],
    "zone": "monde"
@@ -82,16 +149,6 @@
    "zone": "usa"
   },
   {
-   "id": "4376759ef0b0",
-   "titre": "Fort Hood gunman Nidal Hasan executed by firing squad",
-   "lien": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
-   "source": "CBS News",
-   "date": "2026-12-05T19:43:53+00:00",
-   "extrait": "Nidal Hasan, who killed 13 people and wounded dozens more in a 2009 mass shooting at the Fort Hood Army post in Texas, was executed on Saturday.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "eb2e6bfc37eb",
    "titre": "Trump names Mike Waltz as White House press secretary",
    "lien": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
@@ -124,6 +181,16 @@
     "Conflits"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "9467e33e0f20",
+   "titre": "Attentat de Fort Hood en 2009 : le tueur a été fusillé au Texas, une première depuis 1961",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261205-attentat-terroriste-de-fort-hood-en-2009-le-tueur-sur-le-point-d-%C3%AAtre-fusill%C3%A9-au-texas",
+   "source": "France 24",
+   "date": "2026-12-05T19:33:45+00:00",
+   "extrait": "",
+   "tags": [],
+   "zone": "monde"
   },
   {
    "id": "c84b0c1a6953",
@@ -306,18 +373,6 @@
     "Conflits"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "2e85b3299bc6",
-   "titre": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "lien": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-05T18:08:07+00:00",
-   "extrait": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
   },
   {
    "id": "683ab7cfd9a4",
@@ -3261,16 +3316,6 @@
    "zone": "monde"
   },
   {
-   "id": "f5c703fd4666",
-   "titre": "This week on \"Sunday Morning\" (Dec. 6)",
-   "lien": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/",
-   "source": "CBS News",
-   "date": "2026-12-04T21:08:29+00:00",
-   "extrait": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "9ffe5d114999",
    "titre": "From the archives: The Beach Boys",
    "lien": "https://www.cbsnews.com/video/from-the-archives-the-beach-boys/",
@@ -3375,53 +3420,6 @@
     "Sport"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "824d3251b38f",
-   "titre": "\"François Hollande, (re)lui président ?\" : regardez le documentaire de franceinfo consacré à l'ex-chef de l'Etat, qui maintient le suspense sur ses ambitions pour 2027",
-   "lien": "https://www.franceinfo.fr/politique/francois-hollande/direct-francois-hollande-re-lui-president-regardez-le-documentaire-de-franceinfo-consacre-a-l-ex-chef-de-l-etat-qui-maintient-le-suspense-sur-ses-ambitions-pour-2027_8312727.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T20:18:28+00:00",
-   "extrait": "Le député socialiste de Corrèze veut attendre février pour se prononcer sur une possible candidature. Mais l'hypothèse d'un retour à l'Elysée est-elle crédible ? Décryptage et analyse, avec les…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "48cbaed8299f",
-   "titre": "Guerre en Ukraine, tractations en Israël, Législatives anticipées en Espagne",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261204-guerre-en-ukraine-tractations-en-isra%C3%ABl-l%C3%A9gislatives-anticip%C3%A9es-en-espagne",
-   "source": "France 24",
-   "date": "2026-12-04T20:11:12+00:00",
-   "extrait": "Au sommaire de l'émission cette semaine: la pression de Moscou qui ne cesse de s'accroître tant sur Kiev que sur ses soutiens européens; les tractations qui se poursuivent en Israël en vue de former…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "9c4a2f723b72",
-   "titre": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-   "lien": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T20:03:12+00:00",
-   "extrait": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "b90f3008bd6a",
-   "titre": "Marie-Christine Saragosse : \"la start-up France 24 est devenue une grande chaîne référente\"",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261204-marie-christine-saragosse-la-start-up-france-24-est-devenue-une-grande-cha%C3%AEne-r%C3%A9f%C3%A9rente",
-   "source": "France 24",
-   "date": "2026-12-04T20:02:04+00:00",
-   "extrait": "France 24 fête déjà ses 20 ans! 20 ans d'information internationale, de reportages, de documentaires. 20 ans pour une rédaction multilingue qui, forte de ses 60 nationalités, s'efforce d'éclairer…",
-   "tags": [],
-   "zone": "monde"
   }
  ]
 }

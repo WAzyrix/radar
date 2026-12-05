@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-05T20:05:38+00:00",
+ "maj": "2026-12-05T20:56:12+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "8483b137831a",
+   "titre": "Mixpanel discloses new security breach impacting customers",
+   "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-05T20:33:30+00:00",
+   "extrait": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "9b8de0da4a23",
    "titre": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
@@ -3376,18 +3388,6 @@
    "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "857796073af7",
-   "titre": "Vulnérabilité dans Microsoft Office (25 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620/",
-   "source": "CERT-FR",
-   "date": "2026-11-25T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "tags": [
-    "Faille",
-    "Windows"
    ]
   }
  ]
