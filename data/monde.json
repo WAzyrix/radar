@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-05T00:05:39+00:00",
+ "maj": "2026-12-05T01:05:43+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,14 +22,146 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "517da98c5788",
+   "titre": "House lawmakers release Jensen Huang transcript from interview",
+   "lien": "https://www.cbsnews.com/news/jensen-huang-transcript-release/",
+   "source": "CBS News",
+   "date": "2026-12-05T00:51:23+00:00",
+   "extrait": "It was the first time since being ousted and then reinstated as CEO that Nvidia's Jensen Huang appeared before lawmakers. The House members who questioned him were not satisfied.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "9a8d47159362",
+   "titre": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+   "lien": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+   "source": "CBS News",
+   "date": "2026-12-05T00:47:28+00:00",
+   "extrait": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "3d992902ba20",
+   "titre": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+   "lien": "https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district/",
+   "source": "CBS News",
+   "date": "2026-12-05T00:42:15+00:00",
+   "extrait": "Jake Johnson flipped Minnesota's 1st Congressional District after a days-long recount confirmed his narrow victory over Republican Rep. Brad Finstad, CBS News projected Thursday.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "d819d9801e34",
+   "titre": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-05T00:42:11+00:00",
+   "extrait": "Le patron du géant américain des puces d’intelligence artificielle doit de nouveau être entendu par des parlementaires américains, le 10 décembre, lors d’une audition à huis clos, devant la…",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "81f706869482",
+   "titre": "F-16 downed near Strait of Hormuz, pilot rescued",
+   "lien": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+   "source": "CBS News",
+   "date": "2026-12-05T00:38:00+00:00",
+   "extrait": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "68994b16af4d",
+   "titre": "American pilot rescued after F-16 goes down near Strait of Hormuz, officials say",
+   "lien": "https://www.cbsnews.com/video/american-pilot-rescued-after-f-16-goes-down-near-strait-of-hormuz-officials-say/",
+   "source": "CBS News",
+   "date": "2026-12-05T00:23:42+00:00",
+   "extrait": "An American F-16 pilot was rescued after their plane went down near the Strait of Hormuz, two U.S. officials say. CBS News' James LaPorta reports.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "c86fd3d0c9d4",
+   "titre": "Man in surgery after being shot by ICE agent in San Antonio",
+   "lien": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
+   "source": "CBS News",
+   "date": "2026-12-05T00:21:19+00:00",
+   "extrait": "A man is undergoing surgery after being shot by a U.S. Immigration and Customs Enforcement officer in San Antonio on Friday, local officials said.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "8fff302b0d19",
+   "titre": "Trump pardons singer Billie Holiday, golfer Stephen Ames",
+   "lien": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/",
+   "source": "CBS News",
+   "date": "2026-12-05T00:20:47+00:00",
+   "extrait": "President Trump granted clemency to dozens of people this week, including a posthumous pardon for jazz singer Billie Holiday and a pardon for professional golfer Stephen Ames.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "663f65a83823",
+   "titre": "Bidding farewell to CBS News political director Fin Gómez",
+   "lien": "https://www.cbsnews.com/video/bidding-farewell-to-cbs-news-political-director-fin-gomez/",
+   "source": "CBS News",
+   "date": "2026-12-05T00:20:10+00:00",
+   "extrait": "\"The Takeout\" host Major Garrett says goodbye to longtime colleague and friend Fin Gómez, who is leaving his position as political director of CBS News.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "5594037868e3",
+   "titre": "U.S. labor market unexpectedly lost 6,000 jobs in November",
+   "lien": "https://www.cbsnews.com/video/us-labor-market-unexpectedly-lost-6000-jobs-in-november/",
+   "source": "CBS News",
+   "date": "2026-12-05T00:17:10+00:00",
+   "extrait": "The U.S. economy unexpectedly lost 6,000 jobs in November, according to the Bureau of Labor Statistics, while economists were predicting a gain of 90,000 jobs. CBS News' Kelly O'Grady explains.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "b619380bf159",
+   "titre": "Read transcript of Jensen Huang's interview with House panels",
+   "lien": "https://www.cbsnews.com/news/jensen-huang-nvidia-house-interview-transcript-read/",
+   "source": "CBS News",
+   "date": "2026-12-05T00:07:22+00:00",
+   "extrait": "The Nvidia CEO answered questions from the top lawmakers on the House Foreign Affairs Committee and House China Committee on Dec. 1.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
    "id": "e2aa3c7ce9e3",
    "titre": "Chef brutally beaten in subway assault dies, his family announces",
    "lien": "https://www.cbsnews.com/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
    "source": "CBS News",
-   "date": "2026-12-05T00:05:48+00:00",
+   "date": "2026-12-05T00:06:32+00:00",
    "extrait": "The Brooklyn chef who was beaten in a vicious attack when he stepped off a D train in Borough Park on Thanksgiving Eve has died, his family announced Friday.",
    "tags": [
     "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "cf005463a703",
+   "titre": "NSA urging government agencies to beef up cybersecurity amid AI threat",
+   "lien": "https://www.cbsnews.com/video/nsa-urging-government-agencies-to-beef-up-cybersecurity-amid-ai-threat/",
+   "source": "CBS News",
+   "date": "2026-12-05T00:01:31+00:00",
+   "extrait": "The National Security Agency issued an urgent warning this week, urging organizations to ramp up their cybersecurity as new AI models prove capable of breaking past advanced encryption methods. Anne…",
+   "tags": [
+    "Tech"
    ],
    "zone": "usa"
   },
@@ -40,16 +172,6 @@
    "source": "CBS News",
    "date": "2026-12-04T23:52:24+00:00",
    "extrait": "William Evanina, who served as director of the National Counterintelligence and Security Center during the Obama administration, joins \"The Takeout\" to weigh in on Nvidia CEO Jensen Huang's security…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "c86fd3d0c9d4",
-   "titre": "Man in surgery after being shot by ICE agent in San Antonio",
-   "lien": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
-   "source": "CBS News",
-   "date": "2026-12-04T23:41:06+00:00",
-   "extrait": "A man is undergoing surgery after being shot by a U.S. Immigration and Customs Enforcement officer in San Antonio on Friday, local officials said.",
    "tags": [],
    "zone": "usa"
   },
@@ -66,19 +188,6 @@
    "zone": "usa"
   },
   {
-   "id": "9a8d47159362",
-   "titre": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
-   "lien": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-   "source": "CBS News",
-   "date": "2026-12-04T23:35:04+00:00",
-   "extrait": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "9cf47387406a",
    "titre": "Récession, dette, pouvoir d'achat : la France décroche-t-elle ?",
    "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261204-r%C3%A9cession-dette-pouvoir-d-achat-la-france-d%C3%A9croche-t-elle",
@@ -87,16 +196,6 @@
    "extrait": "A-t-on vraiment pris la mesure de la situation économique en France ? Un pays en récession, endetté, où les investissements sont au point mort et où le chômage menace d'augmenter... Peut-on encore…",
    "tags": [],
    "zone": "monde"
-  },
-  {
-   "id": "81f706869482",
-   "titre": "F-16 downed near Strait of Hormuz, pilot rescued",
-   "lien": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-   "source": "CBS News",
-   "date": "2026-12-04T23:19:35+00:00",
-   "extrait": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News.",
-   "tags": [],
-   "zone": "usa"
   },
   {
    "id": "ee07171efe2a",
@@ -207,18 +306,6 @@
     "Justice"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "8fff302b0d19",
-   "titre": "Trump pardons singer Billie Holiday, golfer Stephen Ames",
-   "lien": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/",
-   "source": "CBS News",
-   "date": "2026-12-04T22:17:00+00:00",
-   "extrait": "President Trump granted clemency to dozens of people this week, including a posthumous pardon for jazz singer Billie Holiday and a pardon for professional golfer Stephen Ames.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
   },
   {
    "id": "982ab2333bec",
@@ -573,7 +660,7 @@
    "titre": "John Bolton, ex-conseiller de Donald Trump, condamné à six mois de prison pour rétention de documents relevant de la défense nationale",
    "lien": "https://www.lemonde.fr/international/article/2026/12/04/john-bolton-ex-conseiller-de-donald-trump-condamne-a-six-mois-de-prison-pour-retention-de-documents-relevant-de-la-defense-nationale_6818301_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-04T19:58:22+00:00",
+   "date": "2026-12-04T19:58:21+00:00",
    "extrait": "La condamnation de John Bolton marque un tournant dans la lutte judiciaire menée par Donald Trump contre ses anciens collaborateurs devenus critiques de sa présidence.",
    "tags": [
     "Politique"
@@ -727,7 +814,7 @@
    "titre": "A Cuba, un avion lâche des tracts à La Havane appelant à l’« indépendance du peuple cubain »",
    "lien": "https://www.lemonde.fr/international/article/2026/12/04/a-cuba-un-avion-lache-des-tracts-a-la-havane-appelant-a-l-independance-du-peuple-cubain_6818297_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-04T18:50:38+00:00",
+   "date": "2026-12-04T18:50:33+00:00",
    "extrait": "Le président Miguel Diaz-Canel a dénoncé une « provocation contre-révolutionnaire », au moment où les relations entre La Havane et Washington connaissent un vif regain de tensions.",
    "tags": [
     "Politique"
@@ -979,7 +1066,7 @@
   },
   {
    "id": "cd260c4475e5",
-   "titre": "« Nous ferons le ménage dans le corps préfectoral » : tensions entre LFI et les préfets après l’interdiction d’une conférence du député Raphaël Arnault",
+   "titre": "Tensions entre LFI et les préfets après les menaces d’un député de « faire le ménage dans le corps préfectoral »",
    "lien": "https://www.lemonde.fr/politique/article/2026/12/04/nous-ferons-le-menage-dans-le-corps-prefectoral-tensions-entre-lfi-et-les-prefets-apres-l-interdiction-d-une-conference-du-depute-raphael-arnault_6818290_823448.html",
    "source": "Le Monde",
    "date": "2026-12-04T18:00:03+00:00",
@@ -3361,94 +3448,6 @@
     "Tech"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "8427f991981a",
-   "titre": "They left Iraq for a better life. They died on the front lines of Russia's war",
-   "lien": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
-   "source": "NPR",
-   "date": "2026-12-04T10:00:00+00:00",
-   "extrait": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "e84d95a01b30",
-   "titre": "Young Africans increasingly keen to study and work in China, report shows",
-   "lien": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T09:59:28+00:00",
-   "extrait": "Economic and educational opportunities remain key drivers of migration in several African countries.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "f6534a2cb218",
-   "titre": "\"Il faut repartir au combat\" : atteint de leucémie, le petit Elio fait face à une rechute, six mois après une greffe de moelle osseuse grâce à une mobilisation historique",
-   "lien": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/il-faut-repartir-au-combat-elio-le-petit-garcon-atteint-d-une-leucemie-fait-face-a-une-rechute-six-mois-apres-sa-greffe-3460658.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T09:55:06+00:00",
-   "extrait": "Six mois après une greffe de moelle osseuse à l'hôpital de la Timone à Marseille, le petit garçon de 5 ans est victime d'une rechute. \"Un nouvel Everest à franchir\", écrivent les parents effondrés.",
-   "tags": [
-    "Santé"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9abb1459938c",
-   "titre": "Hakimi Ballon d'Or africain, drame migratoire au Sénégal, 6 000 morts d'Ebola en RD Congo : l'hebdo Afrique",
-   "lien": "https://www.france24.com/fr/afrique/20261204-hakimi-ballon-d-or-africain-drame-migratoire-s%C3%A9n%C3%A9gal-6-000-morts-ebola-rd-congo-l-hebdo-afrique",
-   "source": "France 24",
-   "date": "2026-12-04T09:52:16+00:00",
-   "extrait": "",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "34fe24a386ed",
-   "titre": "\"La décence aurait été de ne pas inviter\" les représentants du RN à l'hommage national, estime Grégory Abelli, directeur général de SOS Racisme",
-   "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/presence-du-rn-a-l-hommage-aux-victimes-de-l-attentat-raciste-de-trappes-la-decence-aurait-ete-de-ne-pas-les-inviter-estime-gregory-abelli-directeur-general-de-sos-racisme_8313972.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T09:51:23+00:00",
-   "extrait": "Invité de franceinfo vendredi 4 décembre, Grégory Abelli, directeur général de SOS Racisme, s'est exprimé sur la présence de représentants du Rassemblement national à l'hommage aux victimes de…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "5db7c63196d6",
-   "titre": "L'Algérie fait inscrire le zellige, l'art de la céramique émaillée, au patrimoine de l'Unesco",
-   "lien": "https://www.franceinfo.fr/culture/patrimoine/l-algerie-fait-inscrire-le-zellige-l-art-de-la-ceramique-emaillee-au-patrimoine-de-l-unesco_8313900.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T09:50:21+00:00",
-   "extrait": "La télévision publique algérienne y a vu un \"revers diplomatique\" pour le Maroc.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "41278f34149a",
-   "titre": "Japon : un tribunal reconnaît un mariage homosexuel contracté en France",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/04/japon-un-tribunal-reconnait-un-mariage-homosexuel-contracte-en-france_6818209_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T09:46:12+00:00",
-   "extrait": "La Japonaise Rei Watanabe et sa partenaire française, Coralie Prosper, avaient déposé une requête auprès du tribunal des affaires familiales l’an dernier, après le refus du maire d’Amagasaki (ouest…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "5472bfe4c01b",
-   "titre": "Affaire Nvidia : Jensen Huang admet que des puces ont été exportées clandestinement",
-   "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261204-affaire-nvidia-jensen-huang-admet-puces-export%C3%A9es-clandestinement-chine-%C3%A9tats-unis-trump-congr%C3%A8s",
-   "source": "France 24",
-   "date": "2026-12-04T09:45:51+00:00",
-   "extrait": "Le fondateur de Nvidia, Jensen Huang, a été entendu jeudi par le Congrès américain après le scandale d'adultère et d'espionnage. Des élus démocrates et républicains l'ont accusé d'avoir compromis la…",
-   "tags": [],
-   "zone": "monde"
   }
  ]
 }
