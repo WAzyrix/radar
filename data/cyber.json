@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-05T12:05:38+00:00",
+ "maj": "2026-12-05T13:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "47bf1304c983",
+   "titre": "Opération Lotus, anatomie d’une fausse fuite de données",
+   "lien": "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/",
+   "source": "Zataz",
+   "date": "2026-12-05T12:28:06+00:00",
+   "extrait": "Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "2ce1bfce29ed",
    "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -3376,17 +3387,6 @@
    "extrait": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "6c270107d398",
-   "titre": "Rackspace shuts down Spot cloud platform after security breach",
-   "lien": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T21:37:30+00:00",
-   "extrait": "Rackspace is shutting down its Rackspace Spot cloud platform after a security breach allowed hackers to access customer Kubernetes clusters and secrets, giving customers until December 8 to migrate…",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
