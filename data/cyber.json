@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-05T08:29:32+00:00",
+ "maj": "2026-12-05T09:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "cc28d0070c62",
+   "titre": "BrixHub, trois mises en examen pour des données volées",
+   "lien": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/",
+   "source": "Zataz",
+   "date": "2026-12-05T08:56:13+00:00",
+   "extrait": "Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.",
+   "tags": []
+  },
   {
    "id": "bf5b1116b5d1",
    "titre": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
@@ -3372,17 +3381,6 @@
    "date": "2026-11-24T18:59:52+00:00",
    "extrait": "Turnitin disclosed via a statement from its CEO, Chris Caren, that it recently detected unauthorized activity involving certain customer-facing systems. [...]",
    "tags": []
-  },
-  {
-   "id": "adb18ca6aea0",
-   "titre": "Radware discloses breach exposing customer cloud access keys",
-   "lien": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T17:49:05+00:00",
-   "extrait": "Cybersecurity company Radware says attackers gained access to some of its customers' account details and cloud access keys through an unsecured internal Cloud WAF (Web Application Firewall)…",
-   "tags": [
-    "Fuite de données"
-   ]
   }
  ]
 }
