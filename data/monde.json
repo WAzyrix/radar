@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-05T06:05:40+00:00",
+ "maj": "2026-12-05T07:05:40+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,14 +22,106 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "015b76a64ee3",
+   "titre": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "lien": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T06:57:02+00:00",
+   "extrait": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "bd5f68fcd95f",
+   "titre": "Meet the face behind a viral AI chatbot",
+   "lien": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T06:56:25+00:00",
+   "extrait": "An AI chatbot modeled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "e4ce161ce187",
+   "titre": "Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
+   "lien": "https://www.franceinfo.fr/monde/usa/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_8315850.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-05T06:42:06+00:00",
+   "extrait": "Ancien conseiller à la sécurité nationale du président, il avait été écarté de ce poste après seulement quatre mois en mai 2025.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "791fe36f7cf7",
+   "titre": "Présidentielle : suivez la journée du samedi 5 décembre marquée par le meeting de Jean-Luc Mélenchon au Havre",
+   "lien": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-05T06:35:37+00:00",
+   "extrait": "Le leader de LFI tient samedi un nouveau meeting au Havre, ville dirigée par un candidat, Édouard Philippe, en chute dans les sondages.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "517da98c5788",
    "titre": "Highlights from Nvidia CEO Jensen Huang's 12-hour House interview",
    "lien": "https://www.cbsnews.com/news/jensen-huang-transcript-release/",
    "source": "CBS News",
-   "date": "2026-12-05T06:01:24+00:00",
+   "date": "2026-12-05T06:35:36+00:00",
    "extrait": "It was the first time since being ousted and then reinstated as CEO that Nvidia's Jensen Huang appeared before lawmakers. The House members who questioned him were not satisfied.",
    "tags": [],
    "zone": "usa"
+  },
+  {
+   "id": "af767a37f503",
+   "titre": "Pakistan : 30 personnes, dont des étrangers, prises en otage par des sépératistes au Baloutchistan",
+   "lien": "https://www.france24.com/fr/asie-pacifique/20261205-pakistan-30-personnes-dont-des-%C3%A9trangers-prises-en-otage-par-des-s%C3%A9p%C3%A9ratistes-au-baloutchistan",
+   "source": "France 24",
+   "date": "2026-12-05T06:24:49+00:00",
+   "extrait": "Des combattants séparatistes ont pris 30 personnes en otage, dont des ressortissants étrangers, lors d'une attaque contre le site minier de Reko Diq, au Pakistan. L'assaut a visé un projet…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "b8541eb92178",
+   "titre": "Donald Trump annonce qu'un pilote américain de F-16 a été secouru près de l'Iran",
+   "lien": "https://www.franceinfo.fr/monde/iran/donald-trump-annonce-qu-un-pilote-americain-de-f-16-a-ete-secouru-pres-de-l-iran_8315841.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-05T06:20:28+00:00",
+   "extrait": "\"Il est en excellente forme (...) Ils sont allés le chercher. Personne ne sait exactement ce qui est arrivé à l'avion, un F-16\", a précisé le président américain.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "7849b54dd8f5",
+   "titre": "Highway tunnel fire in China kills 26, state media reports",
+   "lien": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T06:05:38+00:00",
+   "extrait": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "06e11af9545a",
+   "titre": "\"Comment ça va se passer plus tard pour entrer dans une école ?\" : au salon de l'Education à Paris, la réforme de Parcoursup préoccupe les futurs étudiants",
+   "lien": "https://www.franceinfo.fr/societe/education/reportage-comment-ca-va-se-passer-plus-tard-pour-entrer-dans-une-ecole-au-salon-de-l-education-a-paris-la-reforme-de-parcoursup-preoccupe-les-futurs-etudiants_8315415.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-05T06:04:30+00:00",
+   "extrait": "Pour répondre aux revendications des lycéens, le gouvernement a promis de faire évoluer Parcoursup à partir de l'année scolaire 2027-2028.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
   },
   {
    "id": "cc12df1f9072",
@@ -117,6 +209,30 @@
    "zone": "france"
   },
   {
+   "id": "ffd2289f66cb",
+   "titre": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+   "lien": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T05:25:10+00:00",
+   "extrait": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "91e51e1b9bfe",
+   "titre": "Donald Trump nomme l'ambassadeur Mike Waltz nouveau porte-parole de la Maison Blanche",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261205-donald-trump-nomme-l-ambassadreur-mike-waltz-nouveau-porte-parole-de-la-maison-blanche",
+   "source": "France 24",
+   "date": "2026-12-05T05:17:31+00:00",
+   "extrait": "Après quatre mois sans porte-parole attitré, la Maison Blanche accueillera un nouveau visage dès le 1er janvier. Donald Trump a annoncé la nomination de Mike Waltz, ancien officier des forces…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "e2aa3c7ce9e3",
    "titre": "Chef brutally beaten in subway assault dies, his family announces",
    "lien": "https://www.cbsnews.com/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
@@ -130,11 +246,11 @@
   },
   {
    "id": "c07e618a08ba",
-   "titre": "Deux meetings, deux dynamiques : le match à distance entre Jean-Luc Mélenchon et Raphaël Glucksmann",
+   "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Raphaël Glucksmann, deux meeetings, deux dynamiques, dans un match à distance",
    "lien": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
    "source": "Le Monde",
-   "date": "2026-12-05T05:00:51+00:00",
-   "extrait": "Entre Le Havre, Paris et Avion, Jean-Luc Mélenchon, Raphaël Glucksmann, et Fabien Roussel s’affrontent à distance. Si La France insoumise affiche une forme d’assurance, le candidat du Parti…",
+   "date": "2026-12-05T05:00:32+00:00",
+   "extrait": "Entre Le Havre, Paris et Avion, les candidats de gauche, dont le communiste Fabien Roussel, s’affrontent. Si La France insoumise affiche une forme d’assurance, le candidat du Parti socialiste et de…",
    "tags": [
     "Politique"
    ],
@@ -142,11 +258,11 @@
   },
   {
    "id": "d561d4bb0f4a",
-   "titre": "Guerre en Ukraine : Moscou manie la propagande pour éjecter les Européens des pourparlers de paix",
+   "titre": "Guerre en Ukraine : la Russie manie la propagande pour éjecter les Européens des pourparlers de paix",
    "lien": "https://www.lemonde.fr/international/article/2026/12/05/guerre-en-ukraine-moscou-manie-la-propagande-pour-ejecter-les-europeens-des-pourparlers-de-paix_6818509_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-05T05:00:30+00:00",
-   "extrait": "Après la publication d’un échange vraisemblablement faux entre le président français et le premier ministre britannique, des responsables russes ont copieusement accusé les Européens de haine…",
+   "date": "2026-12-05T05:00:21+00:00",
+   "extrait": "Après la publication d’un échange vraisemblablement faux entre le président de la République français, Emmanuel Macron, et le premier ministre britannique, Andy Burnham, des responsables russes ont…",
    "tags": [
     "Politique",
     "Conflits"
@@ -190,11 +306,11 @@
   },
   {
    "id": "c4563a69cf77",
-   "titre": "Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
+   "titre": "Donald Trump nomme Mike Waltz porte-parole de la Maison Blanche",
    "lien": "https://www.lemonde.fr/international/article/2026/12/05/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_6818504_3210.html",
    "source": "Le Monde",
    "date": "2026-12-05T04:48:21+00:00",
-   "extrait": "L’actuel ambassadeur des Etats-Unis auprès des Nations unies prendra ses fonctions de « Press Secretary » le 1ᵉʳ janvier, a annoncé le président américain, vendredi soir. Il avait quitté son poste…",
+   "extrait": "L’actuel ambassadeur des Etats-Unis auprès des Nations unies prendra ses fonctions de porte-parole le 1ᵉʳ janvier, a annoncé le président américain, vendredi soir. Il avait quitté son poste de…",
    "tags": [
     "Politique"
    ],
@@ -227,7 +343,7 @@
    "titre": "Dans le détroit d’Ormuz, de plus en plus de navires attaqués, mais des mines introuvables",
    "lien": "https://www.lemonde.fr/international/article/2026/12/05/dans-le-detroit-d-ormuz-de-plus-en-plus-de-navires-attaques-mais-des-mines-introuvables_6818500_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-05T04:00:18+00:00",
+   "date": "2026-12-05T04:00:15+00:00",
    "extrait": "Malgré d’importants moyens déployés, l’armée américaine peine à sécuriser complètement le passage de navires commerciaux dans le détroit d’Ormuz. Contrairement à ce qu’affirme Téhéran, ils ne sont…",
    "tags": [
     "Conflits"
@@ -985,7 +1101,7 @@
    "titre": "L’entreprise de livraison Trusk relaxée après l’accident d’un sous-traitant",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/04/l-entreprise-de-livraison-trusk-relaxee-apres-l-accident-d-un-sous-traitant_6818304_3234.html",
    "source": "Le Monde",
-   "date": "2026-12-04T21:21:32+00:00",
+   "date": "2026-12-04T21:21:30+00:00",
    "extrait": "Le tribunal judiciaire de Bobigny a relaxé le commissionnaire de transports et son ancien dirigeant, qui étaient poursuivis pour travail dissimulé et blessures involontaires à la suite d’un accident…",
    "tags": [
     "Justice"
@@ -1474,18 +1590,6 @@
    "zone": "usa"
   },
   {
-   "id": "4be610c6db06",
-   "titre": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T18:30:17+00:00",
-   "extrait": "En novembre, le chômage a baissé outre-Atlantique pour s’établir à 4 %, malgré la destruction de 6 000 emplois, selon le bureau des statistiques du travail.",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
    "id": "a956565ecab1",
    "titre": "Dans les Hautes-Alpes, une élection annulée à cause d’un deepfake",
    "lien": "https://www.lemonde.fr/pixels/article/2026/12/04/dans-les-hautes-alpes-une-election-annulee-a-cause-d-un-deepfake_6818295_4408996.html",
@@ -1520,6 +1624,18 @@
    "extrait": "Depuis fin octobre, le Salvador a envoyé jusqu’à 2 500 soldats en Haïti, une force étrangère de plus pour lutter contre les gangs. Dans un entretien au « Monde », le spécialiste du crime organisé…",
    "tags": [
     "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "4be610c6db06",
+   "titre": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-04T18:30:06+00:00",
+   "extrait": "En novembre, le chômage a baissé outre-Atlantique pour s’établir à 4 %, malgré la destruction de 6 000 emplois, selon le bureau des statistiques du travail.",
+   "tags": [
+    "Économie"
    ],
    "zone": "france"
   },
@@ -3334,122 +3450,6 @@
    "source": "Le Monde",
    "date": "2026-12-04T12:42:32+00:00",
    "extrait": "Le grand magasin, en redressement judiciaire, avait été fermé pour des questions d’assurance et de travaux de mise en conformité.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "91357d3317b1",
-   "titre": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "lien": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T12:41:08+00:00",
-   "extrait": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-   "tags": [
-    "Politique",
-    "Tech"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "ebf9604c0cf8",
-   "titre": "U.S. military sets new off-base rules in Japan after woman's murder",
-   "lien": "https://www.cbsnews.com/news/us-military-new-off-base-rules-japan-marine-accused-murder/",
-   "source": "CBS News",
-   "date": "2026-12-04T12:40:42+00:00",
-   "extrait": "The new \"liberty\" policy governing off-base activities of U.S. military personnel will come into force on Monday, officials said.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "7c0f36a1fe08",
-   "titre": "La nouvelle surprise de Céline Dion à ses fans : elle sera en concert les 8 et 9 juillet à Londres",
-   "lien": "https://www.franceinfo.fr/culture/musique/la-nouvelle-surprise-de-celine-dion-a-ses-fans-elle-sera-en-concert-les-8-et-9-juillet-a-londres_8314326.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T12:32:00+00:00",
-   "extrait": "Les organisateurs de ses shows en ont fait l'annonce vendredi.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "960f9accb46e",
-   "titre": "L’invitation du Qatar qui irrite les opposants à Gianni Infantino en pleine campagne pour la présidence de la FIFA",
-   "lien": "https://www.lemonde.fr/sport/article/2026/12/04/l-invitation-du-qatar-qui-irrite-les-opposants-a-gianni-infantino-en-pleine-campagne-pour-la-presidence-de-la-fifa_6818233_3242.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T12:30:11+00:00",
-   "extrait": "Selon les informations du « Monde », les 211 membres de la Fédération internationale de football, appelés à voter lors du scrutin du 18 mars 2027, ont été conviées à assister à des matchs dans…",
-   "tags": [
-    "Politique",
-    "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "2aaba4c63f68",
-   "titre": "L'incendie sur un site nucléaire russe qui a fait cinq morts a été causé par une explosion dans un atelier de fabrication de munitions, selon Rosatom",
-   "lien": "https://www.franceinfo.fr/monde/russie/direct-incendie-sur-un-site-nucleaire-russe-l-incident-a-fait-cinq-morts-selon-les-services-de-secours_8313933.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T12:23:50+00:00",
-   "extrait": "L'entreprise publique russe du secteur de l'énergie assure qu'il n'y a \"aucun risque que l'incident puisse se répéter\".",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "cb055e503dd3",
-   "titre": "Pas de médaille pour Mary-Ambre Moluh et Lysander Osman sur 50 m dos, Maxime Grousset envoie un message aux Mondiaux de natation en petit bassin",
-   "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/pas-de-medaille-pour-mary-ambre-moluh-et-lysander-osman-sur-50-metres-dos-aux-mondiaux-de-natation-en-petit-bassin_8314197.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T12:12:22+00:00",
-   "extrait": "Les deux nageurs de 21 ans ont respectivement signé la 8e et la 6e places dans leur catégorie, vendredi, à Pékin, quand le troisième a impressionné en demi-finales du 100 m papillon.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "89e9d71f58f7",
-   "titre": "\"Une action d'adolescents attardés\" : quatre jeunes condamnés sous bracelet électronique pour un faux enlèvement à 5 000 euros",
-   "lien": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/une-action-d-adolescents-attardes-quatre-jeunes-juges-pour-avoir-simule-un-faux-enlevement-au-butin-de-5-000-euros-3460439.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T12:08:48+00:00",
-   "extrait": "Une affaire rocambolesque de faux enlèvement était jugée en comparution immédiate, ce jeudi 3 décembre 2026, à Toulouse. Quatre prévenus d'une vingtaine d'années avaient simulé un kidnapping pour…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "dd341bf12161",
-   "titre": "En Chine, le numérique règne sur le marché des produits de beauté, entre live streaming et influenceurs aux 100 millions d’adeptes",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/en-chine-le-numerique-regne-sur-le-marche-des-produits-de-beaute-entre-live-streaming-et-influenceurs-aux-100-millions-d-adeptes_6818230_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T12:00:07+00:00",
-   "extrait": "Près de 60 % des ventes de produits de beauté en Chine se font en ligne. Sur ce marché estimé à 60 milliards d’euros, les marques occidentales font face à des fabricants chinois en pointe sur le…",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "3d981f9ee046",
-   "titre": "How confidence hurts you (in sports betting)",
-   "lien": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
-   "source": "NPR",
-   "date": "2026-12-04T12:00:00+00:00",
-   "extrait": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "24d17951c8de",
-   "titre": "L'OCDE relève sa prévision de croissance mondiale pour 2026, mais l'abaisse pour la France",
-   "lien": "https://www.franceinfo.fr/economie/croissance/l-ocde-releve-sa-prevision-de-croissance-mondiale-pour-2026-mais-l-abaisse-pour-la-france_8314209.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T11:54:51+00:00",
-   "extrait": "L'activité mondiale devrait croître de 3,2% en 2026, contre 2,9% anticipés dans le précédent rapport publié en septembre, puis se renforcer à 3,3% en 2027 et 2028.",
    "tags": [],
    "zone": "france"
   }

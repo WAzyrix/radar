@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-05T06:05:40+00:00",
+ "maj": "2026-12-05T07:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "bf5b1116b5d1",
+   "titre": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "lien": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T05:55:22+00:00",
+   "extrait": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings…",
+   "tags": [
+    "Malware",
+    "Mobile"
+   ]
+  },
   {
    "id": "a1ce6eda0fee",
    "titre": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
@@ -3370,17 +3382,6 @@
    "extrait": "Cybersecurity company Radware says attackers gained access to some of its customers' account details and cloud access keys through an unsecured internal Cloud WAF (Web Application Firewall)…",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "6b48789d1147",
-   "titre": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
-   "lien": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
-   "source": "The Hacker News",
-   "date": "2026-11-24T16:54:07+00:00",
-   "extrait": "A previously undocumented Iran-aligned cyber espionage group called Volant Manticore has targeted telecommunications companies, airlines, and critical infrastructure in Cyprus. Central to the…",
-   "tags": [
-    "Malware"
    ]
   }
  ]
