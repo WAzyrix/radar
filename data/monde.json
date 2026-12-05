@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-05T11:05:48+00:00",
+ "maj": "2026-12-05T12:05:38+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,14 +22,159 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "86a1855f68b8",
+   "titre": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+   "lien": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+   "source": "NPR",
+   "date": "2026-12-05T12:00:00+00:00",
+   "extrait": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "9a8d47159362",
+   "titre": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+   "lien": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+   "source": "CBS News",
+   "date": "2026-12-05T11:56:04+00:00",
+   "extrait": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "2e85b3299bc6",
+   "titre": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+   "lien": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T11:46:11+00:00",
+   "extrait": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "1811ebcc770d",
+   "titre": "Le chef d’orchestre français Alain Lombard est mort à l’âge de 86 ans",
+   "lien": "https://www.lemonde.fr/disparitions/article/2026/12/05/le-chef-d-orchestre-francais-alain-lombard-est-mort-a-l-age-de-86-ans_6818552_3382.html",
+   "source": "Le Monde",
+   "date": "2026-12-05T11:42:51+00:00",
+   "extrait": "Le président de la République lui a rendu hommage samedi, saluant sa « direction flamboyante » des orchestres et opéras de Paris, Strasbourg et encore Bordeaux.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "ec7db2790427",
+   "titre": "Un tramway percute une voiture à Vénissieux, faisant 10 blessés",
+   "lien": "https://www.franceinfo.fr/faits-divers/un-tramway-percute-une-voiture-a-venissieux-faisant-10-blesses_8316141.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-05T11:41:22+00:00",
+   "extrait": "Un tramway a déraillé après une violente collision avec une voiture à Vénissieux, faisant dix blessés dont un grave.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "b5d563edea7b",
+   "titre": "L'UE affirme que les attaques russes \"systématiques\" contre des civils ukrainiens pourraient constituer des \"crimes de guerre\"",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ue-affirme-que-les-attaques-russes-systematiques-contre-des-civils-ukrainiens-pourraient-constituer-des-crimes-de-guerre_8316087.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-05T11:37:38+00:00",
+   "extrait": "La guerre en Ukraine, qui a débuté il y a bientôt cinq ans, a connu en 2026 une nette escalade dans les frappes à longue portée des deux côtés du front.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "8eaca9b36aff",
+   "titre": "Maxime Grousset sacré champion du monde du 100 m papillon en petit bassin",
+   "lien": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/maxime-grousset-sacre-champion-du-monde-en-petit-bassin-du-100-m-papillon_8315967.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-05T11:33:08+00:00",
+   "extrait": "Le Néo-Calédonien a décroché sa deuxième médaille de la semaine, au lendemain de l'argent sur le relais 4 x 200 m nage libre.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "00d160a730dc",
+   "titre": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+   "lien": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T11:20:56+00:00",
+   "extrait": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "cfb6926cd4f7",
+   "titre": "Pour leur première participation à l'Eurovision, les Canadiens choisissent le chanteur TALK, un artiste qui revendique sa singularité et un côté théâtral",
+   "lien": "https://www.franceinfo.fr/culture/musique/pour-leur-premiere-participation-a-l-eurovision-les-canadiens-choisissent-le-chanteur-talk-un-artiste-qui-revendique-sa-singularite-et-un-cote-theatral_8316045.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-05T11:15:02+00:00",
+   "extrait": "L'artiste de 30 ans, originaire de l'Ontario, maîtrise l'anglais et le français, langues officielles du Canada. Il sera le premier représentant d'un pays nord-américain à participer au concours.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "fa4314f4ac0c",
+   "titre": "Derrière les banquets du Canon Français “il y a un projet politique, un projet d’extrême droite” dit le sénateur écologiste Yannick Jadot",
+   "lien": "https://www.franceinfo.fr/societe/le-canon-francais/derriere-les-banquets-du-canon-francais-il-y-a-un-projet-politique-un-projet-d-extreme-droite-dit-le-senateur-ecologiste-yannick-jadot_8316081.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-05T11:07:37+00:00",
+   "extrait": "Derrière les banquets du Canon Français “il y a un projet politique, celui de Monsieur Pierre-Edouard Stérin, un projet d’extrême droite” dit ce matin Yannick Jadot, alors qu’un nouveau banquet se…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "83ac5eef695a",
+   "titre": "Ouganda : inquiétude après la disparition d'une militante",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-ouganda-inqui%C3%A9tude-apr%C3%A8s-la-disparition-d-une-militante",
+   "source": "France 24",
+   "date": "2026-12-05T11:03:40+00:00",
+   "extrait": "En Ouganda, les avocats de Praise Alokin Opoloje saisissent la justice. Cette militante de 27 ans n'a plus donné de nouvelles depuis son arrivée à l'aéroport d'Entebbe, le 25 novembre. Sa…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
    "id": "6d9abdbae42d",
    "titre": "Téléthon 2026 : Jean-Jacques Goldman fait une apparition surprise et offre son Grammy Award à la tombola",
    "lien": "https://www.lemonde.fr/sante/article/2026/12/05/telethon-2026-jean-jacques-goldman-fait-une-apparition-surprise-et-offre-son-grammy-award-a-la-tombola_6818549_1651302.html",
    "source": "Le Monde",
    "date": "2026-12-05T11:02:45+00:00",
-   "extrait": "La personnalité préférée des Français a fait une apparition surprise, vendredi soir en visioconférence sur France 3, pour saluer Patrick Fiori, parrain de cette 40ᵉ édition, et offrir à la tombola…",
+   "extrait": "La personnalité préférée des Français est intervenue en visioconférence, vendredi soir sur France 3, pour saluer Patrick Fiori, parrain de cette 40ᵉ édition, et offrir à la tombola le Grammy Award…",
    "tags": [],
    "zone": "france"
+  },
+  {
+   "id": "528e5842bb44",
+   "titre": "Tunisie : le débat sur la congélation des ovocytes",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-tunisie-le-d%C3%A9bat-sur-la-cong%C3%A9lation-des-ovocytes",
+   "source": "France 24",
+   "date": "2026-12-05T11:02:36+00:00",
+   "extrait": "En Tunisie, la congélation des ovocytes est autorisée par la loi depuis 2001, mais sous certaines conditions. Face au recul de l'âge du mariage, à la baisse de la fécondité et à l'augmentation du…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "e4731f430347",
+   "titre": "Éthiopie : Abiy Ahmed pourrait rester au pouvoir jusqu'en 2039",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-%C3%A9thiopie-abiy-ahmed-pourrait-rester-au-pouvoir-jusqu-en-2039",
+   "source": "France 24",
+   "date": "2026-12-05T10:59:45+00:00",
+   "extrait": "Le Premier ministre éthiopien, Abiy Ahmed, pourrait rester au pouvoir jusqu'en 2039. Le Parlement a adopté jeudi 3 décembre une vaste réforme constitutionnelle qui modifie le fonctionnement des…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
   },
   {
    "id": "015b76a64ee3",
@@ -45,13 +190,45 @@
   },
   {
    "id": "791fe36f7cf7",
-   "titre": "Présidentielle 2027 : Jean-Luc Mélenchon \"placerait le pays dans une situation extrêmement dangereuse\", assure Edouard Philippe avant le meeting de LFI au Havre",
+   "titre": "Présidentielle 2027 : Jean-Luc Mélenchon \"placerait le pays dans une situation extrêmement dangereuse\", estime Edouard Philippe avant le meeting de LFI au Havre",
    "lien": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-05T10:59:23+00:00",
-   "extrait": "Le leader de LFI tient samedi un nouveau meeting au Havre, ville dirigée par un candidat, Edouard Philippe, en chute dans les sondages.",
+   "extrait": "Le leader de La France insoumise tient samedi un nouveau meeting dans la ville normande dirigée par le candidat d'Horizons, en chute dans les sondages.",
    "tags": [],
    "zone": "france"
+  },
+  {
+   "id": "b99fe86eb6b2",
+   "titre": "Congo : Brazzaville et Pointe-Noire veulent en finir avec les coupures d'électricité",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-congo-brazzaville-et-pointe-noire-veulent-en-finir-avec-les-coupures-d-%C3%A9lectricit%C3%A9",
+   "source": "France 24",
+   "date": "2026-12-05T10:58:32+00:00",
+   "extrait": "Brazzaville et Pointe-Noire vont-elles enfin en finir avec les coupures d'électricité ? Pour répondre à cette question, cinq banques congolaises viennent de signer un accord de financement de 60…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "176ae15f4ca6",
+   "titre": "RD Congo - Rwanda : un an après, que reste-t-il de l'accord de paix ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-rd-congo-rwanda-un-an-apr%C3%A8s-que-reste-t-il-de-l-accord-de-paix",
+   "source": "France 24",
+   "date": "2026-12-05T10:56:21+00:00",
+   "extrait": "Un an après sa signature, où en est l'accord de paix entre le Rwanda et la RD Congo ? Le 4 décembre 2025, Félix Tshisekedi et Paul Kagame réaffirmaient à Washington, sous l'impulsion de Donald…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "53dee2fb46d3",
+   "titre": "Claude Monet : le célèbre peintre nous quittait il y a cent ans",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-claude-monet-le-c%C3%A9l%C3%A8bre-peintre-nous-quittait-il-y-a-cent-ans",
+   "source": "France 24",
+   "date": "2026-12-05T10:54:40+00:00",
+   "extrait": "Le 5 décembre 1926, le célèbre peintre Claude Monet s'éteignait. Le chef de file de l'impressionnisme puisait son inspiration notamment dans son jardin, à Giverny.",
+   "tags": [],
+   "zone": "monde"
   },
   {
    "id": "ef6019e50a2c",
@@ -102,7 +279,7 @@
   },
   {
    "id": "51f5bb5ef510",
-   "titre": "France et pays baltes renforcent leur coopération contre les opérations hybrides",
+   "titre": "Menace russe : des troupes françaises et britanniques s'entraînent sur le flanc est de l'Otan",
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261205-france-et-pays-baltes-renforcent-leur-coop%C3%A9ration-contre-les-op%C3%A9rations-hybrides",
    "source": "France 24",
    "date": "2026-12-05T10:43:06+00:00",
@@ -204,17 +381,16 @@
    "zone": "france"
   },
   {
-   "id": "9a8d47159362",
-   "titre": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
-   "lien": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-   "source": "CBS News",
-   "date": "2026-12-05T10:04:35+00:00",
-   "extrait": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+   "id": "c9f14771e096",
+   "titre": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+   "lien": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T10:04:08+00:00",
+   "extrait": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
    "tags": [
-    "Politique",
-    "Conflits"
+    "Politique"
    ],
-   "zone": "usa"
+   "zone": "monde"
   },
   {
    "id": "5723b179492e",
@@ -279,7 +455,7 @@
    "lien": "https://www.franceinfo.fr/societe/le-canon-francais/deux-personnes-interpellees-en-amont-d-un-nouveau-banquet-du-canon-francais-a-vannes-annonce-le-prefet-du-morbihan_8315973.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-05T09:55:33+00:00",
-   "extrait": "Un important dispositif de sécurité a été déployé dans la ville pour la tenue de ce nouveau banquet, auquel des manifestants entendent s'opposer, avec un risque élevé de tensions une semaine après…",
+   "extrait": "Un important dispositif de sécurité a été déployé dans la ville pour la tenue de cet événement, auquel des manifestants entendent s'opposer, avec un risque élevé de tensions une semaine après les…",
    "tags": [
     "Justice"
    ],
@@ -345,6 +521,19 @@
    "zone": "monde"
   },
   {
+   "id": "f682e4ec1f88",
+   "titre": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-05T09:15:06+00:00",
+   "extrait": "L’emballement des investissements dans l’IA menace de déclencher une crise financière sur le marché action et sur les dettes publiques qui se nourriraient mutuellement, constate l’économiste dans sa…",
+   "tags": [
+    "Économie",
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "121c8939e11d",
    "titre": "Le maire de Paris, Emmanuel Grégoire, change de directeur de cabinet et consolide sa garde rapprochée",
    "lien": "https://www.lemonde.fr/politique/article/2026/12/05/le-maire-de-paris-emmanuel-gregoire-change-de-directeur-de-cabinet-et-consolide-sa-garde-rapprochee_6818535_823448.html",
@@ -400,18 +589,6 @@
    "extrait": "En conflit ouvert avec le maire de droite Rémi Muzeau, cette élue locale a été hospitalisée après une agression devant son domicile.",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "00d160a730dc",
-   "titre": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "lien": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-05T08:40:39+00:00",
-   "extrait": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
   },
   {
    "id": "8925dcbac875",
@@ -470,18 +647,6 @@
    "zone": "france"
   },
   {
-   "id": "2e85b3299bc6",
-   "titre": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-   "lien": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-05T08:10:36+00:00",
-   "extrait": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
    "id": "81f706869482",
    "titre": "F-16 downed near Strait of Hormuz, pilot rescued",
    "lien": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
@@ -515,6 +680,16 @@
     "Politique",
     "Conflits"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "e518cb4ac55b",
+   "titre": "Au Musée d’Orsay, à Paris, la somptueuse galerie d’arts décoratifs ouvre ses portes",
+   "lien": "https://www.lemonde.fr/culture/article/2026/12/05/au-musee-d-orsay-a-paris-la-somptueuse-galerie-d-arts-decoratifs-ouvre-ses-portes_6818527_3246.html",
+   "source": "Le Monde",
+   "date": "2026-12-05T08:00:09+00:00",
+   "extrait": "L’établissement inaugure samedi 5 décembre la galerie Nicole Dassault, trois salles rénovées consacrées aux arts décoratifs français de 1850 à 1890, qui présentent environ 150 œuvres.",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -843,7 +1018,7 @@
   },
   {
    "id": "a190bcf2c7af",
-   "titre": "Cédric Villani, médaille Fields : face à l’IA, « il faut retaper le grand édifice mathématique de la cave au grenier »",
+   "titre": "Cédric Villani, médaillé Fields : face à l’IA, « il faut retaper le grand édifice mathématique de la cave au grenier »",
    "lien": "https://www.lemonde.fr/idees/article/2026/12/05/cedric-villani-medaille-fields-face-a-l-ia-il-faut-retaper-le-grand-edifice-mathematique-de-la-cave-au-grenier_6818512_3232.html",
    "source": "Le Monde",
    "date": "2026-12-05T05:00:32+00:00",
@@ -992,6 +1167,16 @@
    "zone": "france"
   },
   {
+   "id": "97702ccc64db",
+   "titre": "Dans le Finistère, la nature en liberté de Langazel",
+   "lien": "https://www.lemonde.fr/m-styles/article/2026/12/05/dans-le-finistere-la-nature-en-liberte-de-langazel_6818499_4497319.html",
+   "source": "Le Monde",
+   "date": "2026-12-05T04:00:15+00:00",
+   "extrait": "Chaque mercredi et samedi, jusqu’au 2 janvier, découvrez notre sélection de dix voyages, en France et en Europe. Aujourd’hui, le nᵒ 9. Entourée de vestiges médiévaux, la plus ancienne zone humide de…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "a243c6e974bd",
    "titre": "Suspension de la grenade assourdissante EF-SON : le ministère de l’intérieur s’enferre dans le silence",
    "lien": "https://www.lemonde.fr/societe/article/2026/12/05/la-mysterieuse-suspension-d-un-modele-de-grenade-assourdissante-par-le-ministere-de-l-interieur_6818498_3224.html",
@@ -1040,12 +1225,14 @@
   },
   {
    "id": "5d6a5a4e64b3",
-   "titre": "Julie Martinez, élue d’opposition socialiste à Clichy-la-Garenne, hospitalisée à la suite d’une agression devant son domicile",
+   "titre": "L’agresseur suspecté de Julie Martinez, élue d’opposition socialiste à Clichy-la-Garenne, sera jugé en mars pour menaces",
    "lien": "https://www.lemonde.fr/societe/article/2026/12/05/julie-martinez-elue-d-opposition-socialiste-a-clichy-la-garenne-hospitalisee-apres-une-agression-devant-son-domicile_6818464_3224.html",
    "source": "Le Monde",
    "date": "2026-12-05T03:26:48+00:00",
    "extrait": "L’agression de cette candidate aux municipales de 2026 survient alors qu’une procédure judiciaire est en cours pour des soupçons de fraude électorale impliquant un adjoint au maire. Enceinte de six…",
-   "tags": [],
+   "tags": [
+    "Justice"
+   ],
    "zone": "france"
   },
   {
@@ -3267,196 +3454,6 @@
    "extrait": "Le \"Wrapped 2026\" de la plateforme de streaming musical Spotify propose une nouvelle fonctionnalité, celle de découvrir son \"jumeau musical\". Dans cet article, le média public ukrainien Suspilne…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "5a534ad28904",
-   "titre": "The 5 best checking accounts of December 2026",
-   "lien": "https://www.cbsnews.com/moneywatch/banking/checking-accounts/",
-   "source": "CBS News",
-   "date": "2026-12-04T15:23:16+00:00",
-   "extrait": "The best checking accounts offer bonuses, competitive rates and low fees. These are some the best options available.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "1d8805cbc4e1",
-   "titre": "Woman said her firefighter husband took his own life. Then she was charged with his death.",
-   "lien": "https://www.cbsnews.com/video/woman-said-her-firefighter-husband-took-his-own-life-then-she-was-charged-with-his-death/",
-   "source": "CBS News",
-   "date": "2026-12-04T15:17:05+00:00",
-   "extrait": "A firefighter's wife said he took his own life, so officials honed in on the evidence. Erin Moriarty has more on this \"48 Hours\" case.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "b884d1e3a841",
-   "titre": "Iran claims sea mines struck oil tankers in Strait of Hormuz",
-   "lien": "https://www.cbsnews.com/video/iran-claims-sea-mines-struck-oil-tankers-in-strait-of-hormuz-causing-fires/",
-   "source": "CBS News",
-   "date": "2026-12-04T15:10:05+00:00",
-   "extrait": "Iran is claiming a series of attacks on oil tankers in the Strait of Hormuz. Retired U.S. Navy Vice Admiral Robert Murrett joins with more insight.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "81db2f92a568",
-   "titre": "Au GIEC, le blocage reste total sur le calendrier de publication des rapports phares sur le réchauffement climatique",
-   "lien": "https://www.lemonde.fr/planete/article/2026/12/04/au-giec-le-blocage-reste-total-sur-le-calendrier-de-publication-des-rapports-phares-sur-le-rechauffement-climatique_6818259_3244.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T15:08:37+00:00",
-   "extrait": "Réunis lors d’une session extraordinaire, les pays membres de cet organe onusien sont parvenus à adopter, vendredi 4 décembre, un budget permettant la poursuite des activités du groupe d’experts au…",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "16c04abb39b3",
-   "titre": "High-yield savings accounts: Best rates and top picks of December 2026",
-   "lien": "https://www.cbsnews.com/moneywatch/banking/best-high-yield-savings-account/",
-   "source": "CBS News",
-   "date": "2026-12-04T15:06:00+00:00",
-   "extrait": "Today's high-yield savings accounts offer hefty returns on your deposits. Here's where your money belongs now.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "6a67300dcb1e",
-   "titre": "Russian officials say fire at nuclear research facility kills 5",
-   "lien": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
-   "source": "CBS News",
-   "date": "2026-12-04T15:03:17+00:00",
-   "extrait": "Russian authorities say \"an emergency occurred,\" causing a deadly fire at a secretive nuclear facility that developed the Soviet Union's first atomic bomb.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "cae4b8694b72",
-   "titre": "Génocide des Rohingya : « Pour la Cour internationale de justice, une menace armée ou terroriste “n’exclut pas” l’intention génocidaire »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/04/genocide-des-rohingya-pour-la-cour-internationale-de-justice-une-menace-armee-ou-terroriste-n-exclut-pas-l-intention-genocidaire_6818257_3232.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T15:00:08+00:00",
-   "extrait": "En reconnaissant la Birmanie coupable d’un génocide, la CIJ a rendu un arrêt qui pourra appuyer les incriminations envers Israël dans la guerre menée contre le Hamas dans la bande de Gaza…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9258767a0126",
-   "titre": "Les « entreprises de l’arrière » profitent de la montée en cadence de l’industrie de la défense",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/les-entreprises-de-l-arriere-profitent-de-la-montee-en-cadence-de-l-industrie-de-la-defense_6818258_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T15:00:05+00:00",
-   "extrait": "Logistique, distribution, outillage… de nombreux secteurs voient leur activité augmenter sous l’effet de la hausse des commandes d’armements. Certains produits, d’apparence anodine, deviennent même…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "30e89647b2de",
-   "titre": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "lien": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T14:59:42+00:00",
-   "extrait": "Economists had expected the economy to add 90,000 in the month.",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "12fa2ad7a282",
-   "titre": "Key takeaways from Jensen Huang's Nvidia hearing that infuriated lawmakers",
-   "lien": "https://www.cbsnews.com/video/key-takeaways-from-jensen-huangs-nvidia-hearing-that-infuriated-lawmakers/",
-   "source": "CBS News",
-   "date": "2026-12-04T14:59:17+00:00",
-   "extrait": "Nvidia CEO Jensen Huang's testimony was contradictory at times and appeared to frustrate Republican and Democratic lawmakers on Capitol Hill, CBS News' Jo Ling Kent and Ed O'Keefe report. Also…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "b0f7046d010a",
-   "titre": "Le député insoumis Raphaël Arnault porte plainte contre le préfet des Hauts-de-Seine après l'interdiction de sa conférence à Nanterre",
-   "lien": "https://www.franceinfo.fr/politique/la-france-insoumise/le-depute-insoumis-raphael-arnault-porte-plainte-contre-le-prefet-des-hauts-de-seine-apres-l-interdiction-de-sa-conference-a-nanterre_8314470.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T14:58:00+00:00",
-   "extrait": "Dans son arrêté, Alexandre Brugère a justifié cette décision en invoquant un \"risque de troubles graves à l'ordre public\", entre l'ultragauche et l'ultradroite catholique. L'événement aurait dû se…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "c16f3b7bef3d",
-   "titre": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-   "lien": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T14:55:25+00:00",
-   "extrait": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "2ede9e9dd5a7",
-   "titre": "Gazans face grim winter as tents flood, Trump's peace plan stalls",
-   "lien": "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/",
-   "source": "CBS News",
-   "date": "2026-12-04T14:55:02+00:00",
-   "extrait": "As President Trump's Gaza peace plan languishes, more than 1 million Palestinians remain stuck in dire conditions as tent camps flood.",
-   "tags": [
-    "Politique",
-    "Conflits",
-    "Climat"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "4db57cad1eb4",
-   "titre": "Two people and dog rescued from fast moving floodwaters in Arizona",
-   "lien": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T14:52:51+00:00",
-   "extrait": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "c7d70bb8b940",
-   "titre": "Ce que l'on sait de l'incendie qui a fait cinq morts sur un site nucléaire en Russie",
-   "lien": "https://www.franceinfo.fr/monde/russie/ce-que-l-on-sait-de-l-incendie-qui-a-fait-cinq-morts-sur-un-site-nucleaire-en-russie_8313993.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T14:52:49+00:00",
-   "extrait": "Volodymyr Zelensky affirme que l'armée ukrainienne a visé \"d'importantes installations dans la région de Nijni Novgorod\" au cours de la nuit, sans nommer le site touché par une explosion.",
-   "tags": [
-    "Conflits",
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "96de1a43d59b",
-   "titre": "Gaza's tent camps are inundated with mud, trash and sewage",
-   "lien": "https://www.cbsnews.com/video/gaza-flooding-tent-camps/",
-   "source": "CBS News",
-   "date": "2026-12-04T14:52:00+00:00",
-   "extrait": "Gaza's tent camps are turning into rivers of mud, trash and raw sewage as heavy flooding sweeps through makeshift shelters along the coastline. More than a year after the ceasefire, around 1.4…",
-   "tags": [
-    "Conflits",
-    "Climat"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "50c6002d409f",
-   "titre": "France 24 fête ses 20 ans cette semaine",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261204-%F0%9F%8E%89-france-24-f%C3%AAte-ses-20-ans-cette-semaine-1",
-   "source": "France 24",
-   "date": "2026-12-04T14:48:39+00:00",
-   "extrait": "Journaux, débats, reportages, décryptages… Depuis 20 ans, nos rendez-vous rythment l'info internationale.",
-   "tags": [],
-   "zone": "monde"
   }
  ]
 }

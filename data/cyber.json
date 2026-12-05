@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-05T11:05:48+00:00",
+ "maj": "2026-12-05T12:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,40 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "2ce1bfce29ed",
+   "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "lien": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T11:17:01+00:00",
+   "extrait": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15…",
+   "tags": []
+  },
+  {
+   "id": "615036abdf2c",
+   "titre": "The State of Cybersecurity in the Age of AI",
+   "lien": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T11:16:48+00:00",
+   "extrait": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets…",
+   "tags": [
+    "Faille",
+    "IA"
+   ]
+  },
+  {
+   "id": "d4d78b40951e",
+   "titre": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T11:04:59+00:00",
+   "extrait": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "cc28d0070c62",
    "titre": "BrixHub, trois mises en examen pour des données volées",
@@ -234,15 +268,6 @@
     "Faille",
     "Fuite de données"
    ]
-  },
-  {
-   "id": "2ce1bfce29ed",
-   "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "lien": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T09:56:39+00:00",
-   "extrait": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15…",
-   "tags": []
   },
   {
    "id": "f1026d54089f",
@@ -3363,24 +3388,6 @@
    "tags": [
     "Fuite de données"
    ]
-  },
-  {
-   "id": "0bc0f9692115",
-   "titre": "New Inception extortion gang launches large-scale vishing campaign",
-   "lien": "https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T20:21:20+00:00",
-   "extrait": "A newly formed data extortion group named 'Inception' has been linked to a large-scale campaign that targets single sign-on (SSO) credentials of multiple global brands and firms. [...]",
-   "tags": []
-  },
-  {
-   "id": "5f76ac4f7ca9",
-   "titre": "Turnitin discloses cyberattack affecting customer-facing systems",
-   "lien": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T18:59:52+00:00",
-   "extrait": "Turnitin disclosed via a statement from its CEO, Chris Caren, that it recently detected unauthorized activity involving certain customer-facing systems. [...]",
-   "tags": []
   }
  ]
 }
