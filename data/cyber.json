@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-05T05:05:39+00:00",
+ "maj": "2026-12-05T06:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "a1ce6eda0fee",
+   "titre": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "lien": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T05:51:09+00:00",
+   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Windows"
+   ]
+  },
   {
    "id": "524e2ebfc037",
    "titre": "G.SKILL website hacked to distribute malware in software downloads",
@@ -3368,17 +3381,6 @@
    "extrait": "A previously undocumented Iran-aligned cyber espionage group called Volant Manticore has targeted telecommunications companies, airlines, and critical infrastructure in Cyprus. Central to the…",
    "tags": [
     "Malware"
-   ]
-  },
-  {
-   "id": "63399c74702a",
-   "titre": "ShinyHunters claims to return after FBI arrests, uses old PGP keys as proof",
-   "lien": "https://www.bleepingcomputer.com/news/security/shinyhunters-resurfaces-after-fbi-arrests-uses-old-pgp-keys-as-proof/",
-   "source": "BleepingComputer",
-   "date": "2026-11-24T16:30:19+00:00",
-   "extrait": "The ShinyHunters extortion gang claims to have returned in posts on a new data leak site after a series of arrests over the past two months targeting alleged members. [...]",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
