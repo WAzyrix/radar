@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-05T20:56:12+00:00",
+ "maj": "2026-12-05T21:05:41+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,11 +22,23 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "c86fd3d0c9d4",
+   "titre": "Man shot by ICE agent in San Antonio \"didn't do anything,\" witness says",
+   "lien": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
+   "source": "CBS News",
+   "date": "2026-12-05T21:03:52+00:00",
+   "extrait": "The shooting was the latest involving federal immigration agents during President Trump's second term.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "6b1a785933cd",
    "titre": "US military executes Fort Hood attacker by firing squad",
    "lien": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-05T20:56:05+00:00",
+   "date": "2026-12-05T21:02:42+00:00",
    "extrait": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
    "tags": [
     "Conflits"
@@ -38,10 +50,20 @@
    "titre": "Fort Hood gunman Nidal Hasan executed by firing squad",
    "lien": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
    "source": "CBS News",
-   "date": "2026-12-05T20:47:16+00:00",
+   "date": "2026-12-05T21:02:16+00:00",
    "extrait": "Nidal Hasan, who killed 13 people and wounded dozens more in a 2009 mass shooting at the Fort Hood Army post in Texas, was executed on Saturday.",
    "tags": [],
    "zone": "usa"
+  },
+  {
+   "id": "5a3726782f9e",
+   "titre": "Luigi Mangione's lawyers ask for 25-year maximum sentence as family attest to his character",
+   "lien": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T20:46:13+00:00",
+   "extrait": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+   "tags": [],
+   "zone": "monde"
   },
   {
    "id": "f5c703fd4666",
@@ -261,18 +283,6 @@
     "Politique"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "c86fd3d0c9d4",
-   "titre": "Man shot by ICE agent in San Antonio \"didn't do anything,\" witness says",
-   "lien": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
-   "source": "CBS News",
-   "date": "2026-12-05T18:46:59+00:00",
-   "extrait": "The shooting was the latest involving federal immigration agents during President Trump's second term.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
   },
   {
    "id": "f4901a336b75",
@@ -1929,7 +1939,7 @@
    "lien": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-05T08:54:40+00:00",
-   "extrait": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+   "extrait": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
    "tags": [
     "Conflits"
    ],
@@ -3405,21 +3415,6 @@
     "Politique"
    ],
    "zone": "france"
-  },
-  {
-   "id": "f05197b0f053",
-   "titre": "Judge extends block on arch, siding with veterans and Kennedy family",
-   "lien": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
-   "source": "CBS News",
-   "date": "2026-12-04T20:22:19+00:00",
-   "extrait": "A federal judge extended her block on a 250-foot triumphal arch backed by President Trump, siding with city and state governments, Vietnam War veterans and Kennedy family members.",
-   "tags": [
-    "Politique",
-    "Conflits",
-    "Justice",
-    "Sport"
-   ],
-   "zone": "usa"
   }
  ]
 }
