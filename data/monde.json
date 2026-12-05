@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-05T13:05:40+00:00",
+ "maj": "2026-12-05T14:05:38+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,17 +22,94 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "791fe36f7cf7",
+   "titre": "Présidentielle 2027 : le candidat LFI Jean-Luc Mélenchon, renforcé par l'accord trouvé avec les Ecologistes, tient un meeting au Havre",
+   "lien": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-05T14:00:49+00:00",
+   "extrait": "Les deux autres principaux candidats à gauche, Raphaël Glucksmann et Fabien Roussel, tiennent eux leur premier grand meeting de campagne dimanche.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "e1f2cdf003bf",
+   "titre": "Sarah Mattered | Post Mortem",
+   "lien": "https://www.cbsnews.com/video/120526-48-hours-post-mortem-episode-7/",
+   "source": "CBS News",
+   "date": "2026-12-05T14:00:00+00:00",
+   "extrait": "\"48 Hours\" correspondents Anne-Marie Green and Tracy Smith revisit Sarah Hunter's 1986 murder, solved decades later when retired Detective Tom Truex helped catch her killer.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "1b9726498639",
+   "titre": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
+   "lien": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-05T13:48:53+00:00",
+   "extrait": "Le quotidien affirme que le député insoumis a échangé des messages avec les militants antifascistes mis en cause dans la mort de Quentin Deranque quelques heures après les violences à l'origine de…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "f21f13392b13",
+   "titre": "EN DIRECT, guerre en Ukraine : le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025",
+   "lien": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-le-nombre-de-visas-de-touristes-delivres-par-la-france-aux-ressortissants-russes-va-baisser-de-50-en-2027-par-rapport-a-2025_6816226_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-05T13:43:53+00:00",
+   "extrait": "Le ministre des affaires étrangères français, Jean-Noël Barrot, a fait cette annonce samedi lors d’une visite en Estonie. La France va en outre renforcer le contrôle des déplacements au sein de…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "9a8d47159362",
-   "titre": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+   "titre": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
    "lien": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
    "source": "CBS News",
-   "date": "2026-12-05T13:01:01+00:00",
+   "date": "2026-12-05T13:27:56+00:00",
    "extrait": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
    "tags": [
     "Politique",
     "Conflits"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "6036ac4355cf",
+   "titre": "26 people killed in tunnel road fire in China, state media reports",
+   "lien": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
+   "source": "CBS News",
+   "date": "2026-12-05T13:22:35+00:00",
+   "extrait": "The incident, in which 26 people died, was the deadliest recorded road tunnel fire since 1999.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "44f422902bb2",
+   "titre": "At least 5 reportedly killed, dozens held hostage in Pakistan mining camp",
+   "lien": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/",
+   "source": "CBS News",
+   "date": "2026-12-05T13:11:11+00:00",
+   "extrait": "A provincial official blamed the attack, in which at least five people were killed, on separatist militants",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "e3bac5001480",
+   "titre": "Dany Laferrière : \"Le premier pays d'un écrivain est sa bibliothèque\"",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/avec-judith/20261205-dany-laferri%C3%A8re-le-premier-pays-d-un-%C3%A9crivain-est-sa-biblioth%C3%A8que",
+   "source": "France 24",
+   "date": "2026-12-05T13:11:10+00:00",
+   "extrait": "L'invité de notre émission \"Avec Judith\" cette semaine est Dany Laferrière, écrivain né à Port-au-Prince, en Haïti, et membre de l'Académie française. Il revient pour nous sur son parcours, marqué…",
+   "tags": [],
+   "zone": "monde"
   },
   {
    "id": "2de5ba3f2ce2",
@@ -59,6 +136,16 @@
    "zone": "usa"
   },
   {
+   "id": "3bec78d12e04",
+   "titre": "Un mort et 4 blessés après un \"feu de joie\" à Marseille",
+   "lien": "https://www.franceinfo.fr/marseille/un-mort-et-4-blesses-apres-un-feu-de-joie-a-marseille_8316192.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-05T12:59:29+00:00",
+   "extrait": "Un \"feu de joie\" a causé la m*rt d'un étudiant britannique de 21 ans à Marseille le 4 décembre. La thèse accidentelle est privilégiée.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "81f706869482",
    "titre": "F-16 downed near Strait of Hormuz, pilot rescued",
    "lien": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
@@ -66,6 +153,28 @@
    "date": "2026-12-05T12:58:32+00:00",
    "extrait": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News.",
    "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "e727e16cf3a1",
+   "titre": "Première victoire de la saison pour Julia Simon, sur la poursuite d'Hochfilzen, Océane Michelon récupère le dossard de leader de la Coupe du monde",
+   "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/imperiale-julia-simon-remporte-la-poursuite-d-hochfilzen-sur-la-coupe-du-monde-de-biathlon_8316102.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-05T12:50:33+00:00",
+   "extrait": "La biathlète de 30 ans a décroché sa 20e victoire en carrière sur le circuit mondial, samedi, tandis qu'Océane Michelon, 5e du jour, s'empare de la première place au classement général.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "e5301f35c1ad",
+   "titre": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+   "lien": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+   "source": "NPR",
+   "date": "2026-12-05T12:39:58+00:00",
+   "extrait": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
+   "tags": [
+    "Économie"
+   ],
    "zone": "usa"
   },
   {
@@ -167,6 +276,16 @@
    "zone": "france"
   },
   {
+   "id": "da1ed3ad0c1c",
+   "titre": "Dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses data centers",
+   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html",
+   "source": "Le Monde",
+   "date": "2026-12-05T12:00:05+00:00",
+   "extrait": "« Black-out : la face cachée des data centers » (5/5). A Marcoussis, l’opérateur Data4 a versé plus de 2 millions d’euros depuis 2020 pour financer équipements publics, projets municipaux et…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "86a1855f68b8",
    "titre": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
    "lien": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
@@ -210,6 +329,18 @@
    "date": "2026-12-05T11:41:22+00:00",
    "extrait": "Un tramway a déraillé après une violente collision avec une voiture à Vénissieux, faisant dix blessés dont un grave.",
    "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "15948193aef4",
+   "titre": "\"C'était un grand honneur de pouvoir participer au dîner d'État\" : les fromages de ce couple de Sud-Coréens séduisent jusqu'à l'Élysée",
+   "lien": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/charente-maritime/la-rochelle/c-etait-un-grand-honneur-de-pouvoir-participer-au-diner-d-etat-les-fromages-de-ce-couple-de-sud-coreens-seduisent-jusqu-a-l-elysee-3461324.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-05T11:39:48+00:00",
+   "extrait": "Il y a un an, Suhhyun et Khyungmin Do, un couple de fromagers venus de Corée du Sud ont racheté la fromagerie Mortafont, à Néré (17). En septembre dernier, leurs produits ont été servis à la table…",
+   "tags": [
+    "Politique"
+   ],
    "zone": "france"
   },
   {
@@ -307,16 +438,6 @@
     "Tech"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "791fe36f7cf7",
-   "titre": "Présidentielle 2027 : Jean-Luc Mélenchon \"placerait le pays dans une situation extrêmement dangereuse\", estime Edouard Philippe avant le meeting de LFI au Havre",
-   "lien": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-05T10:59:23+00:00",
-   "extrait": "Le leader de La France insoumise tient samedi un nouveau meeting dans la ville normande dirigée par le candidat d'Horizons, en chute dans les sondages.",
-   "tags": [],
-   "zone": "france"
   },
   {
    "id": "b99fe86eb6b2",
@@ -456,16 +577,6 @@
    "zone": "monde"
   },
   {
-   "id": "6036ac4355cf",
-   "titre": "26 people killed in tunnel road fire in China, state media reports",
-   "lien": "https://www.cbsnews.com/news/china-road-tunnel-fire-26-killed/",
-   "source": "CBS News",
-   "date": "2026-12-05T10:33:54+00:00",
-   "extrait": "The incident, in which 26 people died, was the deadliest recorded road tunnel fire since 1999.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "32045d41922c",
    "titre": "\"Affaires sensibles\". \"Ma Dalton\" ou \"Mamie Trésor\" ? Autour de Marie-Thérèse Garcia, la plus vieille détenue de France, deux clans déchirés par une guerre familiale",
    "lien": "https://www.franceinfo.fr/replay-magazine/france-2/affaires-sensibles/video-affaires-sensibles-ma-dalton-ou-mamie-tresor-autour-de-marie-therese-garcia-la-plus-vieille-detenue-de-france-deux-clans-dechires-par-une-guerre-familiale_8314926.html#xtor=RSS-3-[lestitres]",
@@ -582,18 +693,6 @@
    "zone": "france"
   },
   {
-   "id": "44f422902bb2",
-   "titre": "At least 5 reportedly killed, dozens held hostage in Pakistan mining camp",
-   "lien": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/",
-   "source": "CBS News",
-   "date": "2026-12-05T09:55:26+00:00",
-   "extrait": "A provincial official blamed the attack, in which at least five people were killed, on separatist militants",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "ad45f5338447",
    "titre": "\"Il ne faut surtout pas interdire\" les banquets du Canon français, selon Bruno Retailleau",
    "lien": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/il-ne-faut-surtout-pas-interdire-les-banquets-du-canon-francais-selon-bruno-retailleau_8285819.html#xtor=RSS-3-[lestitres]",
@@ -609,7 +708,7 @@
    "lien": "https://www.france24.com/fr/france/20261205-m%C3%A9lenchon-au-havre-glucksmann-%C3%A0-paris-un-duel-%C3%A0-distance-entre-les-deux-figures-de-la-gauche",
    "source": "France 24",
    "date": "2026-12-05T09:31:33+00:00",
-   "extrait": "Jean-Luc Mélenchon lance au Havre un gros week-end de meetings à gauche ce samedi au Havre, tandis que Raphaël Glucksmann réunira ses partisans dimanche à Paris. Le candidat socialiste à la…",
+   "extrait": "Jean-Luc Mélenchon lance samedi au Havre un gros week-end de meetings à gauche, qui comprendra notamment le premier rassemblement de Raphaël Glucksmann, dimanche à Paris. Le candidat issu de la…",
    "tags": [],
    "zone": "monde"
   },
@@ -665,7 +764,7 @@
    "titre": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
    "lien": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html",
    "source": "Le Monde",
-   "date": "2026-12-05T09:15:06+00:00",
+   "date": "2026-12-05T09:15:04+00:00",
    "extrait": "L’emballement des investissements dans l’IA menace de déclencher une crise financière sur le marché action et sur les dettes publiques qui se nourriraient mutuellement, constate l’économiste dans sa…",
    "tags": [
     "Économie",
@@ -999,6 +1098,18 @@
    "date": "2026-12-05T06:00:12+00:00",
    "extrait": "L’écrivaine et ex-patronne de France Inter engage une lutte contre le déni – son nouveau livre en témoigne. Face aux questions, pourtant, l’autrice peine parfois à déposer cette armure qui la…",
    "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "b164fa0cd329",
+   "titre": "Quel champagne choisir pour les fêtes ? Notre sélection de bouteilles de 22 à 60 euros",
+   "lien": "https://www.lemonde.fr/m-styles/article/2026/12/05/quel-champagne-choisir-pour-les-fetes-notre-selection-de-bouteilles-de-22-a-60-euros_6818520_4497319.html",
+   "source": "Le Monde",
+   "date": "2026-12-05T06:00:11+00:00",
+   "extrait": "De belles cuvées non millésimées à un prix attractif, dont certaines à une vingtaine d’euros, ont été sélectionnées par les journalistes Rémi Barroux, Stéphane Davet, Laure Gasparotto et Sébastien…",
+   "tags": [
+    "Économie"
+   ],
    "zone": "france"
   },
   {
@@ -3338,116 +3449,6 @@
    "extrait": "Mû par un devoir de transmission quant à la tradition musicale mandingue, le joueur de kora malien de 58 ans a attendu l’âge de la sagesse pour rendre hommage à feu son père, le griot Djelimady…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "9107b38f98e4",
-   "titre": "Bonjour, vous avez quinze nouvelles demi-sœurs : comment un test ADN a fait basculer des vies",
-   "lien": "https://www.lemonde.fr/intimites/article/2026/12/04/bonjour-vous-avez-quinze-nouvelles-demi-s-urs-comment-un-test-adn-a-fait-basculer-des-vies_6818269_6190330.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T16:00:00+00:00",
-   "extrait": "Dans un livre récit, la journaliste Bérangère Lepetit relate l’histoire de femmes qui ont appris avoir le même géniteur, un donneur inconnu. Qu’est-ce qu’une famille ? Comment faire la part entre…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "815c8fe80e1d",
-   "titre": "En grève jusqu'en février, les pompiers professionnels manifestent devant les préfectures",
-   "lien": "https://www.franceinfo.fr/societe/mobilisation-des-pompiers/en-greve-jusqu-en-fevrier-les-pompiers-professionnels-manifestent-devant-les-prefectures_8314833.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T15:56:07+00:00",
-   "extrait": "Ils réclament des améliorations de leurs conditions de travail et davantage de moyens, notamment un financement pérenne des services départementaux d'incendie et de secours (Sdis).",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "01915050bf40",
-   "titre": "On a retracé l'itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T15:50:03+00:00",
-   "extrait": "La diffusion d'une fausse conversation téléphonique entre Emmanuel Macron et le Premier ministre britannique Andy Burnham provoque de vives tensions diplomatiques entre Paris, Londres et Moscou…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "d2bbbde29d07",
-   "titre": "5 major takeaways from Jensen Huang's Senate testimony",
-   "lien": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
-   "source": "CBS News",
-   "date": "2026-12-04T15:46:29+00:00",
-   "extrait": "Some lawmakers bluntly accused Jensen Huang of lying about Nvidia's chip sales in China, while others questioned his relationship with Alice Huang.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "cc13e028a7bc",
-   "titre": "GameStop auction of $14,000 gaming vault hits $100M",
-   "lien": "https://www.cbsnews.com/news/gamestop-game-informer-vault-ebay-auction/",
-   "source": "CBS News",
-   "date": "2026-12-04T15:46:19+00:00",
-   "extrait": "According to GameStop, the collection includes vintage video games, consoles, life-size character statues, memorabilia and more.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "179556375e4d",
-   "titre": "Violences dans le périscolaire à Paris : 281 agents suspendus en 2026, dont 108 pour « violences sexuelles supposées » sur des enfants",
-   "lien": "https://www.lemonde.fr/societe/article/2026/12/04/violences-dans-le-periscolaire-parisien-281-agents-suspendus-en-2026-dont-108-pour-violences-sexuelles-supposees-sur-des-enfants_6818265_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T15:46:06+00:00",
-   "extrait": "Le précédent bilan, à la fin août, faisait état de 195 suspensions dont 74 pour violences sexuelles, a rappelé l’édile socialiste.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "7b8fa32365a6",
-   "titre": "Bartabas et son cheval Tzar, un pas de deux intime sur la pointe des sabots",
-   "lien": "https://www.lemonde.fr/culture/article/2026/12/04/bartabas-et-son-cheval-tzar-un-pas-de-deux-intime-sur-la-pointe-des-sabots_6818264_3246.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T15:45:06+00:00",
-   "extrait": "Dans la nouvelle pièce, « Tombeau pour un cheval d’orgueil », le cavalier et sa monture offrent un corps-à-corps qui résonne comme une conversation, une confidence.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "99a3d260fcb5",
-   "titre": "ICE reduced training requirements for new agents during immigration crackdown, watchdog claims",
-   "lien": "https://www.cbsnews.com/video/ice-reduced-training-requirements-for-new-agents-during-immigration-crackdown-watchdog-claims/",
-   "source": "CBS News",
-   "date": "2026-12-04T15:43:42+00:00",
-   "extrait": "Investigators say that new recruits at U.S. Immigration and Customs Enforcement received less training, affecting their readiness during President Trump's immigration crackdown. CBS News' Nicole…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "e1b449dc6687",
-   "titre": "Family demands answers after firefighter dad disappears during cruise",
-   "lien": "https://www.cbsnews.com/video/family-demands-answers-after-firefighter-dad-disappears-during-cruise/",
-   "source": "CBS News",
-   "date": "2026-12-04T15:39:52+00:00",
-   "extrait": "A family is demanding to see security footage after they were told Leo Conlon, 40, had fallen off the cruise ship he and his family were vacationing on.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "d7bbeeee0796",
-   "titre": "Huge miss in latest jobs report",
-   "lien": "https://www.cbsnews.com/video/huge-miss-in-latest-jobs-report/",
-   "source": "CBS News",
-   "date": "2026-12-04T15:38:08+00:00",
-   "extrait": "The latest jobs report shows the U.S. shed 6,000 in November, a surprising result following a prediction that 90,000 new jobs would be added. CBS News' Jill Schlesinger has more.",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "usa"
   }
  ]
 }
