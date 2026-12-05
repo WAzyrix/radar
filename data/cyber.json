@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-05T19:05:37+00:00",
+ "maj": "2026-12-05T20:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "9b8de0da4a23",
+   "titre": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "source": "BleepingComputer",
+   "date": "2026-12-05T19:29:11+00:00",
+   "extrait": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+   "tags": [
+    "Faille",
+    "IA"
+   ]
+  },
   {
    "id": "50afcaf81d82",
    "titre": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -3376,17 +3388,6 @@
    "tags": [
     "Faille",
     "Windows"
-   ]
-  },
-  {
-   "id": "7ddd96786850",
-   "titre": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
-   "source": "CERT-FR",
-   "date": "2026-11-25T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
-   "tags": [
-    "Faille"
    ]
   }
  ]
