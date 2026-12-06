@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-06T21:05:39+00:00",
+ "maj": "2026-12-06T22:05:37+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -21,6 +21,38 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "6fa99fa370e5",
+   "titre": "Watch: Destruction as tornadoes hit southern US states",
+   "lien": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-06T21:27:27+00:00",
+   "extrait": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "007f95715e4f",
+   "titre": "Multiple tornados as storm system pushes across South",
+   "lien": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/",
+   "source": "CBS News",
+   "date": "2026-12-06T21:17:36+00:00",
+   "extrait": "More than 25,000 people and businesses in Texas, Arkansas, Mississippi and Louisiana were without power Sunday morning.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "194d3f9bb672",
+   "titre": "Israeli opposition leader says he has formed a new government",
+   "lien": "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/",
+   "source": "CBS News",
+   "date": "2026-12-06T21:06:49+00:00",
+   "extrait": "The new government, which would unseat Prime Minister Benjamin Netanyahu, would need Knesset approval.",
+   "tags": [],
+   "zone": "usa"
+  },
   {
    "id": "dc78cff1857a",
    "titre": "Downing of U.S. F-16 fighter jet confirmed as friendly fire",
@@ -57,18 +89,34 @@
    "zone": "usa"
   },
   {
-   "id": "194d3f9bb672",
-   "titre": "Israeli opposition leader says he has formed a new government",
-   "lien": "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/",
-   "source": "CBS News",
-   "date": "2026-12-06T20:32:00+00:00",
-   "extrait": "The new government, which would unseat Prime Minister Benjamin Netanyahu, would need Knesset approval.",
-   "tags": [],
-   "zone": "usa"
+   "id": "9b76990e0da9",
+   "titre": "Nitzan Horowitz : \"Gadi Eisenkot a fait le nécessaire, c'est un moment historique pour Israël\"",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261206-nitzan-horowitz-gadi-eisenkot-a-fait-le-n%C3%A9cessaire-c-est-un-moment-historique-pour-isra%C3%ABl",
+   "source": "France 24",
+   "date": "2026-12-06T20:35:18+00:00",
+   "extrait": "Edition spéciale consacrée à l'annonce par Gadi Eisenkot de la formation d'un gouvernement \"d'urgence\" minoritaire en Israël, en remplacement du gouvernement sortant dirigé par Benyamin Netanyahou…",
+   "tags": [
+    "Politique",
+    "Conflits",
+    "Santé"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "9158ab2747ad",
+   "titre": "\"C'est notre président maintenant\" : en Haïti, Nayib Bukele acclamé par les habitants de Port-au-Prince après l'envoi de soldats salvadoriens face aux gangs",
+   "lien": "https://www.franceinfo.fr/monde/c-est-notre-president-maintenant-en-haiti-nayib-bukele-acclame-par-les-habitants-de-port-au-prince-apres-l-envoi-de-soldats-salvadoriens-face-aux-gangs_8317491.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-06T20:31:53+00:00",
+   "extrait": "À Port-au-Prince en Haïti, des soldats salvadoriens patrouillent dans des quartiers longtemps contrôlés par les gangs armés. Envoyés par le président Nayib Bukele, ils permettent à certains…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
   },
   {
    "id": "bbf8accde840",
-   "titre": "\"Expliquer, n'est pas excuser\" : Audrey Renard, la profileur qui fait parler les plus grands criminels",
+   "titre": "\"Expliquer, n'est pas excuser\" : Audrey Renard, la profileuse qui fait parler les plus grands criminels",
    "lien": "https://www.franceinfo.fr/replay-radio/cold-cases-la-science-face-au-crime/expliquer-n-est-pas-excuser-audrey-renard-la-profileur-qui-fait-parler-les-plus-grands-criminels_8317473.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-06T20:23:29+00:00",
@@ -310,18 +358,6 @@
    "extrait": "En fonction de leur résultat face à l’Espagne, en quart de finale de la Ligue des nations, les Français affronteront la République tchèque, la Pologne et les îles Féroé, ou l’Irlande, la Macédoine…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "007f95715e4f",
-   "titre": "Multiple tornados reported as storm system pushes across South",
-   "lien": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/",
-   "source": "CBS News",
-   "date": "2026-12-06T18:28:29+00:00",
-   "extrait": "More than 25,000 people and businesses in Texas, Arkansas, Mississippi and Louisiana were without power Sunday morning.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "usa"
   },
   {
    "id": "9a9ad7427445",
@@ -569,10 +605,8 @@
    "lien": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-06T17:18:09+00:00",
-   "extrait": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
-   "tags": [
-    "Politique"
-   ],
+   "extrait": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+   "tags": [],
    "zone": "monde"
   },
   {
@@ -3340,38 +3374,6 @@
    "extrait": "The 81-page document details Mangione's life history and his struggle with \"being in intense, never-ending pain.\"",
    "tags": [],
    "zone": "usa"
-  },
-  {
-   "id": "a364d94a9667",
-   "titre": "La grève des remorqueurs est reconduite dans les ports français, des navires commerciaux toujours bloqués",
-   "lien": "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-05T17:57:44+00:00",
-   "extrait": "Les marins contestent la procédure d'infraction de la Commission européenne demandant à la France, l'Italie et l'Espagne de se mettre en conformité avec la législation européenne, en mettant fin à…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "37102b61db65",
-   "titre": "Ella Langley shares her favorite lyrics from Grammy-nominated album \"Dandelion\"",
-   "lien": "https://www.cbsnews.com/video/ella-langley-shares-her-favorite-lyrics-from-grammy-nominated-album-dandelion/",
-   "source": "CBS News",
-   "date": "2026-12-05T17:52:43+00:00",
-   "extrait": "Country singer-songwriter Ella Langley is nominated for seven Grammy Awards. Watch more of her interview with Tracy Smith on \"CBS Sunday Morning,\" airing on CBS and streaming on Paramount+.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "f18185b498eb",
-   "titre": "Un drone russe s'écrase au pied d'un sapin de Noël à Zaporijjia en Ukraine",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-russe-s-ecrase-au-pied-d-un-sapin-de-noel-a-zaporijjia-en-ukraine_8316450.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-05T17:52:25+00:00",
-   "extrait": "Un drone russe s'est écrasé au pied d'un sapin de Noël à Zaporijjia en Ukraine. Cinq personnes ont été bléssées.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
   }
  ]
 }

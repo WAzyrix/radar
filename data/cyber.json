@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-06T21:05:39+00:00",
+ "maj": "2026-12-06T22:05:37+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "def52dc26a11",
+   "titre": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "lien": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-06T21:27:55+00:00",
+   "extrait": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "IA"
+   ]
+  },
   {
    "id": "aed2d28d20a6",
    "titre": "Liberty Mutual investigates data breach after hackers email customers",
@@ -3385,15 +3398,6 @@
    "tags": [
     "Fuite de données"
    ]
-  },
-  {
-   "id": "e0f29108cd43",
-   "titre": "CHU de Bordeaux et SIG Sauer ciblés par ScarlettGroup",
-   "lien": "https://www.zataz.com/chu-de-bordeaux-et-sig-sauer-cibles-par-scarlettgroup/",
-   "source": "Zataz",
-   "date": "2026-11-25T07:40:26+00:00",
-   "extrait": "Le CHU de Bordeaux confirme une intrusion. ScarlettGroup menace de publier des données et revendique aussi SIG Sauer.",
-   "tags": []
   }
  ]
 }
