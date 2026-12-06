@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-06T10:05:45+00:00",
+ "maj": "2026-12-06T11:05:37+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,28 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "f44edfbd0ae1",
+   "titre": "OpenD2K - Jouez à Dune 2000 comme en 1998, sur Mac, Linux et mobile",
+   "lien": "https://korben.info/opend2k-dune-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-06T10:25:25+00:00",
+   "extrait": "OpenD2K refait tourner Dune 2000 nativement sur Windows, Mac, Linux, Android et iPhone, avec les règles d'origine, un 2D modernisé, un mode 3D et du multi en coop. Il faut juste apporter les…",
+   "tags": [
+    "Linux",
+    "Windows",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "c8ee674afd6d",
+   "titre": "Il achète un routeur 5G d'occasion qui ouvre son réseau sur le Tailscale d'un inconnu",
+   "lien": "https://korben.info/routeur-5g-occasion-porte-derobee-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-06T09:36:48+00:00",
+   "extrait": "Un Telstra 5G Modem 2 revendu « débloqué » est arrivé déjà inscrit au réseau Tailscale d'un inconnu, nommé d'après son acheteur, avec un shell root sans mot de passe dans le firmware. Ce qu'il…",
+   "tags": []
+  },
   {
    "id": "81761d84f033",
    "titre": "Le code de Left 4 Dead 2 fuite, et son ancêtre avec",
@@ -3370,24 +3392,6 @@
    "source": "The Hacker News",
    "date": "2026-11-25T06:21:12+00:00",
    "extrait": "WordPress has removed six WordPress plugins developed by WP Connect after they were backdoored on November 22, 2026, to enable arbitrary code execution on sites that have them installed, following a…",
-   "tags": []
-  },
-  {
-   "id": "7f46708137a6",
-   "titre": "FF8 Reborn - Le mod qui passe Final Fantasy VIII en 16:9",
-   "lien": "https://korben.info/ff8-reborn-final-fantasy-viii-remastered.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-25T06:19:03+00:00",
-   "extrait": "FF8 Reborn, un mod gratuit de fan, fait viser 60 ou 120 FPS à Final Fantasy VIII Remastered sur PC et élargit combats et carte du monde. Ce que valent ces images calculées, ce qui reste en 4:3, et…",
-   "tags": []
-  },
-  {
-   "id": "f56f976a5839",
-   "titre": "Recommandations de sécurisation des liaisons inter-sites (25 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/dur/CERTFR-2026-DUR-001/",
-   "source": "CERT-FR",
-   "date": "2026-11-25T00:00:00+00:00",
-   "extrait": "Objet : Recommandations de sécurisation des liaisons inter-sites, à destination des clients de ces offres. Annexe : Liens et références Depuis plusieurs années, l’Agence nationale de la sécurité des…",
    "tags": []
   }
  ]
