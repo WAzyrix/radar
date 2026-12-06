@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-06T18:05:40+00:00",
+ "maj": "2026-12-06T19:05:37+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "79b7166fde9a",
+   "titre": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "lien": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "source": "BleepingComputer",
+   "date": "2026-12-06T18:36:49+00:00",
+   "extrait": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "af6bbfa027ec",
    "titre": "FBI urges automated defenses against AI-powered cyberattacks",
@@ -3383,18 +3394,6 @@
    "tags": [
     "Fuite de données",
     "IA"
-   ]
-  },
-  {
-   "id": "0288ebcef106",
-   "titre": "Ubuntu - Le nouveau lanceur sera boosté à l'IA",
-   "lien": "https://korben.info/ubuntu-lanceur-ia-local.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-25T06:42:17+00:00",
-   "extrait": "Canonical montre son futur lanceur Ubuntu en train de tourner : un point d'entrée pour les applis et les fichiers, avec une IA en opt-in et locale d'abord. Ce qui est promis, ce qui ne l'est pas, et…",
-   "tags": [
-    "IA",
-    "Linux"
    ]
   }
  ]
