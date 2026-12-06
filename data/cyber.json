@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-06T15:05:43+00:00",
+ "maj": "2026-12-06T16:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "3873e33ee28e",
+   "titre": "Monash IVF data breach exposes fertility, patient data",
+   "lien": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "source": "BleepingComputer",
+   "date": "2026-12-06T15:13:25+00:00",
+   "extrait": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "f44edfbd0ae1",
    "titre": "OpenD2K - Jouez à Dune 2000 comme en 1998, sur Mac, Linux et mobile",
@@ -3384,15 +3395,6 @@
    "tags": [
     "Fuite de données"
    ]
-  },
-  {
-   "id": "d52512d72b3d",
-   "titre": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
-   "lien": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-   "source": "The Hacker News",
-   "date": "2026-11-25T06:21:12+00:00",
-   "extrait": "WordPress has removed six WordPress plugins developed by WP Connect after they were backdoored on November 22, 2026, to enable arbitrary code execution on sites that have them installed, following a…",
-   "tags": []
   }
  ]
 }
