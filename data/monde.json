@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-05T23:05:39+00:00",
+ "maj": "2026-12-06T00:05:38+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,17 +22,65 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "91e26b771dd7",
+   "titre": "Andreas Malm expulsé : la justice rejette la demande de l’universitaire suédois de revenir en France",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/06/andreas-malm-expulse-la-justice-rejette-la-demande-de-l-universitaire-suedois-de-revenir-en-france_6818662_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-05T23:34:36+00:00",
+   "extrait": "Le militant écologiste et propalestinien controversé, notamment pour ses propos sur les attaques du 7-Octobre en Israël, avait été expulsé vendredi vers la Suède. Il devait rencontrer ses éditeurs…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "9a8d47159362",
    "titre": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
    "lien": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
    "source": "CBS News",
-   "date": "2026-12-05T22:58:17+00:00",
+   "date": "2026-12-05T23:12:01+00:00",
    "extrait": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
    "tags": [
     "Politique",
     "Conflits"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "2e85b3299bc6",
+   "titre": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "lien": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T23:09:51+00:00",
+   "extrait": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "ccb90d73785c",
+   "titre": "Football : la victoire facile de l’équipe de France féminine face au Maroc ne lève pas toutes les incertitudes",
+   "lien": "https://www.lemonde.fr/sport/article/2026/12/06/football-la-victoire-facile-de-l-equipe-de-france-feminine-face-au-maroc-ne-leve-pas-toutes-les-incertitudes_6818629_3242.html",
+   "source": "Le Monde",
+   "date": "2026-12-05T23:06:21+00:00",
+   "extrait": "Six jours après avoir battu le Venezuela, les Bleues terminent l’année par un large succès face aux Marocaines (4-0), samedi à Montbéliard (Doubs). Des succès obtenus contre des adversaires de…",
+   "tags": [
+    "Sport"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "9d97d5f04c7a",
+   "titre": "Watch: What we know about attack on Pakistan mine",
+   "lien": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-05T22:59:01+00:00",
+   "extrait": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
   },
   {
    "id": "4376759ef0b0",
@@ -52,6 +100,18 @@
    "date": "2026-12-05T22:49:08+00:00",
    "extrait": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday. The pilot was rescued by an unmanned surface vessel.",
    "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "59cd9f504633",
+   "titre": "Young Nigerians going off campus and getting online as social media industry booms",
+   "lien": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+   "source": "NPR",
+   "date": "2026-12-05T22:48:43+00:00",
+   "extrait": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+   "tags": [
+    "Économie"
+   ],
    "zone": "usa"
   },
   {
@@ -97,18 +157,6 @@
     "Conflits"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "2e85b3299bc6",
-   "titre": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "lien": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-05T22:02:07+00:00",
-   "extrait": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
   },
   {
    "id": "00123aaa7e41",
@@ -347,6 +395,16 @@
     "Politique"
    ],
    "zone": "france"
+  },
+  {
+   "id": "8bd2cad69895",
+   "titre": "Rescuers warn of icy conditions after second Colorado hiker dies in fall",
+   "lien": "https://www.cbsnews.com/news/rescuers-warn-icy-conditions-2nd-colorado-hiker-dies-fall/",
+   "source": "CBS News",
+   "date": "2026-12-05T19:11:00+00:00",
+   "extrait": "A 45-year-old man became the second hiker​ to die in a fall in the past two weeks in Colorado's Sangre de Cristro mountain range, officials said.",
+   "tags": [],
+   "zone": "usa"
   },
   {
    "id": "00d160a730dc",
@@ -2574,6 +2632,16 @@
    "zone": "france"
   },
   {
+   "id": "a9ce3d6e475f",
+   "titre": "Faut-il assurer ses achats de smartphone ou d’électroménager ?",
+   "lien": "https://www.lemonde.fr/argent/article/2026/12/05/faut-il-assurer-ses-achats-de-smartphone-ou-d-electromenager_6818507_1657007.html",
+   "source": "Le Monde",
+   "date": "2026-12-05T05:00:25+00:00",
+   "extrait": "L’intérêt d’une assurance complémentaire varie selon le bien, son usage ainsi que les protections dont l’acheteur dispose déjà, explique Olivier Moustacakis, cofondateur d’Assurland.com",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "d561d4bb0f4a",
    "titre": "Guerre en Ukraine : la Russie manie la propagande pour éjecter les Européens des pourparlers de paix",
    "lien": "https://www.lemonde.fr/international/article/2026/12/05/guerre-en-ukraine-moscou-manie-la-propagande-pour-ejecter-les-europeens-des-pourparlers-de-paix_6818509_3210.html",
@@ -3336,77 +3404,6 @@
    "extrait": "Le géant américain de la tech a ajouté avoir supprimé 59 000 comptes Facebook et Instagram supplémentaires, basés au Nigeria et liés à trois réseaux de sextorsion, dans le cadre d'\"une opération…",
    "tags": [
     "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "bf689fb2c02a",
-   "titre": "Princeton student released from ICE custody after judge's order",
-   "lien": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
-   "source": "CBS News",
-   "date": "2026-12-04T22:03:26+00:00",
-   "extrait": "Eva Yi Xie, a third-year Ph.D. student at Princeton University, was detained by U.S. Immigration and Customs Enforcement last month after attending a neuroscience conference.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "58955b02228f",
-   "titre": "About Us",
-   "lien": "https://www.cbsnews.com/news/about-us-60-minutes/",
-   "source": "CBS News",
-   "date": "2026-12-04T22:00:03+00:00",
-   "extrait": "\"60 Minutes\" airs Sundays at 7 p.m. ET/PT",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "aeb48d6f57ef",
-   "titre": "12/4: The Takeout with Major Garrett",
-   "lien": "https://www.cbsnews.com/video/120426-the-takeout-with-major-garrett/",
-   "source": "CBS News",
-   "date": "2026-12-04T22:00:00+00:00",
-   "extrait": "President Trump says he would like to see the Jensen Huang hearings end; U.S. labor market unexpectedly loses 6,000 jobs in November.",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "3db4acb0cff7",
-   "titre": "Trump posthumously pardons jazz legend Billie Holiday",
-   "lien": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-04T21:55:57+00:00",
-   "extrait": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "413245158395",
-   "titre": "L’arrestation à Paris et l’expulsion du chercheur suédois controversé Andreas Malm suscitent l’indignation",
-   "lien": "https://www.lemonde.fr/societe/article/2026/12/04/l-arrestation-a-paris-suivie-de-l-expulsion-du-chercheur-suedois-controverse-andreas-malm-suscitent-l-indignation_6818305_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T21:46:17+00:00",
-   "extrait": "Mis en cause sur les réseaux sociaux en raison de sa sympathie pour le Front populaire de libération de la Palestine et de ses propos polémiques, Andreas Malm a été visé, le 4 décembre, par un…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "48649a90fe1c",
-   "titre": "Le PSG se promène à Toulouse et enchaîne un dixième succès en Ligue 1",
-   "lien": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-se-promene-a-toulouse-et-enchaine-un-dixieme-succes-en-ligue-1_8315430.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-04T21:41:00+00:00",
-   "extrait": "Le champion de France en titre a offert une nouvelle fois un visage séduisant et pourrait prendre le large au classement.",
-   "tags": [
-    "Sport"
    ],
    "zone": "france"
   }
