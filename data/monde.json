@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-06T03:05:38+00:00",
+ "maj": "2026-12-06T04:05:37+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -21,6 +21,42 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "e331f087709d",
+   "titre": "Who pulled the trigger in North Carolina firefighter's shooting death?",
+   "lien": "https://www.cbsnews.com/news/mj-auman-heather-auman-seagrove-north-carolina-firefighter-shot-dead-48-hours/",
+   "source": "CBS News",
+   "date": "2026-12-06T03:58:00+00:00",
+   "extrait": "MJ Auman, 37, a Seagrove, N.C. firefighter and devoted father, died of a gunshot wound. His wife, Heather Auman, told police he took his own life after they had an argument. But after an…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "2e85b3299bc6",
+   "titre": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "lien": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-06T03:21:21+00:00",
+   "extrait": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "eb2e6bfc37eb",
+   "titre": "Trump names Mike Waltz as White House press secretary",
+   "lien": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+   "source": "CBS News",
+   "date": "2026-12-06T03:13:00+00:00",
+   "extrait": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting in January.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
   {
    "id": "5a34c1428b37",
    "titre": "A Utah family's decades-long search for answers in teen's disappearance",
@@ -188,6 +224,16 @@
    "zone": "france"
   },
   {
+   "id": "ef9b12ca9986",
+   "titre": "12/5: CBS Weekend News",
+   "lien": "https://www.cbsnews.com/video/120526-cbs-weekend-news/",
+   "source": "CBS News",
+   "date": "2026-12-05T23:30:00+00:00",
+   "extrait": "Details of Fort Hood shooter's execution; Outrage over killing of Chinese man in NYC.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
    "id": "9a8d47159362",
    "titre": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
    "lien": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
@@ -199,18 +245,6 @@
     "Conflits"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "2e85b3299bc6",
-   "titre": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "lien": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-05T23:09:51+00:00",
-   "extrait": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
   },
   {
    "id": "ccb90d73785c",
@@ -474,18 +508,6 @@
     "Justice"
    ],
    "zone": "france"
-  },
-  {
-   "id": "eb2e6bfc37eb",
-   "titre": "Trump names Mike Waltz as White House press secretary",
-   "lien": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
-   "source": "CBS News",
-   "date": "2026-12-05T19:43:19+00:00",
-   "extrait": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting in January.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
   },
   {
    "id": "791fe36f7cf7",
@@ -3376,29 +3398,6 @@
     "Politique"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "a3029d5d5c6b",
-   "titre": "12/4: CBS Evening News",
-   "lien": "https://www.cbsnews.com/video/120426-cbs-evening-news/",
-   "source": "CBS News",
-   "date": "2026-12-04T23:30:00+00:00",
-   "extrait": "Severe weather slams Southeast; Two U.S. police departments rocked by shootings.",
-   "tags": [
-    "Climat",
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "9cf47387406a",
-   "titre": "Récession, dette, pouvoir d'achat : la France décroche-t-elle ?",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261204-r%C3%A9cession-dette-pouvoir-d-achat-la-france-d%C3%A9croche-t-elle",
-   "source": "France 24",
-   "date": "2026-12-04T23:23:28+00:00",
-   "extrait": "A-t-on vraiment pris la mesure de la situation économique en France ? Un pays en récession, endetté, où les investissements sont au point mort et où le chômage menace d'augmenter... Peut-on encore…",
-   "tags": [],
-   "zone": "monde"
   }
  ]
 }
