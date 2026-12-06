@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-06T17:05:42+00:00",
+ "maj": "2026-12-06T18:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "af6bbfa027ec",
+   "titre": "FBI urges automated defenses against AI-powered cyberattacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-06T17:23:14+00:00",
+   "extrait": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate…",
+   "tags": [
+    "Fuite de données",
+    "IA"
+   ]
+  },
   {
    "id": "3873e33ee28e",
    "titre": "Monash IVF data breach exposes fertility, patient data",
@@ -3383,17 +3395,6 @@
    "tags": [
     "IA",
     "Linux"
-   ]
-  },
-  {
-   "id": "7a5ea8907df3",
-   "titre": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
-   "lien": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-   "source": "The Hacker News",
-   "date": "2026-11-25T06:37:06+00:00",
-   "extrait": "Palo Alto Networks Unit 42 has disclosed that it's tracking and has responded to \"numerous waves of vishing attacks\" orchestrated by Com-affiliated threat actors since August 2026 that have led to…",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
