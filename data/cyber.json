@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-07T18:05:39+00:00",
+ "maj": "2026-12-07T19:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "4f7e68e6c7ce",
+   "titre": "HashiCorp GitHub breach exposes keys used to publish software",
+   "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T18:25:28+00:00",
+   "extrait": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing…",
+   "tags": [
+    "Fuite de données",
+    "Outil"
+   ]
+  },
+  {
+   "id": "d045c31613bf",
+   "titre": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "lien": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T17:50:04+00:00",
+   "extrait": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the…",
+   "tags": [
+    "Fuite de données",
+    "IA"
+   ]
+  },
   {
    "id": "2859342fb0ce",
    "titre": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
@@ -209,6 +233,19 @@
    "id": "e7d777eff5f3",
    "titre": "CISA warns of actively exploited Microsoft Azure vulnerability",
    "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T09:34:17+00:00",
+   "extrait": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "80850f42b870",
+   "titre": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
    "source": "BleepingComputer",
    "date": "2026-12-07T09:34:17+00:00",
    "extrait": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been…",
@@ -3372,40 +3409,6 @@
    "date": "2026-11-26T12:26:15+00:00",
    "extrait": "Un collectionneur zurichois a rangé plus de 350 objets de son musée du Game Boy et un petit wiki dans une ROM gratuite, à lancer dans le navigateur ou sur une vraie DMG-01, avec des QR codes qui…",
    "tags": []
-  },
-  {
-   "id": "23ec231ca044",
-   "titre": "SYS010 malware abuses browser management to spy on Gmail, Outlook",
-   "lien": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/",
-   "source": "BleepingComputer",
-   "date": "2026-11-26T11:50:17+00:00",
-   "extrait": "A new version of the SYS01 infostealer malware delivered through Meta ads is enrolling browsers into enterprise-style management to force the installation of an extension that steals sensitive data…",
-   "tags": [
-    "Malware"
-   ]
-  },
-  {
-   "id": "27c41b73faa5",
-   "titre": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-   "lien": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-   "source": "The Hacker News",
-   "date": "2026-11-26T10:57:55+00:00",
-   "extrait": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that…",
-   "tags": [
-    "Malware"
-   ]
-  },
-  {
-   "id": "420627cd7e6f",
-   "titre": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-   "lien": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-   "source": "The Hacker News",
-   "date": "2026-11-26T10:57:25+00:00",
-   "extrait": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but…",
-   "tags": [
-    "Fuite de données",
-    "Outil"
-   ]
   }
  ]
 }
