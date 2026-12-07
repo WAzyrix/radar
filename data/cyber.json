@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-07T13:05:40+00:00",
+ "maj": "2026-12-07T14:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,39 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "e356380667f9",
+   "titre": "Football : une nouvelle fausse billetterie imite la FFF",
+   "lien": "https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/",
+   "source": "Zataz",
+   "date": "2026-12-07T13:27:23+00:00",
+   "extrait": "Une fausse billetterie FFF propose des places pour les futurs matchs des équipes de France.",
+   "tags": []
+  },
+  {
+   "id": "fc8c5baeb914",
+   "titre": "z86 - Le Pentium Pro est de retour sur FPGA",
+   "lien": "https://korben.info/pentium-pro-fpga-z86.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-07T13:21:56+00:00",
+   "extrait": "nand2mario a écrit de zéro un x86 classe Pentium Pro qui démarre Windows NT 4 et fait tourner Quake sur FPGA. Ce qu'il vaut, et comment l'essayer.",
+   "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "bedfe1cd7c55",
+   "titre": "Faille Exchange exploitée dans OWA - La parade et son piège",
+   "lien": "https://korben.info/exchange-zero-day-owa-mitigation.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-07T13:09:53+00:00",
+   "extrait": "Une faille XSS d'OWA, déjà exploitée, touche tous les Exchange SE et n'a pas de correctif. Microsoft ressort la parade de mai, via EEMS ou EOMT, mais l'outil EOMT peut sauter un serveur à jour sans…",
+   "tags": [
+    "Faille",
+    "Outil",
+    "Windows"
+   ]
+  },
+  {
    "id": "f9bc4e8758a1",
    "titre": "Linux corrige une faille de pare-feu vieille de 20 ans",
    "lien": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/",
@@ -34,6 +67,17 @@
     "CVE",
     "Faille",
     "Linux"
+   ]
+  },
+  {
+   "id": "2a607b570be1",
+   "titre": "Synaptics tente de tuer Vino, le pilote libre pour DisplayLink",
+   "lien": "https://korben.info/vino-pilote-displaylink-rust-synaptics-brevets.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-07T12:52:31+00:00",
+   "extrait": "Menacé par Synaptics, Mike Lothian a remis son pilote DisplayLink libre Vino sur GitHub, sans les deux morceaux visés. Sans engagement écrit d'ici le 18 décembre, il demandera à l'office britannique…",
+   "tags": [
+    "Outil"
    ]
   },
   {
@@ -3358,51 +3402,6 @@
    "extrait": "Threat actors are chaining exploits for the PHP2Shell and Fragnesia vulnerabilities to target Palo Alto Networks devices with management interfaces exposed to the internet. [...]",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "70f66acc3de7",
-   "titre": "1Password customer data stolen after employee GitHub account breach",
-   "lien": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-11-25T21:33:33+00:00",
-   "extrait": "1Password has disclosed a data breach after a an employee's corporate GitHub account was hacked and used to deploy malicious code to the company's backend services to steal customer data. [...]",
-   "tags": [
-    "Fuite de données",
-    "Outil"
-   ]
-  },
-  {
-   "id": "63da0c2dc091",
-   "titre": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
-   "source": "BleepingComputer",
-   "date": "2026-11-25T19:39:31+00:00",
-   "extrait": "Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "97df8d954787",
-   "titre": "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers",
-   "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/",
-   "source": "BleepingComputer",
-   "date": "2026-11-25T16:13:40+00:00",
-   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning about a critical vulnerability in Danfoss AK-SM 8xxA Series controllers used by food retailers to manage commercial…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "a3b682ce2592",
-   "titre": "More Pentests Without More Pentesters: Where AI Safely Helps",
-   "lien": "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/",
-   "source": "BleepingComputer",
-   "date": "2026-11-25T15:00:10+00:00",
-   "extrait": "Penetration testers spend a significant portion of their engagements on documentation, reporting, and other tasks outside of testing. PentestPad explains how AI can reduce this workload, help teams…",
-   "tags": [
-    "IA"
    ]
   }
  ]
