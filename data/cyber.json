@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-07T09:05:39+00:00",
+ "maj": "2026-12-07T10:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "e7d777eff5f3",
+   "titre": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T09:34:17+00:00",
+   "extrait": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "e363591c099b",
+   "titre": "Gironde numérique : les pirates revendiquent le vol de milliers de docs et lancent des phishing",
+   "lien": "https://www.zataz.com/gironde-numerique-les-pirates-revendiquent-le-vol-de-milliers-de-documents/",
+   "source": "Zataz",
+   "date": "2026-12-07T09:27:57+00:00",
+   "extrait": "Gironde Numérique : des pirates revendiquent des centaines de milliers de données volées et exploitent les données pour du phishing.",
+   "tags": [
+    "Malware"
+   ]
+  },
   {
    "id": "22ebd1194704",
    "titre": "Un pirate revendique 29 publications de données « made in France » !",
@@ -3375,27 +3399,6 @@
     "CVE",
     "Faille"
    ]
-  },
-  {
-   "id": "bd8fc6246012",
-   "titre": "Microsoft fixes Microsoft 365 bug blocking access to Office apps",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/",
-   "source": "BleepingComputer",
-   "date": "2026-11-25T11:16:32+00:00",
-   "extrait": "Earlier this week, Microsoft resolved a known issue that was preventing some Microsoft 365 customers from accessing Office applications. [...]",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "7a7fe9e6826d",
-   "titre": "Faux jeu Ducros sur TikTok, le piège du coffret de Noël",
-   "lien": "https://www.zataz.com/faux-jeu-ducros-sur-tiktok-le-piege-du-coffret-de-noel/",
-   "source": "Zataz",
-   "date": "2026-11-25T10:46:52+00:00",
-   "extrait": "ZATAZ retrace le faux jeu Ducros sur TikTok, du coffret d’épices de Noël au formulaire de carte bancaire.",
-   "tags": []
   }
  ]
 }
