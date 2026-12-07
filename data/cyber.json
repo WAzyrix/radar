@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-07T10:05:39+00:00",
+ "maj": "2026-12-07T11:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "47dd11478cb9",
+   "titre": "GTA 6 sur PC, des domaines suspects imitent Rockstar",
+   "lien": "https://www.zataz.com/gta-6-sur-pc-des-domaines-suspects-imitent-rockstar/",
+   "source": "Zataz",
+   "date": "2026-12-07T11:03:43+00:00",
+   "extrait": "GTA 6 sur PC reste sans date officielle. Des domaines imitent Rockstar. Comment repérer les pièges.",
+   "tags": []
+  },
   {
    "id": "e7d777eff5f3",
    "titre": "CISA warns of actively exploited Microsoft Azure vulnerability",
@@ -3387,18 +3396,6 @@
    "date": "2026-11-25T11:40:44+00:00",
    "extrait": "Skimming ? En Alsace, des retraits de 500 à 1 000 euros après un plein alertent les gendarmes. Comment réagir face à la fraude.",
    "tags": []
-  },
-  {
-   "id": "d52cc031d711",
-   "titre": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-   "lien": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-   "source": "The Hacker News",
-   "date": "2026-11-25T11:23:26+00:00",
-   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
   }
  ]
 }
