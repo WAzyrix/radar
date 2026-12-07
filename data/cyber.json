@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-07T14:05:39+00:00",
+ "maj": "2026-12-07T15:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,39 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "cfee0fa1eeb2",
+   "titre": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "lien": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T15:00:10+00:00",
+   "extrait": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the…",
+   "tags": [
+    "Malware"
+   ]
+  },
+  {
+   "id": "a127ecd0208e",
+   "titre": "DoorDash hack allegedly exposed 274 million email addresses",
+   "lien": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T14:51:42+00:00",
+   "extrait": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "138887a2efe2",
+   "titre": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "lien": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T13:44:30+00:00",
+   "extrait": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "e356380667f9",
    "titre": "Football : une nouvelle fausse billetterie imite la FFF",
@@ -67,6 +100,18 @@
     "CVE",
     "Faille",
     "Linux"
+   ]
+  },
+  {
+   "id": "96c0b2e9bea5",
+   "titre": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "lien": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T12:56:26+00:00",
+   "extrait": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The…",
+   "tags": [
+    "CVE",
+    "Faille"
    ]
   },
   {
@@ -3356,50 +3401,6 @@
    "source": "CERT-FR",
    "date": "2026-11-26T00:00:00+00:00",
    "extrait": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "26a75f263cf1",
-   "titre": "Multiples vulnérabilités dans GitLab (26 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
-   "source": "CERT-FR",
-   "date": "2026-11-26T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "5cd492e60aad",
-   "titre": "Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
-   "source": "CERT-FR",
-   "date": "2026-11-26T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "a42997dbded9",
-   "titre": "Multiples vulnérabilités dans HPE Aruba Networking Airwave (26 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1628/",
-   "source": "CERT-FR",
-   "date": "2026-11-26T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Airwave. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "50a53afadcff",
-   "titre": "Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-11-25T22:05:09+00:00",
-   "extrait": "Threat actors are chaining exploits for the PHP2Shell and Fragnesia vulnerabilities to target Palo Alto Networks devices with management interfaces exposed to the internet. [...]",
    "tags": [
     "Faille"
    ]
