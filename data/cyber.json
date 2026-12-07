@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-07T16:05:42+00:00",
+ "maj": "2026-12-07T17:05:46+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,20 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "2859342fb0ce",
+   "titre": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "lien": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T16:12:42+00:00",
+   "extrait": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper…",
+   "tags": [
+    "Faille",
+    "IA",
+    "Outil",
+    "Mobile"
+   ]
+  },
   {
    "id": "cfee0fa1eeb2",
    "titre": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
@@ -3391,18 +3405,6 @@
    "tags": [
     "Fuite de données",
     "Outil"
-   ]
-  },
-  {
-   "id": "457c08cf27ea",
-   "titre": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-   "lien": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-   "source": "The Hacker News",
-   "date": "2026-11-26T07:02:34+00:00",
-   "extrait": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has…",
-   "tags": [
-    "CVE",
-    "Faille"
    ]
   }
  ]
