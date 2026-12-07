@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-07T12:05:39+00:00",
+ "maj": "2026-12-07T13:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,43 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "f9bc4e8758a1",
+   "titre": "Linux corrige une faille de pare-feu vieille de 20 ans",
+   "lien": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/",
+   "source": "Zataz",
+   "date": "2026-12-07T12:58:24+00:00",
+   "extrait": "CVE-2026-139281 permet de contourner le pare-feu Linux via IPv6. Versions corrigées et suivi par distribution.",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "c6a2f8f38b4f",
+   "titre": "DoorDash piraté avec l’aide de l’IA, des données clients dérobées",
+   "lien": "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/",
+   "source": "Zataz",
+   "date": "2026-12-07T12:45:03+00:00",
+   "extrait": "DoorDash a révélé le 3 décembre 2026 une fuite de données touchant des clients de sa plateforme de livraison. Selon l’entreprise, les pirates ont utilisé des outils automatisés d’intelligence…",
+   "tags": [
+    "Fuite de données",
+    "IA",
+    "Outil"
+   ]
+  },
+  {
+   "id": "09617e01f3be",
+   "titre": "TeamViewer urges customers to patch max severity RCE chain",
+   "lien": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T12:21:42+00:00",
+   "extrait": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
    "id": "da5c68d2be87",
    "titre": "Handala revendique le piratage de prisons américaines",
    "lien": "https://www.zataz.com/handala-revendique-le-piratage-de-prisons-americaines/",
@@ -32,6 +69,17 @@
    "extrait": "Handala revendique le piratage de prisons américaines. Données volées et menace confirmée.",
    "tags": [
     "Fuite de données"
+   ]
+  },
+  {
+   "id": "ec95402e44e0",
+   "titre": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "lien": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T11:39:40+00:00",
+   "extrait": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country…",
+   "tags": [
+    "Malware"
    ]
   },
   {
@@ -3356,50 +3404,6 @@
    "tags": [
     "IA"
    ]
-  },
-  {
-   "id": "5d8223f882df",
-   "titre": "InfraTrust warns of exploited supply chain flaws in network appliances",
-   "lien": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/",
-   "source": "BleepingComputer",
-   "date": "2026-11-25T15:00:00+00:00",
-   "extrait": "Eclypsium's November InfraTrust report warns that most infrastructure security advisories addressing exploited vulnerabilities over the past month involve flaws in third-party software bundled into…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "3486408f997c",
-   "titre": "Test du mini PC VZMORE iX9 Max sous Ubuntu Server",
-   "lien": "https://korben.info/test-du-mini-pc-vzmore-ix9-max-sous-ubuntu-server.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-25T14:12:02+00:00",
-   "extrait": "Le mini PC VZMORE iX9 Max reprend, sous Ubuntu Server, une installation Plex qui tournait sur un Mac mini M4, avec un Core Ultra 9 185H, 24 Go de RAM soudée et un SSD de 1 To. Le ventilateur reste…",
-   "tags": [
-    "Linux"
-   ]
-  },
-  {
-   "id": "92db407f26f0",
-   "titre": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-   "lien": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-   "source": "The Hacker News",
-   "date": "2026-11-25T12:48:54+00:00",
-   "extrait": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "851806c24f2d",
-   "titre": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-   "lien": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-   "source": "The Hacker News",
-   "date": "2026-11-25T12:30:08+00:00",
-   "extrait": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the…",
-   "tags": []
   }
  ]
 }
