@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-07T22:05:40+00:00",
+ "maj": "2026-12-07T23:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,32 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "6f738bba5922",
+   "titre": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T22:32:02+00:00",
+   "extrait": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+   "tags": [
+    "Fuite de données",
+    "Malware",
+    "Outil",
+    "Windows"
+   ]
+  },
+  {
+   "id": "cf2ee3bf2ebd",
+   "titre": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T22:15:18+00:00",
+   "extrait": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "cc94864bdd52",
    "titre": "LG Energy Solution cyberattack disrupts global production",
@@ -3384,30 +3410,6 @@
    "extrait": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to…",
    "tags": [
     "Malware"
-   ]
-  },
-  {
-   "id": "17ea7e9dd6a3",
-   "titre": "Remus malware steals Gmail messages via fake Google Sheets extension",
-   "lien": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-   "source": "BleepingComputer",
-   "date": "2026-11-26T15:23:28+00:00",
-   "extrait": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-   "tags": [
-    "Faille",
-    "Malware"
-   ]
-  },
-  {
-   "id": "f5eee8a53f92",
-   "titre": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-   "lien": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-   "source": "The Hacker News",
-   "date": "2026-11-26T15:13:41+00:00",
-   "extrait": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence…",
-   "tags": [
-    "Malware",
-    "Outil"
    ]
   }
  ]
