@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-08T10:05:42+00:00",
+ "maj": "2026-12-08T11:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -33,6 +33,15 @@
    "tags": [
     "Fuite de données"
    ]
+  },
+  {
+   "id": "1c2631b64c5d",
+   "titre": "2FAuth - Vos codes 2FA servis par votre propre serveur",
+   "lien": "https://korben.info/2fauth.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-08T09:35:00+00:00",
+   "extrait": "2FAuth range vos comptes 2FA sur votre propre serveur et vous sert les codes dans le navigateur, extension comprise. Activez le chiffrement de la base, désactivé par défaut, et sauvegardez la clé…",
+   "tags": []
   },
   {
    "id": "f562cdbc1273",
@@ -3397,17 +3406,6 @@
     "CVE",
     "Faille",
     "Linux"
-   ]
-  },
-  {
-   "id": "3bcd6b381862",
-   "titre": "XL Office - Une suite Office pour Atari XL",
-   "lien": "https://korben.info/xl-office-atari-xl-xe.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-27T07:47:43+00:00",
-   "extrait": "XL Office apporte un traitement de texte 80 colonnes, un tableur et un logiciel de présentation gratuits aux Atari XL et XE de 64 Ko. Essai dans l'émulateur atari800, export RTF vers le Mac, et la…",
-   "tags": [
-    "Outil"
    ]
   }
  ]
