@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-08T17:05:41+00:00",
+ "maj": "2026-12-08T18:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "96a0210c0843",
+   "titre": "Test du HOTO SNAPBLOQ I-A06, le fer à souder sans fil portable qui chauffe vraiment vite",
+   "lien": "https://korben.info/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-08T17:19:00+00:00",
+   "extrait": "Le HOTO SNAPBLOQ I-A06 est un fer à souder sans fil qui chauffe vite jusqu'au bout de la panne. Sa batterie de 2 000 mAh délivre jusqu'à 60 W (140 W avec une alimentation adaptée), la température se…",
+   "tags": []
+  },
   {
    "id": "a4adf45fc6d3",
    "titre": "Nestlé investigates cyberattack claimed by two hacking groups",
@@ -3395,17 +3404,6 @@
    "extrait": "Le Mini-Kit de titou, sur le forum TeamAAZ, ausculte Windows 10 et 11 sans toucher à ses réglages, depuis un seul fichier .bat, avec interface et rapport HTML. Essayé en VM : un score qui dit ce…",
    "tags": [
     "Windows"
-   ]
-  },
-  {
-   "id": "d16aa50197c8",
-   "titre": "Obsidian Skills - Laissez votre agent IA ranger vos notes",
-   "lien": "https://korben.info/obsidian-skills-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-27T12:45:15+00:00",
-   "extrait": "Les skills de Steph Ango deviennent un plugin officiel d'Obsidian pour Claude, ChatGPT ou Cursor. Votre agent apprend wikiliens, Bases et Canvas, et pilote l'app via la CLI depuis un agent local. Ce…",
-   "tags": [
-    "IA"
    ]
   }
  ]
