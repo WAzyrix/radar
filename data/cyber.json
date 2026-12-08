@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-08T18:05:40+00:00",
+ "maj": "2026-12-08T19:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,41 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "2ce83e887d1b",
+   "titre": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T19:03:53+00:00",
+   "extrait": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in…",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "7487c4e4811f",
+   "titre": "New macOS malware hides remote access behind virtual display",
+   "lien": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T18:55:03+00:00",
+   "extrait": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+   "tags": [
+    "Malware"
+   ]
+  },
+  {
+   "id": "032368f92379",
+   "titre": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T18:41:02+00:00",
+   "extrait": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
    "id": "96a0210c0843",
    "titre": "Test du HOTO SNAPBLOQ I-A06, le fer à souder sans fil portable qui chauffe vraiment vite",
    "lien": "https://korben.info/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -44,6 +79,17 @@
    ]
   },
   {
+   "id": "2da8441cf1ff",
+   "titre": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "lien": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "source": "The Hacker News",
+   "date": "2026-12-08T16:41:03+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
    "id": "02d9e4e0324b",
    "titre": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
    "lien": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
@@ -53,6 +99,26 @@
    "tags": [
     "Faille"
    ]
+  },
+  {
+   "id": "7553aa309634",
+   "titre": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+   "lien": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+   "source": "The Hacker News",
+   "date": "2026-12-08T13:31:48+00:00",
+   "extrait": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "a4097a314387",
+   "titre": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+   "lien": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "source": "The Hacker News",
+   "date": "2026-12-08T12:50:20+00:00",
+   "extrait": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has…",
+   "tags": []
   },
   {
    "id": "6e42c3d280e3",
@@ -3344,66 +3410,6 @@
    "extrait": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "f01224df1f54",
-   "titre": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-   "lien": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-   "source": "The Hacker News",
-   "date": "2026-11-27T16:36:11+00:00",
-   "extrait": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "2778b393e634",
-   "titre": "US Air Force cloud platform reportedly hacked in latest federal breach",
-   "lien": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27T15:09:40+00:00",
-   "extrait": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "96edb4ed0f1c",
-   "titre": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-   "lien": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27T15:00:10+00:00",
-   "extrait": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure…",
-   "tags": []
-  },
-  {
-   "id": "9d82cb2e6ba9",
-   "titre": "Qu'est-ce que je fais en ce moment ?",
-   "lien": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-27T14:35:38+00:00",
-   "extrait": "Dernière mise à jour : 27 novembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. Hello tout le monde, Je suis content de vous retrouver dans ce nouvel édito ! Car oui, il…",
-   "tags": []
-  },
-  {
-   "id": "814d32c90295",
-   "titre": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-   "lien": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27T14:22:06+00:00",
-   "extrait": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN…",
-   "tags": []
-  },
-  {
-   "id": "8815cc7c09f5",
-   "titre": "Mini-Kit - Pour faire un bilan de santé de votre Windows",
-   "lien": "https://korben.info/mini-kit-diagnostic-rapide-pc-windows.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-27T13:49:54+00:00",
-   "extrait": "Le Mini-Kit de titou, sur le forum TeamAAZ, ausculte Windows 10 et 11 sans toucher à ses réglages, depuis un seul fichier .bat, avec interface et rapport HTML. Essayé en VM : un score qui dit ce…",
-   "tags": [
-    "Windows"
    ]
   }
  ]
