@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-08T22:05:39+00:00",
+ "maj": "2026-12-08T23:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,29 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "d889040e2603",
+   "titre": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T22:56:57+00:00",
+   "extrait": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "dfc49212c98e",
+   "titre": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T22:26:09+00:00",
+   "extrait": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+   "tags": [
+    "Fuite de données",
+    "IA"
+   ]
+  },
   {
    "id": "22e2fb28a2b5",
    "titre": "AGCO cyberattack disrupts manufacturing, delays customer orders",
@@ -3383,27 +3406,6 @@
    "source": "Korben",
    "date": "2026-11-28T16:17:40+00:00",
    "extrait": "Du protectorat français aux Khmers rouges qui ont aboli la monnaie et dynamité la Banque nationale, l'histoire du Cambodge racontée à partir du musée Sosoro, d'Oudong et de la Pagode d'argent…",
-   "tags": []
-  },
-  {
-   "id": "2607e0272e79",
-   "titre": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-   "lien": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-   "source": "BleepingComputer",
-   "date": "2026-11-28T15:32:49+00:00",
-   "extrait": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-   "tags": [
-    "Malware",
-    "Windows"
-   ]
-  },
-  {
-   "id": "ed56aac972a3",
-   "titre": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-   "lien": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-   "source": "The Hacker News",
-   "date": "2026-11-28T08:08:11+00:00",
-   "extrait": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting…",
    "tags": []
   }
  ]
