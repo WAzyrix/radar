@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-08T12:05:40+00:00",
+ "maj": "2026-12-08T13:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,18 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "6e42c3d280e3",
+   "titre": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "lien": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "source": "The Hacker News",
+   "date": "2026-12-08T11:39:46+00:00",
+   "extrait": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed…",
+   "tags": [
+    "IA",
+    "Outil"
+   ]
+  },
+  {
    "id": "85e6e5cbc307",
    "titre": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
    "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
@@ -32,6 +44,30 @@
    "extrait": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
    "tags": [
     "Faille"
+   ]
+  },
+  {
+   "id": "053de5e9cbbe",
+   "titre": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "lien": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "source": "The Hacker News",
+   "date": "2026-12-08T11:20:18+00:00",
+   "extrait": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "ef865790853a",
+   "titre": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+   "lien": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+   "source": "The Hacker News",
+   "date": "2026-12-08T10:49:13+00:00",
+   "extrait": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades…",
+   "tags": [
+    "Mobile"
    ]
   },
   {
@@ -3374,37 +3410,6 @@
     "Fuite de données",
     "Malware"
    ]
-  },
-  {
-   "id": "05f4c13650df",
-   "titre": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27T09:08:16+00:00",
-   "extrait": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "ff3cba508062",
-   "titre": "Windows 11 au régime - Merci le prix de la RAM",
-   "lien": "https://korben.info/windows-11-moins-de-ram.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-27T08:27:26+00:00",
-   "extrait": "À Ignite, Microsoft relie ouvertement les économies de mémoire de Windows 11 à l'envolée du prix de la RAM : 360 Mo de moins pour Office, plus d'un demi-gigaoctet pour Defender, Purview et OneDrive…",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "db79768f6836",
-   "titre": "Volvo veut des humanoïdes sur ses chaînes de production dès mi-2027",
-   "lien": "https://korben.info/volvo-robots-humanoides-aeon-gand.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-27T08:12:53+00:00",
-   "extrait": "Volvo entraîne des robots AEON d'Hexagon dans son usine de Gand, par imitation, avant un pilote en 2027. Ce qu'ils savent faire, et pourquoi Leipzig dira vite ce que vaut le calendrier.",
-   "tags": []
   }
  ]
 }
