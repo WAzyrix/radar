@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-08T01:05:37+00:00",
+ "maj": "2026-12-08T02:05:37+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "6a72d12fd233",
+   "titre": "AARP takes systems offline over AI-related security concerns",
+   "lien": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T01:25:53+00:00",
+   "extrait": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "6f738bba5922",
    "titre": "Hackers flood GitHub with fake Windows apps to spread infostealers",
@@ -3400,17 +3411,6 @@
    "date": "2026-11-26T17:58:42+00:00",
    "extrait": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
    "tags": []
-  },
-  {
-   "id": "42756c94ced7",
-   "titre": "Fake paid expert interviews impersonate brands to steal Google logins",
-   "lien": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-   "source": "BleepingComputer",
-   "date": "2026-11-26T17:15:27+00:00",
-   "extrait": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to…",
-   "tags": [
-    "Malware"
-   ]
   }
  ]
 }
