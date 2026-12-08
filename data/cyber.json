@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-08T16:05:40+00:00",
+ "maj": "2026-12-08T17:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "a4adf45fc6d3",
+   "titre": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "lien": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T16:41:24+00:00",
+   "extrait": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "02d9e4e0324b",
    "titre": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
@@ -3395,17 +3406,6 @@
    "extrait": "Les skills de Steph Ango deviennent un plugin officiel d'Obsidian pour Claude, ChatGPT ou Cursor. Votre agent apprend wikiliens, Bases et Canvas, et pilote l'app via la CLI depuis un agent local. Ce…",
    "tags": [
     "IA"
-   ]
-  },
-  {
-   "id": "0272834a4579",
-   "titre": "Faux GTA 6 sur PC - Attention à cette commande mortelle",
-   "lien": "https://korben.info/faux-gta-vi-pc-github-clickfix.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-27T12:31:07+00:00",
-   "extrait": "De faux portages PC de GTA 6 sur GitHub et un faux client de streaming demandent de coller une commande qui installe un voleur de données. Les trois signaux qui trahissent le piège, et quoi faire si…",
-   "tags": [
-    "Outil"
    ]
   }
  ]
