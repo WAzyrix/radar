@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-08T19:07:35+00:00",
+ "maj": "2026-12-08T20:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,27 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "4cbac8b79334",
+   "titre": "Microsoft releases Windows 10 KB5134642 extended security update",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T19:55:16+00:00",
+   "extrait": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "8eda00cb7d4d",
+   "titre": "Texas Workforce Commission down for days amid account hijack reports",
+   "lien": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T19:34:56+00:00",
+   "extrait": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas…",
+   "tags": []
+  },
   {
    "id": "2ce83e887d1b",
    "titre": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
@@ -3388,28 +3409,6 @@
    "extrait": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "72cf1a5347d2",
-   "titre": "New Boston Scientific data breach exposes personal, medical info",
-   "lien": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27T18:57:42+00:00",
-   "extrait": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "8b62149719af",
-   "titre": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-   "lien": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27T17:06:13+00:00",
-   "extrait": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on…",
-   "tags": [
-    "Faille"
    ]
   }
  ]
