@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-08T14:05:40+00:00",
+ "maj": "2026-12-08T15:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "02d9e4e0324b",
+   "titre": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T15:01:11+00:00",
+   "extrait": "[...]",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "6e42c3d280e3",
    "titre": "5 AI Attacks of 2026: What to Test on Your Website Now",
@@ -3397,18 +3408,6 @@
    "tags": [
     "Faille",
     "Linux"
-   ]
-  },
-  {
-   "id": "99bc87f8212c",
-   "titre": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-   "lien": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-   "source": "The Hacker News",
-   "date": "2026-11-27T09:29:30+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website…",
-   "tags": [
-    "Fuite de données",
-    "Malware"
    ]
   }
  ]
