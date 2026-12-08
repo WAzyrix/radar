@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-08T21:05:42+00:00",
+ "maj": "2026-12-08T22:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "22e2fb28a2b5",
+   "titre": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+   "lien": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T21:55:55+00:00",
+   "extrait": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+   "tags": []
+  },
   {
    "id": "2bc4ae3d49c2",
    "titre": "ExtendThemes supply chain attack creates rogue WordPress admins",
@@ -3396,18 +3405,6 @@
    "date": "2026-11-28T08:08:11+00:00",
    "extrait": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting…",
    "tags": []
-  },
-  {
-   "id": "a38c461dc354",
-   "titre": "usb-rea - Pour faire du reverse engineering d'appareils USB en quelques clics",
-   "lien": "https://korben.info/usb-rea-pilote-linux-gadget-usb.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-28T07:59:21+00:00",
-   "extrait": "Votre gadget USB n'a qu'une appli Windows ? usb-rea capture ce qu'elle lui envoie pendant que vous cliquez, en déduit le protocole et génère un pilote Python pour Linux. Comment ça marche, et ce qui…",
-   "tags": [
-    "Linux",
-    "Windows"
-   ]
   }
  ]
 }
