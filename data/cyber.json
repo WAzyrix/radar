@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-08T09:05:39+00:00",
+ "maj": "2026-12-08T10:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,48 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "1163ce3ad3d7",
+   "titre": "Australia Post discloses data breach affecting 5 million customers",
+   "lien": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T09:57:06+00:00",
+   "extrait": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "f562cdbc1273",
+   "titre": "Prelude 9B - Un LLM européen ouvert jusqu'aux logs",
+   "lien": "https://korben.info/openeurollm-prelude-9b.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-08T09:16:07+00:00",
+   "extrait": "OpenEuroLLM sort Prelude 9B, un modèle en 35 langues publié avec son code, ses logs et presque toutes ses données. Ce qu'il vaut, et pourquoi ce n'est pas encore un chatbot.",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "c82e2030ea7a",
+   "titre": "Des identifiants Azure API Management dérobés",
+   "lien": "https://www.zataz.com/des-identifiants-azure-api-management-derobes/",
+   "source": "Zataz",
+   "date": "2026-12-08T09:15:09+00:00",
+   "extrait": "Une faille exploitée dans Azure API Management a exposé des identifiants.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "3535579c41a5",
+   "titre": "Le Raspberry Pi 5 apprend enfin à faire dodo",
+   "lien": "https://korben.info/raspberry-pi-5-suspend-to-ram.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-08T09:01:13+00:00",
+   "extrait": "Raspberry Pi publie en préversion une vraie mise en veille pour le Pi 5, à moins de 600 mW à la prise, soit moins qu'un Pi éteint avec ses réglages d'usine. Sur quel matériel elle marche, et comment…",
+   "tags": []
+  },
+  {
    "id": "c7ccdf82657a",
    "titre": "NRG Energy divulgue un vol de données clients",
    "lien": "https://www.zataz.com/nrg-energy-divulgue-un-vol-de-donnees-clients/",
@@ -33,6 +75,15 @@
    "tags": [
     "Fuite de données"
    ]
+  },
+  {
+   "id": "8ca80c056943",
+   "titre": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "lien": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "source": "The Hacker News",
+   "date": "2026-12-08T08:48:17+00:00",
+   "extrait": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in…",
+   "tags": []
   },
   {
    "id": "dc67830f2927",
@@ -53,6 +104,18 @@
    "date": "2026-12-08T08:37:35+00:00",
    "extrait": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle.",
    "tags": []
+  },
+  {
+   "id": "b78ae789713b",
+   "titre": "Zero Breach Toolkit - Traquez Pegasus sur PC et smartphone",
+   "lien": "https://korben.info/zero-breach-toolkit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-08T08:27:31+00:00",
+   "extrait": "Zero Breach Toolkit cherche hors ligne les traces publiées de Pegasus ou Predator sur votre PC et dans la sauvegarde de votre téléphone. Un résultat vert ne prouve rien, et l'exécutable non signé se…",
+   "tags": [
+    "Fuite de données",
+    "Mobile"
+   ]
   },
   {
    "id": "8786648870c3",
@@ -3345,71 +3408,6 @@
    "extrait": "XL Office apporte un traitement de texte 80 colonnes, un tableur et un logiciel de présentation gratuits aux Atari XL et XE de 64 Ko. Essai dans l'émulateur atari800, export RTF vers le Mac, et la…",
    "tags": [
     "Outil"
-   ]
-  },
-  {
-   "id": "0eaea1ab2442",
-   "titre": "Musique IA - Tidal passe du tag à la poubelle",
-   "lien": "https://korben.info/tidal-supprime-musique-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-27T07:29:43+00:00",
-   "extrait": "À partir du 9 décembre, Tidal supprime les morceaux entièrement générés par IA, environ 27 millions de titres, et refuse les nouvelles livraisons. Ce qui part, ce qui reste autorisé, comment c'est…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "447ec97bb125",
-   "titre": "Il a greffé un cerveau de drone sur sa tondeuse RC",
-   "lien": "https://korben.info/tondeuse-autonome-pixhawk.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-27T06:15:00+00:00",
-   "extrait": "Jakkuh a remplacé le récepteur d'une tondeuse radiocommandée par un contrôleur de vol de drone sous ArduPilot, avec un GPS RTK et une appli de tonte vibe-codée. Ce qu'il y a dedans, et ce qu'il faut…",
-   "tags": []
-  },
-  {
-   "id": "bdba96d745bb",
-   "titre": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-   "lien": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-   "source": "The Hacker News",
-   "date": "2026-11-27T06:04:20+00:00",
-   "extrait": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "706168821faa",
-   "titre": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-   "lien": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-   "source": "The Hacker News",
-   "date": "2026-11-27T05:48:20+00:00",
-   "extrait": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC)…",
-   "tags": [
-    "Faille",
-    "Outil"
-   ]
-  },
-  {
-   "id": "76be5ce26807",
-   "titre": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
-   "source": "CERT-FR",
-   "date": "2026-11-27T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "f35e516ce2ee",
-   "titre": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
-   "source": "CERT-FR",
-   "date": "2026-11-27T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service…",
-   "tags": [
-    "Faille"
    ]
   }
  ]
