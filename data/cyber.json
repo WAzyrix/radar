@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-08T15:05:38+00:00",
+ "maj": "2026-12-08T16:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -29,7 +29,7 @@
    "lien": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
    "source": "BleepingComputer",
    "date": "2026-12-08T15:01:11+00:00",
-   "extrait": "[...]",
+   "extrait": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect…",
    "tags": [
     "Faille"
    ]
@@ -297,6 +297,85 @@
    "extrait": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and…",
    "tags": [
     "IA"
+   ]
+  },
+  {
+   "id": "f17826acf2fd",
+   "titre": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
+   "source": "CERT-FR",
+   "date": "2026-12-08T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "87b07dc1884a",
+   "titre": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+   "source": "CERT-FR",
+   "date": "2026-12-08T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "f85e2c88465d",
+   "titre": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
+   "source": "CERT-FR",
+   "date": "2026-12-08T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Apereo CAS. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "8bd1eea2f232",
+   "titre": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
+   "source": "CERT-FR",
+   "date": "2026-12-08T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Siemens. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "f369c79e3c9b",
+   "titre": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
+   "source": "CERT-FR",
+   "date": "2026-12-08T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "d984828e92c7",
+   "titre": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
+   "source": "CERT-FR",
+   "date": "2026-12-08T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "37b6293fa10c",
+   "titre": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
+   "source": "CERT-FR",
+   "date": "2026-12-08T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
+   "tags": [
+    "Faille",
+    "Mobile"
    ]
   },
   {
@@ -3327,87 +3406,6 @@
    "extrait": "De faux portages PC de GTA 6 sur GitHub et un faux client de streaming demandent de coller une commande qui installe un voleur de données. Les trois signaux qui trahissent le piège, et quoi faire si…",
    "tags": [
     "Outil"
-   ]
-  },
-  {
-   "id": "2cffc22a9255",
-   "titre": "AliasVault - Des alias mail qui ne quittent jamais votre coffre-fort",
-   "lien": "https://korben.info/aliasvault-mots-de-passe-alias-email.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-27T11:54:38+00:00",
-   "extrait": "AliasVault est un gestionnaire de mots de passe open source qui donne une adresse email à chaque compte et garde le courrier chiffré dans le coffre, sans rien transférer vers votre vraie boîte. Ce…",
-   "tags": [
-    "Outil"
-   ]
-  },
-  {
-   "id": "4895aa5a5bc0",
-   "titre": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-   "lien": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-   "source": "The Hacker News",
-   "date": "2026-11-27T11:49:34+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The…",
-   "tags": [
-    "Malware",
-    "Outil",
-    "Windows"
-   ]
-  },
-  {
-   "id": "7b714952d08e",
-   "titre": "Microsoft removes WSUS server role in Windows Server 2028",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27T11:18:36+00:00",
-   "extrait": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "415efee3262b",
-   "titre": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-   "lien": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-   "source": "The Hacker News",
-   "date": "2026-11-27T10:32:18+00:00",
-   "extrait": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "30a43f231a87",
-   "titre": "Drupal warns of new site takeover flaw exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27T10:10:15+00:00",
-   "extrait": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-   "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "34ba075e7282",
-   "titre": "SAP confirms security incident after suspicious GitHub activity",
-   "lien": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27T09:56:36+00:00",
-   "extrait": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-   "tags": [
-    "Outil"
-   ]
-  },
-  {
-   "id": "8c75dfb15f77",
-   "titre": "Le patch qui pourrait débrider les iMac Retina sous Linux",
-   "lien": "https://korben.info/linux-imac-ecrans-tuiles.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-27T09:44:17+00:00",
-   "extrait": "Une série de patchs AMDGPU réveillerait la seconde tuile des iMac Retina 4K et 5K à processeur Intel, pour leur rendre leur définition native sous Linux. Deux patchs sur trois sont appliqués, celui…",
-   "tags": [
-    "Faille",
-    "Linux"
    ]
   }
  ]
