@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-08T20:05:40+00:00",
+ "maj": "2026-12-08T21:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "2bc4ae3d49c2",
+   "titre": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "lien": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08T20:55:48+00:00",
+   "extrait": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+   "tags": []
+  },
   {
    "id": "4cbac8b79334",
    "titre": "Microsoft releases Windows 10 KB5134642 extended security update",
@@ -3398,17 +3407,6 @@
    "tags": [
     "Linux",
     "Windows"
-   ]
-  },
-  {
-   "id": "c33ac200edb1",
-   "titre": "pCloud confirms password manager hack after suspicious login alerts",
-   "lien": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27T19:26:04+00:00",
-   "extrait": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
