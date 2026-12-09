@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-09T12:05:41+00:00",
+ "maj": "2026-12-09T13:05:47+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "5c89b66aa0e5",
+   "titre": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+   "lien": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T12:40:00+00:00",
+   "extrait": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at…",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "5f31af369b4c",
    "titre": "Microsoft resolves SQL Server issues caused by Windows updates",
@@ -58,6 +69,15 @@
     "Faille",
     "Windows"
    ]
+  },
+  {
+   "id": "dd3045f87287",
+   "titre": "Carte live - Où poser vos relais Meshtastic et MeshCore",
+   "lien": "https://korben.info/live-mesh-map-meshtastic-meshcore.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-09T11:21:09+00:00",
+   "extrait": "Carte live affiche en direct ce que captent vos passerelles Meshtastic et MeshCore, puis recale un modèle de relief sur ces mesures pour choisir où poser un relais. Libre, auto-hébergé avec Docker…",
+   "tags": []
   },
   {
    "id": "88701cdba05e",
@@ -3401,31 +3421,6 @@
    "date": "2026-11-30T17:39:36+00:00",
    "extrait": "Un cadeau dans un jeu vidéo, une vidéo virale, un compte piraté. Avec plus de 3 600 élèves, ZATAZ a travaillé sur les décisions qui changent la suite. Du 14 septembre au 27 novembre 2026, j’ai…",
    "tags": []
-  },
-  {
-   "id": "b1fc74a6628a",
-   "titre": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-   "lien": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-   "source": "The Hacker News",
-   "date": "2026-11-30T16:38:52+00:00",
-   "extrait": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said…",
-   "tags": [
-    "Malware",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "852a324e96ef",
-   "titre": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-   "source": "BleepingComputer",
-   "date": "2026-11-30T16:20:14+00:00",
-   "extrait": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données"
-   ]
   }
  ]
 }
