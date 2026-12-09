@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-09T22:05:41+00:00",
+ "maj": "2026-12-09T23:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "022dcbb71982",
+   "titre": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09T23:05:10+00:00",
+   "extrait": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "c85185f57036",
    "titre": "Bare metal host Latitude.sh breach led to customer server hacks",
@@ -3425,17 +3436,6 @@
     "CVE",
     "Faille",
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "2f015bd83c61",
-   "titre": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-   "lien": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T02:29:47+00:00",
-   "extrait": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow…",
-   "tags": [
-    "IA"
    ]
   }
  ]
