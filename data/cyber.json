@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-09T18:05:41+00:00",
+ "maj": "2026-12-09T19:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "9bb4bb039a5d",
+   "titre": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "lien": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T17:28:54+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "81dfed710ef9",
    "titre": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
@@ -3422,17 +3433,6 @@
    "source": "CERT-FR",
    "date": "2026-12-01T00:00:00+00:00",
    "extrait": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "8282fc0e9b01",
-   "titre": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
-   "source": "CERT-FR",
-   "date": "2026-12-01T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
    "tags": [
     "Faille"
    ]
