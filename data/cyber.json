@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-09T07:05:38+00:00",
+ "maj": "2026-12-09T08:05:37+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,57 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "6348a63569da",
+   "titre": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "lien": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T07:04:21+00:00",
+   "extrait": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and…",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "Windows"
+   ]
+  },
+  {
+   "id": "134cf6f58fbc",
+   "titre": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "lien": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T06:42:54+00:00",
+   "extrait": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS)…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "694b664bacc6",
+   "titre": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+   "lien": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T06:22:36+00:00",
+   "extrait": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these…",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "Outil",
+    "Windows"
+   ]
+  },
+  {
+   "id": "31259a415776",
+   "titre": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+   "lien": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T06:22:09+00:00",
+   "extrait": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to…",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "2e324e0132d8",
    "titre": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
@@ -207,7 +258,7 @@
   },
   {
    "id": "85e6e5cbc307",
-   "titre": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+   "titre": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
    "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
    "source": "BleepingComputer",
    "date": "2026-12-08T11:35:20+00:00",
@@ -3366,48 +3417,6 @@
    "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "37805286491e",
-   "titre": "IA locale - Ollama, LM Studio, llama.cpp et votre machine",
-   "lien": "https://korben.info/ia-locale-ollama-lm-studio-llama-cpp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-29T16:57:26+00:00",
-   "extrait": "Faire tourner une IA en local se joue d'abord sur la mémoire : ce qu'un Mac à mémoire unifiée ou un PC avec sa VRAM peut charger, et à quelle vitesse. Puis Ollama, LM Studio et llama.cpp, leurs…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "00939d404eda",
-   "titre": "New Balance Japan suffers breach exposing 3.7 million customer records",
-   "lien": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-   "source": "BleepingComputer",
-   "date": "2026-11-29T15:16:42+00:00",
-   "extrait": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "efd756497fad",
-   "titre": "Webz.io launches self-service dark web APIs with free monthly credits",
-   "lien": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-   "source": "BleepingComputer",
-   "date": "2026-11-29T14:20:29+00:00",
-   "extrait": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their…",
-   "tags": []
-  },
-  {
-   "id": "259243c742ec",
-   "titre": "College Board confirms data breach after unauthorized password changes",
-   "lien": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-   "source": "BleepingComputer",
-   "date": "2026-11-28T17:45:59+00:00",
-   "extrait": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account…",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
