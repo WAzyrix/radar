@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-09T11:05:40+00:00",
+ "maj": "2026-12-09T12:01:46+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,50 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "e1edf236ba72",
+   "titre": "The Top 5 Predictions for AI Penetration Testing in 2027",
+   "lien": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T11:30:00+00:00",
+   "extrait": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "738d16ee7a81",
+   "titre": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+   "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T11:26:24+00:00",
+   "extrait": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "88701cdba05e",
+   "titre": "FRITZ!Box 4690 - Le routeur qui donne des ailes à votre box #sponso",
+   "lien": "https://korben.info/fritz-box-4690-test.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-09T11:12:08+00:00",
+   "extrait": "J'ai branché le pack FRITZ! (FRITZ!Box 4690, deux répéteurs Repeater 2700 et deux prises Smart Energy 200) derrière ma box opérateur. Mesh, prises qui mesurent, filtre DNS, sauvegarde : voilà ce que…",
+   "tags": []
+  },
+  {
+   "id": "1726a447b555",
+   "titre": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+   "lien": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T11:07:42+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "53ea0e988448",
    "titre": "Emperador ransomware uses new SystemKiller tool to disable security",
@@ -166,6 +210,168 @@
    "extrait": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break…",
    "tags": [
     "IA"
+   ]
+  },
+  {
+   "id": "dd297983bfb6",
+   "titre": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "5adf2a4e9051",
+   "titre": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation…",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "2368c62fa935",
+   "titre": "Multiples vulnérabilités dans Google Chrome (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "fba7a17fe648",
+   "titre": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "f35628a92c69",
+   "titre": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "790fa995aa31",
+   "titre": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "c3e266271b5d",
+   "titre": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "4d4e329992b0",
+   "titre": "Multiples vulnérabilités dans les produits Mattermost (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1694/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Mattermost. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un problème de sécurité…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "3aea8d4c1311",
+   "titre": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "c2ad67f08cdb",
+   "titre": "Multiples vulnérabilités dans Microsoft Edge (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "4ef3c38154f7",
+   "titre": "Multiples vulnérabilités dans Google Pixel (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Google Pixel. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "59530739af25",
+   "titre": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "eb7901c67089",
+   "titre": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "760864be3d5b",
+   "titre": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Windows"
    ]
   },
   {
@@ -3219,210 +3425,6 @@
    "tags": [
     "Linux",
     "Windows"
-   ]
-  },
-  {
-   "id": "caa96ee1b481",
-   "titre": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-   "lien": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-   "source": "The Hacker News",
-   "date": "2026-11-30T16:02:56+00:00",
-   "extrait": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "159ce0fc46d8",
-   "titre": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-   "lien": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-   "source": "The Hacker News",
-   "date": "2026-11-30T15:16:38+00:00",
-   "extrait": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "Malware",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "9120781a14c5",
-   "titre": "AI agents can cut security corners—and you wouldn’t even notice",
-   "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-   "source": "BleepingComputer",
-   "date": "2026-11-30T15:01:11+00:00",
-   "extrait": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "4e555126cebf",
-   "titre": "SimCity 2000 en natif sur Mac Silicon, sans Rosetta",
-   "lien": "https://korben.info/jeux-dos-gog-mac-dosbox.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-30T13:11:13+00:00",
-   "extrait": "La version Mac de SimCity 2000 vendue par GOG embarque un DOSBox Intel de 2019 qui passe par Rosetta. Avec innoextract et DOSBox Staging, on lance plutôt l'installeur Windows du jeu en natif sur un…",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "a884b4e4362a",
-   "titre": "Insurance provider Pacific Blue Cross investigates cyberattack",
-   "lien": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-   "source": "BleepingComputer",
-   "date": "2026-11-30T13:08:08+00:00",
-   "extrait": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-   "tags": []
-  },
-  {
-   "id": "e8786a8927fc",
-   "titre": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-   "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-   "source": "BleepingComputer",
-   "date": "2026-11-30T12:39:54+00:00",
-   "extrait": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "b831fe007cf6",
-   "titre": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-   "lien": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-   "source": "The Hacker News",
-   "date": "2026-11-30T12:23:02+00:00",
-   "extrait": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "f4a18e057393",
-   "titre": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-   "lien": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-   "source": "The Hacker News",
-   "date": "2026-11-30T12:04:14+00:00",
-   "extrait": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's…",
-   "tags": [
-    "Fuite de données",
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "8447ac01055b",
-   "titre": "Com group leader gets 14.5 years for blackmailing young girls",
-   "lien": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-   "source": "BleepingComputer",
-   "date": "2026-11-30T11:24:10+00:00",
-   "extrait": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of…",
-   "tags": []
-  },
-  {
-   "id": "1a7aa26c3e91",
-   "titre": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-   "lien": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-   "source": "The Hacker News",
-   "date": "2026-11-30T10:43:14+00:00",
-   "extrait": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "a16c980f9535",
-   "titre": "RuneScape dev discloses breach, warns players to change passwords",
-   "lien": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-11-30T10:10:14+00:00",
-   "extrait": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "4b77dfcdd646",
-   "titre": "Thermal Master P3 Lite - la caméra thermique pour smartphone qui va à l'essentiel",
-   "lien": "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-30T09:55:56+00:00",
-   "extrait": "La Thermal Master P3 Lite, lancée fin octobre, est une caméra thermique USB-C pour smartphone moins chère que la P3. Elle garde la résolution de 256 × 192 pixels et 25 images par seconde, mais…",
-   "tags": [
-    "Mobile"
-   ]
-  },
-  {
-   "id": "5d885b0f565e",
-   "titre": "easyDNS data breach exposes customer personal info, AWS keys",
-   "lien": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-   "source": "BleepingComputer",
-   "date": "2026-11-30T08:53:56+00:00",
-   "extrait": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "53c93a9854fb",
-   "titre": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-   "lien": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-   "source": "The Hacker News",
-   "date": "2026-11-30T08:51:11+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and…",
-   "tags": [
-    "Malware",
-    "IA",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "e13a78c7f70f",
-   "titre": "Kapitsa - Le moteur LLM local super rapide pour Apple Silicon",
-   "lien": "https://korben.info/kapitsa-inference-llm-apple-silicon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-30T07:41:09+00:00",
-   "extrait": "Kapitsa lance Claude Code, Codex ou opencode sur un modèle local de votre Mac et décode plus vite que les autres moteurs dans la plupart de ses propres mesures. Lancez-le en --private : par défaut…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "1ac87cf279ef",
-   "titre": "Bae - Pour vraiment piloter à distance le Monsieur Cuisine de Lidl",
-   "lien": "https://korben.info/monsieur-cuisine-connect-bae-cuisine.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-30T07:11:58+00:00",
-   "extrait": "Bae, un fork open source de Toque, remplace l'appli du Monsieur Cuisine Connect de Lidl et en fait un serveur web : n'importe quel téléphone, iPhone compris, lance une recette que le robot enchaîne…",
-   "tags": [
-    "Outil",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "c95412b9ac22",
-   "titre": "unkernel - 4 vrais usages pour un Linux en WebAssembly",
-   "lien": "https://korben.info/unkernel-linux-webassembly.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-30T06:56:01+00:00",
-   "extrait": "unkernel fait tourner le vrai noyau Linux en WebAssembly, dans un onglet ou dans Node, sans hyperviseur ni droits admin. Quatre usages testés sur Mac : le Linux jetable, un outil Linux sur vos…",
-   "tags": [
-    "Outil",
-    "Linux"
-   ]
-  },
-  {
-   "id": "3d5994da4325",
-   "titre": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-   "lien": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-   "source": "The Hacker News",
-   "date": "2026-11-30T05:46:07+00:00",
-   "extrait": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and…",
-   "tags": [
-    "CVE",
-    "Faille"
    ]
   }
  ]
