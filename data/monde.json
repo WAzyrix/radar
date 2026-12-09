@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-09T02:05:41+00:00",
+ "maj": "2026-12-09T03:05:40+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,11 +22,35 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "1d6297d24ecf",
+   "titre": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
+   "lien": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+   "source": "CBS News",
+   "date": "2026-12-09T02:59:00+00:00",
+   "extrait": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "342aec99d0d6",
+   "titre": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "lien": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-09T02:54:35+00:00",
+   "extrait": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "e0d5977caecb",
    "titre": "Executive charged with diverting Nvidia tech to China",
    "lien": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
    "source": "CBS News",
-   "date": "2026-12-09T01:55:55+00:00",
+   "date": "2026-12-09T02:07:56+00:00",
    "extrait": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China.",
    "tags": [
     "Tech"
@@ -163,7 +187,7 @@
    "lien": "https://www.lemonde.fr/international/article/2026/12/09/les-houthistes-ciblent-la-tour-kingdom-center-au-c-ur-de-riyad-apres-des-frappes-saoudiennes-meurtrieres-au-yemen_6819652_3210.html",
    "source": "Le Monde",
    "date": "2026-12-09T01:17:20+00:00",
-   "extrait": "Ce gratte-ciel emblématique de 99 étages a été touché, tôt mercredi, par un projectile sur sa partie basse. Cette attaque constitue une nouvelle escalade alors que les houthistes ont fait état de…",
+   "extrait": "Ce gratte-ciel emblématique de 99 étages a été touché, tôt mercredi. Cette attaque, qui a fait 13 blessés, selon la protection civile saoudienne, constitue une nouvelle escalade alors que les…",
    "tags": [
     "Conflits"
    ],
@@ -423,7 +447,7 @@
    "titre": "Affaire Nvidia : l’inculpation aux Etats-Unis d’un Chinois lié à Megaspeed précise les contours du trafic de puces vers la Chine",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/09/affaire-nvidia-l-inculpation-aux-etats-unis-d-un-chinois-lie-a-megaspeed-precise-les-contours-du-trafic-de-puces-vers-la-chine_6819586_3234.html",
    "source": "Le Monde",
-   "date": "2026-12-08T23:44:34+00:00",
+   "date": "2026-12-08T23:44:30+00:00",
    "extrait": "Le ministère de la justice soupçonne un entrepreneur d’avoir participé à un système de contrebande utilisant la société singapourienne, par laquelle le PDG du géant des microprocesseurs, Jensen…",
    "tags": [],
    "zone": "france"
@@ -469,10 +493,23 @@
    "titre": "La banquise arctique à son plus bas niveau, selon un rapport américain",
    "lien": "https://www.lemonde.fr/planete/article/2026/12/09/la-banquise-arctique-a-son-plus-bas-niveau-selon-un-rapport-americain_6819560_3244.html",
    "source": "Le Monde",
-   "date": "2026-12-08T23:34:03+00:00",
+   "date": "2026-12-08T23:33:59+00:00",
    "extrait": "La contraction de la banquise, largement due au changement climatique, s’accompagne de terres inhabituellement vertes et d’une acidification des eaux plus rapide qu’ailleurs en raison de…",
    "tags": [],
    "zone": "france"
+  },
+  {
+   "id": "f8b571bdc1c4",
+   "titre": "12/8: CBS Evening News",
+   "lien": "https://www.cbsnews.com/video/120826-cbs-evening-news/",
+   "source": "CBS News",
+   "date": "2026-12-08T23:30:00+00:00",
+   "extrait": "The mom arrested in a violent Colorado takedown speaks out; NYC increases subway security following a deadly attack.",
+   "tags": [
+    "Conflits",
+    "Justice"
+   ],
+   "zone": "usa"
   },
   {
    "id": "0d59771ab5f2",
@@ -1054,18 +1091,6 @@
     "Politique"
    ],
    "zone": "france"
-  },
-  {
-   "id": "342aec99d0d6",
-   "titre": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-   "lien": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-08T19:31:06+00:00",
-   "extrait": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
   },
   {
    "id": "ba2ae97e5fc6",
@@ -3408,30 +3433,6 @@
    "extrait": "La Nasa révèle de nouveaux clichés spectaculaires pris à environ 1,5 million de kilomètres de la Terre, soit près de quatre fois la distance entre notre planète et la Lune. Ces images ont été…",
    "tags": [],
    "zone": "monde"
-  },
-  {
-   "id": "76c41ce28184",
-   "titre": "À Dubaï, la conférence de l'ONU remet l'accès à l'eau au cœur des enjeux mondiaux",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-%C3%A0-duba%C3%AF-la-conf%C3%A9rence-de-l-onu-remet-l-acc%C3%A8s-%C3%A0-l-eau-au-c%C5%93ur-des-enjeux-mondiaux",
-   "source": "France 24",
-   "date": "2026-12-08T10:22:38+00:00",
-   "extrait": "La conférence des Nations unies sur l'eau s'ouvre ce mardi à Dubaï, dans une région où l'approvisionnement repose largement sur le dessalement de l'eau de mer. Plus de deux milliards de personnes…",
-   "tags": [
-    "Santé"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "27e1d296d023",
-   "titre": "Le Pakistan annonce avoir mené un bombardement en Afghanistan et affirme avoir tué plus de 30 personnes",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/08/le-pakistan-annonce-avoir-mene-un-bombardement-en-afghanistan-et-affirme-avoir-tue-plus-de-30-personnes_6819456_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-08T10:21:54+00:00",
-   "extrait": "Le ministre de l’information pakistanais a affirmé que son pays a ciblé un site de « complexe de planification et de soutien aux activités terroristes ». L’Afghanistan avait déclaré auparavant que…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
   }
  ]
 }
