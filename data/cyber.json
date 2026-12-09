@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-09T16:05:43+00:00",
+ "maj": "2026-12-09T17:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -21,7 +21,9 @@
   "Windows",
   "Mobile"
  ],
- "erreurs": [],
+ "erreurs": [
+  "Zataz"
+ ],
  "articles": [
   {
    "id": "81dfed710ef9",
@@ -45,6 +47,30 @@
    "date": "2026-12-09T15:01:11+00:00",
    "extrait": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks…",
    "tags": []
+  },
+  {
+   "id": "948d6f5b32c2",
+   "titre": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+   "lien": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T14:54:01+00:00",
+   "extrait": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "8723576118b6",
+   "titre": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+   "lien": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T14:27:04+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic…",
+   "tags": [
+    "Malware"
+   ]
   },
   {
    "id": "5c89b66aa0e5",
@@ -425,6 +451,97 @@
    "extrait": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code…",
    "tags": [
     "CVE",
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "824ce6f2d8fd",
+   "titre": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "ab78d5a88692",
+   "titre": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "3b3ba4c36b87",
+   "titre": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "5610d2db4018",
+   "titre": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "26f890d474c4",
+   "titre": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "0c0457b131dc",
+   "titre": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "d24c33238878",
+   "titre": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance…",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "0e490394aacf",
+   "titre": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une…",
+   "tags": [
     "Faille",
     "Windows"
    ]
@@ -3321,108 +3438,6 @@
    "tags": [
     "Faille"
    ]
-  },
-  {
-   "id": "ff02a1d0858e",
-   "titre": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
-   "source": "CERT-FR",
-   "date": "2026-12-01T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "e2256d501909",
-   "titre": "Multiples vulnérabilités dans Citrix XenServer (01 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
-   "source": "CERT-FR",
-   "date": "2026-12-01T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "cdfa4e86dec1",
-   "titre": "New Google Authenticator update locks iOS 27 users out of accounts",
-   "lien": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-   "source": "BleepingComputer",
-   "date": "2026-11-30T23:16:29+00:00",
-   "extrait": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA)…",
-   "tags": [
-    "Mobile"
-   ]
-  },
-  {
-   "id": "54d68ac6d42f",
-   "titre": "Turnitin confirms student data exposed in education platform breach",
-   "lien": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-11-30T21:26:26+00:00",
-   "extrait": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "673003d00dda",
-   "titre": "German drugstore dm discloses Bazaarvoice customer data breach",
-   "lien": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-11-30T20:18:59+00:00",
-   "extrait": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "27fa8715511d",
-   "titre": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
-   "lien": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/",
-   "source": "Zataz",
-   "date": "2026-11-30T19:43:35+00:00",
-   "extrait": "Un pirate informatique vend des accès Fortinet et revendique plusieurs intrusions, dont deux entreprises françaises.",
-   "tags": []
-  },
-  {
-   "id": "4437ee80bc19",
-   "titre": "Cyberattaque en Tchéquie : trois services publics suspendus",
-   "lien": "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/",
-   "source": "Zataz",
-   "date": "2026-11-30T19:07:09+00:00",
-   "extrait": "Cyberattaque : trois services publics suspendus et une mystérieuse revendication signée Gothic Panda.",
-   "tags": []
-  },
-  {
-   "id": "960e769c2e0c",
-   "titre": "CHU de Bordeaux : le pirate diffuse les données volées",
-   "lien": "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/",
-   "source": "Zataz",
-   "date": "2026-11-30T18:39:56+00:00",
-   "extrait": "ScarlettGroup annonce la divulgation des données dérobées au CHU de Bordeaux. Le pirate revendique près de quatre millions de fiches patients et conteste le bilan officiel. La cyberattaque contre le…",
-   "tags": []
-  },
-  {
-   "id": "3d8affc7ef65",
-   "titre": "Cyberattaque à la DSAC, fuite de données de paiement",
-   "lien": "https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/",
-   "source": "Zataz",
-   "date": "2026-11-30T18:20:08+00:00",
-   "extrait": "Cyberattaque du portail DSAC en novembre 2026. Des données d’usagers, de commandes et de cartes partielles ont fuité.",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "ea66797e724f",
-   "titre": "Alabama, le portail des retraites coupé par précaution",
-   "lien": "https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/",
-   "source": "Zataz",
-   "date": "2026-11-30T18:00:12+00:00",
-   "extrait": "Après une tentative de cyberattaque, le régime de retraite suspend son portail et alerte ses affiliés.",
-   "tags": []
   }
  ]
 }
