@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-09T15:05:47+00:00",
+ "maj": "2026-12-09T16:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,20 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "81dfed710ef9",
+   "titre": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "lien": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09T15:52:58+00:00",
+   "extrait": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données",
+    "Windows"
+   ]
+  },
   {
    "id": "3d7622148349",
    "titre": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
@@ -3409,18 +3423,6 @@
    "date": "2026-11-30T18:00:12+00:00",
    "extrait": "Après une tentative de cyberattaque, le régime de retraite suspend son portail et alerte ses affiliés.",
    "tags": []
-  },
-  {
-   "id": "b4b4304da442",
-   "titre": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-   "lien": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-   "source": "The Hacker News",
-   "date": "2026-11-30T17:53:41+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to…",
-   "tags": [
-    "Malware",
-    "IA"
-   ]
   }
  ]
 }
