@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-09T12:01:46+00:00",
+ "maj": "2026-12-09T12:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "5f31af369b4c",
+   "titre": "Microsoft resolves SQL Server issues caused by Windows updates",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09T11:56:28+00:00",
+   "extrait": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
   {
    "id": "e1edf236ba72",
    "titre": "The Top 5 Predictions for AI Penetration Testing in 2027",
@@ -3413,18 +3425,6 @@
     "CVE",
     "Faille",
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "94b76044eac0",
-   "titre": "Win4Wine - Le menu Démarrer de XP revient sous Linux",
-   "lien": "https://korben.info/debian-skin-windows-xp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-11-30T16:09:57+00:00",
-   "extrait": "Win4Wine fait tourner le vrai explorer.exe de Windows XP comme bureau d'une Debian 13 et habille aussi les applis Linux. Quelle ISO il faut, le repli ReactOS, et pourquoi on l'essaie dans une VM.",
-   "tags": [
-    "Linux",
-    "Windows"
    ]
   }
  ]
