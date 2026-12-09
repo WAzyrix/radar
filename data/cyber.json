@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-09T20:05:40+00:00",
+ "maj": "2026-12-09T21:05:48+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,29 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "c85185f57036",
+   "titre": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09T20:57:15+00:00",
+   "extrait": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "ec4d3306f132",
+   "titre": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "lien": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09T20:11:08+00:00",
+   "extrait": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+   "tags": [
+    "IA",
+    "Windows"
+   ]
+  },
   {
    "id": "9bb4bb039a5d",
    "titre": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
@@ -3413,28 +3436,6 @@
    "extrait": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow…",
    "tags": [
     "IA"
-   ]
-  },
-  {
-   "id": "3e34af082307",
-   "titre": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
-   "source": "CERT-FR",
-   "date": "2026-12-01T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "d058e61e6ee4",
-   "titre": "Vulnérabilité dans Samba (01 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
-   "source": "CERT-FR",
-   "date": "2026-12-01T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
-   "tags": [
-    "Faille"
    ]
   }
  ]
