@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-09T13:05:47+00:00",
+ "maj": "2026-12-09T14:05:41+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,14 +22,325 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "bc9fe9300d92",
+   "titre": "Niger : Des ressortissants arabes expulsés vers le Tchad",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-niger-des-ressortissants-arabes-expuls%C3%A9s-vers-le-tchad",
+   "source": "France 24",
+   "date": "2026-12-09T14:03:04+00:00",
+   "extrait": "Au Niger, 1000 personnes membres des communautés arabes ont été expulsées vers le Tchad. Les autorités tchadiennes condamnent la décision et évoquent un non-respect du droit international.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "f1a8432c417c",
+   "titre": "Présidentielle 2027 : la Russie multiplie les infox pour discréditer les candidats pro-Ukraine",
+   "lien": "https://www.france24.com/fr/france/20261209-pr%C3%A9sidentielle-2027-france-la-russie-multiplie-les-infox-pour-discr%C3%A9diter-les-candidats-pro-ukraine-d%C3%A9sinformation",
+   "source": "France 24",
+   "date": "2026-12-09T14:00:41+00:00",
+   "extrait": "À quatre mois de la présidentielle française, Gabriel Attal, Édouard Philippe et Raphaël Glucksman, trois candidats favorables à un soutien sans faille à Kiev, sont la cible d'une vaste campagne de…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "ac07625ada48",
+   "titre": "Is the Federal Reserve likely to raise interest rates on Wednesday?",
+   "lien": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
+   "source": "CBS News",
+   "date": "2026-12-09T14:00:30+00:00",
+   "extrait": "With U.S. inflation remaining well above the Fed's annual 2% target, more interest-rate hikes could be in store next year, according to economists.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "27d5bb279437",
+   "titre": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+   "lien": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-09T13:57:36+00:00",
+   "extrait": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "9ac40fb8caff",
+   "titre": "Why the Federal Reserve is expected to raise interest rates despite Trump's desires",
+   "lien": "https://www.cbsnews.com/video/why-the-federal-reserve-is-expected-to-raise-interest-rates-despite-trumps-desires/",
+   "source": "CBS News",
+   "date": "2026-12-09T13:54:51+00:00",
+   "extrait": "The Federal Reserve is expected to announce an interest rate hike despite President Trump insisting it should cut rates instead. CBS News business contributor Ann Berry has more.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "e0ff9765fe39",
+   "titre": "Budget de la Sécurité sociale : le député RN Laurent Jacobelli récuse tout \"marchandage\" de son groupe sur le vote ou non de la censure",
+   "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-09T13:53:16+00:00",
+   "extrait": "Marine Le Pen a annoncé mardi vouloir déposer un amendement au budget pour \"rétablir totalement\" l'abattement fiscal des retraités, que le gouvernement entend plafonner à 1 000 euros.",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "40beed10f702",
+   "titre": "North Korea test-fires ballistic missiles ahead of Trump-Xi summit",
+   "lien": "https://www.cbsnews.com/news/north-korea-donald-trump-xi-summit-ballistic-missiles-florida/",
+   "source": "CBS News",
+   "date": "2026-12-09T13:52:40+00:00",
+   "extrait": "North Korea's latest missile test comes days after Kim Jong Un met with China's Xi Jinping in Beijing, and before Xi meets Trump in Florida.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "2cde516f03f5",
+   "titre": "Selon Reporters sans frontières, plus de 80 journalistes ont été victimes de violences pendant les manifestations en France en 2026",
+   "lien": "https://www.franceinfo.fr/economie/medias/selon-reporters-sans-frontieres-plus-de-80-journalistes-ont-ete-victimes-de-violences-pendant-les-manifestations-en-france-en-2026_8321652.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-09T13:52:33+00:00",
+   "extrait": "En 2026, 35 journalistes ont été tués à travers le monde en raison de leur profession, selon le rapport annuel de Reporters sans frontières publié mercredi. En France, selon l'ONG, c'est la liberté…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "f9394655374a",
+   "titre": "Niger : la communauté arabe Mahamid sommée de quitter le pays",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-niger-la-communaut%C3%A9-arabe-mahamid-somm%C3%A9e-de-quitter-le-pays",
+   "source": "France 24",
+   "date": "2026-12-09T13:44:51+00:00",
+   "extrait": "La communauté arabe Mahamid est sommée de quitter le territoire du Niger avant la fin de l'année 2026. Les arabes Mahamid sont plusieurs milliers dans le pays, principalement dans le Sud-Est…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "562924784fbb",
+   "titre": "Iran orders nationwide shutdown to save energy amid fuel shortages",
+   "lien": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/",
+   "source": "CBS News",
+   "date": "2026-12-09T13:44:09+00:00",
+   "extrait": "Iran has implemented a nationwide shutdown comes amid repeated calls from Iranian authorities to conserve gas ahead of winter.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "360a223357bf",
+   "titre": "Le footballeur Christian Eriksen, victime de deux arrêts cardiaques en plein matchs, annonce sa retraite",
+   "lien": "https://www.franceinfo.fr/sports/foot/le-footballeur-christian-eriksen-victime-de-deux-arrets-cardiaques-en-plein-matchs-annonce-sa-retraite_8321694.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-09T13:43:53+00:00",
+   "extrait": "Le milieu de terrain danois Christian Eriksen, qui porte un stimulateur cardiaque depuis un malaise survenu en plein match à l'Euro de football en 2021 et qui s'était à nouveau effondré sur le…",
+   "tags": [
+    "Sport"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "89d12e55458f",
+   "titre": "Man charged with spying on U.K. government staff for Iran",
+   "lien": "https://www.cbsnews.com/news/uk-iran-war-spying-man-charged-foreign-office/",
+   "source": "CBS News",
+   "date": "2026-12-09T13:42:19+00:00",
+   "extrait": "A 45-year-old British-Iranian man has been charged with spying on U.K. Foreign Office staff for Iran, prompting British authorities to summon Tehran's ambassador in London.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "310770f4c364",
+   "titre": "Une réflexion sur la GPA \"altruiste\" est envisagée par une partie du comité consultatif national d'éthique",
+   "lien": "https://www.franceinfo.fr/societe/loi-sur-la-famille/gestation-pour-autrui/une-reflexion-sur-la-gpa-medicale-est-envisagee-par-une-partie-du-comite-national-d-ethique_8321388.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-09T13:40:57+00:00",
+   "extrait": "Dans un avis publié mardi, le CCNE a une nouvelle fois rejeté toute gestation pour autrui dite commerciale, considérant qu'un \"asservissement du corps de la femme par la puissance de l'argent est…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "f09a36473612",
+   "titre": "La lutte contre l’épidémie d’Ebola se poursuit en RD Congo",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-la-lutte-contre-l-%C3%A9pid%C3%A9mie-d-ebola-se-poursuit-en-rd-congo",
+   "source": "France 24",
+   "date": "2026-12-09T13:40:36+00:00",
+   "extrait": "Les précisions de notre correspondante sur place Aurélie Bazzara-Kibangula.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "c1518872736d",
+   "titre": "Israël arrête de nouveau Khalida Jarrar, universitaire palestinienne connue pour son engagement au sein du Front populaire de libération de la Palestine",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/09/israel-arrete-de-nouveau-khalida-jarrar-universitaire-palestinienne-connue-pour-son-engagement-au-sein-du-front-populaire-de-liberation-de-la-palestine_6819798_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-09T13:36:23+00:00",
+   "extrait": "Khalida Jarrar, enseignante à l’université de Birzeit et militante des droits des femmes, a été arrêtée par les forces israéliennes, annoncent sa famille et son université. Après sa dernière…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "e1a1c95beb8b",
+   "titre": "How does debt relief work?",
+   "lien": "https://www.cbsnews.com/news/how-debt-relief-works/",
+   "source": "CBS News",
+   "date": "2026-12-09T13:32:14+00:00",
+   "extrait": "Could a debt relief program help you get out of debt? Find out how they work and what to consider before enrolling.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "4094f85f1051",
+   "titre": "Politique française: 49.3 déclenché par Sébastien Lecornu à l'Assemblée",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-politique-fran%C3%A7aise-49-3-d%C3%A9clench%C3%A9-par-s%C3%A9bastien-lecornu-%C3%A0-l-assembl%C3%A9e",
+   "source": "France 24",
+   "date": "2026-12-09T13:30:45+00:00",
+   "extrait": "Jean Garrigues, Président de la Commission internationale pour l'Histoire des assemblées, est notre invité.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "f1f08b5a2168",
+   "titre": "Stéphane Séjourné, vice-président de la Commission : « Face aux menaces commerciales, l’Union européenne veut pouvoir parler le langage de la force »",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/09/stephane-sejourne-vice-president-de-la-commission-face-aux-menaces-commerciales-l-union-europeenne-veut-pouvoir-parler-le-langage-de-la-force_6819797_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-09T13:30:12+00:00",
+   "extrait": "Le vice-président de la Commission européenne et le commissaire au commerce, Maros Sefcovic, ont présenté, mercredi, trois textes qui doivent permettre à Bruxelles de contrer plus rapidement les…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "f03fb2a1ab8e",
+   "titre": "Berry crunch cereals sold nationwide recalled due to choking risk",
+   "lien": "https://www.cbsnews.com/news/post-berry-crunch-cereal-recall-choking-hazard/",
+   "source": "CBS News",
+   "date": "2026-12-09T13:27:41+00:00",
+   "extrait": "Post Consumer Brands is recalling a dozen cereal products after receiving several consumer reports of choking and dental injuries.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "13a9fd8a619d",
+   "titre": "Une attaque houthie contre une tour de Riyad fait des blessés",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-une-attaque-houthie-contre-une-tour-de-riyad-fait-des-bless%C3%A9s",
+   "source": "France 24",
+   "date": "2026-12-09T13:26:55+00:00",
+   "extrait": "⁠Le Kingdom Centre, ​second plus haut gratte-ciel d'Arabie saoudite, a été ​endommagé par une attaque lancée aux premières heures de mercredi par les rebelles houthis du Yémen.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "8227627e6a8e",
+   "titre": "La tournée du groupe sud-coréen BTS engrange près de 600 millions de dollars, un record",
+   "lien": "https://www.franceinfo.fr/culture/musique/la-tournee-du-groupe-sud-coreen-bts-engrange-pres-de-600-millions-de-dollars-un-record_8321520.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-09T13:26:50+00:00",
+   "extrait": "Ces recettes annuelles déclarées sont \"les plus élevées de l'histoire de Boxscore, tout artistes confondus, dépassant les 570,5 millions de dollars de Beyoncé en 2023\", a précisé le magazine…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "ecd21e9820c4",
+   "titre": "Sénégal : les retours de migrants continuent après le drame de Bargny",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-s%C3%A9n%C3%A9gal-les-retours-de-migrants-continuent-apr%C3%A8s-le-drame-de-bargny",
+   "source": "France 24",
+   "date": "2026-12-09T13:26:43+00:00",
+   "extrait": "🇸🇳 Après le drame migratoire de Bargny, près de 400 migrants sur 3 100 ont déjà été rapatriés au Sénégal depuis la Mauritanie et le Maroc. Les opérations de retour se poursuivent.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "758300f77c51",
+   "titre": "How much should you really spend on pet insurance each month?",
+   "lien": "https://www.cbsnews.com/news/how-much-should-you-really-spend-pet-insurance-monthly/",
+   "source": "CBS News",
+   "date": "2026-12-09T13:21:00+00:00",
+   "extrait": "Pet insurance premiums can vary widely, so how do you know whether you're paying the right amount for coverage?",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "a58e48bdde2c",
+   "titre": "Israël : le Parlement appelé à voter jeudi sur le gouvernement d'Eisenkot",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-isra%C3%ABl-le-parlement-appel%C3%A9-%C3%A0-voter-jeudi-sur-le-gouvernement-d-eisenkot",
+   "source": "France 24",
+   "date": "2026-12-09T13:20:28+00:00",
+   "extrait": "Le Parlement israélien prévoit de se réunir jeudi pour se prononcer sur la formation d'un gouvernement par Gadi Eisenkot, qui s'efforce encore de conclure un accord de coalition avec un parti…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "2604610e7869",
    "titre": "How ChatGPT allegedly helped fuel a school shooter's violent fantasies",
    "lien": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/",
    "source": "CBS News",
-   "date": "2026-12-09T13:04:57+00:00",
+   "date": "2026-12-09T13:15:45+00:00",
    "extrait": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios…",
    "tags": [],
    "zone": "usa"
+  },
+  {
+   "id": "8f0a28b00e7e",
+   "titre": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
+   "lien": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-09T13:12:05+00:00",
+   "extrait": "Alors que le Premier ministre déclenche le 49.3 pour faire adopter le budget de la Sécurité sociale, le contexte de la campagne présidentielle pousse le Rassemblement national à l'épargner. Le PS…",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "55478dd33fab",
+   "titre": "Pelosi calls for \"transformational\" action in farewell speech",
+   "lien": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/",
+   "source": "CBS News",
+   "date": "2026-12-09T13:11:28+00:00",
+   "extrait": "In her final speech on the House floor, House Speaker emerita Nancy Pelosi urged her Democratic colleagues to take \"transformational\" action after they clinched a historic majority.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "6a1a50f2d4c2",
+   "titre": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "lien": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-09T13:08:04+00:00",
+   "extrait": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+   "tags": [
+    "Conflits",
+    "Tech"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "cfaa0055f401",
+   "titre": "Cinéma : dans les coulisses de la musique du film \"Changer l'eau des fleurs\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-cin%C3%A9ma-dans-les-coulisses-de-la-musique-du-film-changer-l-eau-des-fleurs",
+   "source": "France 24",
+   "date": "2026-12-09T13:07:30+00:00",
+   "extrait": "C’est l’homme derrière la bande originale de “Changer l’eau des fleurs”, réalisé par Jean-Pierre Jeunet, en salles ce mercredi 9 décembre : l’artiste Saycet nous raconté comment il a composé la…",
+   "tags": [],
+   "zone": "monde"
   },
   {
    "id": "73442f469be2",
@@ -42,6 +353,38 @@
     "Politique"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "f69b08fef76d",
+   "titre": "Mort de Margaux Tinel : l’enquête ne permet pas, à ce stade, de départager la thèse du suicide de celle du féminicide, affirme le parquet",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/09/mort-de-margaux-tinel-l-enquete-ne-permet-pas-a-ce-stade-de-departager-la-these-du-suicide-de-celle-du-feminicide-affirme-le-parquet_6819790_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-09T13:00:01+00:00",
+   "extrait": "Le 21 août, Margaux Tinel, 25 ans, compagne d’un gendarme dans l’Aisne, a perdu la vie dans l’appartement qu’elle partageait avec son conjoint, dont elle était en train de se séparer. Placé lundi en…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "14eed03f454b",
+   "titre": "Hacks on water facilities more widespread than previously thought, new research finds",
+   "lien": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+   "source": "NPR",
+   "date": "2026-12-09T13:00:00+00:00",
+   "extrait": "Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "34ee7f4e3861",
+   "titre": "Un homme mis en examen pour viol à Metz, d'autres victimes recherchées",
+   "lien": "https://www.franceinfo.fr/faits-divers/un-homme-mis-en-examen-pour-viol-a-metz-d-autres-victimes-recherchees_8321679.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-09T12:57:25+00:00",
+   "extrait": "Selon les informations de ICI Lorraine, trois jeunes femmes ont porté plainte.",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "bf3521b1bdfd",
@@ -60,6 +403,16 @@
    "source": "franceinfo",
    "date": "2026-12-09T12:54:39+00:00",
    "extrait": "Plusieurs responsables politiques et syndicaux, dont le candidat LR, avaient appelé à changer les dates afin d'éloigner le second tour des manifestations du 1er-Mai.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "e0a29ad06aa0",
+   "titre": "Dani Alves, ancien footballeur du FC Barcelone, voit l’annulation de sa condamnation pour viol confirmée par la justice espagnole",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/09/dani-alves-ancien-footballeur-du-fc-barcelone-voit-l-annulation-de-sa-condamnation-pour-viol-confirmee-par-la-justice-espagnole_6819789_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-09T12:54:03+00:00",
+   "extrait": "Dani Alves était accusé d’avoir violé une jeune femme en 2022 dans la zone VIP d’une discothèque de Barcelone, ce qu’il a toujours démenti, évoquant notamment une relation sexuelle consentie, après…",
    "tags": [],
    "zone": "france"
   },
@@ -178,16 +531,6 @@
    "zone": "monde"
   },
   {
-   "id": "562924784fbb",
-   "titre": "Iran implements shutdown to save energy, curb flu amid economic pressure",
-   "lien": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/",
-   "source": "CBS News",
-   "date": "2026-12-09T12:17:51+00:00",
-   "extrait": "Iran has implemented a nationwide shutdown comes amid repeated calls from Iranian authorities to conserve gas ahead of winter.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "ec1afb277b05",
    "titre": "They exposed alleged corruption, now two Nigerian journalists face prison",
    "lien": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
@@ -260,6 +603,16 @@
    "source": "Le Monde",
    "date": "2026-12-09T12:01:52+00:00",
    "extrait": "Ils ont été condamnés pour escroquerie aux faux placements en cryptomonnaies ou en diamants. Le préjudice total atteint 4 millions d’euros.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "77d30767bb4c",
+   "titre": "La CPI, confrontée aux sanctions promises par les Etats-Unis, veut ouvrir un compte à la Banque centrale européenne",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/09/la-cpi-confrontee-aux-sanctions-promises-par-les-etats-unis-veut-ouvrir-un-compte-a-la-banque-centrale-europeenne_6819781_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-09T12:00:11+00:00",
+   "extrait": "La majorité des Etats parties au traité de la Cour pénale internationale veut protéger l’institution des sanctions annoncées par l’administration américaine et attendues en avril. Faute de services…",
    "tags": [],
    "zone": "france"
   },
@@ -485,7 +838,7 @@
    "lien": "https://www.france24.com/fr/%C3%A9missions/c-est-en-france/20261209-restaurants-fran%C3%A7ais-les-raisons-d-une-cris",
    "source": "France 24",
    "date": "2026-12-09T10:57:43+00:00",
-   "extrait": "La restauration, fleuron de l'économie française, est dans la tourmente. Quelque 25 restaurants ferment chaque jour, selon la principale organisation patronale du secteur, l'Umih (Union des métiers…",
+   "extrait": "La restauration, fleuron de l'économie française, est dans la tourmente. Pas moins de 25 restaurants ferment chaque jour selon la principale organisation patronale du secteur, l'UMIH (Union des…",
    "tags": [
     "Économie"
    ],
@@ -562,19 +915,6 @@
    "zone": "monde"
   },
   {
-   "id": "e0ff9765fe39",
-   "titre": "Budget de la Sécurité sociale : Marine Le Pen décidera de censurer ou non le gouvernement quand \"on connaîtra la copie finale\", déclare le député RN Jean-Philippe Tanguy",
-   "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-09T10:31:32+00:00",
-   "extrait": "La candidate RN à la présidentielle a annoncé mardi vouloir déposer un amendement au budget pour \"rétablir totalement\" l'abattement fiscal des retraités, que le gouvernement entend plafonner à 1 000…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
    "id": "8f72d18cb75e",
    "titre": "OpenAI est accusé d'avoir laissé ChatGPT aider la suspecte d'une tuerie au Canada",
    "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/openai-est-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-d-une-tuerie-au-canada_8321169.html#xtor=RSS-3-[lestitres]",
@@ -593,16 +933,6 @@
    "extrait": "À Soissons, le gendarme interrogé après le décès par balle de sa conjointe, Margaux Tinel, il y a près de trois mois, a été remis en liberté mardi 8 décembre. La famille de la jeune femme soupçonne…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "27d5bb279437",
-   "titre": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-   "lien": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-09T10:23:58+00:00",
-   "extrait": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
-   "tags": [],
-   "zone": "monde"
   },
   {
    "id": "8d05fd5d96db",
@@ -806,19 +1136,6 @@
    "zone": "monde"
   },
   {
-   "id": "6a1a50f2d4c2",
-   "titre": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "lien": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-09T09:49:37+00:00",
-   "extrait": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-   "tags": [
-    "Conflits",
-    "Tech"
-   ],
-   "zone": "monde"
-  },
-  {
    "id": "e4ad08b85cda",
    "titre": "Les propos racistes tenus au Vélodrome sont \"graves et lamentables\", réagit le président de SOS Racisme",
    "lien": "https://www.franceinfo.fr/societe/racisme/propos-racistes-tenus-au-velodrome-sont-graves-et-lamentables-reagit-le-president-de-sos-racisme_8321382.html#xtor=RSS-3-[lestitres]",
@@ -990,6 +1307,18 @@
    "extrait": "Un homme possédant la double nationalité iranienne et britannique et résidant au Royaume-Uni a été inculpé d'espionnage au profit de l'Iran. Il est soupçonné d'avoir surveillé des employés du…",
    "tags": [],
    "zone": "monde"
+  },
+  {
+   "id": "b7acb842fce6",
+   "titre": "Après le « boom » de l’IA vient la « bulle » : retour sur une métaphore financière qui annonce le pire",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/09/apres-le-boom-de-l-ia-vient-la-bulle-retour-sur-une-metaphore-financiere-qui-annonce-le-pire_6819759_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-09T09:00:11+00:00",
+   "extrait": "Si le monde économique s’inquiète d’une crise imminente liée à l’intelligence artificielle, l’image de la sphère gonflée d’air pour qualifier des actifs fragiles suscitant l’emballement est apparue…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "france"
   },
   {
    "id": "e90b69652203",
@@ -1508,7 +1837,7 @@
    "titre": "Cinq repas de fête accompagnés au champagne",
    "lien": "https://www.lemonde.fr/m-styles/article/2026/12/09/cinq-repas-de-fete-accompagnes-au-champagne_6819741_4497319.html",
    "source": "Le Monde",
-   "date": "2026-12-09T06:00:16+00:00",
+   "date": "2026-12-09T06:00:08+00:00",
    "extrait": "Entrée, plat, fromage ou dessert : les journalistes du « Monde des vins » ont concocté leur menu idéal pour un dîner tout en bulles champenoises… mais pas uniquement.",
    "tags": [],
    "zone": "france"
@@ -1865,6 +2194,18 @@
    "zone": "france"
   },
   {
+   "id": "8f39a0b8316a",
+   "titre": "Wilmington library pushes back on Biden Presidential Center plan",
+   "lien": "https://www.cbsnews.com/philadelphia/news/wilmington-institute-free-library-biden-center-pushback/",
+   "source": "CBS News",
+   "date": "2026-12-09T03:48:00+00:00",
+   "extrait": "The Wilmington Institute Free Library says it has not agreed to vacate its historic building, one day after Mayor John Carney announced that the site had been chosen for former President Joe Biden's…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "1d6297d24ecf",
    "titre": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
    "lien": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
@@ -1901,14 +2242,14 @@
    "zone": "usa"
   },
   {
-   "id": "55478dd33fab",
-   "titre": "Pelosi calls for \"transformational\" action in farewell speech",
-   "lien": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/",
-   "source": "CBS News",
-   "date": "2026-12-09T01:55:35+00:00",
-   "extrait": "In her final speech on the House floor, House Speaker emerita Nancy Pelosi urged her Democratic colleagues to take \"transformational\" action after they clinched a historic majority.",
+   "id": "0682a8222b39",
+   "titre": "Pour la première fois, la Scala de Milan présente « Otello », l’opéra de Verdi, sans « blackface »",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/09/pour-la-premiere-fois-la-scala-de-milan-presente-otello-l-opera-de-verdi-sans-blackface_6819655_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-09T02:00:04+00:00",
+   "extrait": "Venue des Etats-Unis, cette pratique théâtrale, désormais identifiée comme raciste, consistait à grimer des acteurs blancs lorsqu’ils interprétaient des personnages à la peau noire. Mais la question…",
    "tags": [],
-   "zone": "usa"
+   "zone": "france"
   },
   {
    "id": "6256f8101ab3",
@@ -2564,19 +2905,6 @@
    "zone": "monde"
   },
   {
-   "id": "8f0a28b00e7e",
-   "titre": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
-   "lien": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-08T22:05:34+00:00",
-   "extrait": "Alors que le Premier ministre déclenche le 49.3 pour faire adopter le budget de la Sécurité sociale, le contexte de la campagne présidentielle pousse le Rassemblement national à l'épargner. Le PS…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
    "id": "b6e7298c3a43",
    "titre": "12/8: The Takeout with Major Garrett",
    "lien": "https://www.cbsnews.com/video/120826-the-takeout-with-major-garrett/",
@@ -2898,16 +3226,6 @@
    "zone": "usa"
   },
   {
-   "id": "f03fb2a1ab8e",
-   "titre": "Berry crunch cereals sold nationwide recalled due to choking risk",
-   "lien": "https://www.cbsnews.com/news/post-berry-crunch-cereal-recall-choking-hazard/",
-   "source": "CBS News",
-   "date": "2026-12-08T19:35:00+00:00",
-   "extrait": "Post Consumer Brands is recalling a dozen cereal products after receiving several consumer reports of choking and dental injuries.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "f9cf47be9513",
    "titre": "Comment reconstruire la Syrie ?",
    "lien": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261208-comment-reconstruire-la-syrie",
@@ -3110,334 +3428,6 @@
    "extrait": "La plateforme qatarienne, qui a déjà diffusé la Ligue 1 à plusieurs reprises, a convaincu la Ligue de football professionnel et a notamment battu Disney+, qui avait également manifesté son intérêt.",
    "tags": [
     "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "1ed23fa80b67",
-   "titre": "Le géant de la BD américaine Frank Miller, père de \"Sin City\", est mort à 69 ans",
-   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261208-mort-du-g%C3%A9ant-de-la-bd-am%C3%A9ricaine-frank-miller-p%C3%A8re-de-sin-city",
-   "source": "France 24",
-   "date": "2026-12-08T18:13:33+00:00",
-   "extrait": "Frank Miller, célèbre créateur de bandes dessinées, notamment de la série \"Sin City\", est décédé dimanche à New York, a annoncé mardi sa société de production. Il avait 69 ans.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "b6717838bec3",
-   "titre": "Conférence de l'ONU sur l'eau : une ressource qui se raréfie",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261208-conf%C3%A9rence-de-l-onu-sur-l-eau-une-ressource-qui-se-rar%C3%A9fie",
-   "source": "France 24",
-   "date": "2026-12-08T18:10:43+00:00",
-   "extrait": "La conférence de l'ONU sur l'eau s'est ouverte à Abou Dhabi. Une réunion pour tenter de gérer une ressource qui se raréfie. Mi-septembre, l'OMM affirmait que le monde était sur la voie d'une…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "9e44161b5dc7",
-   "titre": "Pourquoi l’élection d’Ulrich Siegmund, premier dirigeant d’extrême droite à la tête d’un Land depuis 1949, marque une rupture historique",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/08/pourquoi-l-election-d-ulrich-siegmund-premier-dirigeant-d-extreme-droite-a-la-tete-d-un-land-depuis-1949-marque-une-rupture-historique_6819545_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-08T18:09:01+00:00",
-   "extrait": "L’élu d’Alternative für Deutschland a été investi, mardi 8 décembre, ministre-président de Saxe-Anhalt, grâce au soutien de cinq élus issus d’autres partis que l’AfD, qui lui ont permis d’obtenir la…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "f1148f21ebee",
-   "titre": "Iran war has cost the typical household $2,340, economist estimates",
-   "lien": "https://www.cbsnews.com/news/iran-war-cost-per-family-mark-zandi-moodys/",
-   "source": "CBS News",
-   "date": "2026-12-08T18:01:54+00:00",
-   "extrait": "The Middle East conflict amounts to a \"direct hit\" on household budgets, according to Moody's Analytics chief economist Mark Zandi.",
-   "tags": [
-    "Économie",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "6cd663e2df3f",
-   "titre": "Quand l’ambassadeur d’Ukraine en France tente de convaincre Marine Le Pen de revoir sa position sur l’aide à son pays",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/08/quand-l-ambassadeur-d-ukraine-en-france-tente-de-convaincre-marine-le-pen-de-revoir-sa-position-sur-l-aide-a-son-pays_6819538_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-08T18:00:13+00:00",
-   "extrait": "Alors que la candidate du Rassemblement national propose de couper l’aide à l’Ukraine si elle est élue, Vadym Omelchenko lui a expliqué, lors d’une rencontre à Paris, le 16 novembre, que ce…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "a4cf5f81ed9e",
-   "titre": "EN DIRECT, Aston Villa-PSG : les Parisiens arrachent le nul dans les derniers instants et restent invaincus en Ligue des champions",
-   "lien": "https://www.lemonde.fr/sport/live/2026/12/08/en-direct-aston-villa-psg-suivez-le-match-de-ligue-des-champions_6819536_3242.html",
-   "source": "Le Monde",
-   "date": "2026-12-08T18:00:01+00:00",
-   "extrait": "Malmenés par les Villans, les Parisiens ont assuré le match nul (1-1) grâce à William Pacho dans les derniers instants de la rencontre, mardi à Birmingham (Royaume-Uni). Ils restent invaincus en…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "a33d621b3f79",
-   "titre": "Qui est Michel Bosio, l’homme qui a giflé Vincent Bolloré ? Et pourquoi l’accuse-t-il d’avoir « volé » Michel Rocard ?",
-   "lien": "https://www.lemonde.fr/videos/video/2026/12/08/qui-est-michel-bosio-l-homme-qui-a-gifle-vincent-bollore-et-pourquoi-l-accuse-t-il-d-avoir-vole-michel-rocard_6819537_1669088.html",
-   "source": "Le Monde",
-   "date": "2026-12-08T18:00:01+00:00",
-   "extrait": "Michel Bosio s’est associé dans les années 1990 à l’ancien premier ministre socialiste autour d’un projet ferroviaire sur le continent africain. Sollicité, le groupe Bolloré, a d’abord refusé de…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "d443b74b5c6a",
-   "titre": "Près de quatre ans après l'assassinat d'un homme handicapé jeté d'un pont en Dordogne, une troisième personne condamnée à six ans de prison",
-   "lien": "https://www.franceinfo.fr/faits-divers/justice-proces/pres-de-quatre-ans-apres-l-assassinat-d-un-homme-handicape-jete-d-un-pont-en-dordogne-une-troisieme-personne-condamnee-a-six-ans-de-prison_8320587.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-08T18:00:01+00:00",
-   "extrait": "Un jeune homme, mineur au moment des faits, a été condamné lundi par la cour d'assises des mineurs de Périgueux pour l'enlèvement et la séquestration de Dimitri Camey.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "5043b46d5aa8",
-   "titre": "Le gouvernement Lecornu peut-il résister à la censure après avoir déclenché l’article 49.3 sur le budget de la « Sécu » ? Explorez les différents scénarios avec notre simulateur",
-   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/08/le-gouvernement-lecornu-peut-il-resister-a-la-censure-apres-avoir-declenche-l-article-49-3-sur-le-budget-de-la-secu-explorez-les-differents-scenarios-avec-notre-simulateur_6819533_4355770.html",
-   "source": "Le Monde",
-   "date": "2026-12-08T17:59:54+00:00",
-   "extrait": "Après avoir engagé la responsabilité de son gouvernement pour faire adopter le premier segment du projet de loi budgétaire, Sébastien Lecornu est confronté à deux motions de censure qui seront…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "79bc9394692f",
-   "titre": "Supreme Court hears fight over Arizona voting laws",
-   "lien": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/",
-   "source": "CBS News",
-   "date": "2026-12-08T17:49:39+00:00",
-   "extrait": "The Supreme Court on Tuesday is hearing arguments in a dispute over Arizona voting laws, including one that requires residents to show proof of citizenship when they register to vote using a state…",
-   "tags": [
-    "Politique",
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "2e7c16551005",
-   "titre": "Côte d'Ivoire : à Abidjan, la vie brisée des déguerpis",
-   "lien": "https://www.france24.com/fr/afrique/20261208-c%C3%B4te-d-ivoire-%C3%A0-abidjan-la-vie-bris%C3%A9e-des-d%C3%A9guerpis",
-   "source": "France 24",
-   "date": "2026-12-08T17:48:53+00:00",
-   "extrait": "À Abidjan, les \"déguerpis\", les habitants des quartiers démolis en juin 2026, sont encore bien souvent sans solution de relogement. N’ayant nulle part où aller, ils vivent dans les débris de leur…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "deeca38a7f44",
-   "titre": "Les espoirs des Syriens pour leur pays, deux ans après la chute du régime de Bachar Al-Assad",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/08/les-espoirs-des-syriens-pour-leur-pays-deux-ans-apres-la-chute-du-regime-de-bachar-al-assad_6819531_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-08T17:47:29+00:00",
-   "extrait": "Damas renoue avec l’émotion du jour de sa libération le 8 décembre 2024 et célèbre la mémoire des disparus et des victimes. Malgré les doutes et les inquiétudes, des femmes et des hommes livrent au…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "9445f8f07464",
-   "titre": "World on borrowed time with AI safety, Microsoft warns",
-   "lien": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-08T17:47:05+00:00",
-   "extrait": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-   "tags": [
-    "Politique",
-    "Tech"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "c53ec68f1f52",
-   "titre": "\"Je suis sous le choc\" : la victoire d'Ulrich Siegmund, candidat AfD, est un coup de massue pour certains Allemands",
-   "lien": "https://www.franceinfo.fr/monde/europe/allemagne/je-suis-sous-le-choc-la-victoire-d-ulrich-siegmund-candidat-afd-est-un-coup-de-massue-pour-certains-allemands_8320578.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-08T17:46:35+00:00",
-   "extrait": "L'Allemagne sous le choc, après sa victoire aux élections régionales. Ulrich Siegmund, candidat AfD, est le nouveau président de Saxe Anhalt. Le Allemands venus manifester n'arrivent pas à y croire",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "1796fc418a04",
-   "titre": "Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission",
-   "lien": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-on-vous-explique-la-polemique-visant-le-depute-lfi-raphael-arnault-apres-la-revelation-de-messages-qui-relancent-les-appels-a-sa-demission_8320266.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-08T17:43:48+00:00",
-   "extrait": "L'élu insoumis du Vaucluse estime qu'il n'est \"responsable de rien\" dans la mort du militant d'extrême droite à Lyon, en février 2026. Du centre à l'extrême droite, les appels à la démission se…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "36188fe09adc",
-   "titre": "De fausses images illustrant les vraies frappes des Houthis à Riyad circulent sur les réseaux sociaux",
-   "lien": "https://www.france24.com/fr/moyen-orient/20261208-de-fausses-images-illustrant-les-vraies-frappes-des-houthis-%C3%A0-riyad-circulent-sur-les-r%C3%A9seaux-sociaux",
-   "source": "France 24",
-   "date": "2026-12-08T17:37:06+00:00",
-   "extrait": "Suite aux attaques commises par les Houthis à Riyad, en Arabie Saoudite, le 3 et 6 décembre, de fausses vidéos, parfois spectaculaires, ont circulé sur les réseaux sociaux et ont été reprises par…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "0c5f77443f3e",
-   "titre": "Syrie : en banlieue de Damas, des destructions encore trop présentes",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-syrie-en-banlieue-de-damas-des-destructions-encore-trop-pr%C3%A9sentes",
-   "source": "France 24",
-   "date": "2026-12-08T17:35:03+00:00",
-   "extrait": "Deux ans jour pour jour après la chute du régime de Bachar al-Assad, notre correspondante en Syrie, Dana Alboz, s’est rendue dans plusieurs quartiers de la banlieue de Damas. Ici, les habitants…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "a44ee6c400db",
-   "titre": "Israël : Eisenkot proche d'un accord avec les ultra-orthodoxes, malgré la grogne dans son camp",
-   "lien": "https://www.france24.com/fr/moyen-orient/20261208-isra%C3%ABl-eisenkot-proche-accord-avec-ultra-orthodoxes-jut-malgr%C3%A9-grogne-dans-son-camp-netanyahu",
-   "source": "France 24",
-   "date": "2026-12-08T17:33:11+00:00",
-   "extrait": "Alors qu'il se prépare à demander la confiance du Parlement israélien pour former un gouvernement minoritaire, Gadi Eisenkot a progressé mardi vers un accord de coalition avec un parti…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "8b6b3be4330d",
-   "titre": "Sébastien Lecornu engage un 49.3 sur le budget de la Sécurité sociale",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-s%C3%A9bastien-lecornu-engage-un-49-3-sur-le-budget-de-la-s%C3%A9curit%C3%A9-sociale",
-   "source": "France 24",
-   "date": "2026-12-08T17:33:03+00:00",
-   "extrait": "49.3, le retour. Le Premier ministre Sébastien Lecornu a dégainé mardi 8 décembre le premier 49.3 d'une longue série. Objectif : faire adopter les budgets de l'État et de la Sécurité sociale avant…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "6bc14f52abf0",
-   "titre": "« Wildwood. La prophétie de la forêt », de Travis Knight, une impressionnante superproduction du cinéma de marionnettes",
-   "lien": "https://www.lemonde.fr/culture/article/2026/12/08/wildwood-la-prophetie-de-la-foret-de-travis-knight-une-impressionnante-superproduction-du-cinema-de-marionnettes_6819530_3246.html",
-   "source": "Le Monde",
-   "date": "2026-12-08T17:30:10+00:00",
-   "extrait": "Dans ce récit d’apprentissage où une adolescente part à la recherche de son petit frère dans une forêt surnaturelle, l’animation fait la part belle au stop motion.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "b1758de03304",
-   "titre": "Manifestations lycéennes et étudiantes : stop ou encore ?",
-   "lien": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/manifestations-lyceennes-et-etudiantes-stop-ou-encore_8320566.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-08T17:29:16+00:00",
-   "extrait": "Ce matin, y avait encore quelques blocus. Lundi 7 décembre, le gouvernement a annoncé de nouvelles mesures pour les lycéens et les étudiants. Est-ce que le mouvement va continuer ?",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "a974745b1e87",
-   "titre": "Série \"Harry Potter\" sur HBO Max : que révèle la première bande-annonce de \"L'Ecole des sorciers\" ?",
-   "lien": "https://www.franceinfo.fr/culture/series/serie-harry-potter-sur-hbo-max-que-revele-la-premiere-bande-annonce-de-l-ecole-des-sorciers_8320443.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-08T17:22:46+00:00",
-   "extrait": "Près de quinze ans après la conclusion de la saga cinématographique, la plateforme a choisi de jouer la carte de la reconnaissance immédiate.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "d4050704172b",
-   "titre": "EN DIRECT, guerre en Ukraine : les dernières informations",
-   "lien": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-les-dernieres-informations_6818765_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-08T17:20:34+00:00",
-   "extrait": "Selon un projet de note du ministère de la défense américain, obtenu par le « Wall Street Journal », le Pentagone se prépare à suspendre toute aide à l’Ukraine, y compris le partage de…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "d3ae6c9bb387",
-   "titre": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-   "lien": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-08T17:18:43+00:00",
-   "extrait": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "71ddd23f2738",
-   "titre": "Ford sued after 704K vehicles recalled over carbon monoxide leaks",
-   "lien": "https://www.cbsnews.com/news/ford-carbon-monoxide-recall-lawsuits/",
-   "source": "CBS News",
-   "date": "2026-12-08T17:16:41+00:00",
-   "extrait": "Two class-action lawsuits allege that Ford concealed a safety defect that could cause carbon monoxide fumes to leak into some of its vehicles.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "e2e7cd579679",
-   "titre": "La situation des nappes phréatiques toujours dégradée",
-   "lien": "https://www.lemonde.fr/planete/article/2026/12/08/la-situation-des-nappes-phreatiques-toujours-degradee_6819529_3244.html",
-   "source": "Le Monde",
-   "date": "2026-12-08T17:10:14+00:00",
-   "extrait": "Selon le bureau de recherches géologiques et minières, 60 % des points d’observation sont sous la normale. Des pluies excédentaires seront nécessaires tout l’hiver pour retrouver des niveaux proches…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "6d8d8884a5b5",
-   "titre": "\"Je suis à 1 000% sûr de mon choix\" : Denis Villeneuve se dit \"très excité\" après la désignation de l'acteur Robert Pattinson comme prochain James Bond",
-   "lien": "https://www.franceinfo.fr/culture/cinema/james-bond/je-suis-a-1-000-sur-de-mon-choix-denis-villeneuve-se-dit-tres-excite-apres-la-designation-de-l-acteur-robert-pattinson-comme-prochain-james-bond_8320479.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-08T17:06:53+00:00",
-   "extrait": "\"Je voulais que l'acteur soit britannique\", raconte le réalisateur, mardi sur franceinfo.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "c982634b2163",
-   "titre": "Suspected killer caught with \"blood on his hands,\" DHS says",
-   "lien": "https://www.cbsnews.com/news/omaha-murder-childcare-worker-lauren-becker-terry-kanmacher/",
-   "source": "CBS News",
-   "date": "2026-12-08T17:05:00+00:00",
-   "extrait": "Terry Kanmacher was arrested at Minneapolis-St. Paul International Airport while attempting to return to France just hours after the murder in Omaha, according to law enforcement.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "88720401d7ed",
-   "titre": "Neige et verglas : quatre départements du nord-est de la France en vigilance orange mercredi",
-   "lien": "https://www.lemonde.fr/planete/article/2026/12/08/neige-et-verglas-quatre-departements-du-nord-est-de-la-france-seront-places-en-vigilance-orange-mercredi_6819528_3244.html",
-   "source": "Le Monde",
-   "date": "2026-12-08T17:03:42+00:00",
-   "extrait": "L’événement commence mercredi à 7 heures en Haute-Marne, en Meurthe-et-Moselle et en Haute-Saône, où 1 à 3 centimètres de neige sont possibles. Il pourrait en tomber jusqu’à 5 dans les Vosges…",
-   "tags": [
-    "Climat"
    ],
    "zone": "france"
   }
