@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-10T14:05:39+00:00",
+ "maj": "2026-12-10T15:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -30,6 +30,28 @@
    "source": "BleepingComputer",
    "date": "2026-12-10T14:04:41+00:00",
    "extrait": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
+   "tags": []
+  },
+  {
+   "id": "1cd8bdcd9266",
+   "titre": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+   "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T14:00:57+00:00",
+   "extrait": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "6e4ebad3f18e",
+   "titre": "Korben News Tab - Ne ratez plus jamais un seul de mes articles",
+   "lien": "https://korben.info/extension-firefox-actualites-korben-nouvel-onglet.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-10T13:28:19+00:00",
+   "extrait": "Korben News Tab remplace le nouvel onglet de Chrome et Firefox par mes derniers articles. La version 1.5 parle 8 langues, soigne la lisibilité et ne piste rien.",
    "tags": []
   },
   {
@@ -255,6 +277,118 @@
     "CVE",
     "Faille",
     "Fuite de données"
+   ]
+  },
+  {
+   "id": "694d9c565f2c",
+   "titre": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
+   "source": "CERT-FR",
+   "date": "2026-12-10T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "46a9811f60fa",
+   "titre": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
+   "source": "CERT-FR",
+   "date": "2026-12-10T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "1e3ef7d3f114",
+   "titre": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
+   "source": "CERT-FR",
+   "date": "2026-12-10T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "f479d8eadf28",
+   "titre": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
+   "source": "CERT-FR",
+   "date": "2026-12-10T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "95eecfe40165",
+   "titre": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
+   "source": "CERT-FR",
+   "date": "2026-12-10T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "0314b7d97e8a",
+   "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
+   "source": "CERT-FR",
+   "date": "2026-12-10T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
+  {
+   "id": "3adbbc3f4b2c",
+   "titre": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
+   "source": "CERT-FR",
+   "date": "2026-12-10T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "364e2bc2e0fd",
+   "titre": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
+   "source": "CERT-FR",
+   "date": "2026-12-10T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "ddf27f3ad18a",
+   "titre": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
+   "source": "CERT-FR",
+   "date": "2026-12-10T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "eda4ea016d98",
+   "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+   "source": "CERT-FR",
+   "date": "2026-12-10T00:00:00+00:00",
+   "extrait": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code…",
+   "tags": [
+    "CVE",
+    "Faille"
    ]
   },
   {
@@ -721,11 +855,11 @@
   },
   {
    "id": "760864be3d5b",
-   "titre": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+   "titre": "[MàJ] Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
    "source": "CERT-FR",
    "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code…",
+   "extrait": "[Mise à jour du 10 décembre 2026] La vulnérabilité CVE-2026-142748 est activement exploitée. **[Publication initiale]** Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la…",
    "tags": [
     "CVE",
     "Faille",
@@ -821,6 +955,18 @@
    "tags": [
     "Faille",
     "Windows"
+   ]
+  },
+  {
+   "id": "b21369048237",
+   "titre": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
+   "source": "CERT-FR",
+   "date": "2026-12-09T00:00:00+00:00",
+   "extrait": "Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2026-147577 affectant FortiManager et FortiAnalyzer. Elle permet à un attaquant non authentifié de provoquer…",
+   "tags": [
+    "CVE",
+    "Faille"
    ]
   },
   {
@@ -3268,164 +3414,6 @@
    "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "ad7e70998def",
-   "titre": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
-   "source": "CERT-FR",
-   "date": "2026-12-02T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à l'intégrité des données et…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "b0297c18e81e",
-   "titre": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
-   "source": "CERT-FR",
-   "date": "2026-12-02T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Mattermost Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "e5ca9594fc23",
-   "titre": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
-   "source": "CERT-FR",
-   "date": "2026-12-02T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "bfd50a168a40",
-   "titre": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-   "source": "CERT-FR",
-   "date": "2026-12-02T00:00:00+00:00",
-   "extrait": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "b685aab28bc3",
-   "titre": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "lien": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T21:59:05+00:00",
-   "extrait": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "55646f42a8eb",
-   "titre": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-   "lien": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T20:35:25+00:00",
-   "extrait": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
-   "tags": [
-    "Malware",
-    "IA",
-    "Outil",
-    "Windows"
-   ]
-  },
-  {
-   "id": "4939d779215e",
-   "titre": "UK probes suspected AI-powered cyberattack on pensions department",
-   "lien": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T19:59:41+00:00",
-   "extrait": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
-   "tags": [
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "5e84e990510a",
-   "titre": "Canada says AI-driven attack breached its export permit system",
-   "lien": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T18:07:57+00:00",
-   "extrait": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-   "tags": [
-    "Fuite de données",
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "45b0dd984ab1",
-   "titre": "Anthropic cryptography disclosure draws backlash after RSA panic",
-   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T17:50:15+00:00",
-   "extrait": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "72366b3fa03c",
-   "titre": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-   "lien": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T16:50:26+00:00",
-   "extrait": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of…",
-   "tags": [
-    "Faille",
-    "Malware",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "c91957f1152d",
-   "titre": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-   "lien": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T16:31:45+00:00",
-   "extrait": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "IA"
-   ]
-  },
-  {
-   "id": "e7cc222a91a1",
-   "titre": "Google lets users opt out of AI training on Search activity without disabling Search history",
-   "lien": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T16:10:33+00:00",
-   "extrait": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "7533c27b713d",
-   "titre": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-   "lien": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T15:40:23+00:00",
-   "extrait": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's…",
-   "tags": [
-    "Faille",
-    "IA",
-    "Outil"
    ]
   }
  ]
