@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-10T11:05:38+00:00",
+ "maj": "2026-12-10T12:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,18 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "11f6e9ca51d7",
+   "titre": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+   "lien": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T11:19:29+00:00",
+   "extrait": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell…",
+   "tags": [
+    "Fuite de données",
+    "Windows"
+   ]
+  },
+  {
    "id": "6decf2022111",
    "titre": "Microsoft fixes printing issues triggered by security updates",
    "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
@@ -31,6 +43,20 @@
    "date": "2026-12-10T10:52:26+00:00",
    "extrait": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
    "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "9c30a7e47502",
+   "titre": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "lien": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T10:45:54+00:00",
+   "extrait": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The…",
+   "tags": [
+    "Fuite de données",
+    "IA",
+    "Outil",
     "Windows"
    ]
   },
@@ -3402,33 +3428,6 @@
    "extrait": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "574375ba0b11",
-   "titre": "CISA orders federal agencies to patch HFS servers by Thursday",
-   "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T13:08:08+00:00",
-   "extrait": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild…",
-   "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "31d74a7dcc44",
-   "titre": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-   "lien": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T12:36:27+00:00",
-   "extrait": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal…",
-   "tags": [
-    "Fuite de données",
-    "Malware",
-    "IA",
-    "Outil",
-    "Windows"
    ]
   }
  ]
