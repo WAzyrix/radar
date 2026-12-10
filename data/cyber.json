@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-10T23:05:42+00:00",
+ "maj": "2026-12-10T23:35:23+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "2a67482d8c89",
+   "titre": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "lien": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T23:15:51+00:00",
+   "extrait": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate…",
+   "tags": [
+    "Ransomware",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "1b4ba6ffeb55",
    "titre": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
@@ -3413,18 +3425,6 @@
    "extrait": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "8448104dc2b8",
-   "titre": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-   "lien": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-   "source": "The Hacker News",
-   "date": "2026-12-02T11:30:00+00:00",
-   "extrait": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected…",
-   "tags": [
-    "IA",
-    "Outil"
    ]
   }
  ]

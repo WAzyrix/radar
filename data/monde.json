@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-10T23:05:42+00:00",
+ "maj": "2026-12-10T23:35:23+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,6 +22,85 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "6c1db162b3fb",
+   "titre": "Don McLean, \"American Pie\" singer, dies at 81",
+   "lien": "https://www.cbsnews.com/news/don-mclean-american-pie-singer-dies-age-81/",
+   "source": "CBS News",
+   "date": "2026-12-10T23:35:27+00:00",
+   "extrait": "Don McLean's eulogy for the American dream, set on \"the day the music died\" in the song \"American Pie,\" became a nostalgic anthem for generations.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "c393cab5c4d6",
+   "titre": "Salman Rushdie's attacker sentenced to another 10 years in prison",
+   "lien": "https://www.cbsnews.com/news/salman-rushdie-attacker-hadi-matar-federal-prison-sentence/",
+   "source": "CBS News",
+   "date": "2026-12-10T23:35:08+00:00",
+   "extrait": "The man who stabbed author Salman Rushdie onstage at a New York cultural center will serve an additional 10 years in federal prison after his 25-year state sentence ends.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "d3ccf511cc7a",
+   "titre": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+   "lien": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-10T23:23:00+00:00",
+   "extrait": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "f59430de3896",
+   "titre": "New book \"How to Save the Media\" from Substack co-founder looks at public trust in media",
+   "lien": "https://www.cbsnews.com/video/new-book-how-to-save-the-media-looks-at-public-trust-in-media/",
+   "source": "CBS News",
+   "date": "2026-12-10T23:20:19+00:00",
+   "extrait": "Substack co-founder Hamish McKenzie argues the media has lost public trust in his new book, \"How to Save the Media.\" McKenzie joins \"The Takeout\" to discuss.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "d8a37a170af5",
+   "titre": "U.S.-Canada rift widens as Pentagon plans to slash cooperation",
+   "lien": "https://www.cbsnews.com/news/us-canada-military-rift-pentagon-cooperation-trump-carney-hegseth/",
+   "source": "CBS News",
+   "date": "2026-12-10T23:17:00+00:00",
+   "extrait": "The Pentagon has begun to test the strength of the U.S.-Canada military relationship, as Defense Secretary Pete Hegseth imposes some limits, and the U.S. military privately criticizes Canada.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "fc3d0cfb0a46",
+   "titre": "Israeli lawmakers oust Prime Minister Netanyahu",
+   "lien": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
+   "source": "CBS News",
+   "date": "2026-12-10T23:16:51+00:00",
+   "extrait": "Longtime Israeli leader and Trump ally Benjamin Netanyahu's government is being replaced by a new coalition helmed by centrist Gadi Eisenkot.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "44e5cb32e040",
+   "titre": "\"Je suis le meilleur antidote à tous les extrêmes\" : les 10 séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
+   "lien": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-10T23:13:54+00:00",
+   "extrait": "Le maire de Cannes (Alpes-Maritimes) a défendu sa candidature à l'élection présidentielle, avec \"la liberté comme source émancipatrice\" au cœur de son projet pour accéder à l'Elysée.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "abf5e39f8cbe",
    "titre": "Stocks tumble as investors fret over inflation and interest rates",
    "lien": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
@@ -30,6 +109,18 @@
    "extrait": "Dow dives more than 1,500 points and other stock indexes slide as new economic data shows inflation remains hot.",
    "tags": [
     "Économie"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "9cd91aa6714b",
+   "titre": "AI expert on latest cyberattacks",
+   "lien": "https://www.cbsnews.com/video/ai-expert-on-latest-cyberattacks/",
+   "source": "CBS News",
+   "date": "2026-12-10T23:05:08+00:00",
+   "extrait": "Unemployment websites across the country were down Thursday in what many officials fear are targeted AI cyberattacks. Matt Calkins is the CEO and co-founder of Appian, which develops software to…",
+   "tags": [
+    "Tech"
    ],
    "zone": "usa"
   },
@@ -96,22 +187,10 @@
    "titre": "New York City takes aim at how Amazon delivers your packages",
    "lien": "https://www.cbsnews.com/news/delivery-protection-act-mamdani-nyc-amazon-drivers-teamsters/",
    "source": "CBS News",
-   "date": "2026-12-10T22:47:10+00:00",
+   "date": "2026-12-10T22:47:00+00:00",
    "extrait": "The Delivery Protection Act would require Amazon to directly employ its New York City delivery drivers rather than rely on third-party delivery firms.",
    "tags": [],
    "zone": "usa"
-  },
-  {
-   "id": "44e5cb32e040",
-   "titre": "\"Je suis le meilleur antidote à tous les extrêmes\" : les 10 séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
-   "lien": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T22:46:18+00:00",
-   "extrait": "Le maire de Cannes (Alpes-Maritimes) a défendu sa candidature à l'élection présidentielle, avec \"la liberté comme source émancipatrice\" au cœur de son projet pour accéder à l'Elysée.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
   },
   {
    "id": "f644ca43c76d",
@@ -180,16 +259,6 @@
    "tags": [
     "Tech"
    ],
-   "zone": "usa"
-  },
-  {
-   "id": "6c1db162b3fb",
-   "titre": "Don McLean, \"American Pie\" singer, dies at 81",
-   "lien": "https://www.cbsnews.com/news/don-mclean-american-pie-singer-dies-age-81/",
-   "source": "CBS News",
-   "date": "2026-12-10T22:22:00+00:00",
-   "extrait": "Don McLean's eulogy for the American dream, set on \"the day the music died\" in the song \"American Pie,\" became a nostalgic anthem for generations.",
-   "tags": [],
    "zone": "usa"
   },
   {
@@ -276,19 +345,6 @@
    "date": "2026-12-10T21:56:10+00:00",
    "extrait": "Au coude-à-coude avec Jean-Luc Mélenchon derrière Marine Le Pen dans les sondages pour la présidentielle française, le maire de Cannes David Lisnard a défendu jeudi sur France 2 un programme très…",
    "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "d3ccf511cc7a",
-   "titre": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-   "lien": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-10T21:51:00+00:00",
-   "extrait": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
    "zone": "monde"
   },
   {
@@ -409,18 +465,6 @@
    "source": "CBS News",
    "date": "2026-12-10T21:04:02+00:00",
    "extrait": "The White House Counsel's Office has begun drafting a form to require clemency seekers to disclose if they paid anyone to get their cases before Mr. Trump, sources said.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "fc3d0cfb0a46",
-   "titre": "Israeli lawmakers oust Prime Minister Netanyahu",
-   "lien": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
-   "source": "CBS News",
-   "date": "2026-12-10T21:00:08+00:00",
-   "extrait": "Longtime Israeli leader and Trump ally Benjamin Netanyahu's government is being replaced by a new coalition helmed by centrist Gadi Eisenkot.",
    "tags": [
     "Politique"
    ],
@@ -564,7 +608,7 @@
    "titre": "Emmanuel Macron annonce une saisie record de sept tonnes de cocaïne dans l’Atlantique, à la veille de sa tournée aux Antilles",
    "lien": "https://www.lemonde.fr/outre-mer/article/2026/12/10/emmanuel-macron-annonce-une-saisie-record-de-sept-tonnes-de-cocaine-dans-l-atlantique-a-la-veille-de-sa-tournee-aux-antilles_6820390_1840826.html",
    "source": "Le Monde",
-   "date": "2026-12-10T20:20:06+00:00",
+   "date": "2026-12-10T20:20:04+00:00",
    "extrait": "La saisie a eu lieu le 3 décembre, et constitue « un coup majeur aux narcotrafiquants », s’est félicité le président français, qui doit lancer à la Martinique, vendredi, une tournée aux Antilles.",
    "tags": [
     "Politique"
@@ -621,10 +665,10 @@
   },
   {
    "id": "c2a8f220d687",
-   "titre": "EN DIRECT, guerre en Ukraine : un pont touché à Kiev lors d’une attaque russe",
+   "titre": "EN DIRECT, guerre en Ukraine : des frappes russes signalées à Kiev, Dnipro et Zaporijia ; le gouverneur de la banque centrale ukrainienne démissionne",
    "lien": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-un-pont-touche-a-kiev-lors-d-une-attaque-russe_6818765_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-10T20:00:53+00:00",
+   "date": "2026-12-10T20:00:51+00:00",
    "extrait": "« Un impact a été signalé sur le pont du Sud. L’attaque contre la capitale se poursuit », a annoncé le maire de la ville, Vitali Klitschko.",
    "tags": [
     "Conflits"
@@ -724,7 +768,7 @@
    "lien": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-10T19:28:58+00:00",
-   "extrait": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".",
+   "extrait": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
    "tags": [
     "Tech"
    ],
@@ -3459,53 +3503,6 @@
     "Justice"
    ],
    "zone": "france"
-  },
-  {
-   "id": "c124a8b88ce6",
-   "titre": "La Corée du Nord tire des missiles balistiques pour le deuxième jour de suite, annonce l’armée sud-coréenne",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/10/la-coree-du-nord-tire-des-missiles-balistiques-pour-le-deuxieme-jour-de-suite-annonce-l-armee-sud-coreenne_6820296_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-10T09:25:20+00:00",
-   "extrait": "Quelques heures plus tôt, la Corée du Sud et les Etats-Unis avaient réaffirmé que la dénucléarisation du pays constituait un « objectif commun ».",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "95ba463d8b67",
-   "titre": "Israël : \"Il faut sortir de cette impasse de la guerre perpétuelle, j'espère que Gadi Eisenkot aura les moyens de le faire\", déclare Jean-Yves Le Drian",
-   "lien": "https://www.franceinfo.fr/monde/israel/israel-il-faut-sortir-de-cette-impasse-de-la-guerre-perpetuelle-j-espere-que-gadi-eisenkot-aura-les-moyens-de-le-faire-declare-jean-yves-le-drian_8323212.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T09:24:15+00:00",
-   "extrait": "L'ancien général Gadi Eisenkot est en position de force pour obtenir la confiance du Parlement israélien et devenir Premier ministre à la place de Benyamin Nétanyahou jeudi après-midi.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "056fcab0d0fb",
-   "titre": "La Cnil met en demeure le ministère de l'Action et des Comptes publics pour \"manquements\" après le piratage du fisc cet été",
-   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-cnil-met-en-demeure-le-ministere-de-l-action-et-des-comptes-publics-pour-manquements-apres-le-piratage-du-fisc-cet-ete_8323149.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T09:23:45+00:00",
-   "extrait": "La Direction générale des finances publiques (DGFiP), rattachée au ministère de l'Action et des Comptes publics, a subi deux vols de données cet été.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "bebb15898e93",
-   "titre": "L'administration Trump reconnaît que le directeur du FBI Kash Patel s'est rendu à Moscou",
-   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261210-administration-trump-reconna%C3%AEt-directeur-fbi-kash-patel-s-est-rendu-moscou",
-   "source": "France 24",
-   "date": "2026-12-10T09:17:52+00:00",
-   "extrait": "Kash Patel a effectué une visite non annoncée en Russie, a confirmé le ministère américain de la Justice mercredi. Le directeur du FBI y a rencontré ses \"homologues\" pour évoquer notamment des…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
   }
  ]
 }
