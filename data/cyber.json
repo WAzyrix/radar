@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-10T20:05:41+00:00",
+ "maj": "2026-12-10T21:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "df5ee73f28a9",
+   "titre": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T20:18:19+00:00",
+   "extrait": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
   {
    "id": "a5106e5cf597",
    "titre": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
@@ -3410,18 +3422,6 @@
    "date": "2026-12-02T09:32:00+00:00",
    "extrait": "WEBTOON a obtenu une assignation DMCA qui donne à Cloudflare jusqu'au 14 décembre pour identifier les opérateurs de 138 sites de scans, Comix.to en tête et des sites francophones dedans. Ce qu'il…",
    "tags": []
-  },
-  {
-   "id": "dcf404bafbf0",
-   "titre": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-   "lien": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-   "source": "The Hacker News",
-   "date": "2026-12-02T09:26:17+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote…",
-   "tags": [
-    "Malware",
-    "Mobile"
-   ]
   }
  ]
 }

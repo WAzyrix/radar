@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-10T20:05:41+00:00",
+ "maj": "2026-12-10T21:05:38+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,16 +19,200 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "France 24"
+ ],
  "articles": [
   {
+   "id": "c3f67f87c128",
+   "titre": "Trump orders White House lawyers to review pardon industry",
+   "lien": "https://www.cbsnews.com/news/trump-pardon-industry-review/",
+   "source": "CBS News",
+   "date": "2026-12-10T21:04:02+00:00",
+   "extrait": "The White House Counsel's Office has begun drafting a form to require clemency seekers to disclose if they paid anyone to get their cases before Mr. Trump, sources said.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "fc3d0cfb0a46",
+   "titre": "Israeli lawmakers oust Prime Minister Netanyahu",
+   "lien": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
+   "source": "CBS News",
+   "date": "2026-12-10T21:00:08+00:00",
+   "extrait": "Longtime Israeli leader and Trump ally Benjamin Netanyahu's government is being replaced by a new coalition helmed by centrist Gadi Eisenkot.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "4ebf5e06a9ac",
+   "titre": "AI hurts the economy by taking over entry-level jobs, analysis finds",
+   "lien": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/",
+   "source": "CBS News",
+   "date": "2026-12-10T20:58:42+00:00",
+   "extrait": "For every two entry-level jobs lost in AI-exposed fields, roughly one additional job is lost in other sectors, according to economic forecaster Implan.",
+   "tags": [
+    "Économie",
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "0f06acc2cdb9",
-   "titre": "\"Aujourd'hui, le Code du travail protège surtout le chômage\", lance David Lisnard dans \"L'Heure de vérité\" sur France 2",
+   "titre": "David Lisnard à \"L'Heure de vérité\" : \"Mon adversaire, c'est le conformisme\", lance le candidat à la présidentielle, qui déplore \"la résignation permanente\" et \"la peur du futur\"",
    "lien": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
-   "date": "2026-12-10T20:01:31+00:00",
+   "date": "2026-12-10T20:55:26+00:00",
    "extrait": "Le candidat de droite libérale, qui rivalise désormais avec Jean-Luc Mélenchon dans les sondages en vue de la présidentielle, participe à sa première grande émission de campagne jeudi soir.",
    "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "c9eaba4a1113",
+   "titre": "David Lisnard affirme vouloir la \"déchéance de nationalité\" pour les délinquants récemment naturalisés français, dans \"L'Heure de vérité\" sur France 2",
+   "lien": "https://www.franceinfo.fr/elections/david-lisnard-affirme-vouloir-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises-francais-dans-l-heure-de-verite-sur-france-2_8324226.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-10T20:53:01+00:00",
+   "extrait": "Sur ce point, le candidat libéral se considère \"plus efficace\" que sa rivale du Rassemblement nationale, Marine Le Pen, à qui il avait reproché d'avoir renoncé à des mesures similaires.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "3eb3f2190992",
+   "titre": "Benjamin Netanyahu ousted as Israeli prime minister",
+   "lien": "https://www.cbsnews.com/video/benjamin-netanyahu-ousted-as-israeli-prime-minister/",
+   "source": "CBS News",
+   "date": "2026-12-10T20:47:37+00:00",
+   "extrait": "Gadi Eisenkot is Israel's new prime minister, ousting Benjamin Netanyahu, the country's longest-serving leader. CBS News' Lindsey Reiser anchors special coverage.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "fc0f13eec6f6",
+   "titre": "Gazans express faint hope for Israel's post-Netanyahu era",
+   "lien": "https://www.cbsnews.com/news/gazans-faint-hope-future-eisenkot-netanyahu-israel-leader/",
+   "source": "CBS News",
+   "date": "2026-12-10T20:30:24+00:00",
+   "extrait": "Gazans told CBS News they have a glimmer of hope for the future of the enclave with Gadi Eisenkot replacing Benjamin Netanyahu as Israel's prime minister.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "13cf6cbad751",
+   "titre": "Gadi Eisenkot devient officiellement Premier ministre d'Israël : comment ce novice en politique a réussi à obtenir la confiance des députés pour écarter Benyamin Nétanyahou",
+   "lien": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-10T20:28:32+00:00",
+   "extrait": "Sur les 120 députés que compte la Knesset, 58 ont voté pour le nouveau gouvernement, et 50 contre, les 12 autres s'étant abstenus ou étant absents.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "775cfe77fe55",
+   "titre": "AI agents could soon work, earn money and operate without a boss",
+   "lien": "https://www.cbsnews.com/news/dawn-song-self-sovereign-agents-earn-money/",
+   "source": "CBS News",
+   "date": "2026-12-10T20:27:45+00:00",
+   "extrait": "Computer scientist Dawn Song thinks autonomous, self-replicating AI agents could soon be earning money without human oversight. \"We are in uncharted territory,\" she said.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "778d66b71109",
+   "titre": "House fails to advance sweeping overhaul of college sports",
+   "lien": "https://www.cbsnews.com/news/protect-college-sports-act-house-trump-ncaa-nil/",
+   "source": "CBS News",
+   "date": "2026-12-10T20:26:15+00:00",
+   "extrait": "A key procedural vote on a sweeping bill to overhaul college sports failed in the House after a dozen Republicans voted no, a rebuke for legislation that easily passed the Senate.",
+   "tags": [
+    "Politique",
+    "Sport"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "52d91806a310",
+   "titre": "Gunmen kill teacher and abduct students in Nigeria school raid",
+   "lien": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-10T20:21:05+00:00",
+   "extrait": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity.",
+   "tags": [
+    "Conflits",
+    "Justice"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "234500a628fd",
+   "titre": "Emmanuel Macron annonce une saisie record de sept tonnes de cocaïne dans l’Atlantique, à la veille de sa tournée aux Antilles",
+   "lien": "https://www.lemonde.fr/outre-mer/article/2026/12/10/emmanuel-macron-annonce-une-saisie-record-de-sept-tonnes-de-cocaine-dans-l-atlantique-a-la-veille-de-sa-tournee-aux-antilles_6820390_1840826.html",
+   "source": "Le Monde",
+   "date": "2026-12-10T20:20:06+00:00",
+   "extrait": "La saisie a eu lieu le 3 décembre, et constitue « un coup majeur aux narcotrafiquants », s’est félicité le président français, qui doit lancer à la Martinique, vendredi, une tournée aux Antilles.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "41d212d64ee0",
+   "titre": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+   "lien": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+   "source": "NPR",
+   "date": "2026-12-10T20:19:00+00:00",
+   "extrait": "The chipmaking giant said it was making a \"significant change\" in how it does business overseas, amid mounting scrutiny of its security and compliance with U.S. export laws.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "72c9b6119f13",
+   "titre": "Budget : \"En tant que candidat à la présidentielle\", Raphaël Glucksmann annonce qu'il n'est pas favorable à la censure du gouvernement",
+   "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-10T20:05:16+00:00",
+   "extrait": "Les deux motions de censure, déposées par le PS et La France insoumise, associée aux écologistes et aux communistes, seront discutées vendredi",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "ffb5853f3a9c",
+   "titre": "Judge won't disqualify himself in Kohberger's bid to withdraw guilty plea",
+   "lien": "https://www.cbsnews.com/news/bryan-kohberger-judge-wont-disqualify-himself-bid-withdraw-guilty-plea-idaho-murders/",
+   "source": "CBS News",
+   "date": "2026-12-10T20:05:03+00:00",
+   "extrait": "Bryan Kohberger is serving four consecutive life sentences for the murders of Ethan Chapin, Kaylee Goncalves, Xana Kernodle and Madison Mogen",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "a7d4898bdf23",
+   "titre": "Le futur budget européen contraint par les élections nationales",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/10/le-futur-budget-europeen-pris-en-otage-par-les-elections-nationales_6820388_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-10T20:04:53+00:00",
+   "extrait": "A la demande du premier ministre espagnol déchu, Pedro Sanchez, le président du Conseil a repoussé les négociations concernant ce budget, mettant en porte-à-faux le président français Emmanuel…",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
    "zone": "france"
   },
   {
@@ -40,6 +224,18 @@
    "extrait": "« Un impact a été signalé sur le pont du Sud. L’attaque contre la capitale se poursuit », a annoncé le maire de la ville, Vitali Klitschko.",
    "tags": [
     "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "ff39fc4cfef4",
+   "titre": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
+   "lien": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-10T19:57:18+00:00",
+   "extrait": "L'effort budgétaire prévu pour 2027 va être porté à 58 milliards d'euros, contre 54 milliards initialement prévus.",
+   "tags": [
+    "Économie"
    ],
    "zone": "france"
   },
@@ -66,6 +262,16 @@
    "zone": "usa"
   },
   {
+   "id": "4c4471414510",
+   "titre": "\"Je vais aller au lit dans un vrai matelas\" : le témoignage de Dominique, passée de l'errance à un camping-car suite à la diffusion d'un reportage",
+   "lien": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/je-vais-aller-au-lit-dans-un-vrai-matelas-le-temoignage-de-dominique-passee-de-l-errance-a-un-camping-car-suite-a-la-diffusion-d-un-reportage_8324151.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-10T19:51:14+00:00",
+   "extrait": "Selon les derniers chiffres de l’INSEE, 343 000 personnes étaient sans domicile en 2025. Parmi elles, Dominique, que France Télévisions avait rencontrée il y a un an, alors qu'elle vivait dans une…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "47fa69fd3c8e",
    "titre": "Ginnette Kolinka, survivante d'Auschwitz, témoigne",
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261210-ginnette-kolinka-survivante-d-auschwitz-t%C3%A9moigne",
@@ -74,6 +280,18 @@
    "extrait": "À l’occasion de la disparition de Ginette Kolinka, rescapée de la Shoah, à l’âge de 101 ans, France 24 rediffuse cette vidéo réalisée en janvier 2025 par nos journalistes Stéphanie Trouillard et…",
    "tags": [],
    "zone": "monde"
+  },
+  {
+   "id": "f91ae6da5636",
+   "titre": "Rennes retrouve la victoire en Ligue Europa de football, l'OM plafonne",
+   "lien": "https://www.franceinfo.fr/sports/foot/ligue-europa/rennes-retrouve-la-victoire-en-ligue-europa-l-om-plafonne_8324160.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-10T19:44:32+00:00",
+   "extrait": "A huis clos, l'Olympique de Marseille a été tenu en échec par le Celta Vigo (1-1), alors que Rennes a renversé le Dinamo Zagreb (2-1).",
+   "tags": [
+    "Sport"
+   ],
+   "zone": "france"
   },
   {
    "id": "ff007b9ab8a2",
@@ -88,6 +306,16 @@
    "zone": "usa"
   },
   {
+   "id": "31814a157700",
+   "titre": "Le déraillement, sans victimes, d’une rame d’essai d’un train Oxygène, près de Montauban, menace le lancement de ces nouveaux Intercités",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/10/le-deraillement-sans-victimes-d-une-rame-d-essai-d-un-train-oxygene-pres-de-montauban-menace-le-lancement-de-ces-nouveaux-intercites_6820387_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-10T19:37:57+00:00",
+   "extrait": "Les trains Oxygène sont les successeurs des vieux Corail hors d’âge, qui peinent à réaliser leurs services actuels sur les liaisons Intercités Paris-Clermont et Paris-Orléans-Limoges-Toulouse…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "abf5e39f8cbe",
    "titre": "Stocks tumble as investors fret over inflation and interest rates",
    "lien": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
@@ -100,19 +328,6 @@
    "zone": "usa"
   },
   {
-   "id": "13cf6cbad751",
-   "titre": "\"Beaucoup ont découvert le personnage\" : comment le novice Gadi Eisenkot a réussi à négocier pour former un gouvernement en Israël",
-   "lien": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T19:35:56+00:00",
-   "extrait": "L'ancien chef d'état-major de 66 ans va se soumettre au vote de confiance de la Knesset jeudi. S'il l'obtient, il poussera officiellement Benyamin Nétanyahou vers la sortie.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
    "id": "a639d40544bc",
    "titre": "Trump comments on deadly NYC subway attack, signs executive order to crack down on violent crime",
    "lien": "https://www.cbsnews.com/video/trump-comments-on-deadly-nyc-subway-attack-signs-executive-order-to-crack-down-on-violent-crime/",
@@ -121,18 +336,6 @@
    "extrait": "President Trump on Thursday spoke about the deadly New York City subway attack and signed an executive order aiming to crack down on violent crime. CBS News' Olivia Rinaldi has more.",
    "tags": [
     "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "fc0f13eec6f6",
-   "titre": "Gazans express faint hope for Israel's post-Netanyahu era",
-   "lien": "https://www.cbsnews.com/news/gazans-faint-hope-future-eisenkot-netanyahu-israel-leader/",
-   "source": "CBS News",
-   "date": "2026-12-10T19:32:04+00:00",
-   "extrait": "Gazans told CBS News they have a glimmer of hope for the future of the enclave with Gadi Eisenkot poised to replace Benjamin Netanyahu as Israel's prime minister.",
-   "tags": [
     "Conflits"
    ],
    "zone": "usa"
@@ -204,6 +407,16 @@
    "extrait": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts — and repels — skeeters. It involved human volunteers. Warning: This story could make you laugh out loud.",
    "tags": [],
    "zone": "usa"
+  },
+  {
+   "id": "b8c2adb6a21c",
+   "titre": "\"Une femme SDF, au bout de 8 heures, elle est violée\" : Anne Lorient, ancienne sans-abri raconte le quotidien des sans domicile dans la rue",
+   "lien": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/temoignage-une-femme-sdf-au-bout-de-8-heures-elle-est-violee-anne-lorient-ancienne-sans-abri-raconte-le-quotidien-des-sans-domicile-dans-la-rue_8323983.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-10T19:01:47+00:00",
+   "extrait": "Le nombre de sans-abri, en France hexagonale, a doublé en dix. La fondatrice de l'association Anne Lorient, ancienne sans-abri, explique les difficultés que rencontrent les sans domiciles fixes.",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "ef2c29f178a0",
@@ -393,7 +606,7 @@
    "titre": "A Mayotte, en proie à une flambée de violences, les limites d’une politique tout-sécuritaire",
    "lien": "https://www.lemonde.fr/politique/article/2026/12/10/a-mayotte-en-proie-a-une-flambee-de-violences-les-limites-d-une-politique-tout-securitaire_6820379_823448.html",
    "source": "Le Monde",
-   "date": "2026-12-10T18:11:22+00:00",
+   "date": "2026-12-10T18:11:20+00:00",
    "extrait": "Alors que l’archipel a été secoué par la mort de trois adolescents ces dernières semaines et que Marine Le Pen va effectuer un déplacement du 12 au 14 décembre, élus, parents et enseignants alertent…",
    "tags": [],
    "zone": "france"
@@ -483,11 +696,11 @@
   },
   {
    "id": "c3e343992a74",
-   "titre": "EN DIRECT, Israël : « Israël ne peut pas survivre s’il annexe des millions de Palestiniens », déclare Yaïr Golan, leader des Démocrates",
+   "titre": "EN DIRECT, Israël : Gadi Eizenkot officiellement investi chef du gouvernement par un vote de la Knesset",
    "lien": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-israel-le-president-palestinien-pret-a-cooperer-avec-le-nouveau-gouvernement-israelien-s-il-endigue-les-violences-des-colons_6820328_3210.html",
    "source": "Le Monde",
    "date": "2026-12-10T17:46:27+00:00",
-   "extrait": "Gadi Eisenkot, ancien chef d’état-major âgé de 66 ans, souhaite mettre en place un « gouvernement d’urgence » minoritaire pour remplacer celui du premier ministre sortant, Benyamin Nétanyahou. La…",
+   "extrait": "L’ancien général a obtenu jeudi la confiance du Parlement israélien et devient premier ministre, faisant de Benyamin Nétanyahou le nouveau chef de l’opposition. Lors d’un discours au Parlement, où…",
    "tags": [
     "Politique",
     "Conflits"
@@ -516,7 +729,7 @@
   },
   {
    "id": "6fe2c7435a1b",
-   "titre": "EN DIRECT, présidentielle 2027 : David Lisnard, invité sur France 2, veut incarner « un projet qui porte la liberté comme source émancipatrice »",
+   "titre": "EN DIRECT, présidentielle 2027 : David Lisnard, invité sur France 2, se présente comme « le meilleur antidote aux extrêmes »",
    "lien": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
    "source": "Le Monde",
    "date": "2026-12-10T17:35:22+00:00",
@@ -573,18 +786,6 @@
     "Sport"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "72c9b6119f13",
-   "titre": "Budget : l'effort budgétaire prévu pour 2027 va être porté à 58 milliards d'euros, contre 54 initialement prévus",
-   "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T17:26:12+00:00",
-   "extrait": "L'annonce doit être faite vendredi matin par Sébastien Lecornu, afin de tenir un déficit autour de 5%.",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
   },
   {
    "id": "86c0a7c07ad7",
@@ -909,6 +1110,18 @@
    "extrait": "Des déclarations de M. Coquerel sur les contrôles policiers lors d’un hommage en juillet à Adama Traoré, jeune homme noir mort en 2016 à la suite de son arrestation par des gendarmes, avaient amené…",
    "tags": [
     "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "d39b25e6f61d",
+   "titre": "Corée du Sud : le vote d’une motion de destitution du président de la Cour suprême menace de tourner à la crise politique",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/10/coree-du-sud-le-vote-d-une-motion-de-destitution-du-president-de-la-cour-supreme-menace-de-tourner-a-la-crise-politique_6820351_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-10T16:22:00+00:00",
+   "extrait": "La décision prise à l’encontre de Jo Hee-de, jeudi 10 décembre, par l’Assemblée nationale, ravive les tensions dans une Corée du Sud en convalescence après la crise provoquée par la déclaration…",
+   "tags": [
+    "Politique"
    ],
    "zone": "france"
   },
@@ -1813,18 +2026,6 @@
    "extrait": "A judge will assess whether Luigi Mangione can be tried on state murder charges in the murder of UnitedHealthcare CEO Brian Thompson, or if his lawyers' double jeopardy argument holds. CBS News'…",
    "tags": [
     "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "fc3d0cfb0a46",
-   "titre": "Israeli lawmakers poised to oust Prime Minister Netanyahu",
-   "lien": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
-   "source": "CBS News",
-   "date": "2026-12-10T13:50:41+00:00",
-   "extrait": "Long-time Israeli leader and Trump ally Benjamin Netanyahu's government is widely expected to be replaced today by a new coalition helmed by centrist Gadi Eisenkot.",
-   "tags": [
-    "Politique"
    ],
    "zone": "usa"
   },
@@ -3152,16 +3353,6 @@
    "zone": "france"
   },
   {
-   "id": "52d91806a310",
-   "titre": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-   "lien": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-10T07:27:46+00:00",
-   "extrait": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
    "id": "9fc40c0475ee",
    "titre": "Sanofi : la nouvelle directrice générale, Belén Garijo, veut « reconstruire la capacité à innover » du groupe",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/10/sanofi-la-nouvelle-directrice-generale-belen-garijo-veut-reconstruire-la-capacite-a-innover-du-groupe_6820286_3234.html",
@@ -3315,189 +3506,6 @@
    "extrait": "\"On attend de ce type de fonctionnaire une neutralité, une impartialité et surtout un respect des secrets qu'il est, de par ses activités, lui-même chargé de protéger. Il y va de la crédibilité de…",
    "tags": [
     "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "0857a065f47b",
-   "titre": "Ligue des champions : le Real Madrid frappe fort face à Arsenal",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261210-ligue-champions-real-madrid-frappe-fort-arsenal",
-   "source": "France 24",
-   "date": "2026-12-10T06:16:38+00:00",
-   "extrait": "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "238accfec34b",
-   "titre": "Pourquoi le paludisme progresse à nouveau après une décennie de recul",
-   "lien": "https://www.france24.com/fr/afrique/20261210-pourquoi-le-paludisme-progresse-%C3%A0-nouveau-apr%C3%A8s-une-d%C3%A9cennie-de-recul",
-   "source": "France 24",
-   "date": "2026-12-10T06:15:29+00:00",
-   "extrait": "L'Organisation mondiale de la santé (OMS) a publié mercredi son rapport annuel sur le paludisme, une maladie parasitaire transmise par les moustiques dans les pays tropicaux. Malgré dix ans de…",
-   "tags": [
-    "Santé"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "ebc5f075b1de",
-   "titre": "Pourquoi l'Union européenne veut renouer le dialogue avec les pays du Sahel",
-   "lien": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/pourquoi-l-union-europeenne-veut-renouer-le-dialogue-avec-les-pays-du-sahel_8300559.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T06:11:13+00:00",
-   "extrait": "C'est la question géopolitique de la semaine. La cheffe de la diplomatie européenne propose de rétablir le dialogue rompu avec les pays du Sahel, depuis le départ de la France notamment.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "1466bb530341",
-   "titre": "Sans larve de mouches, il n'y aurait pas de vin, selon une étude de l'Inrae",
-   "lien": "https://www.franceinfo.fr/sante/alimentation/sans-larve-de-mouches-il-n-y-aurait-pas-de-vin-selon-une-etude-de-l-inrae_8322210.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T06:09:14+00:00",
-   "extrait": "Deux chercheurs de l'Inrae, l'institut public français chargé de la recherche agronomique, viennent de publier une étude dans la prestigieuse revue scientifique de la Royal Society britannique. Ils…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "7478f997a84c",
-   "titre": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-   "lien": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-10T06:07:39+00:00",
-   "extrait": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "bca62eaa4a76",
-   "titre": "Deux mineurs mis en examen à Rouen pour violences aggravées après des agressions devant la Foire Saint-Romain de Rouen",
-   "lien": "https://www.franceinfo.fr/faits-divers/deux-mineurs-mis-en-examen-a-rouen-pour-violences-aggravees-apres-des-agressions-devant-la-foire-saint-romain-de-rouen_8322933.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T06:05:25+00:00",
-   "extrait": "Les deux mineurs ont notamment été mis en examen pour violences aggravées, en raison de la race, l'ethnie, la nation ou la religion, rapporte ICI Normandie.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "23b4fa19638d",
-   "titre": "Les beaux livres d’art sélectionnés par « Le Monde des livres » pour Noël : la peinture de nu, Miquel Barcelo, Robert Wilson…",
-   "lien": "https://www.lemonde.fr/livres/article/2026/12/10/les-beaux-livres-d-art-selectionnes-par-le-monde-des-livres-pour-noel-la-peinture-de-nu-miquel-barcelo-robert-wilson_6820282_3260.html",
-   "source": "Le Monde",
-   "date": "2026-12-10T06:00:16+00:00",
-   "extrait": "Cinq siècles de peinture de nu, Robert Wilson ressuscité, Miquel Barcelo en majesté, un Sûtra du diamant unique au monde… Des journalistes de la rédaction du « Monde » vous proposent leurs choix de…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "697a4f9486dd",
-   "titre": "Onze livres sur le vin, les spiritueux et les cocktails à offrir à Noël",
-   "lien": "https://www.lemonde.fr/m-styles/article/2026/12/10/onze-livres-sur-le-vin-les-spiritueux-et-les-cocktails-a-offrir-a-noel_6820279_4497319.html",
-   "source": "Le Monde",
-   "date": "2026-12-10T06:00:09+00:00",
-   "extrait": "Vignobles urbains ou lieux insolites, cépages corses ou rhum d’outre-mer, cocktails avec ou sans alcool : une sélection par « Le Monde des vins » d’ouvrages gouleyants pour bien terminer l’année –…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "49cc5ba855a8",
-   "titre": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-   "lien": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-10T05:49:20+00:00",
-   "extrait": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "ed226fb3238c",
-   "titre": "House passes bill to avoid shutdown as broader Senate deal stalls",
-   "lien": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
-   "source": "CBS News",
-   "date": "2026-12-10T05:45:35+00:00",
-   "extrait": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "0a7e08b61fde",
-   "titre": "Pour améliorer son budget, le gouvernement veut piocher dans l'argent oublié des Français",
-   "lien": "https://www.franceinfo.fr/economie/budget/pour-ameliorer-son-budget-le-gouvernement-veut-piocher-dans-l-argent-oublie-des-francais_8322276.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T05:41:09+00:00",
-   "extrait": "Mercredi, le Sénat a voté le projet de loi de finances, après l'avoir modifié. Le Premier ministre Sébastien Lecornu a redit aux sénateurs qu'il comptait reprendre certains de leurs amendements et…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "65ae9ce0e81c",
-   "titre": "Cinq militants d'ultradroite en garde à vue après les violences du 24 octobre à Rouen",
-   "lien": "https://www.franceinfo.fr/faits-divers/cinq-militants-d-ultradroite-en-garde-a-vue-apres-les-violences-du-24-octobre-a-rouen_8322891.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T05:35:18+00:00",
-   "extrait": "Parmi les cinq personnes, figure le militant d'ultradroite normand surnommé \"Gros lardon\" qui sera jugé jeudi en comparution immédiate, rapporte ICI Normandie.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "83c001b8d327",
-   "titre": "Pourquoi le PDG de Palantir qualifie-t-il des responsables européens de \"semi-idiots\" et de \"lâches\" ?",
-   "lien": "https://www.franceinfo.fr/internet/pourquoi-le-pdg-de-palantir-qualifie-t-il-des-responsables-europeens-de-semi-idiots-et-de-laches_8320116.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T05:34:27+00:00",
-   "extrait": "Alex Karp, cofondateur de l'entreprise américaine controversée spécialisée dans l'analyse de données, reproche à la France et à l'Allemagne, notamment, de privilégier des solutions nationales aux…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "709248eca60e",
-   "titre": "\"Pas plus de 10 euros\", applications dédiées et rayons spécialisés… Et si le \"Secret Santa\" était devenu un allié des Français pour dépenser moins à Noël ?",
-   "lien": "https://www.franceinfo.fr/decouverte/noel/pas-plus-de-10-euros-applications-dediees-et-rayons-specialises-et-si-le-secret-santa-etait-devenu-un-allie-des-francais-pour-depenser-moins-a-noel_8320359.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T05:33:13+00:00",
-   "extrait": "Porté par la volonté de maîtriser son budget, ce système d'échange de cadeaux par tirage au sort séduit particulièrement les jeunes générations et dans les entreprises. Une tendance dont profitent…",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "01d8bfa5c2d0",
-   "titre": "En Belgique, la mise en sommeil du géant européen du PVC",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/10/en-belgique-la-mise-en-sommeil-du-geant-europeen-du-pvc_6820247_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-10T05:30:10+00:00",
-   "extrait": "Plombée par le prix de l’énergie et l’afflux de produits notamment venus de Chine, la plus grande usine de PVC d’Europe, en Wallonie, a annoncé la mise en sommeil de son unité d’électrolyse. Le site…",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "18f2d091fffd",
-   "titre": "Jensen Huang réduit son salaire à 1 dollar par an après son retour chez Nvidia",
-   "lien": "https://www.franceinfo.fr/internet/nvidia/jensen-huang-reduit-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_8322774.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T05:28:13+00:00",
-   "extrait": "Le patrimoine de Jensen Huang, au cœur d'une affaire d'adultère et d'espionnage et récemment réintégré à l'entreprise, est évalué à 116 milliards de dollars par le site du magazine Forbes, ce qui en…",
-   "tags": [
-    "Économie"
    ],
    "zone": "france"
   }
