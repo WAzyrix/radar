@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-10T18:05:40+00:00",
+ "maj": "2026-12-10T19:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,57 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "e05dc292a20c",
+   "titre": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "lien": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T18:44:25+00:00",
+   "extrait": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6)…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
+  {
+   "id": "781c85401a2d",
+   "titre": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "lien": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T18:18:28+00:00",
+   "extrait": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
+  {
+   "id": "2871dee3b193",
+   "titre": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+   "lien": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T18:07:02+00:00",
+   "extrait": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop…",
+   "tags": [
+    "Faille",
+    "Malware",
+    "IA",
+    "Outil",
+    "Linux"
+   ]
+  },
+  {
+   "id": "5788999d8be2",
+   "titre": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "lien": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T17:43:18+00:00",
+   "extrait": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and…",
+   "tags": [
+    "Faille",
+    "IA"
+   ]
+  },
   {
    "id": "34dab9bee9c4",
    "titre": "Threat hunting with Wazuh: Finding threats that evade detection",
@@ -3371,54 +3422,6 @@
    "tags": [
     "Malware",
     "Mobile"
-   ]
-  },
-  {
-   "id": "230868d4e8e7",
-   "titre": "Metrolist - YouTube Music sans pub même sur PC et iPhone",
-   "lien": "https://korben.info/metrolist-client-libre-youtube-music.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-02T08:00:00+00:00",
-   "extrait": "Le client YouTube Music libre Metrolist quitte Android pour Windows, macOS, Linux et l'iPhone : sans pub, écran éteint et hors ligne, sans compte. Ce qui reste payant, le risque pour votre compte…",
-   "tags": [
-    "Linux",
-    "Windows",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "3a51881186ac",
-   "titre": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-   "lien": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "source": "The Hacker News",
-   "date": "2026-12-02T06:22:12+00:00",
-   "extrait": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing…",
-   "tags": [
-    "IA",
-    "Outil",
-    "Windows"
-   ]
-  },
-  {
-   "id": "83215f95e817",
-   "titre": "Advent of CVE - Le calendrier de l'Avent des hackers",
-   "lien": "https://korben.info/advent-of-cve.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-02T06:00:00+00:00",
-   "extrait": "Du 1er au 24 décembre, Advent of CVE ouvre chaque jour une porte avec un défi de sécurité en deux parties tiré de CVE réelles, sans compte ni backend. Une seule porte est écrite pour l'instant, le…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "52d927c47638",
-   "titre": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
-   "source": "CERT-FR",
-   "date": "2026-12-02T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "tags": [
-    "Faille"
    ]
   }
  ]
