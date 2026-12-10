@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-10T19:05:40+00:00",
+ "maj": "2026-12-10T20:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "a5106e5cf597",
+   "titre": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "lien": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T19:39:59+00:00",
+   "extrait": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "e05dc292a20c",
    "titre": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
@@ -3407,18 +3418,6 @@
    "source": "The Hacker News",
    "date": "2026-12-02T09:26:17+00:00",
    "extrait": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote…",
-   "tags": [
-    "Malware",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "5876b16a3c95",
-   "titre": "Google upgrades Android security and scam protection features",
-   "lien": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02T08:54:02+00:00",
-   "extrait": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
    "tags": [
     "Malware",
     "Mobile"
