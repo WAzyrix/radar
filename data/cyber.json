@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-10T07:05:38+00:00",
+ "maj": "2026-12-10T08:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,85 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "081b0cf5ae6e",
+   "titre": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "lien": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T08:01:11+00:00",
+   "extrait": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has…",
+   "tags": []
+  },
+  {
+   "id": "6f577e5804d1",
+   "titre": "WSM - Le macOS caché qui fait tourner Xcode sur votre PC Windows",
+   "lien": "https://korben.info/windows-subsystem-for-macos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-10T07:37:56+00:00",
+   "extrait": "WSM fait tourner la version Intel de macOS 26 Tahoe dans une machine virtuelle cachée sous Windows et ouvre les applis Mac prises en charge, Xcode et le simulateur iOS compris, dans leurs propres…",
+   "tags": [
+    "Windows",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "e25416299ef7",
+   "titre": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T07:35:31+00:00",
+   "extrait": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "921bc8301b09",
+   "titre": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+   "lien": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T07:27:01+00:00",
+   "extrait": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "24d4d37e051c",
+   "titre": "Routeur maison - Une heure dans les entrailles du réseau",
+   "lien": "https://korben.info/routeur-maison-wifi-7-xdp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-10T07:25:29+00:00",
+   "extrait": "Dennis, de la chaîne Made By Dennis, a fabriqué son propre routeur Wi-Fi 7, de la carte mère au logiciel de routage bâti sur AF_XDP. Sa vidéo d'une heure explique au passage ce que fait un routeur…",
+   "tags": [
+    "Outil"
+   ]
+  },
+  {
+   "id": "5023c3acf983",
+   "titre": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+   "lien": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T06:41:22+00:00",
+   "extrait": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "d9556e38583a",
+   "titre": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "lien": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T06:25:53+00:00",
+   "extrait": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "IA"
+   ]
+  },
   {
    "id": "226662514f44",
    "titre": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
@@ -3355,87 +3434,6 @@
    "tags": [
     "Fuite de données",
     "Outil"
-   ]
-  },
-  {
-   "id": "cf1fa0741625",
-   "titre": "Weight2Shell - Mêmes poids, même hash, mais pas la même IA",
-   "lien": "https://korben.info/weight2shell-backdoor-poids-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-01T08:01:25+00:00",
-   "extrait": "CertiK a caché dans un Qwen une porte dérobée qui ouvre la Calculatrice quand le modèle tourne sous MLX-LM sur un Mac, et répond poliment sur une A100, avec le même fichier. Ce que la démo prouve…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "ea7153658a4b",
-   "titre": "WSA-Next - Le WSA lâché par Microsoft passe à Android 15",
-   "lien": "https://korben.info/wsa-next-android-15-windows-11.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-01T08:00:00+00:00",
-   "extrait": "WSA-Next garde la partie Windows du WSA abandonné par Microsoft et y installe un Android 15 avec Google Play, jusqu'à Windows 11 26H2. Installation, enregistrement du PC chez Google, root par…",
-   "tags": [
-    "Windows",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "a9d6daf829dc",
-   "titre": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-   "lien": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T07:38:25+00:00",
-   "extrait": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed…",
-   "tags": [
-    "Faille",
-    "Linux"
-   ]
-  },
-  {
-   "id": "f39a9aa894ea",
-   "titre": "Xerox replacing UK printer QR labels after old domain serves porn",
-   "lien": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T07:00:00+00:00",
-   "extrait": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising…",
-   "tags": []
-  },
-  {
-   "id": "2319b562f8e8",
-   "titre": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-   "lien": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T06:26:48+00:00",
-   "extrait": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects…",
-   "tags": [
-    "Fuite de données",
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "ce6b0e4dd120",
-   "titre": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-   "lien": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T06:20:22+00:00",
-   "extrait": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "8efba2c14378",
-   "titre": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-   "lien": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T05:27:31+00:00",
-   "extrait": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI)…",
-   "tags": [
-    "IA"
    ]
   }
  ]
