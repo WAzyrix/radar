@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-10T22:05:40+00:00",
+ "maj": "2026-12-10T23:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,12 +22,237 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "abf5e39f8cbe",
+   "titre": "Stocks tumble as investors fret over inflation and interest rates",
+   "lien": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
+   "source": "CBS News",
+   "date": "2026-12-10T23:05:52+00:00",
+   "extrait": "Dow dives more than 1,500 points and other stock indexes slide as new economic data shows inflation remains hot.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "9271bb917767",
+   "titre": "Jensen Huang faces House Intel Committee in classified hearing",
+   "lien": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/",
+   "source": "CBS News",
+   "date": "2026-12-10T22:59:49+00:00",
+   "extrait": "The Nvidia executive returned to Capitol Hill as lawmakers remain dissatisfied with answers about his conduct. The House Intelligence Committee's top Democrat warned of a \"counterintelligence…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "fb6d869dfa2f",
+   "titre": "Le Code du travail \"protège surtout le chômage\", estime David Lisnard dans \"L'Heure de vérité\" sur France 2",
+   "lien": "https://www.franceinfo.fr/elections/le-code-du-travail-protege-surtout-le-chomage-estime-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324235.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-10T22:56:07+00:00",
+   "extrait": "Le candidat de la droite libérale a proposé de réécrire le Code du travail et d'instaurer \"un contrat de travail unique\", issu de la fusion du CDI et du CDD.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "ae33c214ea0f",
+   "titre": "Luigi Mangione's state murder trial will proceed, judge rules",
+   "lien": "https://www.cbsnews.com/news/luigi-mangione-state-trial-double-jeopardy/",
+   "source": "CBS News",
+   "date": "2026-12-10T22:54:39+00:00",
+   "extrait": "A New York judge ruled Luigi Mangione's state murder case will continue and double jeopardy from his federal case does not apply.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "5b950f4a8804",
+   "titre": "Emmanuel Macron félicite le nouveau Premier ministre d'Israël Gadi Eisenkot, l'Autorité palestinienne espère qu'il sera un \"véritable partenaire\"",
+   "lien": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-10T22:54:24+00:00",
+   "extrait": "\"Je forme le vœu que s'ouvre un nouveau chapitre de la relation entre la France et Israël, au service de la paix et de la sécurité pour tous\", a déclaré le président français.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "05e29f788fd7",
+   "titre": "Another measure to end Iran war clears the House with 4 GOP votes",
+   "lien": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
+   "source": "CBS News",
+   "date": "2026-12-10T22:47:12+00:00",
+   "extrait": "Republican Rep. Thomas Massie of Kentucky introduced the resolution.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "b081cd45a88d",
+   "titre": "New York City takes aim at how Amazon delivers your packages",
+   "lien": "https://www.cbsnews.com/news/delivery-protection-act-mamdani-nyc-amazon-drivers-teamsters/",
+   "source": "CBS News",
+   "date": "2026-12-10T22:47:10+00:00",
+   "extrait": "The Delivery Protection Act would require Amazon to directly employ its New York City delivery drivers rather than rely on third-party delivery firms.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "44e5cb32e040",
+   "titre": "\"Je suis le meilleur antidote à tous les extrêmes\" : les 10 séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
+   "lien": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-10T22:46:18+00:00",
+   "extrait": "Le maire de Cannes (Alpes-Maritimes) a défendu sa candidature à l'élection présidentielle, avec \"la liberté comme source émancipatrice\" au cœur de son projet pour accéder à l'Elysée.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "f644ca43c76d",
+   "titre": "Federal hemp ban set to take effect Friday, Sen. Ted Budd discusses why he supports it",
+   "lien": "https://www.cbsnews.com/video/federal-hemp-ban-set-to-take-effect-friday/",
+   "source": "CBS News",
+   "date": "2026-12-10T22:42:08+00:00",
+   "extrait": "The multibillion-dollar hemp industry could go bust if Congress does not again delay an impending ban on most hemp products. Sen. Ted Budd joins \"The Takeout\" to discuss.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "0f06acc2cdb9",
+   "titre": "Immigration, Code du travail, primaire... Revivez l'émission \"L'Heure de vérité\" avec David Lisnard sur France 2",
+   "lien": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-10T22:38:37+00:00",
+   "extrait": "Le candidat de droite libérale, qui rivalise désormais avec Jean-Luc Mélenchon dans les sondages en vue de la présidentielle, participait à sa première grande émission de campagne jeudi soir.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "7697c9e1962c",
+   "titre": "Jensen Huang testifies before House Intelligence Committee",
+   "lien": "https://www.cbsnews.com/video/jensen-huang-testifies-before-house-intelligence-committee/",
+   "source": "CBS News",
+   "date": "2026-12-10T22:31:00+00:00",
+   "extrait": "Nvidia CEO Jensen Huang is testifying before lawmakers in a classified hearing Thursday. CBS News' Taurean Small and Sam Vinograd have more.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "ab5fcde197ab",
+   "titre": "Après 19 ans cumulés de règne en Israël, Benjamin Netanyahu contraint au retrait",
+   "lien": "https://www.france24.com/fr/moyen-orient/20261210-israel-apres-19-ans-cumules-regne-benjamin-netanyahu-contraint-au-retrait-gadi-eisenkot",
+   "source": "France 24",
+   "date": "2026-12-10T22:30:03+00:00",
+   "extrait": "À 77 ans, Benjamin Netanyahu quitte le poste de Premier ministre d'Israël après 19 ans cumulés de règne et cède la place à Gadi Eisenkot. Son règne restera marqué par l'attaque du 7-Octobre et la…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "2a0160939e0c",
+   "titre": "Details on congressional negotiations to avert a government shutdown",
+   "lien": "https://www.cbsnews.com/video/details-on-congressional-negotiations-to-avert-a-government-shutdown/",
+   "source": "CBS News",
+   "date": "2026-12-10T22:24:53+00:00",
+   "extrait": "Senate Majority Leader John Thune said Thursday that the Senate plans to vote on the House-passed measure to keep the government funded. CBS News' Ed O'Keefe has more.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "15ec8545d2a0",
+   "titre": "Suspected AI cyberattacks hit state unemployment websites",
+   "lien": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+   "source": "CBS News",
+   "date": "2026-12-10T22:22:45+00:00",
+   "extrait": "Maryland officials say a cybersecurity incident that hit the state's unemployment insurance system is widespread, affecting \"multiple states across the country.\"",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "6c1db162b3fb",
+   "titre": "Don McLean, \"American Pie\" singer, dies at 81",
+   "lien": "https://www.cbsnews.com/news/don-mclean-american-pie-singer-dies-age-81/",
+   "source": "CBS News",
+   "date": "2026-12-10T22:22:00+00:00",
+   "extrait": "Don McLean's eulogy for the American dream, set on \"the day the music died\" in the song \"American Pie,\" became a nostalgic anthem for generations.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "c920e3b0ca04",
+   "titre": "Stocks plummet as concerns grow over inflation, rising interest rates",
+   "lien": "https://www.cbsnews.com/video/stocks-plummet-as-concerns-grow-over-inflation-rising-interest-rates/",
+   "source": "CBS News",
+   "date": "2026-12-10T22:19:00+00:00",
+   "extrait": "All three stock indexes plunged Thursday amid concerns about persistent inflation and higher interest rates. CBS News' Kelly O'Grady has more.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f9d25ede87a7",
+   "titre": "Notable Deaths in 2026",
+   "lien": "https://www.cbsnews.com/pictures/notable-deaths-in-2026/",
+   "source": "CBS News",
+   "date": "2026-12-10T22:19:00+00:00",
+   "extrait": "A look back at the esteemed personalities who've left us this year, who'd touched us with their innovation, creativity and humanity.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "eadb29e25510",
+   "titre": "Looking back at the career of American Pie singer Don McLean",
+   "lien": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-10T22:16:10+00:00",
+   "extrait": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "50fd95cf51cf",
+   "titre": "Nvidia stock price continues to drop, wiping out gains from Huang's return",
+   "lien": "https://www.cbsnews.com/video/nvidia-stock-price-continues-drop-wiping-out-gains-huangs-return/",
+   "source": "CBS News",
+   "date": "2026-12-10T22:11:14+00:00",
+   "extrait": "Nvidia stock dropped more than 5% on Thursday. All the gains sparked by Jensen Huang's surprise return as CEO less than three weeks ago have basically been wiped out. Brooke DiPalma, a Yahoo Finance…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "ff007b9ab8a2",
+   "titre": "Hertz must explain how it uses AI car scanning tech, lawmaker says",
+   "lien": "https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/",
+   "source": "CBS News",
+   "date": "2026-12-10T22:10:44+00:00",
+   "extrait": "Hertz customers report being hit with big repair bills and other charges for minor damage detected by an AI scanning system. Sen. Richard Blumenthal wants answers.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "f91ae6da5636",
    "titre": "Rennes retrouve la victoire en Ligue Europa, l'OM et l'OL plafonnent",
    "lien": "https://www.franceinfo.fr/sports/foot/ligue-europa/rennes-retrouve-la-victoire-en-ligue-europa-l-om-plafonne_8324160.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
-   "date": "2026-12-10T22:00:41+00:00",
-   "extrait": "Les deux Olympiques, de Marseille et Lyonnais, ont été tenu en échec respectivement par le Celta Vigo et l'Union Saint-Gilloise, alors que Rennes a signé un succès renversant.",
+   "date": "2026-12-10T22:05:42+00:00",
+   "extrait": "Les deux Olympiques, de Marseille et Lyonnais, ont été tenus en échec respectivement par le Celta Vigo et l'Union Saint-Gilloise, alors que Rennes a signé un succès renversant en Ligue Europa jeudi.",
    "tags": [
     "Sport"
    ],
@@ -44,36 +269,27 @@
    "zone": "usa"
   },
   {
-   "id": "0f06acc2cdb9",
-   "titre": "David Lisnard se dit à nouveau favorable à une primaire de la droite et du centre, dans \"L'Heure de vérité\" sur France 2",
-   "lien": "https://www.franceinfo.fr/elections/presidentielle/candidats/direct-securite-retraites-services-publics-david-lisnard-est-l-invite-de-l-heure-de-verite-sur-france-2-a-partir-de-20h40_8323548.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T21:59:22+00:00",
-   "extrait": "Le candidat de droite libérale, qui rivalise désormais avec Jean-Luc Mélenchon dans les sondages en vue de la présidentielle, participe à sa première grande émission de campagne jeudi soir.",
+   "id": "67e932d0d26e",
+   "titre": "Présidentielle en France : David Lisnard se pose en \"meilleur antidote\" contre les extrêmes\"",
+   "lien": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+   "source": "France 24",
+   "date": "2026-12-10T21:56:10+00:00",
+   "extrait": "Au coude-à-coude avec Jean-Luc Mélenchon derrière Marine Le Pen dans les sondages pour la présidentielle française, le maire de Cannes David Lisnard a défendu jeudi sur France 2 un programme très…",
    "tags": [],
-   "zone": "france"
+   "zone": "monde"
   },
   {
-   "id": "6c1db162b3fb",
-   "titre": "Don McLean, \"American Pie\" singer, dies at 81",
-   "lien": "https://www.cbsnews.com/news/don-mclean-american-pie-singer-dies-age-81/",
-   "source": "CBS News",
-   "date": "2026-12-10T21:53:33+00:00",
-   "extrait": "Don McLean's eulogy for the American dream, set on \"the day the music died\" in the song \"American Pie,\" became a nostalgic anthem for generations.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "ae33c214ea0f",
-   "titre": "Luigi Mangione's state murder trial will proceed, judge rules",
-   "lien": "https://www.cbsnews.com/news/luigi-mangione-state-trial-double-jeopardy/",
-   "source": "CBS News",
-   "date": "2026-12-10T21:50:59+00:00",
-   "extrait": "A New York judge ruled Luigi Mangione's state murder case will continue and double jeopardy from his federal case does not apply.",
+   "id": "d3ccf511cc7a",
+   "titre": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+   "lien": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-10T21:51:00+00:00",
+   "extrait": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
    "tags": [
-    "Justice"
+    "Politique",
+    "Conflits"
    ],
-   "zone": "usa"
+   "zone": "monde"
   },
   {
    "id": "6433cdf68219",
@@ -98,19 +314,6 @@
    "zone": "usa"
   },
   {
-   "id": "5b950f4a8804",
-   "titre": "Emmanuel Macron félicite le nouveau Premier ministre d'Israël Gadi Eisenkot et souhaite que s'ouvre \"un nouveau chapitre de la relation\" franco-israélienne",
-   "lien": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T21:47:01+00:00",
-   "extrait": "\"Je forme le vœu que s'ouvre un nouveau chapitre de la relation entre la France et Israël, au service de la paix et de la sécurité pour tous\", a déclaré le président français.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
    "id": "66807a8cd0d1",
    "titre": "Rep. Raskin accuses Patel of cover-up after FBI data hacked",
    "lien": "https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/",
@@ -118,18 +321,6 @@
    "date": "2026-12-10T21:42:06+00:00",
    "extrait": "The likely incoming Democratic chair of the House Judiciary Committee accused FBI Director Kash Patel this week of trying to \"cover up\" the details of a recent cyberattack.",
    "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "abf5e39f8cbe",
-   "titre": "Stocks tumble as investors fret over inflation and interest rates",
-   "lien": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
-   "source": "CBS News",
-   "date": "2026-12-10T21:41:41+00:00",
-   "extrait": "Dow dives more than 1,500 points and other stock indexes slide as new economic data shows inflation remains hot.",
-   "tags": [
-    "Économie"
-   ],
    "zone": "usa"
   },
   {
@@ -178,6 +369,18 @@
     "Politique"
    ],
    "zone": "monde"
+  },
+  {
+   "id": "1810ad665fa3",
+   "titre": "Affaire Saint-Genès : pourquoi l’ex-instituteur a été condamné à vingt ans de prison",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/10/affaire-saint-genes-pourquoi-l-ex-instituteur-a-ete-condamne-a-vingt-ans-de-prison_6820393_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-10T21:20:42+00:00",
+   "extrait": "Jeudi 10 décembre, la cour criminelle de Gironde a assorti la peine de Gilles Delignac, jugé pour une série de violences sexuelles, dont des viols, d’une période de sûreté des deux tiers, comme…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
   },
   {
    "id": "e119438f61a6",
@@ -235,6 +438,16 @@
     "Tech"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "f39769179651",
+   "titre": "A 21 ans, l’Ouzbek Javokhir Sindarov devient champion du monde d’échecs",
+   "lien": "https://www.lemonde.fr/sport/article/2026/12/10/a-21-ans-l-ouzbek-javokhir-sindarov-devient-champion-du-monde-d-echecs_6820392_3242.html",
+   "source": "Le Monde",
+   "date": "2026-12-10T20:58:09+00:00",
+   "extrait": "Le joueur a battu le tenant du titre, l’Indien Gukesh Dommaraju, jeudi 10 décembre, ne possédant que deux points d’avance une partie avant la fin du match.",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "c9eaba4a1113",
@@ -473,18 +686,6 @@
    "zone": "monde"
   },
   {
-   "id": "ff007b9ab8a2",
-   "titre": "Hertz must explain how it uses AI car scanning tech, lawmaker says",
-   "lien": "https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/",
-   "source": "CBS News",
-   "date": "2026-12-10T19:39:05+00:00",
-   "extrait": "Hertz customers report being hit with big repair bills and other charges for minor damage detected by an AI scanning system. Sen. Richard Blumenthal wants answers.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "31814a157700",
    "titre": "Le déraillement, sans victimes, d’une rame d’essai d’un train Oxygène, près de Montauban, menace le lancement de ces nouveaux Intercités",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/10/le-deraillement-sans-victimes-d-une-rame-d-essai-d-un-train-oxygene-pres-de-montauban-menace-le-lancement-de-ces-nouveaux-intercites_6820387_3234.html",
@@ -610,16 +811,6 @@
     "Conflits"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "9271bb917767",
-   "titre": "Nvidia's Jensen Huang returns to Capitol Hill for classified hearing",
-   "lien": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/",
-   "source": "CBS News",
-   "date": "2026-12-10T18:50:21+00:00",
-   "extrait": "The Nvidia executive returned to Capitol Hill on Thursday as lawmakers remain largely dissatisfied with answers about his conduct.",
-   "tags": [],
-   "zone": "usa"
   },
   {
    "id": "beff09ea7cc5",
@@ -922,11 +1113,11 @@
   },
   {
    "id": "6fe2c7435a1b",
-   "titre": "EN DIRECT, présidentielle 2027 : David Lisnard, invité sur France 2, continue de prôner une primaire de la droite et du centre",
+   "titre": "EN DIRECT, présidentielle 2027 : retrouvez l’essentiel de l’interview de David Lisnard sur France 2",
    "lien": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
    "source": "Le Monde",
    "date": "2026-12-10T17:35:22+00:00",
-   "extrait": "Le candidat Nouvelle Energie est l’invité de « L’Heure de vérité ». Il est revenu sur son intention supprimer 400 000 postes de fonctionnaires et la moitié des agences de l’Etat ou des services…",
+   "extrait": "Le candidat Nouvelle Energie était l’invité de « L’Heure de vérité ». Il est revenu sur son intention supprimer 400 000 postes de fonctionnaires et la moitié des agences de l’Etat ou des services…",
    "tags": [],
    "zone": "france"
   },
@@ -1073,6 +1264,18 @@
    "tags": [
     "Justice",
     "Santé"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "29209360491c",
+   "titre": "Aux Pays-Bas, une étude révèle que le nombre de sans-abri est deux fois plus élevé que les chiffres officiels",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/10/aux-pays-bas-une-etude-revele-l-ampleur-sous-estimee-du-sans-abrisme_6820364_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-10T17:00:13+00:00",
+   "extrait": "Entre 77 000 et 86 000 personnes sont sans domicile aux Pays-Bas selon un nouveau décompte. Un choc pour l’un des pays les plus riches de l’Union européenne, dont le gouvernement avait annoncé…",
+   "tags": [
+    "Politique"
    ],
    "zone": "france"
   },
@@ -2257,18 +2460,6 @@
    "zone": "monde"
   },
   {
-   "id": "15ec8545d2a0",
-   "titre": "Suspected AI cyberattacks hit state unemployment websites",
-   "lien": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
-   "source": "CBS News",
-   "date": "2026-12-10T13:45:00+00:00",
-   "extrait": "Maryland officials say a cybersecurity incident that hit the state's unemployment insurance system is widespread, affecting \"multiple states across the country.\"",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "61bc91954d91",
    "titre": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
    "lien": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
@@ -3315,201 +3506,6 @@
     "Politique"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "94cd260273f5",
-   "titre": "Saint-Gobain cède des activités en Europe du nord valorisées plus de 700 millions d’euros",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/10/saint-gobain-cede-des-activites-en-europe-du-nord-valorisees-plus-de-700-millions-d-euros_6820295_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-10T09:15:50+00:00",
-   "extrait": "L’entreprise annonce avoir signé un accord « définitif » en vue de céder ses activités de distribution de matériaux de construction en Norvège, Suède, Estonie et Lettonie à un distributeur…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "853ea63a4bf2",
-   "titre": "EN DIRECT, présidentielle 2027 : après le discours d’Emmanuel Macron sur la défense, retrouvez les dernières informations politiques",
-   "lien": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-emmanuel-macron-prononcera-jeudi-matin-un-discours-strategique-sur-la-defense_6819389_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-10T09:08:25+00:00",
-   "extrait": "Lors de son intervention jeudi matin, le président de la République a évoqué le concept d’une « hyperarmée » boostée à l’IA. Il a par ailleurs appelé les candidats à la présidentielle à ne pas…",
-   "tags": [
-    "Politique",
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "24cb8cbdf042",
-   "titre": "Au Canada, la délicate normalisation des relations avec l’Inde",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/10/au-canada-la-delicate-normalisation-des-relations-avec-l-inde_6820294_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-10T09:05:05+00:00",
-   "extrait": "Deux ans après des expulsions réciproques de hauts diplomates, le Canada et l’Inde espèrent conclure un accord de libre-échange. La visite du premier ministre indien, Narendra Modi, au Canada les 11…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b6309df5b188",
-   "titre": "L’Union européenne trouve un accord pour accélérer la mobilité de ses armées au sein des Vingt-Sept",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/10/l-union-europeenne-trouve-un-accord-pour-accelerer-la-mobilite-de-ses-armees-au-sein-des-vingt-sept_6820293_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-10T09:03:39+00:00",
-   "extrait": "Il est encore indispensable aujourd’hui d’obtenir des autorisations, pays par pays, pour faire transiter des chars ou des camions militaires dans l’Union européenne. Et ces procédures requièrent des…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "bf8191dc83ed",
-   "titre": "Le PSG mis en examen dans l’affaire des « barbouzeries »",
-   "lien": "https://www.lemonde.fr/societe/article/2026/12/10/le-paris-saint-germain-mis-en-examen-dans-l-affaire-des-barbouzeries_6820292_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-10T09:01:54+00:00",
-   "extrait": "Le club de football parisien a été mis en examen, jeudi 3 décembre, notamment pour « trafic d’influence », dans le dossier judiciaire d’espionnage à tiroirs mené par deux juges d’instruction.",
-   "tags": [
-    "Justice",
-    "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "d8065c4287a3",
-   "titre": "\"Il a régalé tout le monde\" : pour le premier concert de ses quinze concerts parisiens, Orelsan enchante son public",
-   "lien": "https://www.franceinfo.fr/culture/musique/orelsan/reportage-il-a-regale-tout-le-monde-pour-le-premier-concert-de-ses-quinze-concerts-parisiens-orelsan-enchante-son-public_8319633.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T08:47:43+00:00",
-   "extrait": "Pour le premier de ses quinze concerts à Bercy, Orelsan a passé plus de deux heures sur scène. Nouvel album, anciens morceaux et invités, il y avait de quoi satisfaire ses fans.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "e51184525f8f",
-   "titre": "\"Je ne regrette rien\" : Michel Bosio s'explique sur sa gifle à Vincent Bolloré et invite le milliardaire à \"porter plainte\"",
-   "lien": "https://www.franceinfo.fr/economie/vincent-bollore/video-je-ne-regrette-rien-michel-bosio-s-explique-sur-sa-gifle-a-vincent-bollore-et-invite-le-milliardaire-a-porter-plainte_8323062.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T08:40:55+00:00",
-   "extrait": "Niant toute préméditation, le consultant ferroviaire affirme avoir attendu le milliardaire breton pour lui \"parler d'un litige dans un dossier ferroviaire en Afrique de l'Ouest. Il justifie son…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "e16baad9b73e",
-   "titre": "EN DIRECT, guerre en Ukraine | Vladimir Poutine réaffirme : « Nous ne planifions pas une attaque en Europe » et dit vouloir « défendre Kaliningrad »",
-   "lien": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-vladimir-poutine-tient-jeudi-sa-traditionnelle-grande-conference-de-fin-d-annee-suivez-les-dernieres-informations_6818765_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-10T08:22:58+00:00",
-   "extrait": "Les Russes se préparent à passer une cinquième période de fêtes en temps de guerre, sans aucun cessez-le-feu en vue. Jeudi matin, le président russe répond à des dizaines de questions de…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "023db5afa75c",
-   "titre": "Des messages antisémites et complotistes repérés par Mediapart sur les comptes Facebook de Jean-Luc Mélenchon, LFI plaide des \"erreurs\" dans la modération",
-   "lien": "https://www.franceinfo.fr/politique/melenchon/des-messages-antisemites-et-complotistes-reperes-par-mediapart-sur-les-comptes-facebook-de-jean-luc-melenchon-lfi-plaide-des-erreurs-dans-la-moderation_8322360.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T08:13:33+00:00",
-   "extrait": "Contacté par le média d'investigation, le parti explique que les membres chargés de la modération des contenus ont pu partager ces posts par erreur, \"en copiant le lien sans volonté de le partager\".",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "445f01f5180c",
-   "titre": "\"Vous êtes les artisans de l'ordre républicain\" : Emmanuel Macron réitère sa \"confiance\" aux forces de police, critiquées après les manifestations",
-   "lien": "https://www.franceinfo.fr/faits-divers/police/vous-etes-les-artisans-de-l-ordre-republicain-emmanuel-macron-reitere-sa-confiance-aux-forces-de-police-critiquees-apres-les-manifestations_8323113.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T08:12:39+00:00",
-   "extrait": "\"Vous avez ma confiance, nourrie de votre formation, de votre déontologie, de votre engagement\", a déclaré le chef de l'Etat à l'occasion de la prise d'armes de la 280e promotion des gardiens de la…",
-   "tags": [
-    "Politique",
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "06b5ebdc3cb1",
-   "titre": "Présidentielle 2027 : les militants écologistes divisés sur le vote de l’alliance avec LFI",
-   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/10/presidentielle-2027-les-militants-ecologistes-divises-sur-le-vote-de-l-alliance-avec-lfi_6820290_6205049.html",
-   "source": "Le Monde",
-   "date": "2026-12-10T08:12:05+00:00",
-   "extrait": "Les adhérents écologistes votent du jeudi 10 décembre au dimanche 13 décembre pour l’accord proposé avec La France Insoumise. Des figures du parti, comme Noël Mamère, Dominique Voynet et Amine…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "90a0c939e19e",
-   "titre": "L'initiative citoyenne \"Un commun accord\" entend \"dépasser 500 000 contributeurs\" avant le 11 décembre",
-   "lien": "https://www.franceinfo.fr/elections/video-l-initiative-citoyenne-un-commun-accord-entend-depasser-500-000-contributeurs-avant-le-11-decembre_8323110.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T08:06:13+00:00",
-   "extrait": "L'initiative rassemble 150 citoyens pour travailler autour de six \"grands dilemmes\" dans la perspective de la présidentielle, explique Jean-Marc Jancovici sur franceinfo.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "e6cb1353c1a5",
-   "titre": "A l’ancienne Fondation Cartier, à Paris, l’exposition « Là où le sol pousse » met scientifiques et artistes le nez dans l’humus",
-   "lien": "https://www.lemonde.fr/culture/article/2026/12/10/a-l-ancienne-fondation-cartier-a-paris-l-exposition-la-ou-le-sol-pousse-met-scientifiques-et-artistes-le-nez-dans-l-humus_6820289_3246.html",
-   "source": "Le Monde",
-   "date": "2026-12-10T08:00:11+00:00",
-   "extrait": "Un projet hors normes réunissant une quinzaine d’installations mêlant images, sons et odeurs, pose un regard poétique et pédagogique sur ce qui nous porte et nous nourrit.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "3843c6e0a130",
-   "titre": "Budget de l'Etat : le RN \"ne s'interdit rien\" si le gouvernement maintient le plafonnement de l'abattement des retraités",
-   "lien": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-s-interdit-rien-si-le-gouvernement-maintient-le-plafonnement-de-l-abattement-des-retraites_8323095.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T07:52:22+00:00",
-   "extrait": "Sur France Inter, la sénatrice du Rassemblement national de Gironde affirme néanmoins que son parti \"va laisser les débats avoir lieu\".",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b78ce8e8907a",
-   "titre": "Feu vert à la création de l'euro numérique en 2029, une alternative européenne à Visa et Mastercard",
-   "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/feu-vert-a-la-creation-de-l-euro-numerique-en-2029-une-alternative-europeenne-a-visa-et-mastercard_8323017.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T07:47:15+00:00",
-   "extrait": "Pour utiliser cette monnaie électronique, il faudra créer un compte dédié au sein d'une banque ou d'un établissement public type bureau de poste, et y transférer de l'argent depuis un autre compte…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "8f9ea334687f",
-   "titre": "\"Je sentais que je ne servais à rien\" : dans les Yvelines, un \"papa club\" réunit des pères pour les aider à trouver leur place",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-je-sentais-que-je-ne-servais-a-rien-dans-les-yvelines-un-papa-club-reunit-des-peres-pour-les-aider-a-trouver-leur-place_8300532.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T07:46:49+00:00",
-   "extrait": "Alors que les hommes ne passent en moyenne que 6 heures par semaine seuls avec leur enfant, contre 23 heures au total pour les mères, dans les Yvelines, un \"papa club\" réunit des pères ou futurs…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "7ae7f83f855f",
-   "titre": "\"Ils ont fait sauter mon compte\" : le compte TikTok qui avait lancé l'appel à manifester le 17 octobre n'est plus accessible depuis la France",
-   "lien": "https://www.franceinfo.fr/internet/reseaux-sociaux/tiktok/ils-ont-fait-sauter-mon-compte-le-compte-tiktok-qui-avait-lance-l-appel-a-manifester-le-17-octobre-n-est-plus-accessible-depuis-la-france_8323041.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-10T07:41:44+00:00",
-   "extrait": "Alertée par les autorités, la plateforme empêche désormais l'accès au compte TikTok de \"V2\", d'où était parti l'appel à la mobilisation de la jeunesse le 17 octobre. Il prône désormais une journée…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-10T22:05:40+00:00",
+ "maj": "2026-12-10T23:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "1b4ba6ffeb55",
+   "titre": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T22:37:40+00:00",
+   "extrait": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "5e68968e1c4f",
    "titre": "New TurnTag ICS malware changed settings in attacks on water utilities",
@@ -3415,15 +3426,6 @@
     "IA",
     "Outil"
    ]
-  },
-  {
-   "id": "526667292128",
-   "titre": "FBI warns of scammers impersonating European venture capitalists",
-   "lien": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02T10:16:28+00:00",
-   "extrait": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
-   "tags": []
   }
  ]
 }
