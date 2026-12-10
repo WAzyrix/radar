@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-10T21:05:38+00:00",
+ "maj": "2026-12-10T22:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "5e68968e1c4f",
+   "titre": "New TurnTag ICS malware changed settings in attacks on water utilities",
+   "lien": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T21:38:10+00:00",
+   "extrait": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and…",
+   "tags": [
+    "Malware"
+   ]
+  },
   {
    "id": "df5ee73f28a9",
    "titre": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
@@ -3412,15 +3423,6 @@
    "source": "BleepingComputer",
    "date": "2026-12-02T10:16:28+00:00",
    "extrait": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
-   "tags": []
-  },
-  {
-   "id": "69dd3bd08770",
-   "titre": "Comix.to va-t-il survivre ? C'est à Cloudflare d'en décider",
-   "lien": "https://korben.info/webtoon-comix-cloudflare-dmca.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-02T09:32:00+00:00",
-   "extrait": "WEBTOON a obtenu une assignation DMCA qui donne à Cloudflare jusqu'au 14 décembre pour identifier les opérateurs de 138 sites de scans, Comix.to en tête et des sites francophones dedans. Ce qu'il…",
    "tags": []
   }
  ]
