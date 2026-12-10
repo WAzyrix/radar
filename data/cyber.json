@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-10T10:05:42+00:00",
+ "maj": "2026-12-10T11:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,29 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "6decf2022111",
+   "titre": "Microsoft fixes printing issues triggered by security updates",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T10:52:26+00:00",
+   "extrait": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+   "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "b34b75b8181d",
+   "titre": "Trojan Simulator - Pour revivre les heures de gloire de SubSeven, BackOrifice et NetBus",
+   "lien": "https://korben.info/trojan-simulator-subseven-netbus-navigateur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-10T09:51:50+00:00",
+   "extrait": "Trojan Simulator reconstitue SubSeven 2.2 et NetBus 1.70 sur un bureau Windows XP simulé dans le navigateur : on fabrique le serveur, on le lance côté victime, puis on s'y connecte côté pirate, sans…",
+   "tags": [
+    "Malware",
+    "Windows"
+   ]
+  },
+  {
    "id": "c7bf1a67ef6e",
    "titre": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
    "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
@@ -32,6 +55,17 @@
    "extrait": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
    "tags": [
     "Faille"
+   ]
+  },
+  {
+   "id": "773f05d8d1f5",
+   "titre": "Jouez à Call of Duty: Black Ops II en 60 fps sur Mac Silicon",
+   "lien": "https://korben.info/bo2-mac-black-ops-2-apple-silicon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-10T09:34:07+00:00",
+   "extrait": "bo2-mac traduit à l'avance les trois exécutables Windows de Black Ops II en code ARM64, avec un rendu Metal, et la campagne, Zombies et le multi contre des bots tournent le plus souvent entre 50 et…",
+   "tags": [
+    "Windows"
    ]
   },
   {
@@ -3395,39 +3429,6 @@
     "IA",
     "Outil",
     "Windows"
-   ]
-  },
-  {
-   "id": "bb161343e765",
-   "titre": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T11:56:28+00:00",
-   "extrait": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "ed5681c5ccc0",
-   "titre": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-   "lien": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T11:33:30+00:00",
-   "extrait": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security…",
-   "tags": []
-  },
-  {
-   "id": "29001f8b8f49",
-   "titre": "CISA warns of hackers using AI tools to target federal agencies",
-   "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T10:47:28+00:00",
-   "extrait": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
-   "tags": [
-    "Fuite de données",
-    "IA",
-    "Outil"
    ]
   }
  ]
