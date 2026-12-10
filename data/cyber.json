@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-10T16:05:41+00:00",
+ "maj": "2026-12-10T17:15:23+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,31 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "2ed658a90509",
+   "titre": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T17:14:11+00:00",
+   "extrait": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "7e2d51d3e332",
+   "titre": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+   "lien": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T16:23:21+00:00",
+   "extrait": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user…",
+   "tags": [
+    "Faille",
+    "Linux"
+   ]
+  },
   {
    "id": "fc8150cb31ac",
    "titre": "Nestlé confirms cyberattack impacting customer, partner data",
@@ -3390,28 +3415,6 @@
    "source": "CERT-FR",
    "date": "2026-12-02T00:00:00+00:00",
    "extrait": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "20603299a3b1",
-   "titre": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
-   "source": "CERT-FR",
-   "date": "2026-12-02T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "4c85798986f0",
-   "titre": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
-   "source": "CERT-FR",
-   "date": "2026-12-02T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la…",
    "tags": [
     "Faille"
    ]
