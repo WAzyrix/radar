@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-09T23:05:40+00:00",
+ "maj": "2026-12-10T00:05:43+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,17 +22,253 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "ed226fb3238c",
+   "titre": "House passes bill to avoid shutdown as broader Senate deal stalls",
+   "lien": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
+   "source": "CBS News",
+   "date": "2026-12-10T00:02:49+00:00",
+   "extrait": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f5dea95d369b",
+   "titre": "Wilmington library pushes back on Biden Presidential Center plan",
+   "lien": "https://www.cbsnews.com/news/wilmington-institute-free-library-biden-center-pushback/",
+   "source": "CBS News",
+   "date": "2026-12-10T00:02:10+00:00",
+   "extrait": "The Wilmington Institute Free Library says it has not agreed to vacate its historic building, one day after Mayor John Carney announced that the site had been chosen for former President Joe Biden's…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "56053dbbfd21",
+   "titre": "Fed signals more interest rate increases coming after hiking rates by 0.25% over Trump's objections",
+   "lien": "https://www.cbsnews.com/video/fed-signals-more-interest-rate-increases-coming-after-hiking-rates-by-025-over-trumps-objections/",
+   "source": "CBS News",
+   "date": "2026-12-09T23:55:24+00:00",
+   "extrait": "The Federal Reserve on Wednesday decided to increase interest rates by 0.25% in the face of ongoing inflation. CBS News' Kelly O'Grady and Nancy Cordes have more.",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f205715c390c",
+   "titre": "Budget 2027 : le Sénat adopte le projet de loi de finances, sur lequel le Premier ministre devrait avoir recours au 49.3 à l'Assemblée",
+   "lien": "https://www.franceinfo.fr/economie/budget/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-sur-lequel-le-premier-ministre-devrait-avoir-recours-au-49-3-a-l-assemblee_8322426.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-09T23:51:28+00:00",
+   "extrait": "Sébastien Lecornu devrait engager la responsabilité de son gouvernement, vendredi, pour faire adopter le projet de budget de l'Etat par les députés, à condition de résister à deux premières motions…",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "a0b29d4ccef5",
+   "titre": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+   "lien": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+   "source": "NPR",
+   "date": "2026-12-09T23:47:39+00:00",
+   "extrait": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "a592e52722c5",
+   "titre": "Historian reacts to Trump's threats to pull forces from Europe and Asia if government shuts down",
+   "lien": "https://www.cbsnews.com/video/historian-reacts-to-trumps-threats-to-withdraw-forces-from-europe-and-asia-if-government-shuts-down/",
+   "source": "CBS News",
+   "date": "2026-12-09T23:45:05+00:00",
+   "extrait": "Historian Catherine Grace Katz, author of \"The Daughters of Yalta: The Churchills, Roosevelts, and Harrimans\", joins \"The Takeout\" to discuss President Trump's threat to halt aid for Ukraine and…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "c17f6f91aba4",
+   "titre": "Ex-NBA player Malik Beasley pleads guilty in gambling scheme",
+   "lien": "https://www.cbsnews.com/news/ex-nba-star-malik-beasley-pleads-guilty-gambling-scheme/",
+   "source": "CBS News",
+   "date": "2026-12-09T23:42:24+00:00",
+   "extrait": "He is one of the latest big names caught up in a sweeping federal gambling investigation that has netted more than three dozen arrests.",
+   "tags": [
+    "Justice",
+    "Sport"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f5001bfd0014",
+   "titre": "Le président colombien dénonce un attentat meurtrier contre son hélicoptère",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261209-le-pr%C3%A9sident-colombien-d%C3%A9nonce-un-attentat-meurtrier-contre-son-h%C3%A9licopt%C3%A8re",
+   "source": "France 24",
+   "date": "2026-12-09T23:37:39+00:00",
+   "extrait": "Un drone s'est abattu sur une maison près de la zone d'atterrissage de l'hélicoptère du président colombien, mercredi près de la frontière avec l'Équateur, où sévissent plusieurs groupes armés…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "ab798ec65106",
+   "titre": "La Fed relève ses taux pour contrer l’inflation, Donald Trump dénonce une volonté de « tuer l’économie » américaine",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/10/la-fed-releve-ses-taux-pour-contrer-l-inflation-donald-trump-denonce-une-volonte-de-tuer-l-economie-americaine_6819857_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-09T23:36:24+00:00",
+   "extrait": "Malgré les pressions du président des Etats-Unis, la Réserve fédérale a augmenté ses taux directeurs d’un quart de point, mercredi, et précisé que d’autres hausses risquaient d’intervenir en 2027…",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "e0ff9765fe39",
+   "titre": "Budget 2027 : après le RN, les députés LR pressent Sébastien Lecornu de reculer sur l'abattement fiscal des retraités",
+   "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-09T23:35:52+00:00",
+   "extrait": "Le gouvernement a renoncé mardi à ne plus indexer sur l'inflation les deux tiers des pensions, mais entend en contrepartie retenir le plafond de 1 000 euros voté par les sénateurs.",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "73442f469be2",
+   "titre": "Republican pushes to ban lawmakers, presidents from buying stocks",
+   "lien": "https://www.cbsnews.com/news/pete-ricketts-senate-stock-ban-bill/",
+   "source": "CBS News",
+   "date": "2026-12-09T23:33:44+00:00",
+   "extrait": "The bill, titled the Stopping Insider Trading Act, is the latest measure that seeks to restrict top government officials and their families from profiting off insider information.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "008c0f70f15e",
+   "titre": "Présidentielle 2027 : les dates de l'élection seront fixées \"au plus tard\" fin janvier ou début février, annonce le ministre de l'Intérieur",
+   "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-09T23:27:01+00:00",
+   "extrait": "Alors que la présidentielle devait être organisée les 18 avril et 2 mai prochains, Emmanuel Macron a chargé Laurent Nuñez de rouvrir les discussions sur ce calendrier qui fait toujours débat au sein…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "2f5033ee0151",
+   "titre": "Le groupe TF1 lance un projet d'acquisition de M6, quatre ans après une première tentative avortée de rapprochement",
+   "lien": "https://www.franceinfo.fr/economie/medias/le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-quatre-ans-apres-une-premiere-tentative-avortee-de-rapprochement_8322423.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-09T23:25:56+00:00",
+   "extrait": "En juin 2026, le PDG de TF1 avait fait renaître les spéculations en affirmant sur France Inter que son groupe était toujours intéressé par son concurrent.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "5e547440bbc3",
+   "titre": "Le groupe TF1 ouvre des négociations exclusives pour racheter M6, quatre ans après une première tentative de rapprochement avortée",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-tf1-ouvre-des-negociations-exclusives-pour-racheter-m6-quatre-ans-apres-une-premiere-tentative-de-rapprochement-avortee_6819856_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-09T23:24:55+00:00",
+   "extrait": "Le projet d’acquisition vise à créer un géant français du streaming gratuit d’ici à 2028. « Il n’existe aucune certitude quant à la réalisation d’une opération, ni quant à ses conditions », prévient…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "87a5e4c826c7",
+   "titre": "Peut-on tout faire en temps de guerre ?",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261209-peut-on-tout-faire-en-temps-de-guerre",
+   "source": "France 24",
+   "date": "2026-12-09T23:23:24+00:00",
+   "extrait": "Demain, nous célébrons le 78e anniversaire de la Déclaration universelle des droits de l’homme. Ce texte, adopté au lendemain de la Seconde Guerre mondiale, proclame notamment le droit à la vie, à…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "e7e32eceb80e",
+   "titre": "Sen. Mitch McConnell speaks on Senate floor for first time since hospitalization",
+   "lien": "https://www.cbsnews.com/video/sen-mitch-mcconnell-speaks-on-the-senate-floor-for-first-time-since-hospitalization/",
+   "source": "CBS News",
+   "date": "2026-12-09T23:18:45+00:00",
+   "extrait": "Kentucky Republican Sen. Mitch McConnell spoke on the Senate floor Wednesday for the first time since he was hospitalized over the summer. Meanwhile, the House on Wednesday passed a short-term…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "b607fe44264c",
+   "titre": "Ligue des champions : Mbappé envoie le Real Madrid en huitièmes, Lille et Lens restent en vie",
+   "lien": "https://www.france24.com/fr/sports/20261209-ligue-des-champions-kylian-mbappe-real-madrid-lille-lens",
+   "source": "France 24",
+   "date": "2026-12-09T23:18:02+00:00",
+   "extrait": "Le Français Kylian Mbappé a permis mercredi au Real Madrid, leader avec 18 points, d'être assuré d'une qualification directe pour les huitièmes de finale de la Ligue des champions. Dans les autres…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
    "id": "98ad6bf70ec4",
    "titre": "House passes bill to limit stock trading by presidents, lawmakers",
    "lien": "https://www.cbsnews.com/news/house-passes-limits-stock-purchases/",
    "source": "CBS News",
-   "date": "2026-12-09T23:00:59+00:00",
+   "date": "2026-12-09T23:11:22+00:00",
    "extrait": "The House on Wednesday passed expanded stock trading limits aimed at preventing lawmakers, presidents, vice presidents and Supreme Court justices from profiting off of their positions.",
    "tags": [
     "Politique",
     "Justice"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "d536ad5c2fc5",
+   "titre": "\"Elle était la conscience d'un siècle\" : après la mort de Ginette Kolinka, le monde politique et associatif salue une \"infatigable passeuse de mémoire\"",
+   "lien": "https://www.franceinfo.fr/societe/antisemitisme/elle-etait-la-conscience-d-un-siecle-apres-la-mort-de-ginette-kolinka-le-monde-politique-et-associatif-salue-une-infatigable-passeuse-de-memoire_8322405.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-09T23:07:12+00:00",
+   "extrait": "Rescapée des camps de la mort, Ginette Kolinka était devenue l'une des grandes figures de la transmission de la mémoire de la Shoah en France et de la lutte contre l'antisémitisme.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "563366665e96",
+   "titre": "Is The Netanyahu Era Over?",
+   "lien": "https://www.cbsnews.com/video/is-netanyahu-era-over/",
+   "source": "CBS News",
+   "date": "2026-12-09T23:05:06+00:00",
+   "extrait": "Gadi Eisenkot is set to become Israel's 15th prime minister, ending Benjamin Netanyahu's tenure as the country's longest serving leader. Eisenkot's fragile coalition relies on the support of parties…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "c5d0a72d09f0",
+   "titre": "Ginette Kolinka : de rescapée de la Shoah à passeuse de mémoire",
+   "lien": "https://www.franceinfo.fr/societe/seconde-guerre-mondiale/ginette-kolinka-de-rescapee-de-la-shoah-a-passeuse-de-memoire_8322414.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-09T23:01:36+00:00",
+   "extrait": "Elle est morte à 101 ans, a annoncé sa famille mercredi 9 décembre. La centenaire était devenue une témoin de la mémoire de la Shoah, accompagnant de nombreux groupes, notamment scolaires, à…",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "de97da11b018",
@@ -48,7 +284,7 @@
   },
   {
    "id": "a31eb5257674",
-   "titre": "Rubio calls Zelenskyy \"ungrateful\" for comments about White House",
+   "titre": "Rubio calls Zelenskyy \"ungrateful\" after Trump admin. comments",
    "lien": "https://www.cbsnews.com/news/rubio-zelenskyy-ungrateful-trump-ukraine-russia/",
    "source": "CBS News",
    "date": "2026-12-09T22:48:00+00:00",
@@ -64,7 +300,7 @@
    "titre": "Ligue des champions : les résumés des victoires du RC Lens et de Lille qui se relancent pour la suite de la compétition",
    "lien": "https://www.lemonde.fr/sport/article/2026/12/09/ligue-des-champions-les-resumes-des-victoires-du-rc-lens-et-de-lille-qui-se-relancent-pour-la-suite-de-la-competition_6819854_3242.html",
    "source": "Le Monde",
-   "date": "2026-12-09T22:45:48+00:00",
+   "date": "2026-12-09T22:45:44+00:00",
    "extrait": "Grâce à leurs victoires contre Bodo Glimt (4-0) et Stuttgart (1-0), mercredi, les Lensois et les Lillois ont repris espoir en Ligue des champions. Ils devront réaliser un sans-faute en janvier pour…",
    "tags": [],
    "zone": "france"
@@ -105,6 +341,19 @@
     "Politique"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "0fc46fc9d2cb",
+   "titre": "Carney appelle à la création d'un \"conseil international de stabilité technologique\"",
+   "lien": "https://www.france24.com/fr/info-en-continu/20261209-carney-appelle-%C3%A0-la-cr%C3%A9ation-d-un-conseil-international-de-stabilit%C3%A9-technologique",
+   "source": "France 24",
+   "date": "2026-12-09T22:35:42+00:00",
+   "extrait": "Le Premier ministre canadien Mark Carney a appelé mercredi à la création d'un \"conseil international de stabilité technologique\" dans un contexte de risques croissants posés par le développement de…",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "monde"
   },
   {
    "id": "410e135b74b8",
@@ -223,18 +472,6 @@
     "Politique"
    ],
    "zone": "france"
-  },
-  {
-   "id": "f5dea95d369b",
-   "titre": "Wilmington library pushes back on Biden Presidential Center plan",
-   "lien": "https://www.cbsnews.com/news/wilmington-institute-free-library-biden-center-pushback/",
-   "source": "CBS News",
-   "date": "2026-12-09T21:47:51+00:00",
-   "extrait": "The Wilmington Institute Free Library says it has not agreed to vacate its historic building, one day after Mayor John Carney announced that the site had been chosen for former President Joe Biden's…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
   },
   {
    "id": "125b5318b833",
@@ -415,18 +652,6 @@
     "Justice"
    ],
    "zone": "france"
-  },
-  {
-   "id": "ed226fb3238c",
-   "titre": "House passes narrow short-term funding bill to avoid shutdown",
-   "lien": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
-   "source": "CBS News",
-   "date": "2026-12-09T20:24:00+00:00",
-   "extrait": "The Senate is pursuing a broader package ahead of the Friday shutdown deadline.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
   },
   {
    "id": "304eb406c8b0",
@@ -673,19 +898,6 @@
     "Politique"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "e0ff9765fe39",
-   "titre": "Budget 2027 : le Sénat adopte le projet de loi de finances, sur lequel le Premier ministre devrait avoir recours au 49.3 à l'Assemblée",
-   "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-09T18:55:57+00:00",
-   "extrait": "Sébastien Lecornu devrait engager la responsabilité de son gouvernement, vendredi, pour faire adopter le projet de budget de l'Etat par les députés, à condition de résister à deux premières motions…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
   },
   {
    "id": "bcb904e34440",
@@ -952,6 +1164,18 @@
     "Justice"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "232ee7783be6",
+   "titre": "\"Il faut aussi que les retraites reflètent l’évolution des salaires\" : faut-il desindexer les retraites au nom du \"contrat entre les générations\" ?",
+   "lien": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/il-faut-aussi-que-les-retraites-refletent-l-evolution-des-salaires-faut-il-desindexer-les-retraites-au-nom-du-contrat-entre-les-generations_8298555.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-09T17:46:05+00:00",
+   "extrait": "Sylvain Catherine, économiste et professeur de finance à la Wharton School (Université de Pennsylvanie) répondait aux questions de franceinfo.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "france"
   },
   {
    "id": "29febdccd88c",
@@ -1703,18 +1927,6 @@
     "Justice"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "008c0f70f15e",
-   "titre": "Présidentielle 2027 : les dates de l'élection seront fixées \"au plus tard\" fin janvier ou début février, annonce le ministre de l'Intérieur",
-   "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-l-ecologiste-marine-tondelier-se-dit-fiere-de-l-alliance-avec-lfi_8321136.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-09T15:17:21+00:00",
-   "extrait": "Alors que la présidentielle devait être organisée les 18 avril et 2 mai prochains, Emmanuel Macron a chargé Laurent Nuñez de rouvrir les discussions sur ce calendrier qui fait toujours débat au sein…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
   },
   {
    "id": "b0be7ac4a3c6",
@@ -2511,18 +2723,6 @@
    "zone": "france"
   },
   {
-   "id": "73442f469be2",
-   "titre": "Republican pushes to ban lawmakers, presidents from buying stocks",
-   "lien": "https://www.cbsnews.com/news/pete-ricketts-senate-stock-ban-bill/",
-   "source": "CBS News",
-   "date": "2026-12-09T13:00:00+00:00",
-   "extrait": "The bill, titled the Stopping Insider Trading Act, is the latest measure that seeks to restrict top government officials and their families from profiting off insider information.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "14eed03f454b",
    "titre": "Hacks on water facilities more widespread than previously thought, new research finds",
    "lien": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
@@ -3246,199 +3446,6 @@
    "tags": [
     "Politique"
    ],
-   "zone": "france"
-  },
-  {
-   "id": "22c7cae41a11",
-   "titre": "Le Parlement israélien se réunira jeudi pour un vote de confiance sur la formation d'un gouvernement par Gadi Eisenkot",
-   "lien": "https://www.franceinfo.fr/monde/israel/le-parlement-israelien-se-reunira-jeudi-pour-un-vote-de-confiance-sur-la-formation-d-un-gouvernement-par-gadi-eisenkot_8321316.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-09T09:44:16+00:00",
-   "extrait": "L'ancien chef d'état-major de l'armée israélienne veut mettre en place un \"gouvernement d'urgence\" minoritaire pour remplacer celui du Premier ministre sortant, Benyamin Nétanyahou.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b7c54577984e",
-   "titre": "Spotify supprime 400 postes, et envisage d’autres réductions d’effectifs en 2027",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/09/spotify-supprime-400-postes-et-envisage-d-autres-reductions-d-effectifs-en-2027_6819766_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-09T09:43:46+00:00",
-   "extrait": "L’entreprise n’a pas précisé où les postes seraient supprimés, mais elle a fait savoir qu’elle prévoyait de fermer ses activités aux Pays-Bas et de réduire ses effectifs en Allemagne.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "68f9088553da",
-   "titre": "Intelligence artificielle : la grande peur des banques",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261209-intelligence-artificielle-la-grande-peur-des-banques",
-   "source": "France 24",
-   "date": "2026-12-09T09:34:30+00:00",
-   "extrait": "Les progrès fulgurants de l'intelligence artificielle pourraient fragiliser les systèmes cryptographiques qui sécurisent nos transactions bancaires, nos communications et nos données personnelles…",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "cbc6a0530bfb",
-   "titre": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-   "lien": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-09T09:31:05+00:00",
-   "extrait": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "db24b6408379",
-   "titre": "Sargasses, eau, chlordécone et narcotrafic... Emmanuel Macron entamera vendredi un déplacement de trois jours dans les Antilles",
-   "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/sargasses-eau-chlordecone-et-narcotrafic-emmanuel-macron-entamera-vendredi-un-deplacement-de-trois-jours-dans-les-antilles_8321289.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-09T09:30:27+00:00",
-   "extrait": "Le chef de l'Etat se rendra en Martinique, en Guadeloupe et à Saint-Martin avant d'assister dès lundi au sommet du G20 à Miami, aux Etats-Unis.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "02982b676028",
-   "titre": "\"Vous faites une crise d'angoisse ?\" : la mort de Morgane malgré son appel au Samu soulève à nouveau la question de la prise en charge médicale des femmes",
-   "lien": "https://www.franceinfo.fr/sante/vous-faites-une-crise-d-angoisse-la-mort-de-morgane-malgre-son-appel-au-samu-souleve-a-nouveau-la-question-de-la-prise-en-charge-medicale-des-femmes_8319720.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-09T09:27:28+00:00",
-   "extrait": "L'étudiante de 28 ans a succombé à une embolie pulmonaire, malgré son coup de fil au 15. Le parquet de Grenoble, qui a rouvert une enquête, a ordonné une expertise pour déterminer si la jeune femme…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "706e7fa523a6",
-   "titre": "Liban : des partisans du Hezbollah bloquent brièvement des routes à Beyrouth pour protester contre les autorités",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/09/liban-des-partisans-du-hezbollah-bloquent-de-grands-axes-pour-protester-contre-les-autorites_6819764_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-09T09:27:28+00:00",
-   "extrait": "C’est la première fois que le groupe procède à des blocages d’une telle ampleur depuis le début de la confrontation avec les autorités qui veulent le désarmer.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "b8bb5f9c315a",
-   "titre": "La Corée du Nord a tiré plusieurs missiles balistiques en direction de la mer du Japon, selon l’armée sud-coréenne",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/09/la-coree-du-nord-a-tire-plusieurs-missiles-balistiques-en-direction-de-la-mer-du-japon-selon-l-armee-sud-coreenne_6819763_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-09T09:23:44+00:00",
-   "extrait": "Ces tirs interviennent alors que le dirigeant nord-coréen, Kim Jong-un, est rentré vendredi d’une visite d’Etat en Chine. Pyongyang a inscrit dans la loi son statut d’Etat doté de l’arme nucléaire…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "97805788e372",
-   "titre": "Avec son livre, Edouard Philippe veut relancer sa campagne et prône un \"discours de vérité\"",
-   "lien": "https://www.franceinfo.fr/politique/edouard-philippe/avec-son-livre-edouard-philippe-veut-relancer-sa-campagne-et-prone-un-discours-de-verite_8321310.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-09T09:14:25+00:00",
-   "extrait": "En presque 200 pages, le candidat à l'élection présidentielle dresse un bilan sévère de l'état de la France. Il espère ainsi remobiliser ses soutiens alors que sa campagne patine.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b1f1fd828e53",
-   "titre": "Nucléaire : un EPR peut en cacher un autre ?",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-nucl%C3%A9aire-un-epr-peut-en-cacher-un-autre",
-   "source": "France 24",
-   "date": "2026-12-09T09:13:35+00:00",
-   "extrait": "Dans sa chronique hebdomadaire, la rédaction de Reporterre revient sur les annonces de création de huit nouveaux réacteurs nucléaires en France, et les craintes qu'elles suscitent sur…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "a2a8f02ea775",
-   "titre": "Le diptyque sur le général de Gaulle, plus grosse production française de l'année, va sortir en Chine",
-   "lien": "https://www.franceinfo.fr/culture/cinema/le-diptyque-sur-le-general-de-gaulle-plus-grosse-production-francaise-de-l-annee-va-sortir-en-chine_8321298.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-09T09:13:05+00:00",
-   "extrait": "\"Ce sera l'occasion pour le ministre de pouvoir rappeler les liens historiques qui unissent la France et la Chine\", a déclaré le Quai d'Orsay.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "6fcce72a923b",
-   "titre": "\"Une grande satisfaction\" et \"une nouvelle historique\", réagissent les élus des communes désignées pour accueillir les nouveaux EPR",
-   "lien": "https://www.franceinfo.fr/environnement/energie/nucleaire/une-grande-satisfaction-et-une-nouvelle-historique-reagissent-les-elus-des-communes-designees-pour-accueillir-les-nouveaux-epr_8321319.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-09T09:04:04+00:00",
-   "extrait": "Emmanuel Macron a donné mardi le coup d'envoi d'un programme nucléaire d'ampleur pour la France avec jusqu'à 20 réacteurs de nouvelle génération.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "d7e67db9bb88",
-   "titre": "Les emballages en plastique à usage unique sont aujourd’hui « beaucoup plus nombreux » qu’au début des deux mandats d’Emmanuel Macron, dénoncent des ONG",
-   "lien": "https://www.lemonde.fr/planete/article/2026/12/09/les-emballages-en-plastique-a-usage-unique-sont-aujourd-hui-beaucoup-plus-nombreux-qu-au-debut-des-deux-mandats-d-emmanuel-macron-denoncent-des-ong_6819762_3244.html",
-   "source": "Le Monde",
-   "date": "2026-12-09T09:02:43+00:00",
-   "extrait": "Trois associations de défense de l’environnement estiment que le poids total de ce type d’emballage a augmenté de 4 % entre 2018 et 2025.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "8605cd7235c2",
-   "titre": "Royaume-Uni : un citoyen irano-britannique accusé d'espionnage au profit de Téhéran",
-   "lien": "https://www.france24.com/fr/europe/20261209-royaume-uni-citoyen-irano-britannique-accus%C3%A9-espionnage-profit-t%C3%A9h%C3%A9ran",
-   "source": "France 24",
-   "date": "2026-12-09T09:00:44+00:00",
-   "extrait": "Un homme possédant la double nationalité iranienne et britannique et résidant au Royaume-Uni a été inculpé d'espionnage au profit de l'Iran. Il est soupçonné d'avoir surveillé des employés du…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "b7acb842fce6",
-   "titre": "Après le « boom » de l’IA vient la « bulle » : retour sur une métaphore financière qui annonce le pire",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/09/apres-le-boom-de-l-ia-vient-la-bulle-retour-sur-une-metaphore-financiere-qui-annonce-le-pire_6819759_3232.html",
-   "source": "Le Monde",
-   "date": "2026-12-09T09:00:11+00:00",
-   "extrait": "Si le monde économique s’inquiète d’une crise imminente liée à l’intelligence artificielle, l’image de la sphère gonflée d’air pour qualifier des actifs fragiles suscitant l’emballement est apparue…",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "e90b69652203",
-   "titre": "En Italie, le rapprochement entre Marine Le Pen et Georgia Meloni suscite un malaise au sein de la coalition gouvernementale",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/09/en-italie-le-rapprochement-entre-marine-le-pen-et-georgia-meloni-suscite-un-malaise-au-sein-de-la-coalition-gouvernementale_6819760_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-09T09:00:08+00:00",
-   "extrait": "Les convergences entre les deux dirigeantes d’extrême droite autour de la question de l’Union européenne inquiètent Antonio Tajani, chef de file de Forza Italia, qui a pris ses distances.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "60c572b49bc8",
-   "titre": "Présidentielle 2027 : de la suppression du droit du sol aux plans de régularisation, l’immigration s’impose comme un marqueur politique essentiel",
-   "lien": "https://www.lemonde.fr/societe/article/2026/12/09/presidentielle-2027-de-la-suppression-du-droit-du-sol-aux-plans-de-regularisation-l-immigration-s-impose-comme-un-marqueur-politique-essentiel_6819761_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-09T09:00:08+00:00",
-   "extrait": "L’association d’aide à l’inclusion des personnes exilées Singa, dirigée par l’ancien socialiste Benoît Hamon, a interrogé les candidats à la présidentielle pour connaître leurs programmes sur…",
-   "tags": [],
    "zone": "france"
   }
  ]
