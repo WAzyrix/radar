@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-10T09:05:41+00:00",
+ "maj": "2026-12-10T10:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,39 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "c7bf1a67ef6e",
+   "titre": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T09:44:22+00:00",
+   "extrait": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "2c2bbd21a403",
+   "titre": "Claude Explore - Réservez vite votre pseudo !",
+   "lien": "https://korben.info/claude-profils-publics-explore-artefacts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-10T09:18:37+00:00",
+   "extrait": "Claude ouvre Explore, une vitrine d'artefacts dont on fait sa propre version sans coder, et des profils publics claude.ai/u/pseudo pour exposer jusqu'à 100 de ses créations. D'après Anthropic, c'est…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "1a055b32b537",
+   "titre": "ibou - Le moteur de recherche français est enfin ouvert !",
+   "lien": "https://korben.info/ibou-moteur-recherche-ouvert-test.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-10T09:09:20+00:00",
+   "extrait": "Le moteur de recherche français ibou est ouvert à tous depuis le 7 décembre. Je l'ai essayé : synthèse IA sourcée qu'on peut couper, filtres par date, mais surtout francophone et sans images pour…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
    "id": "f42e019d3dca",
    "titre": "Microsoft confirms Bluetooth issues after December Windows updates",
    "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
@@ -33,6 +66,15 @@
    "tags": [
     "Windows"
    ]
+  },
+  {
+   "id": "47ab38d3f62f",
+   "titre": "Un étudiant remet le GPS des vieilles voitures à la page",
+   "lien": "https://korben.info/novatlas-gps-volvo-carte-2026.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-10T08:30:36+00:00",
+   "extrait": "NovAtlas, c'est une carte 2026 tirée d'OpenStreetMap et de la Base Adresse Nationale pour le GPS à DVD des Volvo de 2001 à 2009. Les mesures de son auteur, faites contre le disque Volvo de 2005…",
+   "tags": []
   },
   {
    "id": "081b0cf5ae6e",
@@ -3386,53 +3428,6 @@
     "Fuite de données",
     "IA",
     "Outil"
-   ]
-  },
-  {
-   "id": "2f2c25cf8928",
-   "titre": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-   "lien": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T10:23:27+00:00",
-   "extrait": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In…",
-   "tags": [
-    "Fuite de données",
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "037e039d49ca",
-   "titre": "Chiens-robots - La Chine passe leur export sous licence",
-   "lien": "https://korben.info/chine-export-robotique-actionneurs.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-01T09:49:22+00:00",
-   "extrait": "Dès le 29 décembre, exporter un robot à pattes chinois demandera une licence s'il franchit un seul de sept seuils. Les humanoïdes bipèdes échappent à la liste côté matériel, pas leurs logiciels, et…",
-   "tags": [
-    "Outil"
-   ]
-  },
-  {
-   "id": "73a48b4594df",
-   "titre": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-   "lien": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-   "source": "The Hacker News",
-   "date": "2026-12-01T09:37:01+00:00",
-   "extrait": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by…",
-   "tags": [
-    "Malware",
-    "Windows"
-   ]
-  },
-  {
-   "id": "1d22f7bd4aef",
-   "titre": "L'application Korben officielle débarque sur iPhone, iPad et Android",
-   "lien": "https://korben.info/application-korben-ios-android.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-01T09:30:00+00:00",
-   "extrait": "L'application officielle Korben est disponible gratuitement sur iPhone, iPad et Android : lecture hors ligne, recherche dans les archives, lecture audio, alertes par catégorie et widgets.",
-   "tags": [
-    "Mobile"
    ]
   }
  ]
