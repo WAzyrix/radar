@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-10T12:05:40+00:00",
+ "maj": "2026-12-10T13:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "6f35db08a1d7",
+   "titre": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+   "lien": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T12:15:11+00:00",
+   "extrait": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "11f6e9ca51d7",
    "titre": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
@@ -3417,17 +3428,6 @@
    "extrait": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity…",
    "tags": [
     "IA"
-   ]
-  },
-  {
-   "id": "61209818faef",
-   "titre": "Japan's largest power company JERA hacked, operations unaffected",
-   "lien": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01T14:18:36+00:00",
-   "extrait": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
