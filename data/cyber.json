@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-10T08:05:38+00:00",
+ "maj": "2026-12-10T09:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "f42e019d3dca",
+   "titre": "Microsoft confirms Bluetooth issues after December Windows updates",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T08:40:20+00:00",
+   "extrait": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+   "tags": [
+    "Windows"
+   ]
+  },
   {
    "id": "081b0cf5ae6e",
    "titre": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
@@ -3422,18 +3433,6 @@
    "extrait": "L'application officielle Korben est disponible gratuitement sur iPhone, iPad et Android : lecture hors ligne, recherche dans les archives, lecture audio, alertes par catégorie et widgets.",
    "tags": [
     "Mobile"
-   ]
-  },
-  {
-   "id": "73b76a95c20d",
-   "titre": "Fuite de Portal 2 - Le blob d'Episode Three refait surface",
-   "lien": "https://korben.info/portal-2-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-01T08:49:31+00:00",
-   "extrait": "Le code source de Portal 2 a fuité sur GitHub avec un dossier « ep3 » et un PNJ blob. Sauf que ce blob conçu pour Half-Life 2 Episode Three, on le connaît déjà, et Portal 2 en a recyclé le code. Ce…",
-   "tags": [
-    "Fuite de données",
-    "Outil"
    ]
   }
  ]
