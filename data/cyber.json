@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-11T18:05:41+00:00",
+ "maj": "2026-12-11T19:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "3e6a960f865f",
+   "titre": "Czech government shuts down IT systems to contain cyberattack",
+   "lien": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T18:20:25+00:00",
+   "extrait": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+   "tags": []
+  },
   {
    "id": "77674185e21a",
    "titre": "Unpatched critical orjson Python library flaws allow code execution",
@@ -3418,20 +3427,6 @@
    "extrait": "HakiOS fait démarrer iOS sur des smartphones Android à puce Snapdragon, en RAM, jusqu'à iOS 27.2. Ce que le code fait vraiment, ce que les vidéos qui tournent ajoutent sans preuve, et comment…",
    "tags": [
     "Mobile"
-   ]
-  },
-  {
-   "id": "e3a15fa83a76",
-   "titre": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-   "lien": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T12:34:55+00:00",
-   "extrait": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "Malware",
-    "IA"
    ]
   }
  ]
