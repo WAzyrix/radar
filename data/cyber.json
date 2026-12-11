@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-11T13:05:42+00:00",
+ "maj": "2026-12-11T14:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,20 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "84420e3b9d5b",
+   "titre": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+   "lien": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T13:37:18+00:00",
+   "extrait": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données",
+    "Windows"
+   ]
+  },
+  {
    "id": "8fba3a2e44bd",
    "titre": "Vshell, des serveurs pirates exposent leurs cibles",
    "lien": "https://www.zataz.com/vshell-des-serveurs-pirates-exposent-leurs-cibles/",
@@ -31,6 +45,17 @@
    "date": "2026-12-11T12:50:36+00:00",
    "extrait": "Des consoles Vshell révèlent des cibles en Afrique, en Asie et en Amérique latine. Cet article Vshell, des serveurs pirates exposent leurs cibles est apparu en premier sur ZATAZ.COM .",
    "tags": []
+  },
+  {
+   "id": "890cda0046bc",
+   "titre": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+   "lien": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T12:40:00+00:00",
+   "extrait": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged…",
+   "tags": [
+    "IA"
+   ]
   },
   {
    "id": "1a680db5bbb6",
@@ -42,6 +67,19 @@
    "tags": [
     "Fuite de données",
     "Outil"
+   ]
+  },
+  {
+   "id": "b3ddc07874c3",
+   "titre": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "lien": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T12:00:03+00:00",
+   "extrait": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500…",
+   "tags": [
+    "Fuite de données",
+    "Outil",
+    "Windows"
    ]
   },
   {
@@ -3395,37 +3433,6 @@
    "tags": [
     "Faille"
    ]
-  },
-  {
-   "id": "ed2d157e2063",
-   "titre": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
-   "source": "CERT-FR",
-   "date": "2026-12-03T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "2ac7b8431027",
-   "titre": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-   "lien": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02T22:32:39+00:00",
-   "extrait": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "7105b3705a3e",
-   "titre": "Mattel visé par une revendication de cyberextorsion",
-   "lien": "https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/",
-   "source": "Zataz",
-   "date": "2026-12-02T21:23:06+00:00",
-   "extrait": "n0n revendique des données de 29 salariés de Mattel. ZATAZ retrace les annonces et analyse 317 victimes de cyberextorsion.",
-   "tags": []
   }
  ]
 }
