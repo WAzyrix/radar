@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-11T17:05:38+00:00",
+ "maj": "2026-12-11T18:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,53 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "77674185e21a",
+   "titre": "Unpatched critical orjson Python library flaws allow code execution",
+   "lien": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T17:48:35+00:00",
+   "extrait": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "8102d41cb9df",
+   "titre": "FL Studio tells users 'please update' to fix code execution flaw",
+   "lien": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T17:30:58+00:00",
+   "extrait": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "3dc86ab79ec4",
+   "titre": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "lien": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T17:09:20+00:00",
+   "extrait": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware…",
+   "tags": [
+    "Ransomware"
+   ]
+  },
+  {
+   "id": "ebb69547bdd2",
+   "titre": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T16:41:37+00:00",
+   "extrait": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données",
+    "Outil"
+   ]
+  },
   {
    "id": "e7d9fe4217df",
    "titre": "Printemps et Le Five : des données personnelles en vente, par un pirate informatique ?",
@@ -3385,50 +3432,6 @@
     "Fuite de données",
     "Malware",
     "IA"
-   ]
-  },
-  {
-   "id": "0d0febdc19ae",
-   "titre": "Tous les vieux guides d'interface rétro réunis sur un seul site !",
-   "lien": "https://korben.info/guides-style-interface-wichary.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-03T12:11:51+00:00",
-   "extrait": "Marcin Wichary a rassemblé les guides de style d'interface de la Lisa de 1980 jusqu'aux sites actuels d'Apple, d'Android et de Windows, en PDF, visionneuses Internet Archive et miroirs de minisites…",
-   "tags": [
-    "Windows",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "ce0c4fb6008b",
-   "titre": "Patches Take Weeks, Here's What to Do Until Then",
-   "lien": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T12:03:32+00:00",
-   "extrait": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and…",
-   "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "6a91d2bbc58a",
-   "titre": "La PlayStation en Lego démarre enfin pour de vrai !",
-   "lien": "https://korben.info/brickstation-playstation-lego.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-03T11:55:57+00:00",
-   "extrait": "BrickStation glisse un Raspberry Pi Zero 2 W à la place d'un bac du set Lego PlayStation : bouton Power qui allume, faux bruit de lecteur, jeux PS1 sur microSD. Ce que fait le kit, ce qu'il coûte…",
-   "tags": []
-  },
-  {
-   "id": "0042b773395a",
-   "titre": "UK announces ransomware payment ban for public sector orgs",
-   "lien": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T11:33:14+00:00",
-   "extrait": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-   "tags": [
-    "Ransomware"
    ]
   }
  ]
