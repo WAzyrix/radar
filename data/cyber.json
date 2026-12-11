@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-11T16:05:39+00:00",
+ "maj": "2026-12-11T17:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "e7d9fe4217df",
+   "titre": "Printemps et Le Five : des données personnelles en vente, par un pirate informatique ?",
+   "lien": "https://www.zataz.com/printemps-et-le-five-des-donnees-personnelles-en-vente-par-un-pirate-informatique/",
+   "source": "Zataz",
+   "date": "2026-12-11T16:24:22+00:00",
+   "extrait": "Printemps.com et LeFive.fr : un pirate informatique revendique la vente de centaines de milliers de données personnelles en France. Cet article Printemps et Le Five : des données personnelles en…",
+   "tags": []
+  },
   {
    "id": "cfc008bb3cca",
    "titre": "RuView détecte les mouvements par Wi-Fi, sans caméra",
@@ -3420,17 +3429,6 @@
    "extrait": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
    "tags": [
     "Ransomware"
-   ]
-  },
-  {
-   "id": "52f54d8d9db3",
-   "titre": "Microsoft: November Windows updates break Autodesk cloud sync",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T10:20:08+00:00",
-   "extrait": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-   "tags": [
-    "Windows"
    ]
   }
  ]
