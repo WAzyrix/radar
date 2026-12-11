@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-11T09:05:39+00:00",
+ "maj": "2026-12-11T10:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,27 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "5d221824c4b5",
+   "titre": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T09:34:17+00:00",
+   "extrait": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+   "tags": [
+    "Faille",
+    "IA"
+   ]
+  },
+  {
+   "id": "52aa84ffcf76",
+   "titre": "GTA VI - Manni L. Perez primée après des années de silence",
+   "lien": "https://korben.info/gta-vi-acteurs-secret-manni-perez.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-11T08:51:22+00:00",
+   "extrait": "Manni L. Perez a remporté le prix de la meilleure performance pour Lucia. Derrière, des acteurs tenus par NDA, noms de code et combinaisons à velcro.",
+   "tags": []
+  },
   {
    "id": "432a74b117e6",
    "titre": "Microsoft confirms Windows Hello issues after December updates",
@@ -127,6 +148,19 @@
    "source": "The Hacker News",
    "date": "2026-12-11T05:03:54+00:00",
    "extrait": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "fbbdcf568361",
+   "titre": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519…",
    "tags": [
     "CVE",
     "Faille",
@@ -1111,11 +1145,11 @@
   },
   {
    "id": "760864be3d5b",
-   "titre": "[MàJ] Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+   "titre": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
    "source": "CERT-FR",
    "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "[Mise à jour du 10 décembre 2026] La vulnérabilité CVE-2026-142748 est activement exploitée. **[Publication initiale]** Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la…",
+   "extrait": "[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519 est activement exploitée. Celle-ci…",
    "tags": [
     "CVE",
     "Faille",
@@ -3396,35 +3430,6 @@
    "extrait": "Des pirates pakistanais revendiquent le vol de 20 Go de données de Paramount et ciblent des entreprises françaises.",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "fa8ca7ef1aa8",
-   "titre": "Supermarchés : les pirates s’entraînent sur les frigos ?",
-   "lien": "https://www.zataz.com/supermarches-les-pirates-sentrainent-sur-les-frigos/",
-   "source": "Zataz",
-   "date": "2026-12-02T17:48:38+00:00",
-   "extrait": "Des pirates communiquent sur des équipements connectés des supermarchés. Faut-il craindre de nouveaux sabotages ?",
-   "tags": []
-  },
-  {
-   "id": "ff3d3451d1a1",
-   "titre": "NoName : débranchés de Telegram, les pirates rebondissent",
-   "lien": "https://www.zataz.com/noname-debranches-de-telegram-les-pirates-rebondissent/",
-   "source": "Zataz",
-   "date": "2026-12-02T17:21:55+00:00",
-   "extrait": "NoName perd ses canaux Telegram, réactive ses communications et accélère sa migration vers des réseaux décentralisés.",
-   "tags": []
-  },
-  {
-   "id": "9527c27fd7ec",
-   "titre": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-   "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02T17:18:56+00:00",
-   "extrait": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint…",
-   "tags": [
-    "IA"
    ]
   }
  ]
