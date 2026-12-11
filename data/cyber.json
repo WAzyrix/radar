@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-11T14:05:40+00:00",
+ "maj": "2026-12-11T15:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "8ed90557dfb1",
+   "titre": "Fuites à la DGFiP : six mois pour répondre à la CNIL",
+   "lien": "https://www.zataz.com/fuites-a-la-dgfip-six-mois-pour-repondre-a-la-cnil/",
+   "source": "Zataz",
+   "date": "2026-12-11T14:46:32+00:00",
+   "extrait": "Fuites à la DGFiP : la CNIL impose six mois de mise en conformité. Décryptage des manquements et des priorités. Cet article Fuites à la DGFiP : six mois pour répondre à la CNIL est apparu en premier…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "84420e3b9d5b",
    "titre": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
@@ -270,6 +281,167 @@
     "CVE",
     "Faille",
     "Windows"
+   ]
+  },
+  {
+   "id": "268ebba5c62e",
+   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données…",
+   "tags": [
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "e22701a3a6e2",
+   "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de…",
+   "tags": [
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "abfbd315410f",
+   "titre": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "f99fb39c3a21",
+   "titre": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "a8c2a2461c3b",
+   "titre": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et…",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
+  {
+   "id": "cf3c198849ce",
+   "titre": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "ed31813f474a",
+   "titre": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "e42f34ae5b75",
+   "titre": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "b12179fde21e",
+   "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une…",
+   "tags": [
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "58cc8c6abc28",
+   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des…",
+   "tags": [
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "ad0d023fbf2a",
+   "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la…",
+   "tags": [
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "73b59e77afee",
+   "titre": "Vulnérabilité dans Traefik (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "f11c63cca832",
+   "titre": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "6ec03b995eda",
+   "titre": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+   "source": "CERT-FR",
+   "date": "2026-12-11T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
+   "tags": [
+    "Faille"
    ]
   },
   {
@@ -3264,174 +3436,6 @@
    "extrait": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "b504084c2aeb",
-   "titre": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-   "lien": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T08:56:46+00:00",
-   "extrait": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in…",
-   "tags": [
-    "Fuite de données",
-    "IA"
-   ]
-  },
-  {
-   "id": "8788850c6e47",
-   "titre": "Spirited Drive - C'est le moment de ressortir votre CD de Need for Speed",
-   "lien": "https://korben.info/need-for-speed-se-natif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-03T08:38:01+00:00",
-   "extrait": "Spirited Drive fait tourner The Need for Speed Special Edition de 1996 en natif sur Mac, Windows et Linux, en trois modes dont un Restomod avec météo, nuit et la piste lunaire jamais sortie sur PC…",
-   "tags": [
-    "Linux",
-    "Windows"
-   ]
-  },
-  {
-   "id": "363403d277e8",
-   "titre": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T07:25:58+00:00",
-   "extrait": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "443d24a5841d",
-   "titre": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-   "lien": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T07:03:36+00:00",
-   "extrait": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "1390fd428f67",
-   "titre": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-   "lien": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T06:44:42+00:00",
-   "extrait": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "7713251e8a62",
-   "titre": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-   "lien": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T05:44:47+00:00",
-   "extrait": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "63a318386287",
-   "titre": "Cyberattaque à la BRED : une fuite de données confirmée",
-   "lien": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
-   "source": "Zataz",
-   "date": "2026-12-03T05:32:25+00:00",
-   "extrait": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "60b088ee1511",
-   "titre": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
-   "source": "CERT-FR",
-   "date": "2026-12-03T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans FreeBSD. Elle permet à un attaquant de provoquer une élévation de privilèges.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "120f99aa3322",
-   "titre": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
-   "source": "CERT-FR",
-   "date": "2026-12-03T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "cb938ce89804",
-   "titre": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
-   "source": "CERT-FR",
-   "date": "2026-12-03T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Redmine. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "51b8c4551064",
-   "titre": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
-   "source": "CERT-FR",
-   "date": "2026-12-03T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "4536fcf4e1a7",
-   "titre": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
-   "source": "CERT-FR",
-   "date": "2026-12-03T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Mitel indique que des…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "c64ac52a8ee6",
-   "titre": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
-   "source": "CERT-FR",
-   "date": "2026-12-03T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "e54677278214",
-   "titre": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
-   "source": "CERT-FR",
-   "date": "2026-12-03T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "56e9acedd46e",
-   "titre": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
-   "source": "CERT-FR",
-   "date": "2026-12-03T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Mattermost Desktop App. Elle permet à un attaquant de provoquer un déni de service à distance.",
-   "tags": [
-    "Faille"
    ]
   }
  ]
