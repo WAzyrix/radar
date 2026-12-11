@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-11T12:05:40+00:00",
+ "maj": "2026-12-11T13:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,38 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "8fba3a2e44bd",
+   "titre": "Vshell, des serveurs pirates exposent leurs cibles",
+   "lien": "https://www.zataz.com/vshell-des-serveurs-pirates-exposent-leurs-cibles/",
+   "source": "Zataz",
+   "date": "2026-12-11T12:50:36+00:00",
+   "extrait": "Des consoles Vshell révèlent des cibles en Afrique, en Asie et en Amérique latine. Cet article Vshell, des serveurs pirates exposent leurs cibles est apparu en premier sur ZATAZ.COM .",
+   "tags": []
+  },
+  {
+   "id": "1a680db5bbb6",
+   "titre": "Piratage de GitHub - On connaît enfin les détails",
+   "lien": "https://korben.info/github-incident-mai-depots-internes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-11T12:14:02+00:00",
+   "extrait": "GitHub boucle l'enquête sur l'intrusion de mai : environ 4 300 dépôts internes copiés, des infos clients dedans, et une chaîne de tokens volés partie de TanStack.",
+   "tags": [
+    "Fuite de données",
+    "Outil"
+   ]
+  },
+  {
+   "id": "1e6b78f276b7",
+   "titre": "Une belle fuite dans HDCP 2.x mais pas de quoi enregistrer Netflix pour autant",
+   "lien": "https://korben.info/hdcp-2-cles-privees-firmwares-ecrans.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-11T11:55:34+00:00",
+   "extrait": "Un chercheur a trouvé 12 clés privées HDCP 2.x dans les firmwares de 303 modèles d'écrans. De quoi enregistrer Netflix ? Pas vraiment, et voici pourquoi.",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "66a252309adc",
    "titre": "GitHub says hackers breached 4,300 internal repos in May incident",
@@ -3394,42 +3426,6 @@
    "date": "2026-12-02T21:23:06+00:00",
    "extrait": "n0n revendique des données de 29 salariés de Mattel. ZATAZ retrace les annonces et analyse 317 victimes de cyberextorsion.",
    "tags": []
-  },
-  {
-   "id": "7505260436ac",
-   "titre": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-   "lien": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02T21:06:22+00:00",
-   "extrait": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-   "tags": [
-    "Fuite de données",
-    "IA"
-   ]
-  },
-  {
-   "id": "6ac03b793036",
-   "titre": "New TZRat Android malware silently livestreams victims’ screens",
-   "lien": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02T20:57:23+00:00",
-   "extrait": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
-   "tags": [
-    "Malware",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "edb6192ec51f",
-   "titre": "BDL, la vitrine d’extorsion de Silent Ransom Group",
-   "lien": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/",
-   "source": "Zataz",
-   "date": "2026-12-02T20:43:11+00:00",
-   "extrait": "Un site diffuse des centaines de fuites de données de Silent Ransom Group. ZATAZ décrypte 142 victimes et le calcul des 85 milliards d’euros de revenus.",
-   "tags": [
-    "Ransomware",
-    "Fuite de données"
-   ]
   }
  ]
 }
