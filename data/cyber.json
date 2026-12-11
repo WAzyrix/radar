@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-11T20:05:40+00:00",
+ "maj": "2026-12-11T21:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "4de1312a6e4e",
+   "titre": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "lien": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T20:16:48+00:00",
+   "extrait": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "30ed5b6cb3a6",
    "titre": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
@@ -3413,18 +3424,6 @@
    "tags": [
     "Faille",
     "IA"
-   ]
-  },
-  {
-   "id": "7cb32a7224c7",
-   "titre": "Un escroc du phishing trahi par son propre logiciel cracké",
-   "lien": "https://korben.info/operateur-phishing-infecte-son-propre-pc.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-03T13:14:43+00:00",
-   "extrait": "KELA a remonté jusqu'à l'un des opérateurs d'une campagne de phishing qui imite plus de 170 banques américaines. D'après l'entreprise, ce sont ses propres PC, infectés par des infostealers dont deux…",
-   "tags": [
-    "Malware",
-    "Outil"
    ]
   }
  ]
