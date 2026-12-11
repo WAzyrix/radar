@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-11T15:05:39+00:00",
+ "maj": "2026-12-11T15:51:02+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,35 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "cfc008bb3cca",
+   "titre": "RuView détecte les mouvements par Wi-Fi, sans caméra",
+   "lien": "https://www.zataz.com/ruview-detecte-les-mouvements-par-wi-fi-sans-camera/",
+   "source": "Zataz",
+   "date": "2026-12-11T15:43:34+00:00",
+   "extrait": "RuView détecte des mouvements par Wi-Fi sans caméra. Ce que montrent ses tests et ce que la domotique peut révéler. Cet article RuView détecte les mouvements par Wi-Fi, sans caméra est apparu en…",
+   "tags": []
+  },
+  {
+   "id": "403cfd5d7412",
+   "titre": "Cyberattaques assistées par l’IA : la piste Artex",
+   "lien": "https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/",
+   "source": "Zataz",
+   "date": "2026-12-11T15:18:45+00:00",
+   "extrait": "De DoorDash au Cyber Command, ZATAZ revient sur les cyberattaques assistées par l’IA et vérifie la piste Artex. Cet article Cyberattaques assistées par l’IA : la piste Artex est apparu en premier…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "23ad25e8c432",
+   "titre": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+   "lien": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T15:01:11+00:00",
+   "extrait": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile…",
+   "tags": []
+  },
   {
    "id": "8ed90557dfb1",
    "titre": "Fuites à la DGFiP : six mois pour répondre à la CNIL",
@@ -3402,40 +3431,6 @@
    "extrait": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
    "tags": [
     "Windows"
-   ]
-  },
-  {
-   "id": "9523b59f2106",
-   "titre": "Vous venez de cliquer sur un lien de phishing, quoi faire maintenant ? #sponso",
-   "lien": "https://korben.info/vous-venez-de-cliquer-sur-un-lien-de-phishing.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-03T09:58:37+00:00",
-   "extrait": "Après un clic sur un lien de phishing, il faut cesser toute saisie, fermer le navigateur, couper le réseau en cas de téléchargement suspect, lancer un scan antivirus complet, puis changer les mots…",
-   "tags": [
-    "Malware"
-   ]
-  },
-  {
-   "id": "7314e865e7f2",
-   "titre": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-   "lien": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T09:33:45+00:00",
-   "extrait": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "1d57e0dd38fe",
-   "titre": "Port of Rotterdam Authority discloses data breach after cyberattack",
-   "lien": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T09:08:34+00:00",
-   "extrait": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
