@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-11T08:05:40+00:00",
+ "maj": "2026-12-11T09:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,46 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "432a74b117e6",
+   "titre": "Microsoft confirms Windows Hello issues after December updates",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T08:23:15+00:00",
+   "extrait": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+   "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "a10399d12c89",
+   "titre": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "lien": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T08:13:21+00:00",
+   "extrait": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "752e9223cd59",
+   "titre": "Sankaigo Downhill - La montagne qui vous gagne sans quitter votre canapé",
+   "lien": "https://korben.info/sankaigo-downhill-ski-navigateur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-11T08:11:12+00:00",
+   "extrait": "Sankaigo Downhill fait dévaler 17 vraies pistes dans le navigateur, tracé OpenStreetMap et relief relevé à l'appui. Gratuit, sans compte, avec un mode reconnaissance.",
+   "tags": []
+  },
+  {
+   "id": "9e97dfcbaaf7",
+   "titre": "HC - Vos vieilles piles HyperCard à nouveau fonctionnelles",
+   "lien": "https://korben.info/hc-hypercard-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-11T08:00:00+00:00",
+   "extrait": "HC, une app Mac gratuite sous licence MIT, rouvre les piles HyperCard de 1987 à 1998, et une bonne partie repartent sans retoucher leurs scripts HyperTalk. Les XCMD doivent avoir été refaits et les…",
+   "tags": []
+  },
   {
    "id": "5b27becd0999",
    "titre": "Earth 64 - Votre quartier en niveau Mario 64, gore compris",
@@ -3385,48 +3425,6 @@
    "extrait": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint…",
    "tags": [
     "IA"
-   ]
-  },
-  {
-   "id": "a911a84d232e",
-   "titre": "Loyer de décembre, le piège du faux RIB",
-   "lien": "https://www.zataz.com/loyer-de-decembre-le-piege-du-faux-rib/",
-   "source": "Zataz",
-   "date": "2026-12-02T17:00:31+00:00",
-   "extrait": "Un faux service comptable redirige des locataires et transmet un RIB pirate pour détourner leur loyer.",
-   "tags": []
-  },
-  {
-   "id": "893d4ad5b0e4",
-   "titre": "Iran : le Basij mise sur l’IA pour cartographier les quartiers",
-   "lien": "https://www.zataz.com/iran-le-basij-mise-sur-lia-pour-cartographier-les-quartiers/",
-   "source": "Zataz",
-   "date": "2026-12-02T16:35:10+00:00",
-   "extrait": "En Iran, le Basij mise sur l’IA et les mosquées pour organiser l’aide locale. Qui pourra consulter les données ?",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "0127c3a269bc",
-   "titre": "À Lyon, un faux prêtre créé par IA suscite des confidences",
-   "lien": "https://www.zataz.com/a-lyon-un-faux-pretre-cree-par-ia-suscite-des-confidences/",
-   "source": "Zataz",
-   "date": "2026-12-02T16:17:41+00:00",
-   "extrait": "À Lyon, un faux prêtre généré par IA affirme avoir veillé 4 000 mourants. Sa vidéo virale suscite de vraies confidences.",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "eec77e5451bc",
-   "titre": "pCloud confirms hackers accessed encrypted password vaults",
-   "lien": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02T16:06:23+00:00",
-   "extrait": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
