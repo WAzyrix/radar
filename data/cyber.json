@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-11T05:05:38+00:00",
+ "maj": "2026-12-11T06:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "9675ffafb6da",
+   "titre": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+   "lien": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T05:03:54+00:00",
+   "extrait": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Windows"
+   ]
+  },
   {
    "id": "2a67482d8c89",
    "titre": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
@@ -3415,17 +3428,6 @@
    "date": "2026-12-02T12:07:43+00:00",
    "extrait": "L'Insta360 Toast est un cadre photo de poche à écran E-Ink six couleurs de 3,7 pouces, pesant 43 g pour environ 5 mm d'épaisseur, avec jusqu'à 195 jours d'autonomie annoncés. Vendu 86 euros sur…",
    "tags": []
-  },
-  {
-   "id": "f7c4262e9548",
-   "titre": "HPE warns of hardcoded credentials in Networking COP platform",
-   "lien": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02T11:31:04+00:00",
-   "extrait": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded…",
-   "tags": [
-    "Faille"
-   ]
   }
  ]
 }
