@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-11T07:05:42+00:00",
+ "maj": "2026-12-11T08:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,40 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "5b27becd0999",
+   "titre": "Earth 64 - Votre quartier en niveau Mario 64, gore compris",
+   "lien": "https://korben.info/earth-64-lieux-reels-mario-64.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-11T07:39:53+00:00",
+   "extrait": "Earth 64 transforme un coin de carte en niveau Super Mario 64 jouable. Mais depuis le 9 décembre, armes, passants tuables et un temple sur l'île d'Epstein s'invitent.",
+   "tags": []
+  },
+  {
+   "id": "b8d2019336fb",
+   "titre": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+   "lien": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T07:19:57+00:00",
+   "extrait": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a…",
+   "tags": [
+    "Fuite de données",
+    "Malware",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "a51ebae2e51f",
+   "titre": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+   "lien": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T07:06:30+00:00",
+   "extrait": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to…",
+   "tags": [
+    "Faille",
+    "IA"
+   ]
+  },
+  {
    "id": "f905860283a3",
    "titre": "Hackers reportedly breach US Cyber Command, target Pentagon",
    "lien": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
@@ -35,8 +69,20 @@
    ]
   },
   {
+   "id": "7a2c7fe020c7",
+   "titre": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+   "lien": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T06:35:13+00:00",
+   "extrait": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit…",
+   "tags": [
+    "Fuite de données",
+    "Windows"
+   ]
+  },
+  {
    "id": "9675ffafb6da",
-   "titre": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+   "titre": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
    "lien": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
    "source": "The Hacker News",
    "date": "2026-12-11T05:03:54+00:00",
@@ -3381,54 +3427,6 @@
    "extrait": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "a3ec891cb2cd",
-   "titre": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-   "lien": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-02T15:30:43+00:00",
-   "extrait": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85…",
-   "tags": [
-    "Faille",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "be3ee2adc242",
-   "titre": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-   "lien": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-   "source": "The Hacker News",
-   "date": "2026-12-02T14:57:04+00:00",
-   "extrait": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "4eefd27f1967",
-   "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-   "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-   "source": "The Hacker News",
-   "date": "2026-12-02T13:30:23+00:00",
-   "extrait": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "40686c8f4e18",
-   "titre": "WhatsApp blocks logins on iPhones running older iOS versions",
-   "lien": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02T13:05:42+00:00",
-   "extrait": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
-   "tags": [
-    "Malware",
-    "Mobile"
    ]
   }
  ]
