@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-12T17:05:39+00:00",
+ "maj": "2026-12-12T18:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,37 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "d39a5d4bbfae",
+   "titre": "EVE Online data breach exposes players' real-world identities",
+   "lien": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "source": "BleepingComputer",
+   "date": "2026-12-12T17:50:56+00:00",
+   "extrait": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "4242cce86101",
+   "titre": "Faille Ledger - Certains comptes Taproot doivent déménager",
+   "lien": "https://korben.info/ledger-faille-signature-applis-crypto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-12T17:39:22+00:00",
+   "extrait": "Un biais dans les signatures de Ledger peut exposer des clés privées. Compte Taproot ayant envoyé avec l'appli Bitcoin avant la 2.6.0 : mise à jour puis transfert, ou transfert immédiat vers bc1q…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "0395e4331c9a",
+   "titre": "Reticulating Splines - Rejouer à SimCity 2000 sans le jeu",
+   "lien": "https://korben.info/reticulating-splines-simcity-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-12T17:13:57+00:00",
+   "extrait": "Ce remake gratuit de SimCity 2000, tiré d'OpenSC2K, livre ses propres graphismes et sons. Votre vieille copie du jeu devient facultative.",
+   "tags": []
+  },
   {
    "id": "eb2a7f886e20",
    "titre": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
@@ -3385,43 +3416,6 @@
    "extrait": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
    "tags": [
     "IA"
-   ]
-  },
-  {
-   "id": "9f890f579048",
-   "titre": "Critical vBulletin flaw lets attackers run commands without logging in",
-   "lien": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T21:04:26+00:00",
-   "extrait": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "13f39e10910a",
-   "titre": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-   "lien": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T19:21:39+00:00",
-   "extrait": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "Linux"
-   ]
-  },
-  {
-   "id": "bfc8b50758ad",
-   "titre": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-   "lien": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T18:23:43+00:00",
-   "extrait": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Linux"
    ]
   }
  ]
