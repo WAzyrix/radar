@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-12T15:05:39+00:00",
+ "maj": "2026-12-12T16:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "eb2a7f886e20",
+   "titre": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "source": "BleepingComputer",
+   "date": "2026-12-12T15:16:54+00:00",
+   "extrait": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "45b7d51f5c3c",
    "titre": "Mobile Apps Are on the Front Line of Financial Cybercrime",
@@ -3411,19 +3422,6 @@
     "CVE",
     "Faille",
     "Linux"
-   ]
-  },
-  {
-   "id": "8ec3d30069e3",
-   "titre": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-   "lien": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T17:45:35+00:00",
-   "extrait": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "IA"
    ]
   }
  ]
