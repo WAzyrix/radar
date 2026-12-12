@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-12T10:05:38+00:00",
+ "maj": "2026-12-12T11:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,20 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "a998381d83f7",
+   "titre": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "lien": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T10:10:06+00:00",
+   "extrait": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on…",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "IA",
+    "Windows"
+   ]
+  },
+  {
    "id": "ce76145040e8",
    "titre": "Agence de communication piratée, journalistes ciblés",
    "lien": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
@@ -32,6 +46,18 @@
    "extrait": "Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes. Cet article Agence de communication piratée, journalistes ciblés est…",
    "tags": [
     "Malware"
+   ]
+  },
+  {
+   "id": "d304b035c868",
+   "titre": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "lien": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T09:44:28+00:00",
+   "extrait": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an…",
+   "tags": [
+    "Malware",
+    "Windows"
    ]
   },
   {
@@ -3402,28 +3428,6 @@
     "Malware",
     "IA",
     "Outil",
-    "Windows"
-   ]
-  },
-  {
-   "id": "47ce23f970db",
-   "titre": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-   "lien": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T15:01:11+00:00",
-   "extrait": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-   "tags": []
-  },
-  {
-   "id": "aee3105fdb0a",
-   "titre": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-   "lien": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T14:14:17+00:00",
-   "extrait": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-   "tags": [
-    "Fuite de données",
-    "Malware",
     "Windows"
    ]
   }
