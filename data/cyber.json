@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-12T08:05:39+00:00",
+ "maj": "2026-12-12T09:05:45+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "5c019d69b87b",
+   "titre": "Olo - Le bureau BeOS revient sous Linux, en Rust",
+   "lien": "https://korben.info/olo-bureau-linux-beos-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-12T08:31:50+00:00",
+   "extrait": "Olo reprend les onglets jaunes, la Deskbar et le Tracker de BeOS dans un bureau Wayland en Rust pour Fedora, avec des outils pour piloter vos agents de code.",
+   "tags": [
+    "Outil",
+    "Linux"
+   ]
+  },
+  {
+   "id": "0e204c372323",
+   "titre": "Fuite Ryanair - Méfiez-vous des faux mails de réservation",
+   "lien": "https://korben.info/ryanair-fuite-donnees-apexx.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-12T08:12:42+00:00",
+   "extrait": "Environ 500 000 passagers Ryanair ont vu fuiter nom, coordonnées et référence de réservation chez APEXX, son prestataire de paiement. Ce que Ryanair a bloqué et comment éviter le phishing qui va…",
+   "tags": [
+    "Fuite de données",
+    "Malware"
+   ]
+  },
   {
    "id": "4de1312a6e4e",
    "titre": "Ryanair data breach at payment provider impacts 500,000 passengers",
@@ -3400,29 +3424,6 @@
    "date": "2026-12-03T13:46:41+00:00",
    "extrait": "Des chercheurs de l'ETH Zurich ont mis au point un capteur de 4,5 g, clipsé contre une molaire, qui lit les mots qu'on articule avec la langue sans son audible pour commander une IA. Ce qu'il…",
    "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "63552b4885e7",
-   "titre": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-   "lien": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T13:30:00+00:00",
-   "extrait": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails…",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "c0c167c7ebdd",
-   "titre": "PeerTube v9 - Activez plusieurs nœuds pour tenir la charge",
-   "lien": "https://korben.info/peertube-v9.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-03T13:28:39+00:00",
-   "extrait": "PeerTube v9 peut lancer des processus secondaires pour soulager une instance très chargée, à condition de passer au stockage objet. Pour les autres, étiquettes IA, Studio, ménage des fichiers et…",
-   "tags": [
-    "Faille",
     "IA"
    ]
   }
