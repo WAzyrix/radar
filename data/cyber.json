@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-12T09:05:45+00:00",
+ "maj": "2026-12-12T09:56:36+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,28 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "ce76145040e8",
+   "titre": "Agence de communication piratée, journalistes ciblés",
+   "lien": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
+   "source": "Zataz",
+   "date": "2026-12-12T09:50:51+00:00",
+   "extrait": "Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes. Cet article Agence de communication piratée, journalistes ciblés est…",
+   "tags": [
+    "Malware"
+   ]
+  },
+  {
+   "id": "b6aaa63d7df5",
+   "titre": "Neuromancer - Le roman culte des hackers enfin adapté en série",
+   "lien": "https://korben.info/neuromancer-serie-apple-tv.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-12T09:30:24+00:00",
+   "extrait": "Nouveau teaser pour Neuromancer, l'adaptation en série du roman culte de William Gibson : dix épisodes sur Apple TV à partir du 22 janvier 2027.",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "5c019d69b87b",
    "titre": "Olo - Le bureau BeOS revient sous Linux, en Rust",
@@ -3403,28 +3425,6 @@
     "Fuite de données",
     "Malware",
     "Windows"
-   ]
-  },
-  {
-   "id": "91ce0a264489",
-   "titre": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-   "lien": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T14:13:09+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks…",
-   "tags": [
-    "Malware"
-   ]
-  },
-  {
-   "id": "515942f9a2e5",
-   "titre": "InvisiSpeech - Pour parler à une IA sans bruit",
-   "lien": "https://korben.info/invisispeech-puce-dentaire-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-03T13:46:41+00:00",
-   "extrait": "Des chercheurs de l'ETH Zurich ont mis au point un capteur de 4,5 g, clipsé contre une molaire, qui lit les mots qu'on articule avec la langue sans son audible pour commander une IA. Ce qu'il…",
-   "tags": [
-    "IA"
    ]
   }
  ]
