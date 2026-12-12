@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-12T14:05:39+00:00",
+ "maj": "2026-12-12T15:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "45b7d51f5c3c",
+   "titre": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "lien": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "source": "BleepingComputer",
+   "date": "2026-12-12T14:10:19+00:00",
+   "extrait": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "eb9f99f2e292",
    "titre": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
@@ -3413,18 +3424,6 @@
     "Faille",
     "Fuite de données",
     "IA"
-   ]
-  },
-  {
-   "id": "958f70a8eb98",
-   "titre": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-   "lien": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T17:43:10+00:00",
-   "extrait": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and…",
-   "tags": [
-    "Faille",
-    "Fuite de données"
    ]
   }
  ]
