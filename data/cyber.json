@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-12T13:05:45+00:00",
+ "maj": "2026-12-12T14:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "eb9f99f2e292",
+   "titre": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "lien": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T11:48:35+00:00",
+   "extrait": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent…",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "9fa454409913",
    "titre": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
@@ -3414,18 +3425,6 @@
    "tags": [
     "Faille",
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "a6e8cbd7c6ce",
-   "titre": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-   "lien": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-   "source": "The Hacker News",
-   "date": "2026-12-03T17:24:41+00:00",
-   "extrait": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key…",
-   "tags": [
-    "Jailbreak",
-    "Malware"
    ]
   }
  ]
