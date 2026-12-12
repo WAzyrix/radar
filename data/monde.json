@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-12T05:05:45+00:00",
+ "maj": "2026-12-12T06:05:40+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,15 +19,50 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "franceinfo"
+ ],
  "articles": [
+  {
+   "id": "e8b5b48c6257",
+   "titre": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "lien": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-12T06:02:14+00:00",
+   "extrait": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "b0589d5da79b",
+   "titre": "Boxe : Anthony Joshua bat Tyson Fury aux points, au terme d’une « bataille d’Angleterre » sans étincelle",
+   "lien": "https://www.lemonde.fr/sport/article/2026/12/12/boxe-anthony-joshua-bat-tyson-fury-aux-points-au-terme-d-une-bataille-d-angleterre-sans-etincelle_6821126_3242.html",
+   "source": "Le Monde",
+   "date": "2026-12-12T05:48:14+00:00",
+   "extrait": "« Quelqu’un doit gagner et quelqu’un doit perdre et j’ai été le meilleur ce soir. Je fanfaronne un peu mais je respecte Tyson et son équipe, et je suis juste heureux de la victoire », a affirmé sur…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "2e366dbce26e",
+   "titre": "Cryptorapts : quatre suspects mis en examen pour séquestrations et extorsions",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/12/cryptorapts-quatre-suspects-mis-en-examen-pour-sequestrations-et-extorsions_6821121_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-12T05:14:47+00:00",
+   "extrait": "Les vols de cryptomonnaies et violences reprochées ont été commis à Dompierre-sur-Mer (Charente-Maritime) et Challes-les-Eaux (Savoie) entre novembre et décembre 2025.",
+   "tags": [],
+   "zone": "france"
+  },
   {
    "id": "8c948db1e286",
    "titre": "Boston s’adjuge la NBA Cup face aux Spurs, nouveau revers en finale pour Victor Wembanyama",
    "lien": "https://www.lemonde.fr/sport/article/2026/12/12/boston-s-adjuge-la-nba-cup-face-aux-spurs-nouveau-revers-en-finale-pour-victor-wembanyama_6821109_3242.html",
    "source": "Le Monde",
    "date": "2026-12-12T04:52:03+00:00",
-   "extrait": "Malgré une nouvelle performance de haut niveau, le joueur tricolore de 22 ans s’est heurté à l’implacable défense de Boston, qui s’est imposé, vendredi soir, à Indianapolis.",
+   "extrait": "Malgré une nouvelle performance de haut niveau, le joueur tricolore de 22 ans s’est heurté à l’implacable défense des Celtics, qui se sont imposés (94-84), vendredi soir, à Indianapolis.",
    "tags": [
     "Sport"
    ],
@@ -68,6 +103,16 @@
     "Politique",
     "Conflits"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "eb41c4b1fa28",
+   "titre": "Sur les pentes du Garlaban, la Provence chante Pagnol",
+   "lien": "https://www.lemonde.fr/m-styles/article/2026/12/12/sur-les-pentes-du-garlaban-la-provence-chante-pagnol_6821039_4497319.html",
+   "source": "Le Monde",
+   "date": "2026-12-12T04:00:18+00:00",
+   "extrait": "Chaque mercredi et samedi, jusqu’au 2 janvier, découvrez notre sélection de dix voyages, en France et en Europe. Aujourd’hui, le nᵒ 7. Ce massif surplombant Aubagne offre balades dans la garrigue et…",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -126,7 +171,7 @@
    "lien": "https://www.lemonde.fr/international/article/2026/12/12/aux-etats-unis-le-shutdown-evite-de-justesse-avant-noel-avec-l-adoption-au-senat-d-un-budget-provisoire_6820972_3210.html",
    "source": "Le Monde",
    "date": "2026-12-12T02:43:12+00:00",
-   "extrait": "Le texte, adopté par 82 voix contre 14, vendredi, doit à présent être promulgué par Donald Trump dans la soirée, pour officiellement écarter le spectre d’une paralysie budgétaire à l’approche des…",
+   "extrait": "Le texte, adopté par 82 voix contre 14, vendredi, doit encore être promulgué par Donald Trump, pour officiellement écarter le spectre d’une paralysie budgétaire à l’approche des fêtes de fin d’année.",
    "tags": [
     "Politique",
     "Économie"
@@ -508,7 +553,7 @@
   },
   {
    "id": "0f99f1063d11",
-   "titre": "Etats-Unis : un tireur a fait un mort et un blessé dans une fusillade au centre islamique de Milwaukee",
+   "titre": "Etats-Unis : un tireur a fait un mort et un blessé au centre islamique de Milwaukee",
    "lien": "https://www.lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html",
    "source": "Le Monde",
    "date": "2026-12-11T23:23:28+00:00",
@@ -704,19 +749,6 @@
    "extrait": "Customers have been locked out of their 401(k)s since Dec. 2 amid suspicious activity, with some alleging it has cost them financially.",
    "tags": [],
    "zone": "usa"
-  },
-  {
-   "id": "e8b5b48c6257",
-   "titre": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-   "lien": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-11T22:08:16+00:00",
-   "extrait": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
   },
   {
    "id": "2eecd69ae421",
@@ -3411,43 +3443,6 @@
    "source": "France 24",
    "date": "2026-12-11T11:48:49+00:00",
    "extrait": "🇸🇳 Au Sénégal, deux députés proches de Bassirou Diomaye Faye perdent leur mandat. Élus sous la bannière du Pastef, ils sont sanctionnés après leur ralliement au camp présidentiel, sur fond de…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "bbee2fcf4fac",
-   "titre": "Victor Hugo va remplacer Marianne sur les pièces d'un, deux et cinq centimes",
-   "lien": "https://www.franceinfo.fr/economie/victor-hugo-va-remplacer-marianne-sur-les-pieces-d-un-deux-et-cinq-centimes_8325030.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-11T11:44:49+00:00",
-   "extrait": "L'écrivain figurera sur les plus petites pièces françaises, mises en circulation début 2027 pour les 25 ans de l'euro. Emmanuel Macron l'a annoncé, mardi 8 décembre, à la Monnaie de Paris.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "64daba223b79",
-   "titre": "Le gouvernement Lecornu surmonte deux premières motions de censure sur le budget de la Sécurité sociale, l'examen se poursuit",
-   "lien": "https://www.franceinfo.fr/economie/budget/le-gouvernement-lecornu-surmonte-deux-premieres-motions-de-censure-sur-le-budget-de-la-securite-sociale-l-examen-se-poursuit_8324778.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-11T11:43:48+00:00",
-   "extrait": "L'Assemblée nationale n'a pas adopté les deux motions de censure de la gauche examinées vendredi matin dans le cadre de l'examen de la première partie du PLFSS 2027.",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "d3ccf511cc7a",
-   "titre": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-   "lien": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-11T11:40:39+00:00",
-   "extrait": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
    "tags": [
     "Politique"
    ],
