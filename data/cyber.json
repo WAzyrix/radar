@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-13T06:05:37+00:00",
+ "maj": "2026-12-13T07:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "56a924eb7a65",
+   "titre": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "lien": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "source": "The Hacker News",
+   "date": "2026-12-13T06:14:43+00:00",
+   "extrait": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted…",
+   "tags": [
+    "Fuite de données",
+    "Malware"
+   ]
+  },
   {
    "id": "d39a5d4bbfae",
    "titre": "EVE Online data breach exposes players' real-world identities",
@@ -3406,17 +3418,6 @@
    "date": "2026-12-03T22:14:03+00:00",
    "extrait": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
    "tags": []
-  },
-  {
-   "id": "7545287f0d70",
-   "titre": "American Bar Association battles AI-powered cyberattack",
-   "lien": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T21:39:06+00:00",
-   "extrait": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-   "tags": [
-    "IA"
-   ]
   }
  ]
 }
