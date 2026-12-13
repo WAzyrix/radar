@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-13T03:05:38+00:00",
+ "maj": "2026-12-13T04:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,8 +19,33 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "franceinfo",
+  "France 24"
+ ],
  "articles": [
+  {
+   "id": "27c51468c453",
+   "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans",
+   "lien": "https://www.lemonde.fr/culture/article/2026/12/13/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-est-couronnee-a-19-ans_6821335_3246.html",
+   "source": "Le Monde",
+   "date": "2026-12-13T03:42:44+00:00",
+   "extrait": "L’étudiante en langues, qui a été désignée, samedi à l’Arena Futuroscope de Poitiers, par un vote combinant jury et téléspectateurs de TF1, succède à la Tahitienne Hinaupoko Devèze. Pour la première…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "3cba401f7e15",
+   "titre": "At least 11 dead, more than 1,700 injured in blasts at explosives factory",
+   "lien": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+   "source": "CBS News",
+   "date": "2026-12-13T03:20:37+00:00",
+   "extrait": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
+   "tags": [],
+   "zone": "usa"
+  },
   {
    "id": "e2e1850d6322",
    "titre": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
@@ -815,16 +840,6 @@
    "extrait": "Quatre mois après la venue, depuis le territoire marocain, de 72 000 migrants dans l’enclave espagnole de Ceuta, une crise s’est installée entre les deux pays, qui se regardent désormais avec…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "3cba401f7e15",
-   "titre": "At least 11 dead, more than 1,700 injured in explosives factory blast",
-   "lien": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
-   "source": "CBS News",
-   "date": "2026-12-12T16:45:00+00:00",
-   "extrait": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
-   "tags": [],
-   "zone": "usa"
   },
   {
    "id": "253074b2b8e4",
@@ -3370,16 +3385,6 @@
    "source": "franceinfo",
    "date": "2026-12-11T22:29:06+00:00",
    "extrait": "Une équipe d'explorateurs espagnols et polonais est actuellement au milieu de l'Antarctique pour une expérience exceptionnelle : parcourir 3 400 kilomètres pendant 80 jours, sans utiliser de…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "41daf988f379",
-   "titre": "La jeunesse paloise pas de taille à Glasgow en Champions Cup, le Stade Français cale aussi",
-   "lien": "https://www.franceinfo.fr/sports/rugby/champions-cup/la-jeunesse-paloise-pas-de-taille-a-glasgow-en-champions-cup-le-stade-francais-cale-aussi_8325981.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-11T22:26:16+00:00",
-   "extrait": "Les deux premiers clubs français en lice lors de la deuxième journée de la Champions Cup ont tous deux connu la défaite, la Section Paloise à Glasgow, le Stade Français contre Northampton.",
    "tags": [],
    "zone": "france"
   }
