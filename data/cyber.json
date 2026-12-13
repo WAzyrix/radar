@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-13T09:05:37+00:00",
+ "maj": "2026-12-13T10:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "34e279963a98",
+   "titre": "Votre routeur MediaTek est-il une passoire Wi-Fi ?",
+   "lien": "https://korben.info/mediatek-mt-wifi-faille-wpa3.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-13T09:31:04+00:00",
+   "extrait": "Un chercheur a ouvert une session WPA3 sans le mot de passe sur un routeur GL.iNet, à cause du pilote Wi-Fi fermé de MediaTek. Les firmwares qu'il a examinés ne corrigent pas cette faille : voici…",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "1df7dbce5b6e",
    "titre": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
@@ -3407,19 +3418,6 @@
    "extrait": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et une injection de code indirecte à distance…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "a70f87be1ea0",
-   "titre": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
-   "source": "CERT-FR",
-   "date": "2026-12-04T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité CVE-2026-139934 est activement…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Windows"
    ]
   }
  ]
