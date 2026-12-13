@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-13T07:05:38+00:00",
+ "maj": "2026-12-13T08:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "1df7dbce5b6e",
+   "titre": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+   "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+   "source": "Zataz",
+   "date": "2026-12-13T07:32:24+00:00",
+   "extrait": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les…",
+   "tags": [
+    "IA",
+    "Windows"
+   ]
+  },
   {
    "id": "56a924eb7a65",
    "titre": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
@@ -3409,15 +3421,6 @@
     "Faille",
     "Windows"
    ]
-  },
-  {
-   "id": "8d874a183ff4",
-   "titre": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-   "lien": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03T22:14:03+00:00",
-   "extrait": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-   "tags": []
   }
  ]
 }
