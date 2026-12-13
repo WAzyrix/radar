@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-13T04:05:42+00:00",
+ "maj": "2026-12-13T04:55:58+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,11 +19,88 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [
-  "franceinfo",
-  "France 24"
- ],
+ "erreurs": [],
  "articles": [
+  {
+   "id": "61ed3f20ac8f",
+   "titre": "GOP win last 2 House seats of midterms in Louisiana runoffs, CBS News projects",
+   "lien": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/",
+   "source": "CBS News",
+   "date": "2026-12-13T04:47:00+00:00",
+   "extrait": "Democrats will enter the new Congress in January with 260 seats, compared to 175 for Republicans.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "425c48221cbd",
+   "titre": "Democrats flipped 49 House seats. Here's the breakdown.",
+   "lien": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
+   "source": "CBS News",
+   "date": "2026-12-13T04:37:06+00:00",
+   "extrait": "Democrats won control of the House by flipping dozens of Republican-held seats, picking up perennial swing districts and seats that were once considered deep red.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "e4c792dd4b0f",
+   "titre": "\"48 Hours\" show schedule",
+   "lien": "https://www.cbsnews.com/48-hours/episode-schedule/",
+   "source": "CBS News",
+   "date": "2026-12-13T04:36:18+00:00",
+   "extrait": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "44ffcacbc77d",
+   "titre": "L.A. home of The Killers guitarist hit by burglars while wife, baby were inside",
+   "lien": "https://www.cbsnews.com/news/brentwood-los-angeles-the-killers-dave-keuning-wife-baby-home-burglary/",
+   "source": "CBS News",
+   "date": "2026-12-13T04:31:32+00:00",
+   "extrait": "The L.A. home of The Killers guitarist Dave Keuning was targeted by burglars late Friday night while his wife and infant child were inside.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "34766dd8a00a",
+   "titre": "Police say man used a suitcase to conceal missing fiancée's body",
+   "lien": "https://www.cbsnews.com/news/laura-costa-luis-akay-nj-woman-vanishes-suitcase-to-conceal-body-48-hours/",
+   "source": "CBS News",
+   "date": "2026-12-13T04:20:00+00:00",
+   "extrait": "After Laura Costa, a 22-year-old soldier from New Jersey disappeared during a holiday vacation in Hollywood, her fiancé Luis Akay said she'd gotten mad at him and walked off. Everything changed when…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f86eb2c243e9",
+   "titre": "EN DIRECT, guerre en Ukraine : Vladimir Poutine participera au sommet du G20 par visioconférence, selon Donald Trump",
+   "lien": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-13T04:00:31+00:00",
+   "extrait": "Le président américain a précisé que son homologue ukrainien, Volodymyr Zelensky, ne serait pas invité, car « il n’est pas membre du G20 ». Il a ajouté lui avoir dit au téléphone de « conclu(re)…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "46f09d6df4cc",
+   "titre": "Présidentielle 2027 : David Lisnard, le candidat, est-il plus libéral que David Lisnard, le maire de Cannes ?",
+   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/presidentielle-2027-david-lisnard-le-candidat-est-il-plus-liberal-que-david-lisnard-le-maire-de-cannes_6821337_4355770.html",
+   "source": "Le Monde",
+   "date": "2026-12-13T04:00:21+00:00",
+   "extrait": "Figure montante de la course à l’Elysée, le président de Nouvelle Energie promet de libérer l’économie des entraves administratives. Dans la ville dont il est maire depuis 2014, plusieurs de ses…",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
   {
    "id": "27c51468c453",
    "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans",
@@ -141,16 +218,6 @@
    "extrait": "D’abord journaliste, puis figure marquante de la « Françafrique » durant les mandats de son père, avant d’être consultant, Jean-Christophe Mitterrand avait fini par être rattrapé par plusieurs…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "44ffcacbc77d",
-   "titre": "L.A. home of The Killers guitarist hit by burglars while wife, baby were inside",
-   "lien": "https://www.cbsnews.com/news/brentwood-los-angeles-the-killers-dave-keuning-wife-baby-home-burglary/",
-   "source": "CBS News",
-   "date": "2026-12-12T23:50:09+00:00",
-   "extrait": "The L.A. home of The Killers guitarist Dave Keuning was targeted by burglars late Friday night while his wife and infant child were inside.",
-   "tags": [],
-   "zone": "usa"
   },
   {
    "id": "d4774922ef7b",
@@ -3323,70 +3390,6 @@
    "extrait": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.",
    "tags": [],
    "zone": "usa"
-  },
-  {
-   "id": "bdee5ac86707",
-   "titre": "For nine days, millions of Americans have been locked out of their retirement accounts",
-   "lien": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
-   "source": "NPR",
-   "date": "2026-12-11T22:58:14+00:00",
-   "extrait": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "9f42454b7953",
-   "titre": "Gunman in Milwaukee Islamic center shooting is dead, wore white supremacist symbols, police say",
-   "lien": "https://www.cbsnews.com/video/watch-authorities-hold-press-conference-on-milwaukee-islamic-center-shooting/",
-   "source": "CBS News",
-   "date": "2026-12-11T22:58:00+00:00",
-   "extrait": "The gunman in the Milwaukee Islamic center shooting has died, police say. He was wearing white supremacist symbols. CBS News' Anna Schecter reports.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "d69218ceafbf",
-   "titre": "Présidentielle 2027 : les outre-mer, simple réservoir de voix ?",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261211-pr%C3%A9sidentielle-2027-les-outre-mer-simple-r%C3%A9servoir-de-voix",
-   "source": "France 24",
-   "date": "2026-12-11T22:45:06+00:00",
-   "extrait": "Plusieurs candidats à la présidentielle se sont rendus ou ont prévu de se rendre prochainement dans les territoires d'outre mer pour courtiser les électeurs. Mais se soucient-ils vraiment de ce qui…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "20f8331c5633",
-   "titre": "Senate expected to pass bill to prevent government shutdown",
-   "lien": "https://www.cbsnews.com/video/senate-expected-to-pass-bill-to-prevent-government-shutdown-1/",
-   "source": "CBS News",
-   "date": "2026-12-11T22:44:00+00:00",
-   "extrait": "The Senate is expected to vote Friday on a bill that would prevent the government from shutting down at midnight, though it would only fund the government through March 19. CBS News' Caitlin…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "faf31a373319",
-   "titre": "L'entraîneur des avants William Servat \"écarté\" du staff du XV de France deux semaines après le sacre en Championnat des nations",
-   "lien": "https://www.franceinfo.fr/sports/rugby/xv-de-france/l-entraineur-des-avants-william-servat-ecarte-du-staff-du-xv-de-france-deux-semaines-apres-le-sacre-en-championnat-des-nations_8325996.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-11T22:43:25+00:00",
-   "extrait": "Malgré une dynamique sportive remarquable, le XV de France a décidé de se séparer de William Servat, entraîneur des avants depuis sept ans, et un des artisans des succès de ces dernières saisons.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "b757f79f0f4a",
-   "titre": "Plus de 3 000 kilomètres en 80 jours, tractés par la force du vent : une incroyable expédition \"propre et durable\" à travers l'Antarctique",
-   "lien": "https://www.franceinfo.fr/environnement/plus-de-3-000-kilometres-en-80-jours-tractes-par-la-force-du-vent-une-incroyable-expedition-propre-et-durable-a-travers-l-antarctique_8325972.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-11T22:29:06+00:00",
-   "extrait": "Une équipe d'explorateurs espagnols et polonais est actuellement au milieu de l'Antarctique pour une expérience exceptionnelle : parcourir 3 400 kilomètres pendant 80 jours, sans utiliser de…",
-   "tags": [],
-   "zone": "france"
   }
  ]
 }
