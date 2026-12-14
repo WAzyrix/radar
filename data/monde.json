@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-14T06:05:39+00:00",
+ "maj": "2026-12-14T07:05:38+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,16 +19,101 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "France 24"
+ ],
  "articles": [
   {
+   "id": "9bb66a881efc",
+   "titre": "Instagram, WhatsApp, Facebook... Plusieurs services du groupe Meta affectés par une panne",
+   "lien": "https://www.franceinfo.fr/internet/reseaux-sociaux/facebook/instagram-whatsapp-facebook-plusieurs-services-du-groupe-meta-affectes-par-une-panne_8328318.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T06:47:38+00:00",
+   "extrait": "Plusieurs centaines d'internautes en France, et plusieurs milliers aux Etats-Unis, ont signalé des difficultés d'accès à ces plateformes, lundi matin.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "b0b0a72147b6",
+   "titre": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+   "lien": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+   "source": "NPR",
+   "date": "2026-12-14T06:46:24+00:00",
+   "extrait": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "e3699b290ce1",
+   "titre": "Un séisme fait 61 morts et une centaine de blessés dans le nord-ouest de la Chine",
+   "lien": "https://www.franceinfo.fr/monde/chine/un-seisme-fait-61-morts-et-une-centaine-de-blesses-dans-le-nord-ouest-de-la-chine_8328279.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T06:44:14+00:00",
+   "extrait": "\"Les opérations de recherche et de secours sur place sont pratiquement terminées\", selon l'agence officielle Chine Nouvelle.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "36eddd571014",
+   "titre": "Délais rallongés pour les aides aux commerçants et entreprises touchées par des dégradations et des pillages lors des mobilisations",
+   "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/delais-rallonges-pour-les-aides-aux-commercants-et-entreprises-touchees-par-des-degradations-et-des-pillages-lors-des-mobilisations_8306268.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T06:41:06+00:00",
+   "extrait": "Le gouvernement étend la période qui permet aux entreprises victimes de dégradations pendant les récentes manifestations de recourir au chômage partiel. Le décret est paru au Journal officiel.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "fb2903c6adc2",
-   "titre": "Présidentielle : en meeting en Martinique, Jean-Luc Mélenchon accuse David Lisnard de \"vouloir saccager la sécurité sociale\"",
+   "titre": "Présidentielle : en meeting en Martinique, Jean-Luc Mélenchon accuse David Lisnard de \"vouloir saccager la Sécurité sociale\"",
    "lien": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
-   "date": "2026-12-14T06:00:37+00:00",
-   "extrait": "Le leader insoumis s'est exprimé dimanche devant 3 000 partisans réunis au Robert, selon les chiffres communiqués par LFI.",
+   "date": "2026-12-14T06:34:51+00:00",
+   "extrait": "Le leader insoumis s'est exprimé dimanche devant 3 000 partisans réunis au Robert, selon les chiffres communiqués par La France insoumise.",
    "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "ec862fda88ad",
+   "titre": "En Israël, Gadi Eisenkot pourra-t-il se défaire de l’ombre de Benyamin Nétanyahou ?",
+   "lien": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/en-israel-gadi-eisenkot-pourra-t-il-se-defaire-de-l-ombre-de-benyamin-netanyahou_8306271.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T06:28:25+00:00",
+   "extrait": "À peine investi, le nouveau Premier ministre israélien doit déjà composer avec un adversaire de poids : son prédécesseur, Benyamin Nétanyahou, politiquement toujours en vie, avec une envie de…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "0d34d48d424a",
+   "titre": "\"Tout s'est mis à voler autour de moi\" : en Serbie, les habitants de Baric sous le choc après les explosions meurtrières dans une usine d'armement",
+   "lien": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-tout-s-est-mis-a-voler-autour-de-moi-en-serbie-les-habitants-de-baric-sous-le-choc-apres-les-explosions-meurtrieres-dans-une-usine-d-armement_8328243.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T06:25:51+00:00",
+   "extrait": "Deux jours après les explosions dans une usine d'armement qui ont fait au moins 14 morts et près de 1 800 blessés, les rescapés du village de Baric, près de Belgrade, racontent une nuit de cauchemar.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "af53e80abfdb",
+   "titre": "L'Equateur déclare l'état d'urgence face aux fortes pluies et inondations liées à El Niño",
+   "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/l-equateur-declare-l-etat-d-urgence-face-aux-fortes-pluies-et-inondations-liees-a-el-nino_8328303.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T06:24:04+00:00",
+   "extrait": "Cette mesure, d'une durée de trois mois, vise à renforer les moyens des pouvoirs publics face aux intempéries.",
+   "tags": [
+    "Climat"
+   ],
    "zone": "france"
   },
   {
@@ -76,6 +161,18 @@
    "zone": "france"
   },
   {
+   "id": "77774f89e0a1",
+   "titre": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "lien": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-14T05:33:36+00:00",
+   "extrait": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "d00c119429ae",
    "titre": "Budget 2027 : Sébastien Lecornu doit affronter quatre motions de censure de la gauche lundi",
    "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-sebastien-lecornu-doit-affronter-quatre-motions-de-censure-de-la-gauche-lundi_8328189.html#xtor=RSS-3-[lestitres]",
@@ -121,6 +218,32 @@
    "zone": "france"
   },
   {
+   "id": "cb82f0e65c04",
+   "titre": "Trump to host new Israeli PM in Florida next week",
+   "lien": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-14T05:17:58+00:00",
+   "extrait": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "33768c4f5249",
+   "titre": "« Se préoccuper du patrimoine des enfants dès leur naissance traduit les doutes de nos sociétés sur leur capacité à assurer la prospérité des générations futures »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/14/se-preoccuper-du-patrimoine-des-enfants-des-leur-naissance-traduit-les-doutes-de-nos-societes-sur-leur-capacite-a-assurer-la-prosperite-des-generations-futures_6821516_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T05:10:03+00:00",
+   "extrait": "Doter chaque enfant de leur pays d’un petit capital, c’est la proposition de Donald Trump, Giorgia Meloni, ou, en France, du candidat à la présidentielle Gabriel Attal. Mais la modicité des sommes…",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "e825324f340b",
    "titre": "Guerre en Ukraine, régulation de l'IA, trêve commerciale entre la Chine et les Etats-Unis... Quels seront les sujets abordés lors du G20, qui démarre lundi en Floride ?",
    "lien": "https://www.franceinfo.fr/monde/g20/guerre-en-ukraine-regulation-de-l-ia-treve-commerciale-entre-la-chine-et-les-etats-unis-quels-seront-les-sujets-abordes-lors-du-g20-qui-demarre-lundi-en-floride_8327454.html#xtor=RSS-3-[lestitres]",
@@ -157,6 +280,16 @@
    "zone": "france"
   },
   {
+   "id": "a8f629a3215f",
+   "titre": "Trotskiste fervent, défenseur ardent des droits des travailleurs, toujours engagé en politique, Gérard Filoche s’est éteint à l’âge de 80 ans",
+   "lien": "https://www.lemonde.fr/disparitions/article/2026/12/14/trotskiste-fervent-defenseur-ardent-des-droits-des-travailleurs-toujours-engage-en-politique-gerard-filoche-s-est-eteint-a-l-age-de-80-ans_6821510_3382.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T05:00:10+00:00",
+   "extrait": "A l’annonce de la mort de l’ancien inspecteur du travail, samedi, Jean-Luc Mélenchon a évoqué son « inépuisable fidélité à l’idéal révolutionnaire du socialisme » et le premier secrétaire du PS…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "6648198eb6fa",
    "titre": "Le PSG déroule, Lou Jeanmonnot et l'UBB se lancent... Le récap sport du week-end",
    "lien": "https://www.franceinfo.fr/sports/le-psg-deroule-lou-jeanmonnot-et-l-ubb-se-lancent-le-recap-sport-du-week-end_8327451.html#xtor=RSS-3-[lestitres]",
@@ -173,10 +306,22 @@
    "titre": "Au G20 de Miami, les Européens spectateurs du « show » de Donald Trump",
    "lien": "https://www.lemonde.fr/international/article/2026/12/14/au-g20-de-miami-les-europeens-spectateurs-du-show-de-donald-trump_6821507_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-14T04:30:47+00:00",
+   "date": "2026-12-14T04:30:46+00:00",
    "extrait": "Après la défaite des républicains aux élections de mi-mandat, les Européens ignorent ce que prépare le président américain pour la fin de son mandat. A l’approche du sommet des 14 et 15 décembre…",
    "tags": [
     "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "5d0b4243c665",
+   "titre": "Dans l’Indre, un restaurant social et solidaire aux allures de refuge alimentaire",
+   "lien": "https://www.lemonde.fr/m-perso/article/2026/12/14/dans-l-indre-un-restaurant-social-et-solidaire-aux-allures-de-refuge-alimentaire_6821505_4497916.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T04:30:07+00:00",
+   "extrait": "« La France buissonnière ». A Chateauroux, L’Assiette propose une carte à tarif solidaire, adapté selon les bourses. Alors que la pauvreté continue de s’aggraver en France, les plus précaires…",
+   "tags": [
+    "Économie"
    ],
    "zone": "france"
   },
@@ -204,6 +349,31 @@
     "Climat"
    ],
    "zone": "monde"
+  },
+  {
+   "id": "23281a08dfc0",
+   "titre": "OpenAI fragilisé par les doutes des marchés financiers sur son modèle économique",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/14/openai-fragilise-par-les-doutes-des-marches-financiers-sur-son-modele-economique_6821504_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T04:00:34+00:00",
+   "extrait": "Les débats sur l’avenir de la maison mère de ChatGPT agitent le secteur de l’intelligence artificielle, les acteurs du milieu s’interrogeant sur la solidité de sa stratégie, alors qu’elle n’est pas…",
+   "tags": [
+    "Économie",
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "fbc9e1b707ab",
+   "titre": "La résistance des libraires, confrontés à la crise",
+   "lien": "https://www.lemonde.fr/podcasts/article/2026/12/14/la-resistance-des-libraires-confrontes-a-la-crise_6821503_5463015.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T04:00:29+00:00",
+   "extrait": "Baisse de la lecture, augmentation des coûts fixes, inflation… tenir une librairie est un combat permanent. Alors que les fêtes de fin d’année s’annoncent décisives pour les libraires, Nicole…",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "france"
   },
   {
    "id": "2e266fe1048f",
@@ -234,7 +404,7 @@
    "lien": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html",
    "source": "Le Monde",
    "date": "2026-12-14T03:48:48+00:00",
-   "extrait": "Le tremblement de terre, qui s’est produit dans la province du Gansu, tôt lundi, a aussi fait une centaine de blessés. Le président Xi Jinping a donné l’ordre que « tout soit mis en œuvre » pour…",
+   "extrait": "Le tremblement de terre, qui s’est produit dans la province du Gansu, tôt lundi, a aussi fait une centaine de blessés. Le président Xi Jinping a donné l’ordre que « tout [soit] mis en œuvre » pour…",
    "tags": [
     "Politique",
     "Climat"
@@ -252,16 +422,14 @@
    "zone": "usa"
   },
   {
-   "id": "77774f89e0a1",
-   "titre": "39 dead in earthquake in north-west China - state media",
-   "lien": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-14T02:39:43+00:00",
-   "extrait": "Dozens more are injured after a 5.8 magnitude earthquake struck Gansu province in China's north-west.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "monde"
+   "id": "7e2457d54e4e",
+   "titre": "Nos albums coups de cœur : Olivier Rocabois, Skepta, Myriam Barbaux-Cohen, Don Cherry…",
+   "lien": "https://www.lemonde.fr/culture/article/2026/12/14/nos-albums-coups-de-c-ur-olivier-rocabois-skepta-myriam-barbaux-cohen-don-cherry_6821467_3246.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T03:30:05+00:00",
+   "extrait": "Le lundi, le service Culture du « Monde » propose aux lecteurs de La Matinale ses choix en matière de musique. Aujourd’hui, notamment, un artiste breton qui rappelle le David Bowie période crooner.",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "50b204c81680",
@@ -3216,162 +3384,6 @@
     "Politique"
    ],
    "zone": "france"
-  },
-  {
-   "id": "425c48221cbd",
-   "titre": "Democrats flipped 49 House seats. Here's the breakdown.",
-   "lien": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
-   "source": "CBS News",
-   "date": "2026-12-13T04:37:06+00:00",
-   "extrait": "Democrats won control of the House by flipping dozens of Republican-held seats, picking up perennial swing districts and seats that were once considered deep red.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "44ffcacbc77d",
-   "titre": "L.A. home of The Killers guitarist hit by burglars while wife, baby were inside",
-   "lien": "https://www.cbsnews.com/news/brentwood-los-angeles-the-killers-dave-keuning-wife-baby-home-burglary/",
-   "source": "CBS News",
-   "date": "2026-12-13T04:31:32+00:00",
-   "extrait": "The L.A. home of The Killers guitarist Dave Keuning was targeted by burglars late Friday night while his wife and infant child were inside.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "5c7d91191d9c",
-   "titre": "En Eure-et-Loir, la Sacem entrouvre les portes de sa caverne qui regorge de partitions, de documents rares et d’histoires cocasses",
-   "lien": "https://www.lemonde.fr/culture/article/2026/12/13/en-eure-et-loir-la-sacem-entrouvre-les-portes-de-sa-caverne-qui-regorge-de-partitions-de-documents-rares-et-d-histoires-cocasses_6821339_3246.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T04:15:09+00:00",
-   "extrait": "Un million de partitions et autant de CD sont conservés dans les archives de la Société des auteurs, compositeurs et éditeurs de musique, sans que les chercheurs ni le public ne puissent venir les…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "95368c3ba51d",
-   "titre": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-   "lien": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-13T04:13:21+00:00",
-   "extrait": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "f86eb2c243e9",
-   "titre": "EN DIRECT, guerre en Ukraine : Vladimir Poutine participera au sommet du G20 par visioconférence, selon Donald Trump",
-   "lien": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T04:00:31+00:00",
-   "extrait": "Le président américain a précisé que son homologue ukrainien, Volodymyr Zelensky, ne serait pas invité, car « il n’est pas membre du G20 ». Il a ajouté lui avoir dit au téléphone de « conclu(re)…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "46f09d6df4cc",
-   "titre": "Présidentielle 2027 : David Lisnard, le candidat, est-il plus libéral que David Lisnard, le maire de Cannes ?",
-   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/presidentielle-2027-david-lisnard-le-candidat-est-il-plus-liberal-que-david-lisnard-le-maire-de-cannes_6821337_4355770.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T04:00:09+00:00",
-   "extrait": "Figure montante de la course à l’Elysée, le président de Nouvelle Energie promet de libérer l’économie des entraves administratives. Dans la ville dont il est maire depuis 2014, plusieurs de ses…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "0b3b1475e41f",
-   "titre": "En Seine-Maritime et dans l’Eure, des maires mettent en place une aide au carburant : « J’ai déjà fait un plein avec, c’est toujours bon à prendre »",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/13/en-seine-maritime-et-dans-l-eure-deux-maires-mettent-en-place-une-aide-au-carburant-j-ai-deja-fait-un-plein-avec-c-est-toujours-bon-a-prendre_6821336_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T04:00:09+00:00",
-   "extrait": "A Caudebec-lès-Elbeuf et à Pont-Audemer, les habitants modestes qui n’ont d’autre choix que de prendre leur voiture pour aller travailler ont reçu un bon d’achat de 80 euros.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "27c51468c453",
-   "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans",
-   "lien": "https://www.lemonde.fr/culture/article/2026/12/13/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-est-couronnee-a-19-ans_6821335_3246.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T03:42:44+00:00",
-   "extrait": "L’étudiante en langues, qui a été désignée, samedi à l’Arena Futuroscope de Poitiers, par un vote combinant jury et téléspectateurs de TF1, succède à la Tahitienne Hinaupoko Devèze. Pour la première…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "0bc138824fdb",
-   "titre": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-   "lien": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-13T03:36:30+00:00",
-   "extrait": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "e2e1850d6322",
-   "titre": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
-   "lien": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
-   "source": "NPR",
-   "date": "2026-12-13T03:02:46+00:00",
-   "extrait": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "a9c77f8f9771",
-   "titre": "Au Vietnam, bienvenue à « VinCity », la ville où tout est construit et contrôlé par Vingroup : immeubles, écoles, hôpital, université, voitures…",
-   "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/13/au-vietnam-bienvenue-a-vincity-la-ville-ou-tout-est-construit-et-controle-par-vingroup-immeubles-ecoles-hopital-universite-voitures_6821302_4500055.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T03:00:05+00:00",
-   "extrait": "Dans la banlieue de Hanoï, des complexes urbains modernes construits par la branche immobilière du Vingroup, le plus gros conglomérat privé du pays, ont été conçus pour attirer les familles aisées…",
-   "tags": [
-    "Santé"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "c811af188dbc",
-   "titre": "Escaped tiger recaptured alive in India after a week on loose",
-   "lien": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-13T02:25:54+00:00",
-   "extrait": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "e13ecdf87029",
-   "titre": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-   "lien": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-13T02:09:38+00:00",
-   "extrait": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "a76c84a7c095",
-   "titre": "Sous le choc après une explosion meurtrière, la Serbie entre en deuil national",
-   "lien": "https://www.france24.com/fr/europe/20261213-sous-le-choc-apr%C3%A8s-une-explosion-meurtri%C3%A8re-la-serbie-entre-en-deuil-national",
-   "source": "France 24",
-   "date": "2026-12-13T01:33:46+00:00",
-   "extrait": "La Serbie observe trois jours de deuil national de dimanche à mardi, au lendemain des explosions meurtrières survenues dans une usine d'explosifs à Baric, près de Belgrade. Au moins 13 personnes…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
   }
  ]
 }
