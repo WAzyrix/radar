@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-14T08:05:38+00:00",
+ "maj": "2026-12-14T09:05:43+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,10 +19,118 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [
-  "France 24"
- ],
+ "erreurs": [],
  "articles": [
+  {
+   "id": "79d4e54ccbf5",
+   "titre": "Ile-de-France : trois lignes de RER et trains régionaux perturbées par une grève contre la concurrence",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/14/ile-de-france-trois-lignes-de-rer-et-trains-regionaux-perturbees-par-une-greve-contre-la-concurrence_6821535_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T08:38:26+00:00",
+   "extrait": "Le trafic était conforme, lundi matin, aux annonces du groupe ferroviaire dimanche soir : un train par heure sur la ligne L, un train sur trois sur la ligne J et trois trains sur quatre sur le RER…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "307e5bb817d4",
+   "titre": "Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le \"soutien\" à l'Ukraine en amont du G20",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-dit-avoir-insiste-aupres-de-donald-trump-sur-le-soutien-a-l-ukraine-en-amont-du-g20_8328315.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T08:35:55+00:00",
+   "extrait": "Le chef de l'Etat avait appelé son homologue américain à convier Volodymyr Zelensky au G20, dont l'Ukraine n'est pas membre, en vain.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "cee96bd995a3",
+   "titre": "Russia likely behind energy hack, British prime minister says",
+   "lien": "https://www.cbsnews.com/news/russia-uk-britain-energy-cyberattack-hack/",
+   "source": "CBS News",
+   "date": "2026-12-14T08:27:23+00:00",
+   "extrait": "The cyberattack, which occurred in June, was the first Russian \"state-inspired attack on U.K. infrastructure, according to Andy Burnham.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "48f56f2b22c2",
+   "titre": "Le Royaume-Uni accuse la Russie d'une cyberattaque contre son secteur énergétique en juin",
+   "lien": "https://www.france24.com/fr/europe/20261214-royaume-uni-accuse-russie-cyberattaque-contre-secteur-%C3%A9nerg%C3%A9tique-juin",
+   "source": "France 24",
+   "date": "2026-12-14T08:24:14+00:00",
+   "extrait": "Le Royaume-Uni est \"presque certain\" que la Russie a lancé une cyberattaque contre le secteur énergétique britannique en juin, a affirmé lundi le Premier ministre Andy Burnham. Il a qualifié cet…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "c822931e8785",
+   "titre": "Canadian pilot who dropped leaflets over Cuba arrested in South Florida",
+   "lien": "https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-arrested-south-florida-dec-13-26/",
+   "source": "CBS News",
+   "date": "2026-12-14T08:18:57+00:00",
+   "extrait": "Steven Mylrea flew a small plane over the Cuban capital on Dec. 4​, dropping leaflets calling for free elections and free speech on the island.",
+   "tags": [
+    "Politique",
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f7faac13efc4",
+   "titre": "EN DIRECT, budget 2027 : suivez la discussion des quatre motions de censure déposées par la gauche",
+   "lien": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-budget-2027-suivez-la-discussion-des-quatre-motions-de-censure-deposees-par-la-gauche_6821351_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T08:16:13+00:00",
+   "extrait": "Sébastien Lecornu doit affronter, lundi matin, deux motions de censure de la gauche en réponse à l’utilisation de l’article 49.3 pour faire passer sans vote la partie recettes du budget de la « Sécu…",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "48fc7bf0d334",
+   "titre": "Burnham will call out Putin if he joins G20 via video",
+   "lien": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-14T08:13:56+00:00",
+   "extrait": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "2e2715e84d8e",
+   "titre": "Vins, fromages, volailles... Près de 100 produits protégés ont obtenu des dérogations pour raisons climatiques en Europe en 2026",
+   "lien": "https://www.franceinfo.fr/environnement/crise-climatique/vins-fromages-volailles-pres-de-100-produits-proteges-ont-obtenu-des-derogations-pour-raisons-climatiques-en-europe-en-2026_8328399.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T08:13:28+00:00",
+   "extrait": "Les producteurs européens ont été contraints de changer leurs méthodes de fabrication à cause du dérèglement climatique en 2026. Près de 100 produits sont concernés, un chiffre en nette hausse selon…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "d4b109256456",
+   "titre": "Budget 2027 : \"Nous ne censurerons pas, pour ne pas installer une crise financière cataclysmique\", annonce Éric Ciotti",
+   "lien": "https://www.franceinfo.fr/politique/budget-2027-nous-ne-censurerons-pas-pour-ne-pas-installer-une-crise-financiere-cataclysmique-annonce-eric-ciotti_8328375.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T08:04:23+00:00",
+   "extrait": "Invité des \"4 Vérités\" ce lundi 14 décembre, le maire de Nice et président de l'Union des droites pour la République (UDR) a confirmé que sa formation ne censurerait pas le gouvernement, qui fait…",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
   {
    "id": "b8766d472d87",
    "titre": "\"Cela montre jusqu'où le Kremlin est prêt à aller\" : le Royaume-Uni accuse la Russie d'être responsable d'une cyberattaque ayant visé son secteur énergétique en juin",
@@ -45,6 +153,18 @@
    "extrait": "L'eurodéputée LFI s'est félicitée d'une décision \"historique\", après le vote des militants des Ecologistes approuvant le ralliement de leur parti à la candidature du leader des insoumis.",
    "tags": [
     "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "9cd24aec2e36",
+   "titre": "Procès en appel de l'attentat de la basilique de Nice : \"La question c'est de savoir dans quelle mesure il est capable d'évoluer\", estime l'avocat de l'accusé",
+   "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-a-la-basilique-notre-dame-a-nice/proces-en-appel-de-l-attentat-de-la-basilique-de-nice-la-question-c-est-de-savoir-dans-quelle-mesure-il-est-capable-d-evoluer-estime-l-avocat-de-l-accuse_8328384.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T07:56:22+00:00",
+   "extrait": "Me Martin Méchin évoque sur ICI Azur le changement de position de son client, principal accusé de l'attentat de la basilique de Nice en octobre 2020. Le verdict du procès en appel est attendu le…",
+   "tags": [
+    "Justice"
    ],
    "zone": "france"
   },
@@ -83,6 +203,18 @@
    "zone": "france"
   },
   {
+   "id": "fe67c15b768f",
+   "titre": "David Lisnard veut remplacer le CDI et le CDD par un contrat de travail unique",
+   "lien": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/david-lisnard-veut-remplacer-le-cdi-et-le-cdd-par-un-contrat-de-travail-unique_8306280.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T07:39:05+00:00",
+   "extrait": "Le candidat à la présidentielle ressort une vieille idée de la droite qui, selon lui, aiderait les jeunes à accéder plus vite au marché du travail.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "af53e80abfdb",
    "titre": "L'Equateur déclare l'état d'urgence face aux fortes pluies et inondations liées à El Niño",
    "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/l-equateur-declare-l-etat-d-urgence-face-aux-fortes-pluies-et-inondations-liees-a-el-nino_8328303.html#xtor=RSS-3-[lestitres]",
@@ -103,6 +235,16 @@
    "extrait": "Le leader de La France insoumise a multiplié, dimanche, les critiques contre le maire de Cannes et ses propositions. Une stratégie assumée par les insoumis, qui disent vouloir rendre ses idées…",
    "tags": [],
    "zone": "france"
+  },
+  {
+   "id": "fe9b270a2047",
+   "titre": "Ligue des champions : le Real Madrid sur une bonne dynamique",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261214-ligue-des-champions-le-real-madrid-sur-une-bonne-dynamique",
+   "source": "France 24",
+   "date": "2026-12-14T07:28:40+00:00",
+   "extrait": "Les Merengues sont en tête du classement de la phase de championnat. Est-ce l'effet José Mourinho ? Le \"Special One\" est-il de retour ?",
+   "tags": [],
+   "zone": "monde"
   },
   {
    "id": "d00c119429ae",
@@ -132,7 +274,7 @@
    "titre": "Instagram, Facebook et d’autres plateformes de Meta affectés par des interruptions de service dans le monde",
    "lien": "https://www.lemonde.fr/pixels/article/2026/12/14/instagram-facebook-et-d-autres-plateformes-de-meta-affectes-par-des-interruptions-de-service-dans-le-monde_6821529_4408996.html",
    "source": "Le Monde",
-   "date": "2026-12-14T07:23:44+00:00",
+   "date": "2026-12-14T07:23:40+00:00",
    "extrait": "Selon le site DownDetector, qui recense les signalements de pannes, des dizaines de milliers d’utilisateurs de différentes plateformes de Meta ont été concernés par des perturbations depuis dimanche…",
    "tags": [
     "Tech"
@@ -150,6 +292,18 @@
     "Politique"
    ],
    "zone": "france"
+  },
+  {
+   "id": "11d3a71fc3a1",
+   "titre": "Instagram, WhatsApp, Facebook... plusieurs plateformes de Meta affectées par une panne",
+   "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261214-instagram-whatsapp-facebook-plusieurs-services-du-groupe-meta-affect%C3%A9s-par-une-panne",
+   "source": "France 24",
+   "date": "2026-12-14T07:19:41+00:00",
+   "extrait": "Des plateformes du groupe Meta, dont Instagram, WhatsApp et Facebook, sont inaccessibles lundi pour des milliers d’utilisateurs dans plusieurs pays.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "monde"
   },
   {
    "id": "1b80f92d5934",
@@ -174,6 +328,30 @@
     "Politique"
    ],
    "zone": "france"
+  },
+  {
+   "id": "406baf53e693",
+   "titre": "Fin du ticket de métro: pour les Parisiens, la fin d'une époque",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261214-fin-du-ticket-de-m%C3%A9tro-parisien-pour-les-parisiens-la-fin-d-une-%C3%A9poque",
+   "source": "France 24",
+   "date": "2026-12-14T07:02:21+00:00",
+   "extrait": "A la une de la presse, ce lundi 14 décembre, le ralliement des Ecologistes en faveur du ralliement à Jean-Luc Mélenchon. Le premier meeting de David Lisnard, dont la candidature, à droite, intrigue…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "8d3b05107eeb",
+   "titre": "En Israël, Gadi Eisenkot sur le point de lancer une commission d'enquête sur le 7-Octobre",
+   "lien": "https://www.france24.com/fr/moyen-orient/20261214-isra%C3%ABl-gadi-eisenkot-lance-commission-enqu%C3%AAte-7-octobre",
+   "source": "France 24",
+   "date": "2026-12-14T06:51:48+00:00",
+   "extrait": "Moins d'une semaine après son élection au poste de Premier ministre, Gadi Eisenkot a annoncé dimanche vouloir faire approuver dès lundi la création d’une commission d’enquête d’État sur les…",
+   "tags": [
+    "Politique",
+    "Conflits",
+    "Justice"
+   ],
+   "zone": "monde"
   },
   {
    "id": "b0b0a72147b6",
@@ -212,6 +390,19 @@
    "zone": "france"
   },
   {
+   "id": "c75d2a49c951",
+   "titre": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+   "lien": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-14T06:38:01+00:00",
+   "extrait": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "ec862fda88ad",
    "titre": "En Israël, Gadi Eisenkot pourra-t-il se défaire de l’ombre de Benyamin Nétanyahou ?",
    "lien": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/en-israel-gadi-eisenkot-pourra-t-il-se-defaire-de-l-ombre-de-benyamin-netanyahou_8306271.html#xtor=RSS-3-[lestitres]",
@@ -223,6 +414,18 @@
     "Conflits"
    ],
    "zone": "france"
+  },
+  {
+   "id": "d01af46b5a98",
+   "titre": "Ligue 1 : Marseille domine Lyon et consolide sa deuxième place",
+   "lien": "https://www.france24.com/fr/sports/20261214-ligue-1-marseille-domine-lyon-consolide-deuxi%C3%A8me-place",
+   "source": "France 24",
+   "date": "2026-12-14T06:27:01+00:00",
+   "extrait": "Portée par un doublé de l'international algérien Amine Gouiri, ancien Lyonnais, l'Olympique de Marseille s'est imposé sur la pelouse de l'Olympique lyonnais (2-1) dimanche, en clôture de la 14e…",
+   "tags": [
+    "Sport"
+   ],
+   "zone": "monde"
   },
   {
    "id": "0d34d48d424a",
@@ -313,6 +516,16 @@
    "zone": "france"
   },
   {
+   "id": "cf8ccbaa60f9",
+   "titre": "Présidentielle 2027 : à Mayotte, Marine Le Pen répète ses fondamentaux sur l’immigration et la sécurité en terrain conquis",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-mayotte-marine-le-pen-repete-ses-fondamentaux-sur-l-immigration-et-la-securite-en-terrain-conquis_6821518_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T05:20:03+00:00",
+   "extrait": "La candidate du Rassemblement national a passé deux jours dans le département de l’océan Indien. L’immigration comorienne reste un sujet sensible dans l’archipel, où Marine Le Pen bénéficie d’un…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "9e1427363e54",
    "titre": "Allaitement, nuits sans sommeil, épuisement psychologique… Des pharmacies prennent soin des mères après l'accouchement pour \"réhumaniser cette période\"",
    "lien": "https://www.franceinfo.fr/sante/grossesse/reportage-allaitement-nuits-sans-sommeil-epuisement-psychologique-des-pharmacies-prennent-soin-des-meres-apres-l-accouchement-pour-rehumaniser-cette-periode_8327715.html#xtor=RSS-3-[lestitres]",
@@ -321,6 +534,16 @@
    "extrait": "Pour accompagner les femmes durant les premiers mois après la naissance, le réseau Totum Pharmaciens propose des consultations gratuites dédiées au post-partum.",
    "tags": [],
    "zone": "france"
+  },
+  {
+   "id": "15c5da44eaba",
+   "titre": "Somalia's national airline takes off again after 35 years on the ground",
+   "lien": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-14T05:18:43+00:00",
+   "extrait": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+   "tags": [],
+   "zone": "monde"
   },
   {
    "id": "cb82f0e65c04",
@@ -334,6 +557,18 @@
     "Conflits"
    ],
    "zone": "monde"
+  },
+  {
+   "id": "badc67b02d26",
+   "titre": "Avec ses « skattelistene », la Norvège dévoile les revenus, le patrimoine et les impôts payés par des personnalités et des citoyens ordinaires",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/14/avec-ses-skattelistene-la-norvege-devoile-les-revenus-le-patrimoine-et-les-impots-payes-par-des-personnalites-et-des-citoyens-ordinaires_6821517_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T05:15:08+00:00",
+   "extrait": "Dans le pays scandinave, la direction des impôts permet aux contribuables de consulter les informations fiscales de 500 de leurs concitoyens chaque mois, pendant que les médias s’amusent à faire des…",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "france"
   },
   {
    "id": "33768c4f5249",
@@ -375,6 +610,16 @@
    "zone": "france"
   },
   {
+   "id": "a51d4a55c655",
+   "titre": "Banques en ligne : le pari des forfaits payants et de la bataille servicielle",
+   "lien": "https://www.lemonde.fr/argent/article/2026/12/14/banques-en-ligne-le-pari-des-forfaits-payants-et-de-la-bataille-servicielle_6821513_1657007.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T05:00:26+00:00",
+   "extrait": "Si elles continuent de baisser leurs frais, les banques en ligne enrichissent leurs offres avec de plus en plus de solutions d’épargne et d’investissement pour fidéliser leur clientèle et consolider…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "2d59ce617fc8",
    "titre": "Le Canon français est-il financé par ses banquets et non par le milliardaire Pierre-Edouard Stérin ?",
    "lien": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-canon-francais-est-il-finance-par-ses-banquets-et-non-par-le-milliardaire-pierre-edouard-sterin_8313903.html#xtor=RSS-3-[lestitres]",
@@ -392,6 +637,18 @@
    "date": "2026-12-14T05:00:09+00:00",
    "extrait": "A l’annonce de la mort de l’ancien inspecteur du travail, samedi, Jean-Luc Mélenchon a évoqué son « inépuisable fidélité à l’idéal révolutionnaire du socialisme » et le premier secrétaire du PS…",
    "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "ae2aebcbae8c",
+   "titre": "Comment le BHV s’est retrouvé au bord de la liquidation judiciaire",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/14/comment-le-bhv-s-est-retrouve-au-bord-de-la-liquidation-judiciaire_6821512_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T05:00:09+00:00",
+   "extrait": "L’avenir du grand magasin est entre les mains du tribunal des activités économiques de Paris qui devra décider, à l’issue d’une audience, vendredi 18 décembre, de la poursuite ou non de son activité…",
+   "tags": [
+    "Justice"
+   ],
    "zone": "france"
   },
   {
@@ -431,24 +688,35 @@
    "zone": "france"
   },
   {
+   "id": "dea0eec9d747",
+   "titre": "En Pologne, les fanfares minières s’efforcent de survivre aux fermetures des houillères",
+   "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/14/en-pologne-les-fanfares-minieres-s-efforcent-de-survivre-aux-fermetures-des-houilleres_6821506_4500055.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T04:30:07+00:00",
+   "extrait": "Dans un pays qui sort peu à peu de sa dépendance au charbon, les orchestres traditionnels qui rythmaient la vie du bassin minier silésien cherchent un nouveau souffle.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "27423b159916",
-   "titre": "En direct : l'Iran dit avoir ciblé au Koweït un centre de contrôle de drones américains",
+   "titre": "En direct : en Israël, Eisenkot promet que le Hamas sera \"détruit ou désarmé\" d'ici un an et demi",
    "lien": "https://www.france24.com/fr/moyen-orient/20261214-en-direct-iran-cible-koweit-centre-controle-drones-americains-gaza-israel",
    "source": "France 24",
    "date": "2026-12-14T04:24:06+00:00",
-   "extrait": "Les Gardiens iraniens de la révolution ont attaqué un centre de communication sur la base aérienne Ali Al ‌Salem au Koweït servant à guider ‌les drones de l'armée américaine, a rapporté l'agence de…",
+   "extrait": "Le Premier ministre israélien Gadi Eisenkot s'est engagé lundi à détruire les capacités du mouvement islamiste palestinien Hamas d'ici un an et demi, réitérant une de ses promesses de campagne…",
    "tags": [
+    "Politique",
     "Conflits"
    ],
    "zone": "monde"
   },
   {
    "id": "e16b8820d017",
-   "titre": "Un séisme de 5,8 fait des dizaines de morts dans le nord-ouest de la Chine",
+   "titre": "Un séisme de magnitude 5,8 fait des dizaines de morts dans le nord-ouest de la Chine",
    "lien": "https://www.france24.com/fr/asie-pacifique/20261214-chine-seisme-tremblement-de-terre-5-8-morts-blesses-gansu",
    "source": "France 24",
    "date": "2026-12-14T04:09:12+00:00",
-   "extrait": "Un tremblement de terre est survenu lundi à l'aube dans le nord-ouest de la Chine, faisant au moins 61 morts et des dizaines de blessés. Le président Xi Jinping, actuellement aux États-Unis pour le…",
+   "extrait": "Un tremblement de terre est survenu lundi à l'aube dans le nord-ouest de la Chine, faisant au moins 61 morts et plus d'une centaine de blessés. Le président Xi Jinping, actuellement aux États-Unis…",
    "tags": [
     "Politique",
     "Climat"
@@ -492,7 +760,7 @@
   },
   {
    "id": "e010a08dd404",
-   "titre": "En Serbie, après l’explosion, l’ampleur des dévastations sidère : « c’était comme une tempête orange avec des objets volants dans les airs »",
+   "titre": "En Serbie, après l’explosion, l’ampleur des dévastations sidère : « C’était comme une tempête orange avec des objets volant dans les airs »",
    "lien": "https://www.lemonde.fr/international/article/2026/12/14/en-serbie-apres-l-explosion-l-ampleur-des-devastations-sidere-c-etait-comme-une-tempete-orange-avec-des-objets-volants-dans-les-airs_6821501_3210.html",
    "source": "Le Monde",
    "date": "2026-12-14T04:00:04+00:00",
@@ -579,6 +847,19 @@
    "zone": "usa"
   },
   {
+   "id": "b0013538340a",
+   "titre": "Budget : Sébastien Lecornu affronte quatre nouvelles motions de censure",
+   "lien": "https://www.france24.com/fr/france/20261214-budget-2027-s%C3%A9bastien-lecornu-affronte-quatre-nouvelles-motions-de-censure-lundi",
+   "source": "France 24",
+   "date": "2026-12-14T02:17:41+00:00",
+   "extrait": "Le Premier ministre doit affronter quatre motions de censure de la gauche lundi. Dès 9 h, l'Assemblée nationale doit se prononcer sur deux motions en réponse à l'utilisation du 49.3 pour faire…",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "b9595f8bd537",
    "titre": "Chicago's Christkindlmarket captures Germany's holiday magic: \"It absolutely feels like home\"",
    "lien": "https://www.cbsnews.com/video/chicagos-christkindlmarket-captures-germanys-holiday-magic-feels-like-home/",
@@ -648,25 +929,12 @@
   },
   {
    "id": "0d5c54438ac3",
-   "titre": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+   "titre": "Bondi surf lifesavers reflect on first anniversary of shooting",
    "lien": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-14T01:45:17+00:00",
    "extrait": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
    "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "48fc7bf0d334",
-   "titre": "Burnham will call out Putin if he joins G20 via video",
-   "lien": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-14T01:18:38+00:00",
-   "extrait": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-   "tags": [
-    "Politique",
     "Conflits"
    ],
    "zone": "monde"
@@ -687,7 +955,7 @@
    "lien": "https://www.france24.com/fr/am%C3%A9riques/20261214-le-sommet-du-g20-s-ouvre-%C3%A0-miami-sous-haute-s%C3%A9curit%C3%A9-la-maison-blanche-temp%C3%A8re-les-attentes",
    "source": "France 24",
    "date": "2026-12-14T00:35:40+00:00",
-   "extrait": "Donald Trump accueille à partir de lundi le sommet du G20, en présence notamment de Xi Jinping, Lula ou encore Emmanuel Macron. Le président russe Vladimir Poutine, lui, participera par…",
+   "extrait": "Xi Jinping, Lula ou encore Emmanuel Macron sont arrivés dimanche en Floride, où se tient à partir de lundi le sommet du G20. Le président russe Vladimir Poutine doit participer par visioconférence…",
    "tags": [
     "Politique"
    ],
@@ -949,11 +1217,11 @@
   },
   {
    "id": "690203721397",
-   "titre": "70ème sommet ordinaire de la CEDEAO",
+   "titre": "À Abuja, le 70ème sommet ordinaire de la Cédéao",
    "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261213-70%C3%A8me-sommet-ordinaire-de-la-cedeao",
    "source": "France 24",
    "date": "2026-12-13T23:04:21+00:00",
-   "extrait": "Dans le journal de l'afrique ce soir, les dirigeants ouest-africains sont réunis à Abuja pour le 70ème sommet de la CEDEAO. Aussi, ce 13 décembre marque le triste anniversaire des 28 ans de…",
+   "extrait": "Au sommaire de cette édition du journal de l'Afrique : la réunion des dirigeants ouest-africains à Abuja (au Nigeria) pour le 70ème sommet de la Cédéao ; le triste anniversaire des 28 ans de…",
    "tags": [],
    "zone": "monde"
   },
@@ -1125,7 +1393,7 @@
    "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261213-david-teboul-ginette-kolinka-n-arrivait-plus-%C3%A0-pleurer",
    "source": "France 24",
    "date": "2026-12-13T20:43:18+00:00",
-   "extrait": "Comment transmettre la mémoire de la Shoah lorsque les derniers témoins disparaissent ? Après la mort de Ginette Kolinka, à 101 ans, le réalisateur David Teboul revient sur \"Les Filles de Birkenau\"…",
+   "extrait": "Comment transmettre la mémoire de la Shoah lorsque les derniers témoins disparaissent ? Après la mort de Ginette Kolinka à l'âge de 101 ans, le réalisateur David Teboul revient sur \"Les Filles de…",
    "tags": [],
    "zone": "monde"
   },
@@ -1648,11 +1916,11 @@
   },
   {
    "id": "3fbe52acc04b",
-   "titre": "Un an après la tuerie antisémite de Bondi Beach à Sydney, l'Australie se recueille",
+   "titre": "L'Australie observe une minute de silence, un an après la tuerie antisémite sur la plage de Bondi",
    "lien": "https://www.france24.com/fr/asie-pacifique/20261213-un-an-apr%C3%A8s-la-tuerie-antis%C3%A9mite-de-bondi-beach-%C3%A0-sydney-l-australie-se-recueille",
    "source": "France 24",
    "date": "2026-12-13T17:27:42+00:00",
-   "extrait": "Drapeaux en berne, hommage des sauveteurs en mer et minute de silence nationale : l'Australie commémore lundi les 16 morts de la fusillade antisémite du 14 décembre 2025, commise sur la plage de…",
+   "extrait": "Drapeaux en berne et minute de silence : l'Australie rend hommage lundi aux 16 morts de la fusillade antisémite du 14 décembre 2025, commise sur la plage de Bondi à Sydney pendant la fête juive de…",
    "tags": [],
    "zone": "monde"
   },
@@ -3133,257 +3401,6 @@
    "tags": [
     "Politique",
     "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "3017c9c082f2",
-   "titre": "\"L'idée, c'était de faire un film d'auteur en grand, dans le style des films qui nous ont fait aimer le cinéma\" : Javier Calvo et Javier Ambrossi racontent la genèse de \"La Bola Negra\"",
-   "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/entretien-l-idee-c-etait-de-faire-un-film-d-auteur-en-grand-dans-le-style-des-films-qui-nous-ont-fait-aimer-le-cinema-javier-calvo-et-javier-ambrossi-racontent-la-genese-de-la-bola-negra_8314332.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-13T08:31:08+00:00",
-   "extrait": "\"La Bola Negra\" est inspiré par une pièce de théâtre inachevée de Federico Garcia Lorca, et par le combat et la poésie de ce grand écrivain espagnol assassiné par les Franquistes en 1936.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "f15d46852d1b",
-   "titre": "Six beaux livres de photographie sélectionnés par « Le Monde des livres » pour Noël : Luce Lebart, George Harrison, Guillaume Herbaut…",
-   "lien": "https://www.lemonde.fr/livres/article/2026/12/13/six-beaux-livres-de-photographie-selectionnes-par-le-monde-des-livres-pour-noel-luce-lebart-george-harrison-guillaume-herbaut_6821361_3260.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T08:00:10+00:00",
-   "extrait": "Les nuages et la photographie ont une histoire, un Beatle photographe (un autre), vingt-cinq ans de photojournalisme… Des journalistes du « Monde » vous proposent, pour les fêtes, leurs choix de…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "2f9b5fecc33b",
-   "titre": "Serbie : deuil national de trois jours après l'explosion meurtrière",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261213-serbie-deuil-national-de-trois-jours-apr%C3%A8s-l-explosion-meurtri%C3%A8re",
-   "source": "France 24",
-   "date": "2026-12-13T07:54:59+00:00",
-   "extrait": "La Serbie entame dimanche un deuil national de trois jours, au lendemain de l'explosion cataclysmique dans une usine près de Belgrade qui a fait au moins 11 morts, près de 1 800 blessés et pulvérisé…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "ea38a7ee9044",
-   "titre": "Disparition de Marion Wagon : le père demande à Emmanuel Macron l’intégration de l’ADN de sa fille au fichier national automatisé des empreintes génétiques",
-   "lien": "https://www.lemonde.fr/societe/article/2026/12/13/disparition-de-marion-wagon-le-pere-demande-a-emmanuel-macron-l-integration-de-l-adn-de-sa-fille-au-fichier-national-automatise-des-empreintes-genetiques_6821360_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T07:45:21+00:00",
-   "extrait": "Michel Wagon se dit contraint de lancer un appel au président de la République en raison de l’absence de décret d’application de la loi qui prévoit l’enregistrement au fichier national des…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "43bde45151c5",
-   "titre": "Emmanuel Macron, premier président à Marie-Galante depuis Valéry Giscard d’Estaing",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/13/emmanuel-macron-premier-president-a-marie-galante-depuis-valery-giscard-d-estaing_6821359_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T07:43:08+00:00",
-   "extrait": "En tournée dans les collectivités françaises de l’archipel, le président de la République s’est dit marqué par « la grande difficulté dans laquelle sont nos Antilles ». Il est attendu dimanche à…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "253719963f9d",
-   "titre": "Fusillée à 15 ans à Varsovie : de mère en fille, l'histoire d'une survivante de la barbarie nazie",
-   "lien": "https://www.france24.com/fr/europe/20261213-fusillee-15-ans-varsovie-mere-fille-histoire-survivante-barbarie-nazie-seconde-guerre-mondiale",
-   "source": "France 24",
-   "date": "2026-12-13T07:27:58+00:00",
-   "extrait": "En août 1944, se déroulait l'insurrection de Varsovie. Précipitée au cœur de ce soulèvement armé, Jolanda, résistante polonaise de 15 ans, est fusillée. Mais l'adolescente survit miraculeusement…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "745836bddd63",
-   "titre": "En Israël, deux manifestations rivales entre partisans de Gadi Eisenkot et de Benyamin Nétanyahou",
-   "lien": "https://www.franceinfo.fr/monde/israel/en-israel-deux-manifestations-rivales-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_8327397.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-13T07:24:17+00:00",
-   "extrait": "L'ancien Premier ministre avait appelé ses soutiens à se rassembler samedi soir contre son successeur. \"Levez-vous et faites entendre vos voix\", leur a-t-il lancé dans un message vidéo.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "34766dd8a00a",
-   "titre": "Police say man used a suitcase to conceal missing fiancée's body",
-   "lien": "https://www.cbsnews.com/news/laura-costa-luis-akay-nj-woman-vanishes-suitcase-to-conceal-body-48-hours/",
-   "source": "CBS News",
-   "date": "2026-12-13T07:05:08+00:00",
-   "extrait": "After Laura Costa, a 22-year-old soldier from New Jersey disappeared during a holiday vacation in Hollywood, her fiancé Luis Akay said she'd gotten mad at him and walked off. Everything changed when…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "e4c792dd4b0f",
-   "titre": "\"48 Hours\" show schedule",
-   "lien": "https://www.cbsnews.com/48-hours/episode-schedule/",
-   "source": "CBS News",
-   "date": "2026-12-13T07:05:07+00:00",
-   "extrait": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "20088aaf18f4",
-   "titre": "A l’Estaque, L’Ecole du feu réunit sinistrés et spécialistes pour « apprendre à vivre avec » le risque incendie",
-   "lien": "https://www.lemonde.fr/planete/article/2026/12/13/a-l-estaque-l-ecole-du-feu-reunit-sinistres-et-specialistes-pour-apprendre-a-vivre-avec-le-risque-incendie_6821356_3244.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T07:00:06+00:00",
-   "extrait": "Un an et demi après le passage d’un brasier qui a ravagé 90 maisons dans le nord de Marseille, une initiative citoyenne accompagne les habitants déterminés à mieux prévenir et apprivoiser la menace…",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b20b4212fac7",
-   "titre": "Marco Fuchs, le PDG du fabricant de satellites OHB, symbole de la montée en puissance de l’Allemagne dans l’industrie spatiale",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/13/marco-fuchs-le-pdg-du-fabricant-de-satellites-ohb-symbole-de-la-montee-en-puissance-de-l-allemagne-dans-l-industrie-spatiale_6821357_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T07:00:06+00:00",
-   "extrait": "Le dirigeant de cette entreprise familiale installée à Brême, dans le nord du pays, est en train de s’imposer comme l’acteur central du rattrapage national du secteur par rapport à la France.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "be53256374b4",
-   "titre": "The Missing Fiancée",
-   "lien": "https://www.cbsnews.com/video/121226-48-hours-the-missing-fiancee/",
-   "source": "CBS News",
-   "date": "2026-12-13T07:00:00+00:00",
-   "extrait": "A newly engaged woman disappears on vacation. A shadowy figure dragging a suitcase becomes key to the case. \"48 Hours\" correspondent Natalie Morales reports.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "9cee0f751b38",
-   "titre": "\"Ça peut devenir un bulldozer\" : à Lyon, David Lisnard veut confirmer son envolée à droite",
-   "lien": "https://www.franceinfo.fr/politique/david-lisnard/ca-peut-devenir-un-bulldozer-a-lyon-david-lisnard-veut-confirmer-son-envolee-a-droite_8327031.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-13T06:58:01+00:00",
-   "extrait": "Après son passage à \"L'heure de vérité\", deuxième \"crash test\" de la semaine dimanche pour le candidat de la droite libérale David Lisnard. Plus de 10 000 personnes sont attendues à son premier…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "279e56ac6b27",
-   "titre": "En direct : suivez le discours de campagne de David Lisnard, en meeting à Lyon",
-   "lien": "https://www.france24.com/fr/france/20261213-en-direct-presidentielle-2027-lyon-david-lisnard-meeting-campagne-avant-treve-noel-france-politique",
-   "source": "France 24",
-   "date": "2026-12-13T06:47:35+00:00",
-   "extrait": "Le candidat ultralibéral David Lisnard tient dimanche son premier grand meeting à Lyon, où 12 000 personnes sont attendues. Le maire de Cannes entend consolider sa campagne avant la trêve de Noël et…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "c442cdf30765",
-   "titre": "Les dirigeants invités au G20 attendus à Miami, Vladimir Poutine participera en visioconférence",
-   "lien": "https://www.franceinfo.fr/monde/g20/les-dirigeants-du-g20-arrivent-a-miami-vladimir-poutine-participera-en-visioconference_8327376.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-13T06:44:12+00:00",
-   "extrait": "Le sommet démarre lundi en Floride, avec notamment Emmanuel Macron, Donald Trump et Xi Jinping.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "d4a0b356235f",
-   "titre": "La Serbie entame un deuil national de trois jours après l’explosion meurtrière d’une usine ; la piste d’un sabotage n’est pas exclue",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/13/la-serbie-entame-un-deuil-national-de-trois-jours-apres-l-explosion-meurtiere-d-une-usine-la-piste-d-un-sabotage-n-est-pas-exclue_6821355_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T06:40:30+00:00",
-   "extrait": "Onze morts ont été confirmées par les autorités, dont celles d’un pompier et d’une gendarme. La déflagration a fait près de 1 800 blessés, dont environ 180 ont été hospitalisés, selon le ministre de…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "a4528d891622",
-   "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
-   "lien": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-13T06:22:41+00:00",
-   "extrait": "Elle est la cinquième Miss de la région à être couronnée lors des 12 dernières éditions du concours, après Ève Gilles, Maëva Coucke, Iris Mittenaere et Camille Cerf.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "ce407a89bb42",
-   "titre": "\"Ça a été un choc\" : Gabriel Attal raconte comment il a appris la dissolution de l'Assemblée nationale",
-   "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/video-ca-a-ete-un-choc-gabriel-attal-raconte-comment-il-a-appris-la-dissolution-de-l-assemblee-nationale_8302782.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-13T06:02:42+00:00",
-   "extrait": "Une série documentaire interroge le fragile équilibre du couple exécutif au sommet de l'Etat à travers le témoignage de douze anciens Premiers ministres, qui lèvent le voile sur les coulisses du…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "97335e779516",
-   "titre": "Faites-vous partie des 2,3 millions de foyers qui toucheront la prime de Noël à partir de mardi ?",
-   "lien": "https://www.franceinfo.fr/economie/faites-vous-partie-des-2-3-millions-de-foyers-qui-toucheront-la-prime-de-noel-a-partir-de-mardi_8324871.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-13T06:01:49+00:00",
-   "extrait": "Cette aide exceptionnelle, comprise entre 152 et 500 euros, est réservée aux personnes qui perçoivent certains minima sociaux. Les premiers versements débutent mardi.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "8cc96163b5e9",
-   "titre": "\"Un langage que les humains ne comprennent pas\" : pourquoi le \"neuralese\", utilisé par les intelligences artificielles, inquiète les spécialistes",
-   "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-langage-que-les-humains-ne-comprennent-pas-pourquoi-le-neuralese-utilise-par-les-intelligences-artificielles-inquiete-les-specialistes_8324838.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-13T06:01:24+00:00",
-   "extrait": "Et si les IA communiquaient entre elles ? Le patron de Microsoft a évoqué ce concept, qui rend potentiellement les raisonnements et le mode de pensée des agents moins clairs pour les humains. Non…",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "470a1f365077",
-   "titre": "A Paris, ils apprennent le yiddish pour renouer avec leur histoire familiale : « C’était une manière de reprendre le flambeau de la transmission culturelle »",
-   "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/13/a-paris-ils-apprennent-le-yiddish-pour-renouer-avec-leur-histoire-familiale-c-etait-une-maniere-de-reprendre-le-flambeau-de-la-transmission-culturelle_6821353_4500055.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T06:00:04+00:00",
-   "extrait": "L’extermination par millions de ses locuteurs pendant la Shoah aurait pu la faire disparaître. La langue des juifs ashkénazes a néanmoins survécu. Aujourd’hui, elle connaît même un regain de…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "f48bc77d8bb0",
-   "titre": "Quels coffrets DVD et Blu-ray offrir pour Noël 2026 ? Les 12 choix du « Monde »",
-   "lien": "https://www.lemonde.fr/culture/article/2026/12/13/quels-coffrets-dvd-et-blu-ray-offrir-pour-noel-2026-les-12-choix-du-monde_6821354_3246.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T06:00:01+00:00",
-   "extrait": "De Julien Duvivier à Philip Kaufman, en passant par Jean Renoir et Akira Kurosawa, les critiques cinéma de la rédaction proposent leur sélection de coffrets pour les fêtes de fin d’année.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "3df60f6ea1f2",
-   "titre": "Donald Trump écarte l’hypothèse d’une intervention militaire imminente à Cuba",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/13/cuba-donald-trump-ecarte-une-intervention-militaire-imminente_6821352_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-13T05:43:02+00:00",
-   "extrait": "Le président des Etats-Unis prévient toutefois que « quelque chose va se passer » sur l’île « dans un futur pas trop lointain », alors que la presse américaine évoque des offres d’exil pour les…",
-   "tags": [
-    "Politique"
    ],
    "zone": "france"
   }
