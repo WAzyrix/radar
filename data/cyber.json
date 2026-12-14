@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-14T13:05:41+00:00",
+ "maj": "2026-12-14T14:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,65 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "866887b8bf38",
+   "titre": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "lien": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "source": "BleepingComputer",
+   "date": "2026-12-14T14:04:56+00:00",
+   "extrait": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "Malware",
+    "Windows"
+   ]
+  },
+  {
+   "id": "8af43497ff33",
+   "titre": "Main Square d’Arras, gare aux arnaques",
+   "lien": "https://www.zataz.com/main-square-darras-gare-aux-arnaques/",
+   "source": "Zataz",
+   "date": "2026-12-14T14:01:04+00:00",
+   "extrait": "Main Square d’Arras, gare aux arnaques. ZATAZ vous décortique la conversation entre un escroc et une maman qui souhaite des billets. Cet article Main Square d’Arras, gare aux arnaques est apparu en…",
+   "tags": [
+    "Malware"
+   ]
+  },
+  {
+   "id": "9464ae92b05f",
+   "titre": "Réseaux sociaux avant 15 ans : le projet français relancé",
+   "lien": "https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/",
+   "source": "Zataz",
+   "date": "2026-12-14T13:18:49+00:00",
+   "extrait": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur…",
+   "tags": []
+  },
+  {
+   "id": "2e4e0e7733c5",
+   "titre": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "lien": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "source": "The Hacker News",
+   "date": "2026-12-14T13:16:33+00:00",
+   "extrait": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab…",
+   "tags": [
+    "Faille",
+    "Malware"
+   ]
+  },
+  {
+   "id": "44d4ce5377d1",
+   "titre": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "lien": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "source": "The Hacker News",
+   "date": "2026-12-14T13:16:08+00:00",
+   "extrait": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS…",
+   "tags": [
+    "Malware",
+    "IA",
+    "Windows"
+   ]
+  },
   {
    "id": "2c60047e9068",
    "titre": "Microsoft: Windows Server 2016 reaches end of support next month",
@@ -218,6 +277,28 @@
    "extrait": "Présentée en octobre, mon app de prise de contrôle à distance est arrivée gratuitement sur iPhone et iPad le 29 novembre, et sa version Mac encaisse mieux les coupures, la veille et les plantages. À…",
    "tags": [
     "Mobile"
+   ]
+  },
+  {
+   "id": "50dc8b349cbc",
+   "titre": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+   "source": "CERT-FR",
+   "date": "2026-12-14T00:00:00+00:00",
+   "extrait": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "6dfb061eb4fc",
+   "titre": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+   "source": "CERT-FR",
+   "date": "2026-12-14T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+   "tags": [
+    "Faille"
    ]
   },
   {
@@ -1928,7 +2009,7 @@
    "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
    "source": "CERT-FR",
    "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519 est activement exploitée. Celle-ci…",
+   "extrait": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la…",
    "tags": [
     "CVE",
     "Faille",
@@ -3326,84 +3407,6 @@
    "extrait": "Chimera revendique une fuite de données de Champagne.fr avant Noël. La piste Angel_Batista reste à confirmer.",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "12df1c3fee21",
-   "titre": "BlackHatSect0r et DXQRTXX : la Belgique et le Canada dans le viseur",
-   "lien": "https://www.zataz.com/blackhatsect0r-et-dxqrtxx-la-belgique-et-le-canada-dans-le-viseur/",
-   "source": "Zataz",
-   "date": "2026-12-04T12:28:44+00:00",
-   "extrait": "BlackHatSect0r et DXQRTXX : plus d'un million de fiches revendiquées en Belgique et des systèmes industriels ciblés au Canada.",
-   "tags": []
-  },
-  {
-   "id": "ee7a72690946",
-   "titre": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "lien": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T12:02:04+00:00",
-   "extrait": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an…",
-   "tags": [
-    "Fuite de données",
-    "Malware",
-    "Outil"
-   ]
-  },
-  {
-   "id": "452af4b44305",
-   "titre": "L’UE sanctionne NoName057(16) et la Social Design Agency",
-   "lien": "https://www.zataz.com/lue-sanctionne-noname05716-et-la-social-design-agency/",
-   "source": "Zataz",
-   "date": "2026-12-04T11:50:03+00:00",
-   "extrait": "L’UE sanctionne NoName057(16), la Social Design Agency et 30 personnes pour cyberattaques et ingérences russes.",
-   "tags": []
-  },
-  {
-   "id": "6b07480ef2f1",
-   "titre": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "lien": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T11:36:14+00:00",
-   "extrait": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents'…",
-   "tags": [
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "2bfe74fb19d5",
-   "titre": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-   "lien": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T11:01:47+00:00",
-   "extrait": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing…",
-   "tags": [
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "05b2285dfdce",
-   "titre": "Hackers now exploiting critical Veeam flaws patched in August",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T10:50:25+00:00",
-   "extrait": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-   "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "f1026d54089f",
-   "titre": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-   "lien": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T09:44:22+00:00",
-   "extrait": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam…",
-   "tags": [
-    "Malware"
    ]
   }
  ]
