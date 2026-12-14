@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-14T22:05:40+00:00",
+ "maj": "2026-12-14T23:05:37+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,12 +22,129 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "83ec39fee962",
+   "titre": "17-year-old accused of killing Jacky Liang pleads not guilty",
+   "lien": "https://www.cbsnews.com/news/jacky-liang-nyc-subway-attack-teen-suspects-court/",
+   "source": "CBS News",
+   "date": "2026-12-14T23:04:13+00:00",
+   "extrait": "The 17-year-old suspect accused of murdering Brooklyn chef Jacky Liang pleaded not guilty as a judge ruled that he will be tried as an adult.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "3cdcb14143f0",
+   "titre": "A timeline of the Karen Read case",
+   "lien": "https://www.cbsnews.com/news/karen-read-trial-timeline-john-okeefe/",
+   "source": "CBS News",
+   "date": "2026-12-14T23:02:18+00:00",
+   "extrait": "Here's a look at how events have unfolded in the Karen Read case.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "fc621276033e",
+   "titre": "The NYC Subway Is Getting More Dangerous. Why?",
+   "lien": "https://www.cbsnews.com/video/nyc-subway-getting-more-dangerous-why/",
+   "source": "CBS News",
+   "date": "2026-12-14T22:52:00+00:00",
+   "extrait": "Jie Cai \"Jacky\" Liang, a 42-year-old chef and Chinese immigrant, was riding the subway home in Brooklyn when he was punched, kicked and stomped to death on the platform. Three teenagers, now ages…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "be135b82f604",
+   "titre": "G20 : face à l'intransigeance de Vladimir Poutine sur l'Ukraine, les Européens font front",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261214-g20-intransigeance-vladimir-poutine-ukraine-europeens-font-front-donald-trump",
+   "source": "France 24",
+   "date": "2026-12-14T22:51:05+00:00",
+   "extrait": "Invité par Donald Trump à s'exprimer par visioconférence au sommet du G20 lundi, le président russe Vladimir Poutine a défendu sa guerre en Ukraine en invoquant le droit à l'autodétermination des…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "ad8678d7e02f",
+   "titre": "New bill from Sen. Hawley would bar AI exports to China",
+   "lien": "https://www.cbsnews.com/video/new-bill-from-sen-hawley-would-bar-ai-exports-to-china/",
+   "source": "CBS News",
+   "date": "2026-12-14T22:50:53+00:00",
+   "extrait": "A new bill from Missouri Republican Sen. Josh Hawley aims to bar China from importing advanced American AI chips. Hawley says this is the strongest chip ban proposed yet. CBS News' Taurean Small has…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "9cb5b02f0e7b",
+   "titre": "Rep. Haley Stevens on push to ban book advances for lawmakers, rumors of taking Trump admin. job",
+   "lien": "https://www.cbsnews.com/video/rep-haley-stevens-on-push-to-ban-book-advances-for-lawmakers-rumors-of-taking-trump-admin-job/",
+   "source": "CBS News",
+   "date": "2026-12-14T22:44:51+00:00",
+   "extrait": "Rep. Haley Stevens joins \"The Takeout\" to discuss her push to ban book advances for members of Congress, rumors she may take a role in the Trump administration and whether she plans to switch parties.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "fb2903c6adc2",
+   "titre": "Présidentielle 2027 : Gabriel Attal acte l'impossibilité d'une primaire de la droite et du centre et assure qu'il maintiendra sa candidature \"jusqu'au bout\"",
+   "lien": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T22:41:13+00:00",
+   "extrait": "Le candidat de Renaissance à l'élection présidentielle affirme au \"Figaro\" qu'il a \"toutes les raisons de poursuivre\" sa campagne.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "865ffdc7f1f3",
+   "titre": "Israel launching probe into October 7 security failures; protests break out after Netanyahu ousted",
+   "lien": "https://www.cbsnews.com/video/israel-launching-probe-into-october-7-security-failures/",
+   "source": "CBS News",
+   "date": "2026-12-14T22:39:00+00:00",
+   "extrait": "Israel's new government has launched an investigation into the security failures around the October 7 attack. Meanwhile, thousands of right-wing and pro-Netanyahu demonstrators took to the streets…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "767c13dc32e7",
+   "titre": "Qui est Xenia Fedorova, expulsée du territoire français, accusée d'être la voix du Kremlin ?",
+   "lien": "https://www.franceinfo.fr/monde/russie/qui-est-xenia-fedorova-expulsee-du-territoire-francais-accusee-d-etre-la-voix-du-kremlin_8329356.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T22:38:07+00:00",
+   "extrait": "Xenia Fedorova, accusée de relayer la propagande russe, a été interdite de territoire français durant l'été 2026. Ancienne patronne de RT France, elle était devenue une chroniqueuse régulière de…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "b01d6aef5153",
+   "titre": "What to know about the G20 as Putin addresses summit virtually, Zelenskyy not invited",
+   "lien": "https://www.cbsnews.com/video/what-to-know-about-the-g20-as-putin-addresses-summit-virtually-zelenskyy-not-invited/",
+   "source": "CBS News",
+   "date": "2026-12-14T22:32:20+00:00",
+   "extrait": "President Trump is hosting a G20 summit this week at his Florida golf club. CBS News' Ed O'Keefe and Aaron MacLean have more.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "c9f5a9df0d20",
    "titre": "Teenager pleads not guilty to murder of chef in New York subway attack",
    "lien": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-14T22:03:12+00:00",
-   "extrait": "A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
+   "date": "2026-12-14T22:25:15+00:00",
+   "extrait": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
    "tags": [
     "Conflits",
     "Justice"
@@ -39,12 +156,46 @@
    "titre": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
    "lien": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-14T22:02:58+00:00",
+   "date": "2026-12-14T22:17:46+00:00",
    "extrait": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
    "tags": [
     "Conflits"
    ],
    "zone": "monde"
+  },
+  {
+   "id": "8d0b611dab78",
+   "titre": "DOJ attempting to use long-dormant \"alien terrorist\" court again",
+   "lien": "https://www.cbsnews.com/news/doj-using-dormant-alien-terrorist-court-to-deport-iraqi-refugee/",
+   "source": "CBS News",
+   "date": "2026-12-14T22:10:16+00:00",
+   "extrait": "For the second time in 30 years, the Justice Department is invoking a long-dormant national security court to attempt to deport an Iraqi refugee.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "fb28e3110f26",
+   "titre": "Les Etats-Unis et l'Inde signent un accord commercial en marge du sommet des dirigeants du G20 à Miami",
+   "lien": "https://www.franceinfo.fr/monde/usa/les-etats-unis-et-l-inde-signent-un-accord-commercial-en-marge-du-sommet-des-dirigeants-du-g20-a-miami_8329425.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T22:10:04+00:00",
+   "extrait": "Peu d'informations ont été données au sujet de cet accord entre Washington et New Delhi, qui tardait depuis plusieurs mois à se concrétiser.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "ac72a4714514",
+   "titre": "Dario Amodei tells \"60 Minutes\" none of its models are too risky to release",
+   "lien": "https://www.cbsnews.com/video/dario-amodei-tells-60-minutes-none-models-too-risky-release/",
+   "source": "CBS News",
+   "date": "2026-12-14T22:03:39+00:00",
+   "extrait": "In his \"60 Minutes\" interview on Sunday, Anthropic CEO Dario Amodei said he believes American artificial intelligence companies need to stay ahead of China, but he still called for common-sense…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
   },
   {
    "id": "5d57ca6c7bfc",
@@ -73,7 +224,7 @@
    "titre": "Trump says he's willing to waive executive privilege for Lutnick",
    "lien": "https://www.cbsnews.com/news/trump-would-waive-executive-privilege-howard-lutnick-testimony/",
    "source": "CBS News",
-   "date": "2026-12-14T21:59:35+00:00",
+   "date": "2026-12-14T21:59:00+00:00",
    "extrait": "Commerce Secretary Howard Lutnick is scheduled to testify before Congress on Thursday.",
    "tags": [
     "Politique"
@@ -95,8 +246,8 @@
    "titre": "Judge dismisses DOJ's latest attempt to charge James Comey",
    "lien": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/",
    "source": "CBS News",
-   "date": "2026-12-14T21:50:13+00:00",
-   "extrait": "A federal judge on Monday dismissed the Justice Department's third attempt to charge former FBI Director James Comey, after his defense lawyers had argued that the statute of limitations had long…",
+   "date": "2026-12-14T21:50:00+00:00",
+   "extrait": "A federal judge on Monday dismissed the Justice Department's latest attempt to charge former FBI Director James Comey, after his defense lawyers had argued that the statute of limitations had long…",
    "tags": [
     "Justice"
    ],
@@ -139,6 +290,19 @@
     "Politique"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "13c4b1c00c67",
+   "titre": "Le Maroc nomme pour la première fois une ambassadrice en Israël après l'arrivée au pouvoir de Gadi Eisenkot",
+   "lien": "https://www.franceinfo.fr/monde/israel/le-maroc-nomme-pour-la-premiere-fois-une-ambassadrice-en-israel-apres-l-arrivee-au-pouvoir-de-gadi-eisenkot_8329407.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T21:30:14+00:00",
+   "extrait": "Pour le roi du Maroc, Mohammed VI, la nomination d'un nouveau gouvernement israélien peut permettre de \"tourner la page\" de la coalition sortante de Benyamin Nétanyahou.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
   },
   {
    "id": "2506ec73065e",
@@ -215,16 +379,6 @@
    "zone": "monde"
   },
   {
-   "id": "767c13dc32e7",
-   "titre": "Qui est Xenia Fedorova, expulsée du territoire français, accusée d'être la voix du Kremlin ?",
-   "lien": "https://www.franceinfo.fr/monde/russie/qui-est-xenia-fedorova-expulsee-du-territoire-francais-accusee-d-etre-la-voix-du-kremlin_8329356.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-14T20:59:05+00:00",
-   "extrait": "Xenia Fedorova, accusée de relayer la propagande russe, a été interdite de territoire français durant l'été 2026. Ancienne patronne de RT France, elle était devenue une chroniqueuse régulière de…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
    "id": "e2bc1b5cd5da",
    "titre": "Raoni: la mort du gardien de l'Amazonie",
    "lien": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261214-raoni-la-mort-du-gardien-de-l-amazonie",
@@ -235,6 +389,18 @@
     "Politique"
    ],
    "zone": "monde"
+  },
+  {
+   "id": "9120e7e64e34",
+   "titre": "Au sommet du G20, Vladimir Poutine défend son offensive militaire contre l'Ukraine, plusieurs dirigeants occidentaux l'appellent à nouveau à mettre fin au conflit",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vladimir-poutine-defend-son-offensive-militaire-contre-l-ukraine-devant-le-g20-plusieurs-dirigeants-occidentaux-l-appellent-a-mettre-fin-au-conflit_8329305.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T20:43:37+00:00",
+   "extrait": "En visioconférence depuis Moscou, le chef d'Etat russe a récusé lundi toute \"invasion\" de son voisin, des \"mensonges\" dénoncés par Kiev.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
   },
   {
    "id": "42328b0cc200",
@@ -253,6 +419,16 @@
    "source": "franceinfo",
    "date": "2026-12-14T20:35:17+00:00",
    "extrait": "Pour les victimes françaises, le préjudice est estimé à 11 millions d'euros, sur un total de 48 millions d'euros.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "fd612daa581e",
+   "titre": "« Il avait le pouvoir de vie ou de mort, d’ouvrir ou de fermer la barrière » : Madjaliwa Safari condamné à dix-huit années de prison par la justice française pour son rôle dans le génocide des Tutsi au Rwanda",
+   "lien": "https://www.lemonde.fr/afrique/article/2026/12/14/il-avait-le-pouvoir-de-vie-ou-de-mort-d-ouvrir-ou-de-fermer-la-barriere-madjaliwa-safari-condamne-a-dix-huit-annees-de-prison-par-la-justice-francaise-pour-son-role-dans-le-genocide-des-tutsi-au-rwanda_6821629_3212.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T20:30:01+00:00",
+   "extrait": "Madjaliwa Safari, âgé de 61 ans, a été reconnu coupable de « complicité de génocide et de crimes contre l’humanité par aide et assistance » par la cour d’assises de Paris, lundi 14 décembre. Cet…",
    "tags": [],
    "zone": "france"
   },
@@ -524,6 +700,18 @@
    "date": "2026-12-14T19:00:05+00:00",
    "extrait": "Selon une analyse publiée lundi et conduite par une organisation de recherche britannique, l’année 2026 a vu une hausse majeure des demandes de dérogation, pour raisons climatiques, aux cahiers des…",
    "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "56200b13d499",
+   "titre": "L’arrivée au pouvoir de la droite et de l’extrême droite en Espagne bloque plusieurs réformes en Europe",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/14/l-arrivee-au-pouvoir-de-la-droite-et-de-l-extreme-droite-en-espagne-bloque-plusieurs-reformes-en-europe_6821624_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T19:00:05+00:00",
+   "extrait": "Contrairement à l’usage, la droite et l’extrême droite espagnoles utilisent la période de transition du pouvoir pour geler les discussions au sein de l’UE. La première ministre italienne, Giorgia…",
+   "tags": [
+    "Politique"
+   ],
    "zone": "france"
   },
   {
@@ -884,30 +1072,6 @@
     "Justice"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "fb2903c6adc2",
-   "titre": "Présidentielle 2027 : Gabriel Attal acte l'impossibilité d'une primaire de la droite et du centre et assure qu'il maintiendra sa candidature \"jusqu'au bout\"",
-   "lien": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-14T17:53:12+00:00",
-   "extrait": "Le candidat de Renaissance à l'élection présidentielle affirme au \"Figaro\" qu'il a \"toutes les raisons de poursuivre\" sa campagne.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "83ec39fee962",
-   "titre": "17-year-old accused of killing Jacky Liang pleads not guilty",
-   "lien": "https://www.cbsnews.com/news/jacky-liang-nyc-subway-attack-teen-suspects-court/",
-   "source": "CBS News",
-   "date": "2026-12-14T17:38:12+00:00",
-   "extrait": "The 17-year-old suspect accused of murdering Brooklyn chef Jacky Liang pleaded not guilty as a judge ruled that he will be tried as an adult.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
   },
   {
    "id": "6517e48bd5fc",
@@ -3302,166 +3466,6 @@
     "Politique",
     "Conflits"
    ],
-   "zone": "france"
-  },
-  {
-   "id": "cd15a9d05530",
-   "titre": "Trump's Florida G20 summit begins Monday with some notable absences",
-   "lien": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
-   "source": "NPR",
-   "date": "2026-12-14T09:03:21+00:00",
-   "extrait": "The Saudi Crown Prince is missing this year's summit. Russian President Vladimir Putin will only attend virtually, while Trump has barred South Africa's President Cyril Ramaphosa.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "264527be23d1",
-   "titre": "Morning News Brief",
-   "lien": "https://www.npr.org/2026/12/14/nx-s1-6071913/morning-news-brief",
-   "source": "NPR",
-   "date": "2026-12-14T09:02:32+00:00",
-   "extrait": "Trump hosts G20 leaders in Florida, How will Republicans use the last week on the legislative calendar, White House holds an unusual \"hearing\" to weigh charges against a sitting Fed governor.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "d5751914b456",
-   "titre": "Paris-Amsterdam : le low cost ferroviaire entre en gare",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261214-paris-amsterdam-le-low-cost-ferroviaire-entre-en-gare",
-   "source": "France 24",
-   "date": "2026-12-14T09:00:53+00:00",
-   "extrait": "La compagnie néerlandaise GoVolta lance ce lundi une liaison entre Paris et Amsterdam, avec des billets à partir de 19 euros. En Europe, les offres de trains à bas coût se multiplient, mais leur…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "b0fc20dfaba1",
-   "titre": "« Tout à une livre » : l’impossible promesse de Poundland, au Royaume-Uni, rattrapé par l’inflation et la concurrence",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/14/tout-a-une-livre-l-impossible-promesse-de-poundland-rattrape-par-l-inflation-et-la-concurrence_6821538_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-14T09:00:09+00:00",
-   "extrait": "Rachetée par un fonds d’investissement américain en 2025 et rattrapée par la concurrence des plateformes chinoises à bas coût, l’enseigne historique, symbole des « bonnes affaires » à une livre au…",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "519972a7e712",
-   "titre": "Le ministère de la culture dresse un premier bilan de son plan de sûreté pour les musées de France",
-   "lien": "https://www.lemonde.fr/culture/article/2026/12/14/le-ministere-de-la-culture-dresse-un-premier-bilan-de-son-plan-de-surete-pour-les-musees-de-france_6821536_3246.html",
-   "source": "Le Monde",
-   "date": "2026-12-14T09:00:09+00:00",
-   "extrait": "Pas moins de 482 opérations d’accompagnement ont été menées auprès de 177 établissements, consommant l’intégralité du fonds d’urgence de 30 millions d’euros mis en place fin 2025.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "79d4e54ccbf5",
-   "titre": "Ile-de-France : trois lignes de RER et trains régionaux perturbées par une grève contre la concurrence",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/14/ile-de-france-trois-lignes-de-rer-et-trains-regionaux-perturbees-par-une-greve-contre-la-concurrence_6821535_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-14T08:38:26+00:00",
-   "extrait": "Le trafic était conforme, lundi matin, aux annonces du groupe ferroviaire dimanche soir : un train par heure sur la ligne L, un train sur trois sur la ligne J et trois trains sur quatre sur le RER…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "48f56f2b22c2",
-   "titre": "Le Royaume-Uni accuse la Russie d'une cyberattaque contre son secteur énergétique en juin",
-   "lien": "https://www.france24.com/fr/europe/20261214-royaume-uni-accuse-russie-cyberattaque-contre-secteur-%C3%A9nerg%C3%A9tique-juin",
-   "source": "France 24",
-   "date": "2026-12-14T08:24:14+00:00",
-   "extrait": "Le Royaume-Uni est \"presque certain\" que la Russie a lancé une cyberattaque contre le secteur énergétique britannique en juin, a affirmé lundi le Premier ministre Andy Burnham. Il a qualifié cet…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "c822931e8785",
-   "titre": "Canadian pilot who dropped leaflets over Cuba arrested in South Florida",
-   "lien": "https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-arrested-south-florida-dec-13-26/",
-   "source": "CBS News",
-   "date": "2026-12-14T08:18:57+00:00",
-   "extrait": "Steven Mylrea flew a small plane over the Cuban capital on Dec. 4​, dropping leaflets calling for free elections and free speech on the island.",
-   "tags": [
-    "Politique",
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "f7faac13efc4",
-   "titre": "EN DIRECT, budget 2027 : Sébastien Lecornu dégaine un nouveau 49.3 sur la partie « dépenses » du budget de la Sécurité sociale",
-   "lien": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-budget-2027-suivez-la-discussion-des-quatre-motions-de-censure-deposees-par-la-gauche_6821351_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-14T08:16:13+00:00",
-   "extrait": "Le premier ministre a engagé à nouveau lundi, par l’article 49.3 de la Constitution, la responsabilité du gouvernement sur la partie « dépenses » du projet de budget de la Sécurité sociale, sur…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "2e2715e84d8e",
-   "titre": "Vins, fromages, volailles... Près de 100 produits protégés ont obtenu des dérogations pour raisons climatiques en Europe en 2026",
-   "lien": "https://www.franceinfo.fr/environnement/crise-climatique/vins-fromages-volailles-pres-de-100-produits-proteges-ont-obtenu-des-derogations-pour-raisons-climatiques-en-europe-en-2026_8328399.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-14T08:13:28+00:00",
-   "extrait": "Les producteurs européens ont été contraints de changer leurs méthodes de fabrication à cause du dérèglement climatique en 2026. Près de 100 produits sont concernés, un chiffre en nette hausse selon…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "d4b109256456",
-   "titre": "Budget 2027 : \"Nous ne censurerons pas, pour ne pas installer une crise financière cataclysmique\", annonce Éric Ciotti",
-   "lien": "https://www.franceinfo.fr/politique/budget-2027-nous-ne-censurerons-pas-pour-ne-pas-installer-une-crise-financiere-cataclysmique-annonce-eric-ciotti_8328375.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-14T08:04:23+00:00",
-   "extrait": "Invité des \"4 Vérités\" ce lundi 14 décembre, le maire de Nice et président de l'Union des droites pour la République (UDR) a confirmé que sa formation ne censurerait pas le gouvernement, qui fait…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9cd24aec2e36",
-   "titre": "Procès en appel de l'attentat de la basilique de Nice : \"La question c'est de savoir dans quelle mesure il est capable d'évoluer\", estime l'avocat de l'accusé",
-   "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-a-la-basilique-notre-dame-a-nice/proces-en-appel-de-l-attentat-de-la-basilique-de-nice-la-question-c-est-de-savoir-dans-quelle-mesure-il-est-capable-d-evoluer-estime-l-avocat-de-l-accuse_8328384.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-14T07:56:22+00:00",
-   "extrait": "Me Martin Méchin évoque sur ICI Azur le changement de position de son client, principal accusé de l'attentat de la basilique de Nice en octobre 2020. Le verdict du procès en appel est attendu le…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "80c0f704b5b5",
-   "titre": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-   "lien": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-14T07:54:07+00:00",
-   "extrait": "IndiGo said its systems had been restored and operations were returning to normal.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "6db455610f64",
-   "titre": "La carte d'invalidité, utilisée par les personnes handicapées, va-t-elle disparaître au 31 décembre 2026, comme l'affirme Hadrien Clouet ?",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-la-carte-d-invalidite-utilisee-par-les-personnes-handicapees-va-t-elle-disparaitre-au-31-decembre-2026-comme-l-affirme-hadrien-clouet_8306298.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-14T07:49:15+00:00",
-   "extrait": "Selon le député LFI, la carte d'invalidité va être remplacée par une nouvelle carte, la CMI qui peut mettre plusieurs mois pour arriver. Cette affirmation est vraie, mais une grande partie des…",
-   "tags": [],
    "zone": "france"
   }
  ]
