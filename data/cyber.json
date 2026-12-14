@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-14T14:56:24+00:00",
+ "maj": "2026-12-14T15:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "147f053cda64",
+   "titre": "Backup is now a security control: Building the 2027 MSP stack",
+   "lien": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+   "source": "BleepingComputer",
+   "date": "2026-12-14T15:01:11+00:00",
+   "extrait": "[...]",
+   "tags": []
+  },
   {
    "id": "866887b8bf38",
    "titre": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
@@ -3396,17 +3405,6 @@
    "extrait": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "ffae6a2508c5",
-   "titre": "Fuite de données : le champagne piraté avant Noël ?",
-   "lien": "https://www.zataz.com/fuite-de-donnees-le-champagne-pirate-avant-noel/",
-   "source": "Zataz",
-   "date": "2026-12-04T12:45:03+00:00",
-   "extrait": "Chimera revendique une fuite de données de Champagne.fr avant Noël. La piste Angel_Batista reste à confirmer.",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-14T14:56:24+00:00",
+ "maj": "2026-12-14T15:05:41+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,6 +22,84 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "b0e782b9e938",
+   "titre": "Israel's new government approves official inquiry to Oct. 7 attack",
+   "lien": "https://www.cbsnews.com/news/eisenkot-prime-minister-israel-inquiry-october-7-attack/",
+   "source": "CBS News",
+   "date": "2026-12-14T15:05:13+00:00",
+   "extrait": "The Oct. 7, 2023, attack by Hamas-led militants killed more than 1,200 people, mainly civilians, and took 251 others hostage.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "77774f89e0a1",
+   "titre": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "lien": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-14T15:03:43+00:00",
+   "extrait": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "50c5b2bef748",
+   "titre": "New Israeli foreign minister vows government will change",
+   "lien": "https://www.cbsnews.com/news/israel-yair-lapid-palestinians-gaza-new-government/",
+   "source": "CBS News",
+   "date": "2026-12-14T15:03:11+00:00",
+   "extrait": "Israeli Foreign Minister Yair Lapid said \"human tragedy\" in Gaza contributes nothing to Israel's security.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "4ae0f2d4510b",
+   "titre": "Crunch time holiday shopping tips, including deadlines, deals and more",
+   "lien": "https://www.cbsnews.com/video/crunch-time-holiday-shopping-tips-including-deadlines-deals-and-more/",
+   "source": "CBS News",
+   "date": "2026-12-14T15:00:53+00:00",
+   "extrait": "Tom Hanson shares tips for reducing your stress levels as Christmas quickly approaches, from deadlines to deals you should know about.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "380ef4ad690f",
+   "titre": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+   "lien": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-14T14:56:59+00:00",
+   "extrait": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "fb2903c6adc2",
+   "titre": "Présidentielle 2027 : Marine Tondelier tiendra son premier meeting avec La France insoumise mardi",
+   "lien": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T14:56:26+00:00",
+   "extrait": "L'eurodéputée LFI s'est félicitée d'une décision \"historique\", après le vote des militants écologistes approuvant le retrait de Marine Tondelier au profit du leader insoumis.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "15660388ac5a",
+   "titre": "Découvrez la planche inédite qui annonce le nouvel album d'Astérix en octobre 2027",
+   "lien": "https://www.franceinfo.fr/culture/bd/decouvrez-la-premiere-planche-du-nouvel-album-d-asterix-qui-sortira-en-octobre-2027_8328432.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-14T14:55:54+00:00",
+   "extrait": "Ce 42e album sera imaginé par le duo Fabcaro et Didier Conrad pour la troisième fois, ont annoncé les éditions Albert René.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "50b204c81680",
    "titre": "What to know as G20 summit kicks off at Trump's Doral resort",
    "lien": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
@@ -34,18 +112,6 @@
    "zone": "usa"
   },
   {
-   "id": "fb2903c6adc2",
-   "titre": "Présidentielle 2027 : Marine Tondelier tiendra son premier meeting avec La France insoumise mardi",
-   "lien": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-14T14:52:50+00:00",
-   "extrait": "L'eurodéputée LFI s'est félicitée d'une décision \"historique\", après le vote des militants écologistes approuvant le retrait de Marine Tondelier au profit du leader insoumis.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
    "id": "974a36cf413c",
    "titre": "La Russie annonce neuf jours de trêve en Ukraine pendant les fêtes",
    "lien": "https://www.france24.com/fr/europe/20261214-la-russie-annonce-neuf-jours-de-tr%C3%AAves-en-ukraine-pendant-les-f%C3%AAtes",
@@ -56,6 +122,18 @@
     "Conflits"
    ],
    "zone": "monde"
+  },
+  {
+   "id": "5e3357f6746d",
+   "titre": "JD Vance's latest speech fuels speculation of 2028 presidential run",
+   "lien": "https://www.cbsnews.com/video/jd-vances-latest-speech-fuels-speculation-of-2028-presidential-run/",
+   "source": "CBS News",
+   "date": "2026-12-14T14:51:42+00:00",
+   "extrait": "Vice President JD Vance's latest address is fueling rumors of a potential 2028 presidential bid. Political strategists Joel Payne and Alex Vogel join with more insight.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
   },
   {
    "id": "72686b0a16ba",
@@ -89,7 +167,7 @@
    "titre": "Omar Sy : l’acteur condamné à 1 000 euros d’amende pour outrage envers un contrôleur SNCF",
    "lien": "https://www.lemonde.fr/societe/article/2026/12/14/omar-sy-l-acteur-condamne-a-1-000-euros-d-amende-pour-outrage-envers-un-controleur-sncf_6821581_3224.html",
    "source": "Le Monde",
-   "date": "2026-12-14T14:46:50+00:00",
+   "date": "2026-12-14T14:46:47+00:00",
    "extrait": "L’altercation avec un contrôleur ferroviaire s’était déroulée en 2025 sur un quai de la gare de Lyon, à Paris. Lundi, le tribunal correctionnel de Paris a condamné Omar Sy à une amende, mais l’a…",
    "tags": [
     "Justice"
@@ -641,10 +719,8 @@
    "lien": "https://www.lemonde.fr/societe/article/2026/12/14/le-navigateur-kevin-escoffier-condamne-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles_6821564_3224.html",
    "source": "Le Monde",
    "date": "2026-12-14T13:00:35+00:00",
-   "extrait": "La procureure du tribunal de Lorient avait requis deux ans de prison avec sursis lors du jugement du skippeur breton, en novembre.",
-   "tags": [
-    "Justice"
-   ],
+   "extrait": "Le skipper breton écope par ailleurs de deux années d’interdiction de participer à des compétitions nautiques sportives en tant que marin ou organisateur. Kevin Escoffier était poursuivi pour des…",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -934,18 +1010,6 @@
    "zone": "monde"
   },
   {
-   "id": "50c5b2bef748",
-   "titre": "New Israeli foreign minister vows government will change",
-   "lien": "https://www.cbsnews.com/news/israel-yair-lapid-palestinians-gaza-new-government/",
-   "source": "CBS News",
-   "date": "2026-12-14T11:59:42+00:00",
-   "extrait": "Israeli Foreign Minister Yair Lapid said \"human tragedy\" in Gaza contributes nothing to Israel's security.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "4c81e5cad02c",
    "titre": "La partie \"recettes\" du budget de la Sécu adoptée à l'Assemblée après le rejet de deux nouvelles motions de censure",
    "lien": "https://www.franceinfo.fr/economie/budget/la-partie-recettes-du-budget-de-la-secu-adoptee-a-l-assemblee-apres-le-rejet-de-deux-nouvelles-motions-de-censure_8328660.html#xtor=RSS-3-[lestitres]",
@@ -1107,16 +1171,6 @@
     "Économie"
    ],
    "zone": "france"
-  },
-  {
-   "id": "380ef4ad690f",
-   "titre": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
-   "lien": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-14T11:12:55+00:00",
-   "extrait": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-   "tags": [],
-   "zone": "monde"
   },
   {
    "id": "ac0d5b1db343",
@@ -1384,16 +1438,6 @@
    "zone": "usa"
   },
   {
-   "id": "15660388ac5a",
-   "titre": "Découvrez la première planche du nouvel album d'Astérix, qui sortira en octobre 2027",
-   "lien": "https://www.franceinfo.fr/culture/bd/decouvrez-la-premiere-planche-du-nouvel-album-d-asterix-qui-sortira-en-octobre-2027_8328432.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-14T09:59:25+00:00",
-   "extrait": "Ce 42e album sera imaginé par le duo Fabcaro et Didier Conrad pour la troisième fois, ont annoncé les éditions Albert René.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
    "id": "96d2f82be7cf",
    "titre": "Présidentielle 2027 : suivez les intentions de vote au premier et au second tour, jour après jour",
    "lien": "https://www.franceinfo.fr/elections/sondages/sondages-presidentielle-2027-suivez-les-intentions-de-vote-au-premier-et-au-second-tour-jour-apres-jour_8314005.html#xtor=RSS-3-[lestitres]",
@@ -1438,18 +1482,6 @@
     "Tech"
    ],
    "zone": "france"
-  },
-  {
-   "id": "77774f89e0a1",
-   "titre": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-   "lien": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-14T09:43:56+00:00",
-   "extrait": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "monde"
   },
   {
    "id": "a72924247515",
@@ -3429,39 +3461,6 @@
    "extrait": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks.",
    "tags": [],
    "zone": "usa"
-  },
-  {
-   "id": "b838d92972c4",
-   "titre": "Présidentielle 2027 : \"Il fallait un budget pour une campagne sereine\", estime le ministre des Comptes publics à propos de l'utilisation du 49.3",
-   "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-13T17:58:02+00:00",
-   "extrait": "Le gouvernement a fait adopter plusieurs textes budgétaires, dont ceux de la Sécurité sociale, dans la semaine, avec l'aide de l'article 49.3 de la Constitution.",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "28a98db8b2c8",
-   "titre": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting à Lyon",
-   "lien": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-13T17:56:14+00:00",
-   "extrait": "Le candidat de droite libérale s'est exprimé devant des sympathisants enthousiastes à l'idée qu'il puisse être au second tour de la présidentielle.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "eef25eefea54",
-   "titre": "REPLAY - Premier meeting de David Lisnard : \"Un vent d'espoir se lève\"",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261213-replay-premier-meeting-de-david-lisnard-un-vent-d-espoir-se-l%C3%A8ve",
-   "source": "France 24",
-   "date": "2026-12-13T17:55:53+00:00",
-   "extrait": "David Lisnard a vanté dimanche à Lyon, lors de son premier meeting à Lyon, sa candidature comme celle \"du vent de la liberté\" devant des sympathisants enthousiastes à l'idée qu'il puisse être au…",
-   "tags": [],
-   "zone": "monde"
   }
  ]
 }
