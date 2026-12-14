@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-14T17:05:41+00:00",
+ "maj": "2026-12-14T18:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,72 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "aee50e62192e",
+   "titre": "Rançongiciel Akira, une opération vise ses hébergeurs",
+   "lien": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
+   "source": "Zataz",
+   "date": "2026-12-14T17:44:50+00:00",
+   "extrait": "L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en…",
+   "tags": [
+    "Ransomware"
+   ]
+  },
+  {
+   "id": "3a09b8765a20",
+   "titre": "Je vais offrir un Kodak SlideTag à Korben pour Noël, mais ne lui dites surtout pas !",
+   "lien": "https://korben.info/je-vais-offrir-un-kodak-slidetag-a-korben-pour-noel-mais-ne-lui-dites-surtout-pas.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-14T17:18:54+00:00",
+   "extrait": "Le Kodak SlideTag, fabriqué par Reto sous licence Kodak, est un porte-clés en forme de diapositive avec écran e-ink couleur de 1,54 pouce, pouvant stocker douze photos envoyées en Bluetooth. Il fait…",
+   "tags": []
+  },
+  {
+   "id": "63f133da9986",
+   "titre": "Apple changerait les puces de ses serveurs d'IA en 2027",
+   "lien": "https://korben.info/apple-changerait-les-puces-de-ses-serveurs-dia-en-2027.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-14T17:02:04+00:00",
+   "extrait": "Apple commencerait à renouveler en 2027 les serveurs de Private Cloud Compute, selon Mark Gurman de Bloomberg. Des puces basées sur la M5 Ultra succéderaient aux M2 Ultra qui font tourner une partie…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "9fcdb2188011",
+   "titre": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+   "lien": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+   "source": "The Hacker News",
+   "date": "2026-12-14T17:01:55+00:00",
+   "extrait": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email…",
+   "tags": [
+    "Faille",
+    "Outil",
+    "Windows"
+   ]
+  },
+  {
+   "id": "f63cd4f7b08e",
+   "titre": "iFixit Workbench, un carnet d'entretien gratuit pour vos appareils et votre voiture",
+   "lien": "https://korben.info/ifixit-workbench-un-carnet-dentretien-gratuit-pour-vos-appareils-et-votre-voiture.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-14T16:55:56+00:00",
+   "extrait": "iFixit lance Workbench (l'Établi en français), un carnet d'entretien gratuit où l'on enregistre ses appareils ou sa voiture par recherche ou photo de l'étiquette. La fiche réunit manuel, tutos et…",
+   "tags": [
+    "Outil"
+   ]
+  },
+  {
+   "id": "1f785d376082",
+   "titre": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+   "lien": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-14T16:52:05+00:00",
+   "extrait": "An international law enforcement operation has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of…",
+   "tags": [
+    "Ransomware"
+   ]
+  },
+  {
    "id": "898ba13ce58d",
    "titre": "Akira ransomware disrupted in global takedown of 300 servers, domains",
    "lien": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
@@ -32,6 +98,22 @@
    "extrait": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains…",
    "tags": [
     "Ransomware"
+   ]
+  },
+  {
+   "id": "3992292084d6",
+   "titre": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "lien": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+   "source": "The Hacker News",
+   "date": "2026-12-14T15:37:39+00:00",
+   "extrait": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud…",
+   "tags": [
+    "Faille",
+    "Malware",
+    "IA",
+    "Outil",
+    "Windows",
+    "Mobile"
    ]
   },
   {
@@ -3329,83 +3411,6 @@
     "CVE",
     "Faille",
     "Windows"
-   ]
-  },
-  {
-   "id": "524e2ebfc037",
-   "titre": "G.SKILL website hacked to distribute malware in software downloads",
-   "lien": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T21:56:42+00:00",
-   "extrait": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows…",
-   "tags": [
-    "Fuite de données",
-    "Malware",
-    "Windows"
-   ]
-  },
-  {
-   "id": "53cd409a3d55",
-   "titre": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-   "lien": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T19:18:19+00:00",
-   "extrait": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "7697a23da5fa",
-   "titre": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "lien": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T18:09:49+00:00",
-   "extrait": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to…",
-   "tags": []
-  },
-  {
-   "id": "7609e1ac9654",
-   "titre": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "lien": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T16:16:11+00:00",
-   "extrait": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities…",
-   "tags": [
-    "Fuite de données",
-    "Malware"
-   ]
-  },
-  {
-   "id": "d6490d0fccd4",
-   "titre": "Cyber actualités ZATAZ de la semaine",
-   "lien": "https://www.zataz.com/cyber-actualites-zataz-de-la-semaine/",
-   "source": "Zataz",
-   "date": "2026-12-04T15:55:37+00:00",
-   "extrait": "Actus de la semaine : De la BRED au Comité Champagne, en passant par un CHU, plusieurs cyberattaques ont exposé des données bancaires, médicales ou professionnelles.",
-   "tags": []
-  },
-  {
-   "id": "2a72b993c877",
-   "titre": "Chiffrement post-quantique : pourquoi accélérer ?",
-   "lien": "https://www.zataz.com/chiffrement-post-quantique-pourquoi-accelerer/",
-   "source": "Zataz",
-   "date": "2026-12-04T15:28:48+00:00",
-   "extrait": "Il y a une dizaine d’années, j’évoquais sur ZATAZ l’avenir du chiffrement bancaire. Aujourd’hui, la NSA et huit géants de la tech pressent les organisations d’accélérer leur transition. Le 2…",
-   "tags": []
-  },
-  {
-   "id": "23bfdd1f01f9",
-   "titre": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "lien": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T15:00:10+00:00",
-   "extrait": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical…",
-   "tags": [
-    "Fuite de données",
-    "IA"
    ]
   }
  ]
