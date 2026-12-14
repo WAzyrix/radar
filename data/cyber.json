@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-14T15:05:41+00:00",
+ "maj": "2026-12-14T16:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -29,8 +29,10 @@
    "lien": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
    "source": "BleepingComputer",
    "date": "2026-12-14T15:01:11+00:00",
-   "extrait": "[...]",
-   "tags": []
+   "extrait": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how…",
+   "tags": [
+    "Ransomware"
+   ]
   },
   {
    "id": "866887b8bf38",
@@ -384,6 +386,17 @@
    "date": "2026-12-12T17:13:57+00:00",
    "extrait": "Ce remake gratuit de SimCity 2000, tiré d'OpenSC2K, livre ses propres graphismes et sons. Votre vieille copie du jeu devient facultative.",
    "tags": []
+  },
+  {
+   "id": "ee8d883b4bf6",
+   "titre": "Agents de code IA : imposez une validation humaine avant chaque mise en production",
+   "lien": "https://www.zataz.com/agents-de-code-ia-imposez-une-validation-humaine-avant-chaque-mise-en-production/",
+   "source": "Zataz",
+   "date": "2026-12-12T15:51:34+00:00",
+   "extrait": "Les agents de code comme Claude Code, Codex ou OpenCode produisent désormais de vraies modifications. La difficulté n’est plus d’écrire le code. Elle consiste à répondre à quatre questions : qui a…",
+   "tags": [
+    "IA"
+   ]
   },
   {
    "id": "eb2a7f886e20",
@@ -3394,17 +3407,6 @@
    "tags": [
     "Fuite de données",
     "Malware"
-   ]
-  },
-  {
-   "id": "a2bf04cb1348",
-   "titre": "OpenEMR healthcare software bugs exploited for credential theft",
-   "lien": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T13:05:24+00:00",
-   "extrait": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-   "tags": [
-    "Faille"
    ]
   }
  ]
