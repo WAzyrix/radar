@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-14T10:05:43+00:00",
+ "maj": "2026-12-14T11:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,12 +24,55 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "35d88e5af934",
+   "titre": "Deloitte discloses data breach affecting employee payroll info",
+   "lien": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "source": "BleepingComputer",
+   "date": "2026-12-14T10:40:07+00:00",
+   "extrait": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "e27a3a8926d3",
+   "titre": "Portable Markdown - Un remplaçant au format PDF qui auto-vérifie son contenu",
+   "lien": "https://korben.info/portable-markdown-pmd.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-14T10:16:37+00:00",
+   "extrait": "Portable Markdown range texte, polices et pagination dans un seul fichier qu'on corrige au clavier. Essai sur une facture : les totaux faux sont bloqués, mais le œ coince avec la police par défaut…",
+   "tags": []
+  },
+  {
+   "id": "e783a32bf305",
+   "titre": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "lien": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "source": "The Hacker News",
+   "date": "2026-12-14T10:03:00+00:00",
+   "extrait": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données",
+    "Windows"
+   ]
+  },
+  {
    "id": "07540ddddd79",
    "titre": "macOS tourne maintenant sur Raspberry Pi 5... d'après son auteur",
    "lien": "https://korben.info/macos-raspberry-pi-5-malum.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "source": "Korben",
    "date": "2026-12-14T09:50:37+00:00",
    "extrait": "Project Malum affirme faire démarrer macOS 27.2.1 sur un Raspberry Pi 5. Les preuves publiées sont celles de l'auteur, aucun guide d'installation n'est encore publié et la licence d'Apple réserve…",
+   "tags": []
+  },
+  {
+   "id": "fc1e3e0a311a",
+   "titre": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+   "lien": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-14T09:28:23+00:00",
+   "extrait": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1…",
    "tags": []
   },
   {
@@ -3364,57 +3407,6 @@
    "extrait": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the…",
    "tags": [
     "Ransomware"
-   ]
-  },
-  {
-   "id": "00eb51171ea8",
-   "titre": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "lien": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T04:19:14+00:00",
-   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données",
-    "Linux"
-   ]
-  },
-  {
-   "id": "c7c62d4ce62d",
-   "titre": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "lien": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T01:08:48+00:00",
-   "extrait": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-   "tags": [
-    "Fuite de données",
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "ba4c9e150e7f",
-   "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
-   "source": "CERT-FR",
-   "date": "2026-12-04T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la…",
-   "tags": [
-    "Faille",
-    "Linux"
-   ]
-  },
-  {
-   "id": "b0b186855b94",
-   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
-   "source": "CERT-FR",
-   "date": "2026-12-04T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la…",
-   "tags": [
-    "Faille",
-    "Linux"
    ]
   }
  ]
