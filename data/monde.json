@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-14T00:05:40+00:00",
+ "maj": "2026-12-14T01:05:40+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,16 +22,68 @@
  "erreurs": [],
  "articles": [
   {
-   "id": "43244f45e25e",
-   "titre": "Dario Amodei: The 60 Minutes Interview",
-   "lien": "https://www.cbsnews.com/video/dario-amodei-anthropic-ai-60-minutes-video-2026-12-13/",
+   "id": "f7e48e900b1a",
+   "titre": "Amodei on the promise of AI in medicine",
+   "lien": "https://www.cbsnews.com/news/anthropics-amodei-on-how-ai-can-help-study-and-potentially-cure-disease-60-minutes/",
    "source": "CBS News",
-   "date": "2026-12-14T00:00:30+00:00",
-   "extrait": "Anthropic's Dario Amodei, heading up one of the world's leading artificial intelligence companies, talks about the promises and perils of the technology.",
+   "date": "2026-12-14T00:27:21+00:00",
+   "extrait": "Amodei said AI could make it more cost-effective to study rare diseases, which drug companies tend to neglect because relatively few people benefit from treatment.",
+   "tags": [
+    "Santé",
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "6522abc2c350",
+   "titre": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview",
+   "lien": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+   "source": "CBS News",
+   "date": "2026-12-14T00:27:16+00:00",
+   "extrait": "Anthropic CEO Dario Amodei spoke with 60 Minutes about the risks and benefits of AI, his meeting at the White House and why the industry needs to develop an \"ethos of deep concern about safety.\"",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "0b8ea78c4915",
+   "titre": "Extended Interview: Anthropic CEO Dario Amodei",
+   "lien": "https://www.cbsnews.com/video/extended-interview-anthropic-ceo-dario-amodei/",
+   "source": "CBS News",
+   "date": "2026-12-14T00:26:51+00:00",
+   "extrait": "Dario Amodei, the man behind Anthropic's $1.5 trillion IPO, discusses AI's risks and benefits, its capacity for medical breakthroughs, and the need for guardrails to slow recursive self-improvement.",
    "tags": [
     "Tech"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "50b204c81680",
+   "titre": "What to know as Trump prepares to host G20 summit at Doral resort",
+   "lien": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+   "source": "CBS News",
+   "date": "2026-12-14T00:24:53+00:00",
+   "extrait": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "0041cc8577ee",
+   "titre": "En Colombie, six militaires tués dans une nouvelle attaque de drones chargés d’explosifs",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/14/en-colombie-six-militaires-tues-dans-une-nouvelle-attaque-de-drones-charges-d-explosifs_6821434_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T00:05:29+00:00",
+   "extrait": "Ces engins piégés, dont l’utilisation est de plus en plus fréquente, « constituent l’un des plus grands défis pour la sécurité nationale », a écrit le président Abelardo de la Espriella, ajoutant…",
+   "tags": [
+    "Politique",
+    "Conflits",
+    "Tech"
+   ],
+   "zone": "france"
   },
   {
    "id": "f815fd8f83ed",
@@ -112,11 +164,23 @@
    "zone": "usa"
   },
   {
+   "id": "43244f45e25e",
+   "titre": "Dario Amodei: The 60 Minutes Interview",
+   "lien": "https://www.cbsnews.com/video/dario-amodei-anthropic-ai-60-minutes-video-2026-12-13/",
+   "source": "CBS News",
+   "date": "2026-12-14T00:00:00+00:00",
+   "extrait": "Anthropic's Dario Amodei, heading up one of the world's leading artificial intelligence companies, talks about the promises and perils of the technology.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "81bd98c2062c",
    "titre": "60 Minutes Transcript: Dario Amodei on AI's risks and benefits",
    "lien": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
    "source": "CBS News",
-   "date": "2026-12-14T00:00:13+00:00",
+   "date": "2026-12-14T00:00:00+00:00",
    "extrait": "Anthropic's Dario Amodei, heading up one of the world's leading artificial intelligence companies, talks about the promises and perils of the technology.",
    "tags": [
     "Tech"
@@ -140,7 +204,7 @@
    "titre": "Philadelphia will host 2028 Democratic National Convention",
    "lien": "https://www.cbsnews.com/news/dnc-2028-philadelphia/",
    "source": "CBS News",
-   "date": "2026-12-13T23:40:49+00:00",
+   "date": "2026-12-13T23:40:00+00:00",
    "extrait": "The Democratic National Committee has chosen Philadelphia to host the 2028 Democratic National Convention.",
    "tags": [],
    "zone": "usa"
@@ -208,18 +272,6 @@
    "extrait": "Dans le journal de l'afrique ce soir, les dirigeants ouest-africains sont réunis à Abuja pour le 70ème sommet de la CEDEAO. Aussi, ce 13 décembre marque le triste anniversaire des 28 ans de…",
    "tags": [],
    "zone": "monde"
-  },
-  {
-   "id": "50b204c81680",
-   "titre": "What to know as Trump prepares to host G20 summit at Doral resort",
-   "lien": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
-   "source": "CBS News",
-   "date": "2026-12-13T22:30:39+00:00",
-   "extrait": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
   },
   {
    "id": "07fbbfa8d06d",
@@ -3310,55 +3362,6 @@
     "Politique"
    ],
    "zone": "france"
-  },
-  {
-   "id": "277d2849cdcb",
-   "titre": "Le PSG s’impose facilement face au Paris FC et s’envole en tête de la Ligue 1",
-   "lien": "https://www.lemonde.fr/sport/article/2026/12/12/le-psg-s-impose-facilement-face-au-paris-fc-et-s-envole-en-tete-de-la-ligue-1_6821201_3242.html",
-   "source": "Le Monde",
-   "date": "2026-12-12T19:26:12+00:00",
-   "extrait": "Le double champion d’Europe a affirmé sa souveraineté face à son voisin (2-0), samedi, lors du derby de la capitale. Grâce à ce onzième succès d’affilée en championnat, il compte provisoirement 11…",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "7d1d03958b6c",
-   "titre": "En Israël, le nouveau ministre de la Défense veut \"renforcer la coopération\" avec les Etats-Unis",
-   "lien": "https://www.franceinfo.fr/monde/israel/en-israel-le-nouveau-ministre-de-la-defense-veut-renforcer-la-cooperation-avec-les-etats-unis_8326992.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-12T19:24:03+00:00",
-   "extrait": "Parmi les priorités qu'il s'est données, Gadi Eisenkot a promis de restaurer l'image d'Israël à l'étranger, écornée par la politique de Benyamin Nétanyahou.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "316769fcca01",
-   "titre": "Government shutdown averted as Trump signs short-term funding bill",
-   "lien": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
-   "source": "CBS News",
-   "date": "2026-12-12T19:21:21+00:00",
-   "extrait": "President Trump has signed a bill to keep the government funded for another three months, eliminating the threat of a shutdown.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "7e991d8d0089",
-   "titre": "Belgium's prime minister resigns after failed budget negotiations",
-   "lien": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-12T19:03:04+00:00",
-   "extrait": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "monde"
   }
  ]
 }
