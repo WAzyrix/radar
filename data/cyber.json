@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-14T20:05:40+00:00",
+ "maj": "2026-12-14T21:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "8b4c150c767e",
+   "titre": "Official Windows Mailbird installer compromised to push malware",
+   "lien": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+   "source": "BleepingComputer",
+   "date": "2026-12-14T20:59:49+00:00",
+   "extrait": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+   "tags": [
+    "Malware",
+    "Windows"
+   ]
+  },
   {
    "id": "0d092bdeb2f4",
    "titre": "Critical Python fastcore flaw unpatched 5 months after disclosure",
@@ -3398,18 +3410,6 @@
    "date": "2026-12-05T08:56:13+00:00",
    "extrait": "Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.",
    "tags": []
-  },
-  {
-   "id": "bf5b1116b5d1",
-   "titre": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-   "lien": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T05:55:22+00:00",
-   "extrait": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings…",
-   "tags": [
-    "Malware",
-    "Mobile"
-   ]
   }
  ]
 }
