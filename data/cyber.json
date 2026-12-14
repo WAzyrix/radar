@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-14T21:05:41+00:00",
+ "maj": "2026-12-14T22:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "a0ba47e25fe0",
+   "titre": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "source": "BleepingComputer",
+   "date": "2026-12-14T21:56:54+00:00",
+   "extrait": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+   "tags": [
+    "Fuite de données",
+    "Malware"
+   ]
+  },
   {
    "id": "8b4c150c767e",
    "titre": "Official Windows Mailbird installer compromised to push malware",
@@ -3401,15 +3413,6 @@
     "Faille",
     "Fuite de données"
    ]
-  },
-  {
-   "id": "cc28d0070c62",
-   "titre": "BrixHub, trois mises en examen pour des données volées",
-   "lien": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/",
-   "source": "Zataz",
-   "date": "2026-12-05T08:56:13+00:00",
-   "extrait": "Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.",
-   "tags": []
   }
  ]
 }
