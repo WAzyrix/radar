@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-14T11:05:38+00:00",
+ "maj": "2026-12-14T12:05:46+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,40 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "b498d000705f",
+   "titre": "Microsoft says December security updates may fail on some PCs",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+   "source": "BleepingComputer",
+   "date": "2026-12-14T11:46:23+00:00",
+   "extrait": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+   "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "110557c2d8b9",
+   "titre": "Des jeux vidéo pour ralentir les cyberattaques par agent IA",
+   "lien": "https://www.zataz.com/agent-ia-jeu-video/",
+   "source": "Zataz",
+   "date": "2026-12-14T11:14:17+00:00",
+   "extrait": "Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "e79eb756a4d3",
+   "titre": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+   "lien": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "source": "The Hacker News",
+   "date": "2026-12-14T10:59:08+00:00",
+   "extrait": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The…",
+   "tags": [
+    "Malware",
+    "Windows"
+   ]
+  },
   {
    "id": "35d88e5af934",
    "titre": "Deloitte discloses data breach affecting employee payroll info",
@@ -3372,41 +3406,6 @@
    "extrait": "Wireshark 5.0 note le PID et le nom du programme derrière les paquets qu'il capture. Le tuto pour débuter, s'en servir sur la bonne interface, voir ce qui lui échappe et nettoyer le fichier avant de…",
    "tags": [
     "Outil"
-   ]
-  },
-  {
-   "id": "924e41f241bd",
-   "titre": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "lien": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T07:37:14+00:00",
-   "extrait": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-   "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "d90d73473f8a",
-   "titre": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "lien": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T07:26:58+00:00",
-   "extrait": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company…",
-   "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "f826bc33c8c8",
-   "titre": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "lien": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-04T07:08:57+00:00",
-   "extrait": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the…",
-   "tags": [
-    "Ransomware"
    ]
   }
  ]
