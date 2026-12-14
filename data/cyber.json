@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-14T16:05:40+00:00",
+ "maj": "2026-12-14T17:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "898ba13ce58d",
+   "titre": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "lien": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "source": "BleepingComputer",
+   "date": "2026-12-14T16:36:17+00:00",
+   "extrait": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains…",
+   "tags": [
+    "Ransomware"
+   ]
+  },
   {
    "id": "147f053cda64",
    "titre": "Backup is now a security control: Building the 2027 MSP stack",
@@ -3395,18 +3406,6 @@
    "tags": [
     "Fuite de données",
     "IA"
-   ]
-  },
-  {
-   "id": "1d8e19e4666e",
-   "titre": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04T14:15:23+00:00",
-   "extrait": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-   "tags": [
-    "Fuite de données",
-    "Malware"
    ]
   }
  ]
