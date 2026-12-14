@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-14T19:05:39+00:00",
+ "maj": "2026-12-14T20:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "0d092bdeb2f4",
+   "titre": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "lien": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+   "source": "BleepingComputer",
+   "date": "2026-12-14T19:32:22+00:00",
+   "extrait": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available…",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "aee50e62192e",
    "titre": "Rançongiciel Akira, une opération vise ses hébergeurs",
@@ -3398,19 +3409,6 @@
    "tags": [
     "Malware",
     "Mobile"
-   ]
-  },
-  {
-   "id": "a1ce6eda0fee",
-   "titre": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "lien": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T05:51:09+00:00",
-   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Windows"
    ]
   }
  ]
