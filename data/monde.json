@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-14T03:05:40+00:00",
+ "maj": "2026-12-14T04:05:41+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,11 +22,34 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "8f5fcf6ccc78",
+   "titre": "Un séisme de magnitude 5,8 fait au moins 39 morts dans le nord-ouest de la Chine",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-14T03:48:48+00:00",
+   "extrait": "Le tremblement de terre, qui s’est produit dans la province du Gansu, tôt lundi, a aussi fait des dizaines de blessés. Le président Xi Jinping a donné l’ordre que « tout soit mis en œuvre » pour…",
+   "tags": [
+    "Politique",
+    "Climat"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "3cba401f7e15",
+   "titre": "14 dead, more than 1,700 injured at explosives factory in Serbia",
+   "lien": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+   "source": "CBS News",
+   "date": "2026-12-14T03:39:08+00:00",
+   "extrait": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
    "id": "72686b0a16ba",
    "titre": "Earthquake in northwestern China kills more than 3 dozen people",
    "lien": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
    "source": "CBS News",
-   "date": "2026-12-14T02:54:52+00:00",
+   "date": "2026-12-14T03:17:51+00:00",
    "extrait": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province.",
    "tags": [
     "Politique",
@@ -126,7 +149,7 @@
    "titre": "New video shows volunteer security guard confronting gunman in Milwaukee attack",
    "lien": "https://www.cbsnews.com/video/new-video-shows-volunteer-security-guard-confronting-gunman-milwaukee-attack/",
    "source": "CBS News",
-   "date": "2026-12-14T02:04:18+00:00",
+   "date": "2026-12-14T02:04:00+00:00",
    "extrait": "New video from what police called a \"targeted attack\" on an Islamic center in Milwaukee, Wisconsin, showed a volunteer security guard moments before he confronted the gunman. Ash-har Quraishi reports.",
    "tags": [
     "Conflits",
@@ -139,7 +162,7 @@
    "titre": "Latest developments after deadly factory explosions in Serbia",
    "lien": "https://www.cbsnews.com/video/latest-developments-deadly-factory-explosions-serbia/",
    "source": "CBS News",
-   "date": "2026-12-14T02:01:12+00:00",
+   "date": "2026-12-14T02:01:00+00:00",
    "extrait": "Serbia began its three days of national mourning on Sunday after powerful detonations went off at an explosives factory. At least 13 people were killed, and the death toll is expected to keep…",
    "tags": [],
    "zone": "usa"
@@ -149,13 +172,25 @@
    "titre": "Trump preparing to host G20 summit at his Florida golf resort",
    "lien": "https://www.cbsnews.com/video/trump-preparing-host-g20-summit-florida-golf-resort/",
    "source": "CBS News",
-   "date": "2026-12-14T01:59:29+00:00",
+   "date": "2026-12-14T01:59:00+00:00",
    "extrait": "President Trump will host leaders of several of the world's largest economies at his private club in Doral, Florida, for the G20 summit. Olivia Gazis has more details from West Palm Beach.",
    "tags": [
     "Politique",
     "Économie"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "0d5c54438ac3",
+   "titre": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+   "lien": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-14T01:45:17+00:00",
+   "extrait": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
   },
   {
    "id": "48fc7bf0d334",
@@ -245,18 +280,6 @@
    "zone": "france"
   },
   {
-   "id": "f815fd8f83ed",
-   "titre": "Ecuador's president says control of 1 port city could solve half the U.S. cocaine trade | 60 Minutes",
-   "lien": "https://www.cbsnews.com/video/ecuador-coaine-60-minutes-video-2026-12-13/",
-   "source": "CBS News",
-   "date": "2026-12-14T00:00:26+00:00",
-   "extrait": "Ecuador is a global transit hub for cocaine, even though it produces almost none of it. Ecuadorian President Daniel Noboa is working with the U.S. to fight traffickers and to try to save his country.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "f09f8770a970",
    "titre": "The Louvre, dealing with dated infrastructure, looks to modernize",
    "lien": "https://www.cbsnews.com/news/the-louvre-lift-60-minutes/",
@@ -270,16 +293,6 @@
    "id": "9fb65b7eb44f",
    "titre": "60 Minutes Transcript: Changes at the Louvre after jewel heist",
    "lien": "https://www.cbsnews.com/news/louvre-changing-after-crown-jewel-heist-60-minutes-transcript/",
-   "source": "CBS News",
-   "date": "2026-12-14T00:00:22+00:00",
-   "extrait": "The Louvre has a new leader, a renewed sense of urgency and a fresh business model after last fall's crown jewel heist. The iconic centuries-old French museum has been crumbling under the weight of…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "404465311778",
-   "titre": "Louvre pushes ahead with security updates, modernization after crown jewel heist | 60 Minutes",
-   "lien": "https://www.cbsnews.com/video/louvre-shakeup-60-minutes-video-2026-12-13/",
    "source": "CBS News",
    "date": "2026-12-14T00:00:22+00:00",
    "extrait": "The Louvre has a new leader, a renewed sense of urgency and a fresh business model after last fall's crown jewel heist. The iconic centuries-old French museum has been crumbling under the weight of…",
@@ -323,6 +336,28 @@
    "zone": "usa"
   },
   {
+   "id": "f815fd8f83ed",
+   "titre": "Ecuador's president says control of 1 port city could solve half the U.S. cocaine trade | 60 Minutes",
+   "lien": "https://www.cbsnews.com/video/ecuador-coaine-60-minutes-video-2026-12-13/",
+   "source": "CBS News",
+   "date": "2026-12-14T00:00:00+00:00",
+   "extrait": "Ecuador is a global transit hub for cocaine, even though it produces almost none of it. Ecuadorian President Daniel Noboa is working with the U.S. to fight traffickers and to try to save his country.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "404465311778",
+   "titre": "Louvre pushes ahead with security updates, modernization after crown jewel heist | 60 Minutes",
+   "lien": "https://www.cbsnews.com/video/louvre-shakeup-60-minutes-video-2026-12-13/",
+   "source": "CBS News",
+   "date": "2026-12-14T00:00:00+00:00",
+   "extrait": "The Louvre has a new leader, a renewed sense of urgency and a fresh business model after last fall's crown jewel heist. The iconic centuries-old French museum has been crumbling under the weight of…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
    "id": "43244f45e25e",
    "titre": "Dario Amodei: The 60 Minutes Interview",
    "lien": "https://www.cbsnews.com/video/dario-amodei-anthropic-ai-60-minutes-video-2026-12-13/",
@@ -355,6 +390,18 @@
    "extrait": "Dario Amodei tells \"60 Minutes\" correspondent Ross Douthat that any future AI models should have \"very close to a 0% chance\" of wiping out humanity.",
    "tags": [
     "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "c5808ba85275",
+   "titre": "12/13/2026: Dario Amodei; Cocaine Wars; The Louvre Lift",
+   "lien": "https://www.cbsnews.com/video/60minutes-2026-12-13/",
+   "source": "CBS News",
+   "date": "2026-12-14T00:00:00+00:00",
+   "extrait": "First, Dario Amodei: The 60 Minutes Interview. Then, combating cocaine from Ecuador to the U.S. And, a shake-up at Louvre after crown jewel heist.",
+   "tags": [
+    "Conflits"
    ],
    "zone": "usa"
   },
@@ -463,16 +510,6 @@
    "extrait": "Les interrogations demeurent après cette déflagration dans une usine d’explosifs en Serbie. Le bilan fait, pour l’heure, état de 14 morts et 1 800 blessés. Les habitants sont sous le choc et…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "3cba401f7e15",
-   "titre": "At least 14 dead, more than 1,700 injured in blasts at explosives factory",
-   "lien": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
-   "source": "CBS News",
-   "date": "2026-12-13T22:23:37+00:00",
-   "extrait": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
-   "tags": [],
-   "zone": "usa"
   },
   {
    "id": "81fd82acecb0",
@@ -3328,41 +3365,6 @@
     "Politique",
     "Conflits"
    ],
-   "zone": "monde"
-  },
-  {
-   "id": "e1520b2a755d",
-   "titre": "En Israël, un parti ultraorthodoxe reproche à Yaïr Lapid, ministre des affaires étrangères, d’avoir travaillé pendant le shabbat",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/12/en-israel-un-parti-ultraorthodoxe-reproche-a-yair-lapid-ministre-des-affaires-etrangeres-d-avoir-travaille-pendant-le-shabbat_6821206_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-12T21:51:20+00:00",
-   "extrait": "Yaïr Lapid s’est entretenu avec plusieurs dirigeants internationaux depuis sa prise de fonctions jeudi soir. « Cette activité, qui ne vise pas à sauver des vies (…) constitue une provocation…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "6122a9ebf487",
-   "titre": "Nouvelles frappes des Houthis en Arabie saoudite, après une attaque meurtrière à Aden au Yémen",
-   "lien": "https://www.france24.com/fr/moyen-orient/20261212-nouvelles-frappes-des-houthis-en-arabie-saoudite-apr%C3%A8s-une-attaque-meurtri%C3%A8re-%C3%A0-aden-au-y%C3%A9men",
-   "source": "France 24",
-   "date": "2026-12-12T21:45:39+00:00",
-   "extrait": "Les Houthis du Yémen ont annoncé samedi plusieurs frappes en Arabie saoudite. Plus tôt, les autorités yéménites ont fait état de quatremorts dans une attaque des Houthis contre le quartier général…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "ea80ab0f0c5d",
-   "titre": "Au Sénégal, le député du Pastef Cheikh Bara Ndiaye, poursuivi pour diffamation et injures publiques",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261212-au-s%C3%A9n%C3%A9gal-le-d%C3%A9put%C3%A9-du-pastef-cheikh-bara-ndiaye-poursuivi-pour-diffamation-et-injures-publiques",
-   "source": "France 24",
-   "date": "2026-12-12T21:33:13+00:00",
-   "extrait": "Au Sénégal, le député du Pastef Cheikh Bara Ndiaye a été arrêté ce vendredi. Alors qu'il était en partance pour Lyon, il s'est vu notifié une interdiction de sortie du territoire sénégalais. Il a…",
-   "tags": [],
    "zone": "monde"
   }
  ]
