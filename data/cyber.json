@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-14T09:05:43+00:00",
+ "maj": "2026-12-14T10:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,12 +24,44 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "07540ddddd79",
+   "titre": "macOS tourne maintenant sur Raspberry Pi 5... d'après son auteur",
+   "lien": "https://korben.info/macos-raspberry-pi-5-malum.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-14T09:50:37+00:00",
+   "extrait": "Project Malum affirme faire démarrer macOS 27.2.1 sur un Raspberry Pi 5. Les preuves publiées sont celles de l'auteur, aucun guide d'installation n'est encore publié et la licence d'Apple réserve…",
+   "tags": []
+  },
+  {
+   "id": "615867aa5807",
+   "titre": "Piratage de l’OM et du RN : le pirate était déjà en prison !",
+   "lien": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
+   "source": "Zataz",
+   "date": "2026-12-14T09:27:11+00:00",
+   "extrait": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées. Cet article Piratage de l’OM et du RN : le pirate était déjà en prison ! est apparu en…",
+   "tags": [
+    "Fuite de données",
+    "IA"
+   ]
+  },
+  {
+   "id": "2f1bb8801339",
+   "titre": "AI Hulud - Le ver qui attend votre prochain git pull",
+   "lien": "https://korben.info/ai-hulud-ver-agents-ia-depots.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-14T09:19:44+00:00",
+   "extrait": "AI Hulud glisse des fichiers d'agents dans des dépôts déjà utilisés. Essai sur Claude Code : un hook arrivé après coup part sans question.",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
    "id": "641291873c57",
-   "titre": "Algérie : un pirate revendique des vols de données",
+   "titre": "France / Algérie : un pirate revendique des vols de données",
    "lien": "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/",
    "source": "Zataz",
    "date": "2026-12-14T08:47:54+00:00",
-   "extrait": "Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud. Cet article Algérie : un pirate revendique des vols de données est apparu…",
+   "extrait": "Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud. Cet article France / Algérie : un pirate revendique des vols de données…",
    "tags": []
   },
   {
@@ -3383,39 +3415,6 @@
    "tags": [
     "Faille",
     "Linux"
-   ]
-  },
-  {
-   "id": "fa1a797e98da",
-   "titre": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
-   "source": "CERT-FR",
-   "date": "2026-12-04T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "355ab53bfd64",
-   "titre": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
-   "source": "CERT-FR",
-   "date": "2026-12-04T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "2f5d1d469b83",
-   "titre": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
-   "source": "CERT-FR",
-   "date": "2026-12-04T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
-   "tags": [
-    "Faille"
    ]
   }
  ]
