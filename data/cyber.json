@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-15T11:05:40+00:00",
+ "maj": "2026-12-15T12:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "c6540ec126c0",
+   "titre": "Woolworths reports $180 million sales loss after cyberattacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T11:14:19+00:00",
+   "extrait": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+   "tags": []
+  },
   {
    "id": "b95594f90311",
    "titre": "NIS2 et fuites de données : ce que change le texte",
@@ -3404,17 +3413,6 @@
    "date": "2026-12-06T09:36:48+00:00",
    "extrait": "Un Telstra 5G Modem 2 revendu « débloqué » est arrivé déjà inscrit au réseau Tailscale d'un inconnu, nommé d'après son acheteur, avec un shell root sans mot de passe dans le firmware. Ce qu'il…",
    "tags": []
-  },
-  {
-   "id": "81761d84f033",
-   "titre": "Le code de Left 4 Dead 2 fuite, et son ancêtre avec",
-   "lien": "https://korben.info/left-4-dead-2-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-06T08:46:42+00:00",
-   "extrait": "Le code source de Left 4 Dead 2 a fuité, moins d'une semaine après Portal 2, avec des fichiers présentés comme ceux du tout premier Terror Strike. Ce que montrent vraiment les captures, pourquoi…",
-   "tags": [
-    "Fuite de données"
-   ]
   }
  ]
 }
