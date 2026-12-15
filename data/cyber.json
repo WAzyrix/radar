@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-15T13:05:39+00:00",
+ "maj": "2026-12-15T14:05:45+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "d1fe99877d8e",
+   "titre": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "lien": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T12:40:00+00:00",
+   "extrait": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts…",
+   "tags": [
+    "Malware"
+   ]
+  },
+  {
+   "id": "62d3a9ee5217",
+   "titre": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "lien": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T12:35:00+00:00",
+   "extrait": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "IA"
+   ]
+  },
   {
    "id": "c6540ec126c0",
    "titre": "Woolworths reports $180 million sales loss after cyberattacks",
@@ -3390,30 +3414,6 @@
    "tags": [
     "Fuite de données",
     "IA"
-   ]
-  },
-  {
-   "id": "3873e33ee28e",
-   "titre": "Monash IVF data breach exposes fertility, patient data",
-   "lien": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T15:13:25+00:00",
-   "extrait": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "f44edfbd0ae1",
-   "titre": "OpenD2K - Jouez à Dune 2000 comme en 1998, sur Mac, Linux et mobile",
-   "lien": "https://korben.info/opend2k-dune-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-06T10:25:25+00:00",
-   "extrait": "OpenD2K refait tourner Dune 2000 nativement sur Windows, Mac, Linux, Android et iPhone, avec les règles d'origine, un 2D modernisé, un mode 3D et du multi en coop. Il faut juste apporter les…",
-   "tags": [
-    "Linux",
-    "Windows",
-    "Mobile"
    ]
   }
  ]
