@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-15T08:05:39+00:00",
+ "maj": "2026-12-15T09:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,32 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "25c4a64832de",
+   "titre": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T08:55:30+00:00",
+   "extrait": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données",
+    "Malware",
+    "Windows"
+   ]
+  },
+  {
+   "id": "b45df9eb9880",
+   "titre": "Microsoft pushes emergency hotpatch for Windows startup issues",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T08:47:51+00:00",
+   "extrait": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+   "tags": [
+    "Windows"
+   ]
+  },
   {
    "id": "4941ee6ec476",
    "titre": "Barnes & Noble discloses data breach exposing customer info",
@@ -3389,27 +3415,6 @@
    "extrait": "Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "2ce1bfce29ed",
-   "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "lien": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T11:17:01+00:00",
-   "extrait": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15…",
-   "tags": []
-  },
-  {
-   "id": "615036abdf2c",
-   "titre": "The State of Cybersecurity in the Age of AI",
-   "lien": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T11:16:48+00:00",
-   "extrait": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets…",
-   "tags": [
-    "Faille",
-    "IA"
    ]
   }
  ]
