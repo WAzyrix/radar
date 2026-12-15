@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-15T14:27:31+00:00",
+ "maj": "2026-12-15T15:05:49+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,40 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "b5ee0d0d921d",
+   "titre": "Cloud security: Credentials can be rotated, but trust can't",
+   "lien": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T15:01:11+00:00",
+   "extrait": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is…",
+   "tags": []
+  },
+  {
+   "id": "7a80a0750f4b",
+   "titre": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
+   "lien": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
+   "source": "Zataz",
+   "date": "2026-12-15T15:00:04+00:00",
+   "extrait": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "16cdedc1bf5d",
+   "titre": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "lien": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T14:27:17+00:00",
+   "extrait": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved…",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "IA",
+    "Mobile"
+   ]
+  },
   {
    "id": "a0886f0bddef",
    "titre": "Test du Duux Bora 30 L - du linge dans le salon, de l’humidité à la cave",
@@ -3376,41 +3410,6 @@
     "CVE",
     "Faille",
     "Windows"
-   ]
-  },
-  {
-   "id": "def52dc26a11",
-   "titre": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "lien": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T21:27:55+00:00",
-   "extrait": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "IA"
-   ]
-  },
-  {
-   "id": "aed2d28d20a6",
-   "titre": "Liberty Mutual investigates data breach after hackers email customers",
-   "lien": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T21:01:30+00:00",
-   "extrait": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "79b7166fde9a",
-   "titre": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "lien": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06T18:36:49+00:00",
-   "extrait": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
