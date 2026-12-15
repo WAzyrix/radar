@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-15T07:05:39+00:00",
+ "maj": "2026-12-15T08:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "4941ee6ec476",
+   "titre": "Barnes & Noble discloses data breach exposing customer info",
+   "lien": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T07:29:12+00:00",
+   "extrait": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "a0ba47e25fe0",
    "titre": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
@@ -3399,19 +3410,6 @@
    "tags": [
     "Faille",
     "IA"
-   ]
-  },
-  {
-   "id": "d4d78b40951e",
-   "titre": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-   "lien": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T11:04:59+00:00",
-   "extrait": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données"
    ]
   }
  ]
