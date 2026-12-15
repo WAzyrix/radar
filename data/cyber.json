@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-15T15:05:49+00:00",
+ "maj": "2026-12-15T16:05:48+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "af19ba0e8c96",
+   "titre": "Trend Micro discloses data breach after NemesIIS attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T16:00:30+00:00",
+   "extrait": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including…",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "Windows"
+   ]
+  },
   {
    "id": "b5ee0d0d921d",
    "titre": "Cloud security: Credentials can be rotated, but trust can't",
@@ -3397,19 +3410,6 @@
    "extrait": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "47a640ae6b8d",
-   "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
-   "source": "CERT-FR",
-   "date": "2026-12-07T00:00:00+00:00",
-   "extrait": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Windows"
    ]
   }
  ]
