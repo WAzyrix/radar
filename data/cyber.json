@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-15T09:05:39+00:00",
+ "maj": "2026-12-15T10:05:45+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,40 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "8a136bc71d88",
+   "titre": "Microsoft warns of freezes, performance issues on PCs without TPM",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T09:54:27+00:00",
+   "extrait": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+   "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "97523fa24044",
+   "titre": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "lien": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T09:27:30+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données",
+    "Windows"
+   ]
+  },
+  {
+   "id": "aad5fc453050",
+   "titre": "JellyBox - Votre musique auto-hébergée sur tous vos écrans",
+   "lien": "https://korben.info/jellyboxplayer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-15T08:56:51+00:00",
+   "extrait": "Un client gratuit et libre pour Jellyfin, Emby et Navidrome, du téléphone à la voiture. Deux envois sont actifs par défaut, et l'accès distant simplifié n'affiche aucun tarif.",
+   "tags": []
+  },
   {
    "id": "25c4a64832de",
    "titre": "Hackers automate NemesIIS exploitation with self-spreading malware",
@@ -47,6 +81,28 @@
    "extrait": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
    "tags": [
     "Windows"
+   ]
+  },
+  {
+   "id": "c3ab90fb3a92",
+   "titre": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+   "lien": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T08:46:42+00:00",
+   "extrait": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons…",
+   "tags": [
+    "Outil"
+   ]
+  },
+  {
+   "id": "50aabff30e51",
+   "titre": "OpenMRS - Le dossier médical libre des cliniques et des hôpitaux",
+   "lien": "https://korben.info/openmrs-dossier-medical-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-15T08:43:05+00:00",
+   "extrait": "OpenMRS, le dossier patient libre né au Kenya pour suivre les malades du VIH, revendique plus de 8 000 établissements. Démo, Docker et vrai coût d'un logiciel gratuit.",
+   "tags": [
+    "Outil"
    ]
   },
   {
@@ -3360,61 +3416,6 @@
    "tags": [
     "Faille",
     "IA"
-   ]
-  },
-  {
-   "id": "adfec11ac3ac",
-   "titre": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "lien": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T17:28:53+00:00",
-   "extrait": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of…",
-   "tags": [
-    "Fuite de données",
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "3a40f2d15c4d",
-   "titre": "GL.iNet admits using reverse shells on routers during breach response",
-   "lien": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "source": "BleepingComputer",
-   "date": "2026-12-05T15:05:15+00:00",
-   "extrait": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "09ee05503634",
-   "titre": "CTM360: Fake Google Play and App Store pages push casino scams",
-   "lien": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-   "source": "BleepingComputer",
-   "date": "2026-12-05T14:10:19+00:00",
-   "extrait": "[...]",
-   "tags": [
-    "Malware"
-   ]
-  },
-  {
-   "id": "66cb265e9815",
-   "titre": "Chrome bloquera les autorités en P-256",
-   "lien": "https://korben.info/chrome-certificats-p256.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-05T14:09:25+00:00",
-   "extrait": "Le 15 mars 2027, Chrome refusera les sites dont la chaîne de certificats passe par une autorité à clé ECDSA P-256. Qui est concerné, comment tester votre site en une commande ou avec p256.fr, et ce…",
-   "tags": []
-  },
-  {
-   "id": "47bf1304c983",
-   "titre": "Opération Lotus, anatomie d’une fausse fuite de données",
-   "lien": "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/",
-   "source": "Zataz",
-   "date": "2026-12-05T12:28:06+00:00",
-   "extrait": "Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
