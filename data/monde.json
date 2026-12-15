@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-15T18:05:40+00:00",
+ "maj": "2026-12-15T19:05:46+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,17 +22,165 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "e4caced7fc8a",
+   "titre": "New York's Hochul announces $350 million in subway safety funds amid Jacky Liang's death",
+   "lien": "https://www.cbsnews.com/video/new-yorks-hochul-announces-massive-subway-safety-fund-amid-jacky-liangs-death/",
+   "source": "CBS News",
+   "date": "2026-12-15T18:57:18+00:00",
+   "extrait": "New York Gov. Kathy Hochul on Tuesday announced $350 million in subway safety funding in the wake of the deadly beating of 42-year-old Brooklyn chef Jacky Liang. CBS News' Anna Schecter has the…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "471509fe6739",
+   "titre": "Key takeaways from Mike Johnson's final speech as House speaker",
+   "lien": "https://www.cbsnews.com/video/key-takeaways-from-mike-johnsons-final-speech-as-house-speaker/",
+   "source": "CBS News",
+   "date": "2026-12-15T18:57:02+00:00",
+   "extrait": "Mike Johnson delivered his final remarks as House speaker Tuesday. CBS News' Taurean Small has the latest.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "261d4ee128b8",
+   "titre": "Kushner, Witkoff decline to say if Russia illegally invaded Ukraine",
+   "lien": "https://www.cbsnews.com/news/kushner-witkoff-russia-ukraine-illegal-invasion/",
+   "source": "CBS News",
+   "date": "2026-12-15T18:55:18+00:00",
+   "extrait": "\"I think that we'll let the politicians make the political statements,\" Jared Kushner said Tuesday.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "13785d7af9af",
+   "titre": "Trump's U.S.-Cuba talks collapsed over \"extortion\" demands, USA Today reports",
+   "lien": "https://www.cbsnews.com/video/trumps-us-cuba-talks-collapsed-over-extortion-demands-usa-today-reports/",
+   "source": "CBS News",
+   "date": "2026-12-15T18:53:15+00:00",
+   "extrait": "President Trump's negotiations with Cuba collapsed in May over \"extortion\" demands, according to a new investigation from USA Today. USA Today senior international correspondent Kim Hjelmgaard joins…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "07686f01a517",
+   "titre": "Banned Nvidia chips now powering several Chinese defense projects",
+   "lien": "https://www.cbsnews.com/video/banned-nvidia-chips-now-powering-some-chinese-defense-projects/",
+   "source": "CBS News",
+   "date": "2026-12-15T18:44:05+00:00",
+   "extrait": "Nvidia chips that were banned for sale to China are powering several of its defense projects, records show. CBS News investigative reporter Josh Boswell has more.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "2a12ebe068a6",
+   "titre": "Investigators reveal how a dog helped lead to a cold case arrest",
+   "lien": "https://www.cbsnews.com/news/dog-cold-case-police-adrean-capers-murder-arrest/",
+   "source": "CBS News",
+   "date": "2026-12-15T18:27:28+00:00",
+   "extrait": "Adrean Capers was reported missing on March 28, 2020, and her remains were found in June.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "6af0a1b5e854",
    "titre": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
    "lien": "https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
-   "date": "2026-12-15T17:59:11+00:00",
+   "date": "2026-12-15T18:26:37+00:00",
    "extrait": "Pourtant membres du camp gouvernemental à l'Assemblée nationale, les élus du groupe présidé par Gabriel Attal ont protesté, mardi, contre \"la volonté\" de Sébastien Lecornu \"de modifier…",
    "tags": [
     "Politique",
     "Économie"
    ],
    "zone": "france"
+  },
+  {
+   "id": "46670fd7007e",
+   "titre": "L’Agence spatiale européenne met le cap sur le vol spatial habité autonome",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/15/l-agence-spatiale-europeenne-met-le-cap-sur-le-vol-spatial-habite-autonome_6821898_1650684.html",
+   "source": "Le Monde",
+   "date": "2026-12-15T18:25:40+00:00",
+   "extrait": "Réunis à Rome mardi 15 décembre, les Etats membres de l’ESA ont approuvé le lancement immédiat de travaux préparatoires pour que l’agence fasse voler elle-même ses astronautes. La décision finale…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "9504dbdae3ae",
+   "titre": "Sommet du G20 à Miami : la Russie qualifie le gouvernement ukrainien de \"régime nazi\" devant les dirigeants des principales puissances mondiales",
+   "lien": "https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-a-miami-l-intelligence-artificielle-au-menu-des-discussions-mardi_8330367.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-15T18:23:51+00:00",
+   "extrait": "En réponse à une interpellation du chancelier allemand, le chef de la diplomatie russe, Sergueï Lavrov, a dit vouloir exposer \"ce qui se passe réellement en Ukraine\" sous \"le régime nazi\" dirigé par…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "6b3f8160f404",
+   "titre": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+   "lien": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-15T18:22:58+00:00",
+   "extrait": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "778c2d3d2958",
+   "titre": "Could Cuba see a Christmas coup? Journalist explains what could come next.",
+   "lien": "https://www.cbsnews.com/video/could-cuba-see-a-christmas-coup-journalist-explains-what-could-come-next/",
+   "source": "CBS News",
+   "date": "2026-12-15T18:21:43+00:00",
+   "extrait": "A new report from The Atlantic explores the possibility that the U.S. military could act in Cuba before 2026 ends. Vivian Salama, a staff writer for The Atlantic, comments on her team’s reporting.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "d6db4e0fe7c8",
+   "titre": "Johnson says he leaves with \"no regrets\" in final speech as speaker",
+   "lien": "https://www.cbsnews.com/news/mike-johnson-no-regrets-final-speech-house-speaker/",
+   "source": "CBS News",
+   "date": "2026-12-15T18:13:37+00:00",
+   "extrait": "Rep. Mike Johnson delivered his final address as House speaker on Tuesday, capping his time leading the chamber through what he called \"more than three of the most consequential years of our…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "3081f981d14e",
+   "titre": "Entire police force resigns after bodycam shows woman's arrest",
+   "lien": "https://www.cbsnews.com/news/body-cam-footage-traffic-stop-ends-oklahoma-town-police-force-resigning/",
+   "source": "CBS News",
+   "date": "2026-12-15T18:12:14+00:00",
+   "extrait": "Disturbing body camera footage of a traffic stop in Oklahoma led a rural town's police force to resign after the video showed an officer pepper-spraying and tasering a 70-year-old woman.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "cbc5858be624",
+   "titre": "Nina Khrushcheva says Putin \"doesn't give a damn\" about objections to Ukraine war at G20",
+   "lien": "https://www.cbsnews.com/video/nina-khrushcheva-says-putin-doesnt-give-a-damn-about-objections-to-ukraine-war-at-g20/",
+   "source": "CBS News",
+   "date": "2026-12-15T18:01:37+00:00",
+   "extrait": "Nina Khrushcheva, a professor at The New School and the great-granddaughter of Nikita Khrushchev, joins CBS News 24/7 to discuss European leaders reprimanding Russian President Vladimir Putin during…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
   },
   {
    "id": "46e19718958a",
@@ -47,18 +195,6 @@
    "zone": "usa"
   },
   {
-   "id": "6b3f8160f404",
-   "titre": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-   "lien": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T17:45:32+00:00",
-   "extrait": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
    "id": "b19ad18a1f13",
    "titre": "Comment se débarrasser des aliments ultratransformés ?",
    "lien": "https://www.lemonde.fr/podcasts/article/2026/12/15/comment-se-debarrasser-des-aliments-ultratransformes_6821895_5463015.html",
@@ -71,12 +207,24 @@
    "zone": "france"
   },
   {
+   "id": "374ad1c338cf",
+   "titre": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+   "lien": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-15T17:42:03+00:00",
+   "extrait": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "7e085b6862e4",
-   "titre": "Kaja Kallas, en visite en Israël, demande que les Palestiniens « voient la différence sur le terrain » après le départ du gouvernement Netanyahou",
+   "titre": "Kaja Kallas, en visite en Israël, demande que les Palestiniens « voient la différence sur le terrain » après le départ du gouvernement Nétanyahou",
    "lien": "https://www.lemonde.fr/international/article/2026/12/15/le-nouveau-gouvernement-d-israel-promet-d-agir-contre-les-violences-des-colons-en-cisjordanie-occupee-un-phenomene-qui-nous-fait-honte-kaja-kallas-attend-des-actes_6821834_3211.html",
    "source": "Le Monde",
    "date": "2026-12-15T17:38:51+00:00",
-   "extrait": "Le ministre des affaires étrangères israélien, Yaïr Lapid, a promis de mettre fin aux nombreuses violences de colons commises envers les Palestiniens en Cisjordanie occupée, affirmant que ceux qui…",
+   "extrait": "Le ministre des affaires étrangères israélien, Yaïr Lapid, a promis de mettre fin aux nombreuses violences de colons commises envers les Palestiniens en Cisjordanie occupée, en affirmant que ceux…",
    "tags": [
     "Politique",
     "Conflits"
@@ -97,7 +245,7 @@
   },
   {
    "id": "7da0e3306714",
-   "titre": "L’explosion de l’usine en Serbie, une menace sur les munitions pour Ukraine ?",
+   "titre": "L’explosion de l’usine en Serbie, une menace sur les munitions pour l'Ukraine ?",
    "lien": "https://www.france24.com/fr/europe/20261215-l-explosion-de-l-usine-en-serbie-une-menace-sur-les-munitions-pour-ukraine",
    "source": "France 24",
    "date": "2026-12-15T17:36:32+00:00",
@@ -163,11 +311,11 @@
   },
   {
    "id": "fcea265238bd",
-   "titre": "EN DIRECT, guerre en Ukraine : le plus important échange de prisonniers entre Moscou et Kiev depuis le début de la guerre en 2022 a débuté",
+   "titre": "EN DIRECT, guerre en Ukraine : le plus important échange de prisonniers entre Moscou et Kiev depuis le début de la guerre en 2022 a débuté, et se poursuivra mercredi",
    "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-le-plus-important-echange-de-prisonniers-entre-moscou-et-kiev-depuis-le-debut-de-la-guerre-en-2022-a-debute_6821338_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-15T17:23:35+00:00",
-   "extrait": "Moscou a annoncé, mardi après-midi, un premier échange de 500 prisonniers de guerre avec Kiev. L’opération, qui a lieu jusqu’à mercredi en Biélorussie, doit permettre la libération de 3 404…",
+   "date": "2026-12-15T17:23:33+00:00",
+   "extrait": "Moscou a annoncé, mardi après-midi, un premier échange de 500 prisonniers de guerre avec Kiev. L’opération, qui a lieu en Biélorussie, doit permettre la libération de 3 404 prisonniers, soit 1 702…",
    "tags": [
     "Politique",
     "Conflits"
@@ -467,18 +615,6 @@
     "Économie"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "9504dbdae3ae",
-   "titre": "Sommet du G20 à Miami : Donald Trump appelle Vladimir Poutine et Volodymyr Zelensky à négocier",
-   "lien": "https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-a-miami-l-intelligence-artificielle-au-menu-des-discussions-mardi_8330367.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T16:15:58+00:00",
-   "extrait": "\"Cela pourrait prendre dix minutes\", a estimé mardi le président américain, citant l'exemple des dirigeants arménien et azerbaïdjanais à ses côtés, qui se sont \"assis à la table\" pour négocier un…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
   },
   {
    "id": "500f1644e26a",
@@ -1115,16 +1251,6 @@
    "zone": "usa"
   },
   {
-   "id": "88c84d085285",
-   "titre": "Here's what fans are calling the \"Dune: Part Three\" and \"Avengers: Doomsday\" release date",
-   "lien": "https://www.cbsnews.com/video/heres-what-fans-are-calling-the-dune-part-three-and-avengers-doomsday-release-date/",
-   "source": "CBS News",
-   "date": "2026-12-15T14:03:48+00:00",
-   "extrait": "Fans are hyped for the Friday releases of \"Dune: Part Three\" and \"Avengers: Doomsday,\" branding it \"Dunesday.\" Vladimir Duthiers has more.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "bc75cc647434",
    "titre": "La direction générale du Trésor et des dizaines d’organismes publics américains piratés à cause de failles dans des logiciels de Microsoft",
    "lien": "https://www.lemonde.fr/pixels/article/2026/12/15/la-direction-generale-du-tresor-et-des-dizaines-d-organismes-publics-americains-pirates-a-cause-de-failles-dans-des-logiciels-de-microsoft_6821847_4408996.html",
@@ -1136,6 +1262,16 @@
     "Tech"
    ],
    "zone": "france"
+  },
+  {
+   "id": "88c84d085285",
+   "titre": "Here's what fans are calling the \"Dune: Part Three\" and \"Avengers: Doomsday\" release date",
+   "lien": "https://www.cbsnews.com/video/heres-what-fans-are-calling-the-dune-part-three-and-avengers-doomsday-release-date/",
+   "source": "CBS News",
+   "date": "2026-12-15T14:03:00+00:00",
+   "extrait": "Fans are hyped for the Friday releases of \"Dune: Part Three\" and \"Avengers: Doomsday,\" branding it \"Dunesday.\" Vladimir Duthiers has more with Maxwell Adler, a senior staff writer for Vanity Fair.",
+   "tags": [],
+   "zone": "usa"
   },
   {
    "id": "3205bc2d0771",
@@ -2195,13 +2331,14 @@
   },
   {
    "id": "6ddbb39e7f32",
-   "titre": "G20 en direct : le ministre russe des Affaires étrangères Lavrov qualifie Kiev de \"régime nazi\"",
+   "titre": "G20 en direct : Moscou salue la volonté américaine de comprendre \"les causes profondes\" de la guerre en Ukraine",
    "lien": "https://www.france24.com/fr/am%C3%A9riques/20261215-en-direct-intelligence-artificielle-sommet-g20-mardi",
    "source": "France 24",
    "date": "2026-12-15T08:51:09+00:00",
-   "extrait": "Au dernier jour du sommet du G20, mardi, le ministre russe des Affaires étrangères, Sergueï Lavrov, a qualifié Kiev de \"régime nazi\". Un peu plus tôt, Donald Trump a déclaré que les États-Unis…",
+   "extrait": "Au dernier jour du sommet du G20, mardi, le ministre russe des Affaires étrangères, Sergueï Lavrov, a qualifié Kiev de \"régime nazi\" et salué la volonté américaine de comprendre \"les causes…",
    "tags": [
     "Politique",
+    "Conflits",
     "Tech"
    ],
    "zone": "monde"
@@ -3304,145 +3441,6 @@
    "extrait": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
    "tags": [],
    "zone": "monde"
-  },
-  {
-   "id": "76c1a5652714",
-   "titre": "Ukraine dominates G20 discussions as Putin virtually joined in, Zelenskyy not invited",
-   "lien": "https://www.cbsnews.com/video/ukraine-dominates-g20-discussions-putin-virtually-joined-zelenskyy-not-invited/",
-   "source": "CBS News",
-   "date": "2026-12-15T00:31:39+00:00",
-   "extrait": "President Trump hosted world leaders at his own golf resort outside of Miami for the G20 Summit. In addition to trade, war was a big topic of discussion on Monday. Ed O'Keefe has the details.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "47d51dd19699",
-   "titre": "Massive storm causes Florida flooding, Midwestern snow and hundreds of canceled flights",
-   "lien": "https://www.cbsnews.com/video/massive-storm-causes-florida-flooding-midwestern-snow-hundreds-canceled-flights/",
-   "source": "CBS News",
-   "date": "2026-12-15T00:30:47+00:00",
-   "extrait": "A large storm system affected tens of millions of people across the eastern half of the U.S. on Monday. It caused floods in Florida, while bringing snow to the Plains and Midwest. Skyler Henry…",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "e864eef62016",
-   "titre": "EN DIRECT, présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage », affirme Jean-Luc Mélenchon sur l’île de la Martinique",
-   "lien": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-jamais-le-peuple-francais-n-a-voulu-l-esclavage-affirme-jean-luc-melenchon-sur-l-ile-de-la-martinique_6821351_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T00:25:53+00:00",
-   "extrait": "« L’esclavage a été la volonté des puissants », a affirmé lundi le candidat de La France insoumise à la présidentielle, qui effectue un déplacement aux Antilles.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "1a0e7f71d35f",
-   "titre": "EN DIRECT, G20 de Miami : plusieurs dirigeants soulignent l’impératif de réguler la croissance de l’IA",
-   "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-plusieurs-dirigeants-soulignent-l-imperatif-de-reguler-la-croissance-de-l-ia_6821562_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T00:18:20+00:00",
-   "extrait": "Donald Trump reçoit pendant deux jours, dans un de ses golfs de Floride, 35 dirigeants issus des pays membres du G20 et de 15 pays invités. Lors du premier tour de table, les chefs d’Etat ou de…",
-   "tags": [
-    "Politique",
-    "Conflits",
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9d1fcae1efe7",
-   "titre": "Speculation grows over potential Vance and Rubio 2028 presidential bids",
-   "lien": "https://www.cbsnews.com/video/speculation-grows-vance-rubio-planning-2028-presidential-bids/",
-   "source": "CBS News",
-   "date": "2026-12-15T00:06:14+00:00",
-   "extrait": "Speculation is growing that Vice President JD Vance and Secretary of State Marco Rubio are exploring 2028 presidential bids. CBS News chief Washington analyst Robert Costa has more.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "8f5298d21854",
-   "titre": "Will the Nvidia scandal help rival chip makers?",
-   "lien": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T00:03:13+00:00",
-   "extrait": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "0fbd87a27a11",
-   "titre": "Judge dismisses DOJ's third attempt to charge former FBI Director Comey",
-   "lien": "https://www.cbsnews.com/video/judge-dismisses-dojs-third-attempt-charge-former-fbi-director-comey/",
-   "source": "CBS News",
-   "date": "2026-12-14T23:52:02+00:00",
-   "extrait": "A federal judge has dismissed the Justice Department's latest attempt to charge former FBI Director James Comey. This time, it concerned Comey allegedly leaking information to a news outlet in 2016…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "c2c54e58809e",
-   "titre": "What to expect from Trump's meeting with China's Xi at G20 summit",
-   "lien": "https://www.cbsnews.com/video/trump-sits-chinas-xi-g20-summit/",
-   "source": "CBS News",
-   "date": "2026-12-14T23:45:00+00:00",
-   "extrait": "President Trump rolled out the red carpet for this week's G20 summit, which is held at his golf course in Doral, Florida. CBS News intelligence and national security reporter Olivia Gazis has more…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "4bc7cac0ba66",
-   "titre": "Philadelphia will host 2028 Democratic National Convention",
-   "lien": "https://www.cbsnews.com/news/dnc-2028-philadelphia/",
-   "source": "CBS News",
-   "date": "2026-12-14T23:44:00+00:00",
-   "extrait": "The Democratic National Committee has chosen Philadelphia to host the 2028 Democratic National Convention.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "f0fc1c0e753c",
-   "titre": "La Corée du Nord veut réviser sa stratégie de défense nucléaire et accélérer son programme",
-   "lien": "https://www.france24.com/fr/asie-pacifique/20261214-coree-du-nord-reviser-strategie-defense-nucleaire-accelerer-programme-kim-jong-un",
-   "source": "France 24",
-   "date": "2026-12-14T23:30:34+00:00",
-   "extrait": "En réponse à ce qu'elle décrit comme des menaces des États-Unis, de la Corée du Sud et du Japon, la Corée du Nord a annoncé mardi qu'elle comptait réviser sa stratégie de défense nucléaire. La…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "330b1bea5c86",
-   "titre": "12/14: CBS Evening News",
-   "lien": "https://www.cbsnews.com/video/121426-cbs-evening-news/",
-   "source": "CBS News",
-   "date": "2026-12-14T23:30:00+00:00",
-   "extrait": "Heavy rain and tornado threats target Florida; President Trump hosts the G20 Summit.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "991f97c93a96",
-   "titre": "Theaters prepare for \"Dunesday\" as \"Dune: Part 3\" and \"Avengers: Doomsday\" open",
-   "lien": "https://www.cbsnews.com/video/theaters-prepare-for-dunesday-as-dune-part-3-and-avengers-doomsday-open/",
-   "source": "CBS News",
-   "date": "2026-12-14T23:29:59+00:00",
-   "extrait": "With \"Avengers: Doomsday\" and \"Dune: Part 3\" both coming out this week, movie theaters are preparing for an onslaught of fans so big that managers are calling the simultaneous release \"Dunesday.\"…",
-   "tags": [],
-   "zone": "usa"
   }
  ]
 }
