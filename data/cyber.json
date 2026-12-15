@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-15T16:05:48+00:00",
+ "maj": "2026-12-15T17:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "5ba57fb4012e",
+   "titre": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T16:18:25+00:00",
+   "extrait": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+   "tags": [
+    "Malware",
+    "Windows"
+   ]
+  },
   {
    "id": "af19ba0e8c96",
    "titre": "Trend Micro discloses data breach after NemesIIS attacks",
@@ -3397,17 +3409,6 @@
    "source": "CERT-FR",
    "date": "2026-12-07T00:00:00+00:00",
    "extrait": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "714b06f87557",
-   "titre": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
-   "source": "CERT-FR",
-   "date": "2026-12-07T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à…",
    "tags": [
     "Faille"
    ]
