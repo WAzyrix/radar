@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-15T10:05:45+00:00",
+ "maj": "2026-12-15T11:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,40 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "b95594f90311",
+   "titre": "NIS2 et fuites de données : ce que change le texte",
+   "lien": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
+   "source": "Zataz",
+   "date": "2026-12-15T10:41:15+00:00",
+   "extrait": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. Cet article NIS2 et fuites de données : ce que change le texte est apparu…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "c1016507a3d4",
+   "titre": "WeftCut - Comment déléguer votre montage vidéo à l'IA",
+   "lien": "https://korben.info/weftcut-monteur-video-agent-mcp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-15T10:24:01+00:00",
+   "extrait": "Un logiciel de montage libre qui n'embarque aucun modèle d'IA mais laisse Claude Code ou Codex piloter sa timeline. Leurs modifications se relisent après coup et s'annulent en bloc, à quelques…",
+   "tags": [
+    "IA",
+    "Outil"
+   ]
+  },
+  {
+   "id": "0e56979a6efb",
+   "titre": "Une vidéo pornographique publiée sur l’ENT d’un collège",
+   "lien": "https://www.zataz.com/ecole-outil-video/",
+   "source": "Zataz",
+   "date": "2026-12-15T10:16:54+00:00",
+   "extrait": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! Cet article Une vidéo pornographique publiée sur l’ENT d’un…",
+   "tags": [
+    "Outil"
+   ]
+  },
   {
    "id": "8a136bc71d88",
    "titre": "Microsoft warns of freezes, performance issues on PCs without TPM",
@@ -3380,42 +3414,6 @@
    "extrait": "Le code source de Left 4 Dead 2 a fuité, moins d'une semaine après Portal 2, avec des fichiers présentés comme ceux du tout premier Terror Strike. Ce que montrent vraiment les captures, pourquoi…",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "8483b137831a",
-   "titre": "Mixpanel discloses new security breach impacting customers",
-   "lien": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-05T20:33:30+00:00",
-   "extrait": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-   "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "9b8de0da4a23",
-   "titre": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "source": "BleepingComputer",
-   "date": "2026-12-05T19:29:11+00:00",
-   "extrait": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-   "tags": [
-    "Faille",
-    "IA"
-   ]
-  },
-  {
-   "id": "50afcaf81d82",
-   "titre": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-   "lien": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-   "source": "The Hacker News",
-   "date": "2026-12-05T18:12:30+00:00",
-   "extrait": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months…",
-   "tags": [
-    "Faille",
-    "IA"
    ]
   }
  ]
