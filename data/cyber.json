@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-15T12:05:42+00:00",
+ "maj": "2026-12-15T13:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -31,6 +31,17 @@
    "date": "2026-12-15T11:14:19+00:00",
    "extrait": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
    "tags": []
+  },
+  {
+   "id": "62a49de440a9",
+   "titre": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+   "lien": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T11:00:00+00:00",
+   "extrait": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone…",
+   "tags": [
+    "IA"
+   ]
   },
   {
    "id": "b95594f90311",
@@ -3404,15 +3415,6 @@
     "Windows",
     "Mobile"
    ]
-  },
-  {
-   "id": "c8ee674afd6d",
-   "titre": "Il achète un routeur 5G d'occasion qui ouvre son réseau sur le Tailscale d'un inconnu",
-   "lien": "https://korben.info/routeur-5g-occasion-porte-derobee-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-06T09:36:48+00:00",
-   "extrait": "Un Telstra 5G Modem 2 revendu « débloqué » est arrivé déjà inscrit au réseau Tailscale d'un inconnu, nommé d'après son acheteur, avec un shell root sans mot de passe dans le firmware. Ce qu'il…",
-   "tags": []
   }
  ]
 }
