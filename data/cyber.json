@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-15T19:05:46+00:00",
+ "maj": "2026-12-15T20:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "44d51d4265d8",
+   "titre": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T20:00:03+00:00",
+   "extrait": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered…",
+   "tags": [
+    "Malware",
+    "IA"
+   ]
+  },
   {
    "id": "9381a719dcc6",
    "titre": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
@@ -3398,19 +3410,6 @@
    "extrait": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "73e82d114d54",
-   "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
-   "source": "CERT-FR",
-   "date": "2026-12-07T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Windows"
    ]
   }
  ]
