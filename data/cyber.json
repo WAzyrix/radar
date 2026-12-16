@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-16T15:05:46+00:00",
+ "maj": "2026-12-16T16:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,35 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "bded8154ecec",
+   "titre": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T15:28:51+00:00",
+   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "9f9d0d9ecc33",
+   "titre": "Quand votre MacBook Air trahit vos frappes sur le clavier",
+   "lien": "https://korben.info/keytremor-macbook-accelerometre-clavier.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-16T15:18:58+00:00",
+   "extrait": "Sur les MacBook Air M3 à M5, un programme lancé depuis le compte administrateur connecté peut deviner vos frappes via le capteur de mouvement, sans invite. Sur un Air M5, l'accès restait ouvert sous…",
+   "tags": []
+  },
+  {
+   "id": "e7c977987245",
+   "titre": "The G-Lab Keyz Elite - trois claviers mécaniques hot-swap de 80 à 110 euros",
+   "lien": "https://korben.info/the-g-lab-keyz-elite-trois-claviers-mecaniques-hot-swap-de-80-a-110-euros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-16T15:00:53+00:00",
+   "extrait": "The G-Lab propose trois claviers mécaniques hot-swap sans fil Keyz Elite : le 200 BW (65 %, 69 touches, 79,99 €), le 300 GRW (75 %, 83 touches, 89,99 €) et le 450 WB (96 %, 98 touches, écran LCD…",
+   "tags": []
+  },
+  {
    "id": "d258602b7fee",
    "titre": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
    "lien": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
@@ -36,7 +65,7 @@
   },
   {
    "id": "39d70c309a38",
-   "titre": "App Xbox PC réécrite en Rust - -2 sec de démarrage et +70 % de mémoire en moins",
+   "titre": "App Xbox PC réécrite en Rust avec -2 sec de démarrage et +70 % de mémoire en moins",
    "lien": "https://korben.info/xbox-pc-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "source": "Korben",
    "date": "2026-12-16T14:17:27+00:00",
@@ -3362,44 +3391,6 @@
    "date": "2026-12-07T20:30:40+00:00",
    "extrait": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
    "tags": []
-  },
-  {
-   "id": "4f7e68e6c7ce",
-   "titre": "HashiCorp GitHub breach exposes keys used to publish software",
-   "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T18:25:28+00:00",
-   "extrait": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing…",
-   "tags": [
-    "Fuite de données",
-    "Outil"
-   ]
-  },
-  {
-   "id": "d045c31613bf",
-   "titre": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-   "lien": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T17:50:04+00:00",
-   "extrait": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the…",
-   "tags": [
-    "Fuite de données",
-    "IA"
-   ]
-  },
-  {
-   "id": "2859342fb0ce",
-   "titre": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-   "lien": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T16:12:42+00:00",
-   "extrait": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper…",
-   "tags": [
-    "Faille",
-    "IA",
-    "Outil",
-    "Mobile"
-   ]
   }
  ]
 }
