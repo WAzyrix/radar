@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-16T16:05:39+00:00",
+ "maj": "2026-12-16T17:05:47+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,44 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "b11e4ef71bd8",
+   "titre": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "lien": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T16:46:07+00:00",
+   "extrait": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a…",
+   "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "c6b7dfd1c61b",
+   "titre": "Apple reporte les fonctions de sa Watch qui écoutent aussi les voisins",
+   "lien": "https://korben.info/apple-reporte-les-fonctions-de-sa-watch-qui-ecoutent-aussi-les-voisins.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-16T16:36:56+00:00",
+   "extrait": "Apple repousse la sortie publique de Siri Recap et Live Rewind, deux fonctions de l'Apple Watch qui transcrivent en texte les conversations entendues, attendues le 14 décembre avec watchOS 27.3. Un…",
+   "tags": []
+  },
+  {
+   "id": "6a1f91e9e4c8",
+   "titre": "llama.cpp - Deux options pour faire tenir plus de contexte",
+   "lien": "https://korben.info/llama-cpp-contexte-double-gpu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-16T16:27:52+00:00",
+   "extrait": "Deux options suffisent pour compresser le cache de llama.cpp et faire tenir presque deux fois plus de contexte dans la même mémoire, sur la carte graphique de XDA comme sur notre Mac M1 d'essai. La…",
+   "tags": []
+  },
+  {
+   "id": "ca41cb6b9ac4",
+   "titre": "Donkey Kong Bananza recompilé pour PC",
+   "lien": "https://korben.info/donkey-kong-bananza-portage-pc.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-16T16:09:01+00:00",
+   "extrait": "Encore expérimental, DKB Recomp 0.7.0 fait tourner Donkey Kong Bananza en natif sur PC, avec XeSS, Reflex et DLSS. Mais le jeu, il faut l'extraire soi-même d'une Switch 2 exploitée.",
+   "tags": []
+  },
+  {
    "id": "bded8154ecec",
    "titre": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
    "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
@@ -42,6 +80,17 @@
    "date": "2026-12-16T15:18:58+00:00",
    "extrait": "Sur les MacBook Air M3 à M5, un programme lancé depuis le compte administrateur connecté peut deviner vos frappes via le capteur de mouvement, sans invite. Sur un Air M5, l'accès restait ouvert sous…",
    "tags": []
+  },
+  {
+   "id": "e6870311d610",
+   "titre": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "lien": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T15:16:11+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been…",
+   "tags": [
+    "Malware"
+   ]
   },
   {
    "id": "e7c977987245",
@@ -279,6 +328,26 @@
     "CVE",
     "Faille"
    ]
+  },
+  {
+   "id": "cf18618854ed",
+   "titre": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+   "source": "CERT-FR",
+   "date": "2026-12-16T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "33555147599c",
+   "titre": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+   "source": "CERT-FR",
+   "date": "2026-12-16T00:00:00+00:00",
+   "extrait": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON…",
+   "tags": []
   },
   {
    "id": "9b36f34f87e9",
@@ -3311,86 +3380,6 @@
    "tags": [
     "Faille"
    ]
-  },
-  {
-   "id": "8bd1eea2f232",
-   "titre": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
-   "source": "CERT-FR",
-   "date": "2026-12-08T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Siemens. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "f369c79e3c9b",
-   "titre": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
-   "source": "CERT-FR",
-   "date": "2026-12-08T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "d984828e92c7",
-   "titre": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
-   "source": "CERT-FR",
-   "date": "2026-12-08T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "37b6293fa10c",
-   "titre": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
-   "source": "CERT-FR",
-   "date": "2026-12-08T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
-   "tags": [
-    "Faille",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "6f738bba5922",
-   "titre": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T22:32:02+00:00",
-   "extrait": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-   "tags": [
-    "Fuite de données",
-    "Malware",
-    "Outil",
-    "Windows"
-   ]
-  },
-  {
-   "id": "cf2ee3bf2ebd",
-   "titre": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T22:15:18+00:00",
-   "extrait": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-   "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "cc94864bdd52",
-   "titre": "LG Energy Solution cyberattack disrupts global production",
-   "lien": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T20:30:40+00:00",
-   "extrait": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-   "tags": []
   }
  ]
 }
