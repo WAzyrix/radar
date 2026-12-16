@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-16T20:06:02+00:00",
+ "maj": "2026-12-16T21:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,28 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "15568c30b142",
+   "titre": "Resy dining reservation service taken offline after security incident",
+   "lien": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T20:46:03+00:00",
+   "extrait": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+   "tags": []
+  },
+  {
+   "id": "05223b703a89",
+   "titre": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T20:42:34+00:00",
+   "extrait": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal…",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "Malware"
+   ]
+  },
   {
    "id": "69f115acb15e",
    "titre": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
@@ -3358,29 +3380,6 @@
    "extrait": "Godfather Tech, un kit Android qui imite 182 banques et 38 services crypto ou de paiement... et piégé par l'auteur ! Cet article Godfather Tech, la fraude bancaire sur Android est apparu en premier…",
    "tags": [
     "Mobile"
-   ]
-  },
-  {
-   "id": "b2fc4fa53f79",
-   "titre": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-   "lien": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T07:36:09+00:00",
-   "extrait": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "0653b1f9d238",
-   "titre": "TeamViewer - La mise à jour ou tchitchi !",
-   "lien": "https://korben.info/teamviewer-faille-critique-cvss-10.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-08T07:15:21+00:00",
-   "extrait": "Une chaîne de failles notée 10 sur 10 permet d'exécuter du code sur les clients TeamViewer, sans identifiants ni clic. Les versions à installer selon votre client, ce qu'il faut faire si vous ne…",
-   "tags": [
-    "Faille",
-    "Outil"
    ]
   }
  ]
