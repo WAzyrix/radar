@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-16T19:05:39+00:00",
+ "maj": "2026-12-16T20:06:02+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,19 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "69f115acb15e",
+   "titre": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "lien": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T19:26:51+00:00",
+   "extrait": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
    "id": "b8d645fae336",
    "titre": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
    "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
@@ -33,6 +46,18 @@
    "tags": [
     "Faille",
     "Fuite de données"
+   ]
+  },
+  {
+   "id": "85e7263061ac",
+   "titre": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "lien": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T18:49:03+00:00",
+   "extrait": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote…",
+   "tags": [
+    "CVE",
+    "Faille"
    ]
   },
   {
@@ -194,7 +219,7 @@
    "lien": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
    "source": "The Hacker News",
    "date": "2026-12-16T12:54:08+00:00",
-   "extrait": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached…",
+   "extrait": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on…",
    "tags": [
     "Outil",
     "Linux"
@@ -3356,31 +3381,6 @@
    "tags": [
     "Faille",
     "Outil"
-   ]
-  },
-  {
-   "id": "5f2788f9bd23",
-   "titre": "Des domaines suspects imitent des sites éducatifs",
-   "lien": "https://www.zataz.com/des-domaines-suspects-imitent-des-sites-educatifs/",
-   "source": "Zataz",
-   "date": "2026-12-08T07:13:33+00:00",
-   "extrait": "ZATAZ repère des domaines proches de sites éducatifs. Quels risques de phishing et comment vérifier un courriel ? Cet article Des domaines suspects imitent des sites éducatifs est apparu en premier…",
-   "tags": [
-    "Malware"
-   ]
-  },
-  {
-   "id": "3da0b34c8060",
-   "titre": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-   "lien": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T06:10:57+00:00",
-   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données",
-    "Windows"
    ]
   }
  ]
