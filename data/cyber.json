@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-16T22:05:40+00:00",
+ "maj": "2026-12-16T23:05:47+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "fe64bcefc279",
+   "titre": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "lien": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T22:32:21+00:00",
+   "extrait": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "0e570f4b2e8a",
    "titre": "Hostelworld data breach exposes guest bookings, contact details",
@@ -3370,17 +3382,6 @@
    "tags": [
     "Linux",
     "Windows"
-   ]
-  },
-  {
-   "id": "00a61c71635b",
-   "titre": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-   "lien": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T07:44:42+00:00",
-   "extrait": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from…",
-   "tags": [
-    "Malware"
    ]
   }
  ]
