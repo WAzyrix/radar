@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-16T10:05:44+00:00",
+ "maj": "2026-12-16T11:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,26 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "caa85775738d",
+   "titre": "Microsoft fixes Windows Hello issues caused by December updates",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T10:54:04+00:00",
+   "extrait": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+   "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "e666137ceb44",
+   "titre": "J'ai testé le TP-Link Archer 8 Ultra - Le Wi-Fi 8 à 700 €",
+   "lien": "https://korben.info/test-tp-link-archer-8-ultra-bn800-routeur-wifi-8.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-16T10:04:57+00:00",
+   "extrait": "J'ai branché le TP-Link Archer 8 Ultra (BN800), l'un des premiers routeurs Wi-Fi 8, vendu 700 €, derrière une fibre 8 Gbit/s. Débits 10G, latence en 6 GHz, sécurité, pièges de configuration et…",
+   "tags": []
+  },
   {
    "id": "a8fd15d0d409",
    "titre": "Allstate blames service disruptions on AI-driven cyberattacks",
@@ -3386,28 +3406,6 @@
    "extrait": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "da5c68d2be87",
-   "titre": "Handala revendique le piratage de prisons américaines",
-   "lien": "https://www.zataz.com/handala-revendique-le-piratage-de-prisons-americaines/",
-   "source": "Zataz",
-   "date": "2026-12-07T11:52:22+00:00",
-   "extrait": "Handala revendique le piratage de prisons américaines. Données volées et menace confirmée.",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "ec95402e44e0",
-   "titre": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-   "lien": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T11:39:40+00:00",
-   "extrait": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country…",
-   "tags": [
-    "Malware"
    ]
   }
  ]
