@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-16T03:05:38+00:00",
+ "maj": "2026-12-16T04:05:40+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,6 +22,31 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "38cbce8d2230",
+   "titre": "La loi sur le logement revient à l’Assemblée nationale après un premier échec parlementaire",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/16/la-loi-sur-le-logement-revient-a-l-assemblee-nationale-apres-un-premier-echec-parlementaire_6822061_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-16T03:14:56+00:00",
+   "extrait": "Ce projet de loi, dont une première version avait achoppé en commission paritaire mixte début décembre, vise à accélérer la construction, à remettre des biens immobiliers sur le marché et à élargir…",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "ba448eb1dae8",
+   "titre": "En Haïti, trois soldats salvadoriens trouvent la mort dans un affrontement avec des gangs",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261216-haiti-trois-soldats-salvadoriens-tues-affrontement-gangs",
+   "source": "France 24",
+   "date": "2026-12-16T03:07:12+00:00",
+   "extrait": "L'armée du Salvador, qui a déployé 2 500 militaires en Haïti, a annoncé mardi que de ses trois soldats avaient été tués dans une opération contre des gangs, les premiers morts au combat pour ce…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "757fd766f8f7",
    "titre": "2 hurt after hammer attack in NYC subway station, police say",
    "lien": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
@@ -36,15 +61,29 @@
   },
   {
    "id": "ebfee5e362f4",
-   "titre": "Trump closes G20 summit by defending relationship with Putin",
+   "titre": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
    "lien": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-16T02:34:59+00:00",
-   "extrait": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+   "extrait": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+   "tags": [
+    "Politique",
+    "Conflits",
+    "Tech"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "facfc965d83c",
+   "titre": "Un gendarme condamné à vingt ans de prison pour viols avec torture ou actes de barbarie sur deux femmes",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/16/un-gendarme-condamne-a-vingt-ans-de-prison-pour-viols-avec-torture-ou-actes-de-barbarie-sur-deux-femmes_6822029_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-16T02:28:24+00:00",
+   "extrait": "L’homme de 56 ans, parti à la retraite de manière anticipée après son interpellation, fin 2022, était poursuivi pour des faits commis entre 2014 et 2022 sur deux femmes abusées par une relation…",
    "tags": [
     "Politique"
    ],
-   "zone": "monde"
+   "zone": "france"
   },
   {
    "id": "f6d16432d657",
@@ -847,6 +886,16 @@
    "zone": "monde"
   },
   {
+   "id": "6c2b9a7872cd",
+   "titre": "Temple law student fatally shot in Toronto; suspect may have fled to England",
+   "lien": "https://www.cbsnews.com/news/allen-bethea-temple-university-law-toronto-shooting/",
+   "source": "CBS News",
+   "date": "2026-12-15T22:23:00+00:00",
+   "extrait": "A Temple University law student was shot and killed Saturday in Toronto, authorities said, and investigators believe the suspect likely fled to England.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
    "id": "95636b38ba30",
    "titre": "Medicaid recipients fear losing coverage as work requirement looms",
    "lien": "https://www.cbsnews.com/news/medicaid-work-requirements-paperwork-coverage-risks/",
@@ -1303,7 +1352,7 @@
    "titre": "Ultra-trail : l’UTMB annonce une série de réformes pour désengorger la vallée de Chamonix",
    "lien": "https://www.lemonde.fr/sport/article/2026/12/15/ultra-trail-l-utmb-annonce-une-serie-de-reformes-pour-desengorger-la-vallee-de-chamonix_6821908_3242.html",
    "source": "Le Monde",
-   "date": "2026-12-15T19:27:32+00:00",
+   "date": "2026-12-15T19:27:29+00:00",
    "extrait": "Critiqué depuis plusieurs années pour le nombre de personnes qu’il draine dans la vallée de Chamonix (Haute-Savoie), l’Ultra-Trail du Mont-Blanc a exposé, mardi, une série de réformes visant à y…",
    "tags": [],
    "zone": "france"
@@ -3415,51 +3464,6 @@
     "Politique",
     "Tech"
    ],
-   "zone": "france"
-  },
-  {
-   "id": "3269d483cc7c",
-   "titre": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "lien": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T10:24:52+00:00",
-   "extrait": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "7b6653956915",
-   "titre": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-   "lien": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-   "source": "NPR",
-   "date": "2026-12-15T10:16:20+00:00",
-   "extrait": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "48f2d83933ff",
-   "titre": "La présidente par intérim du Venezuela gracie 1 200 personnes, en majorité poursuivies pour motifs politiques",
-   "lien": "https://www.franceinfo.fr/monde/venezuela/la-presidente-par-interim-du-venezuela-gracie-1-200-personnes-en-majorite-poursuivies-pour-motifs-politiques_8329695.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T10:01:59+00:00",
-   "extrait": "Environ 300 des personnes graciées sont \"privées de liberté\". Les autres sont soumises à des mesures de liberté surveillée ou exécutent leurs peines selon des modalités alternatives à la prison.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "a971a389f923",
-   "titre": "Recettes de Noël 2026 : 100 idées pour vos repas de fêtes",
-   "lien": "https://www.lemonde.fr/m-styles/article/2026/12/15/qu-est-ce-qu-on-mange-a-noel-100-idees-de-recettes-pour-vos-repas-de-fetes_6781323_4497320.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T10:00:06+00:00",
-   "extrait": "Marre de la dinde, en quête de la cuisson parfaite des saint-jacques ou d’une alternative végane au foie gras ? Notre agrégateur de recettes spécial Noël et ses nombreuses propositions de saison va…",
-   "tags": [],
    "zone": "france"
   }
  ]
