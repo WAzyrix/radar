@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-16T07:05:38+00:00",
+ "maj": "2026-12-16T08:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,51 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "35d941bfcc84",
+   "titre": "VirtualBox - Bientôt la fin ?",
+   "lien": "https://korben.info/virtualbox-oracle-fin.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-16T07:30:00+00:00",
+   "extrait": "VirtualBox 7.2.24 n'annonce que des correctifs de sécurité, alors que son architecte serait parti et qu'un seul nom signe les commits du dépôt depuis la mi-octobre.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "1a7483ef2441",
+   "titre": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "lien": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T07:19:18+00:00",
+   "extrait": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "14465fb702c6",
+   "titre": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "lien": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T06:26:32+00:00",
+   "extrait": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "7241a00f6fb4",
+   "titre": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "lien": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T05:46:48+00:00",
+   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
   {
    "id": "9b36f34f87e9",
    "titre": "s&box devient gratuit et revient aux sources de Garry's Mod",
@@ -3364,48 +3409,6 @@
    "date": "2026-12-07T09:27:57+00:00",
    "extrait": "Gironde Numérique : des pirates revendiquent des centaines de milliers de données volées et exploitent les données pour du phishing.",
    "tags": [
-    "Malware"
-   ]
-  },
-  {
-   "id": "22ebd1194704",
-   "titre": "Un pirate revendique 29 publications de données « made in France » !",
-   "lien": "https://www.zataz.com/un-pirate-revendique-29-publications-de-donnees-made-in-france/",
-   "source": "Zataz",
-   "date": "2026-12-07T08:57:04+00:00",
-   "extrait": "Un pirate informatique revendique 1,9 million de logs appartenant à 29 entreprises françaises.",
-   "tags": []
-  },
-  {
-   "id": "8258dfb11252",
-   "titre": "Télé Hisense - Le mouchard qui écoute ce que vous regardez",
-   "lien": "https://korben.info/hisense-vidaa-acr-nexxen.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-07T08:34:30+00:00",
-   "extrait": "Sur une télé Hisense sous VIDAA, un module de la régie Nexxen relève l'empreinte du son toutes les 2,7 secondes, même pub perso coupée. La case à décocher.",
-   "tags": []
-  },
-  {
-   "id": "db9c48056cd7",
-   "titre": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T08:30:41+00:00",
-   "extrait": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "a4330164b881",
-   "titre": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-   "lien": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T08:28:10+00:00",
-   "extrait": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation…",
-   "tags": [
-    "Fuite de données",
     "Malware"
    ]
   }
