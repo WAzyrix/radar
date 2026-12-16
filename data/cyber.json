@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-16T21:24:52+00:00",
+ "maj": "2026-12-16T22:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "0e570f4b2e8a",
+   "titre": "Hostelworld data breach exposes guest bookings, contact details",
+   "lien": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T21:37:40+00:00",
+   "extrait": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "15568c30b142",
    "titre": "Resy dining reservation service taken offline after security incident",
@@ -3369,17 +3381,6 @@
    "extrait": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from…",
    "tags": [
     "Malware"
-   ]
-  },
-  {
-   "id": "f366cb45a7ca",
-   "titre": "Godfather Tech, la fraude bancaire sur Android",
-   "lien": "https://www.zataz.com/godfather-tech-la-fraude-bancaire-sur-android/",
-   "source": "Zataz",
-   "date": "2026-12-08T07:43:39+00:00",
-   "extrait": "Godfather Tech, un kit Android qui imite 182 banques et 38 services crypto ou de paiement... et piégé par l'auteur ! Cet article Godfather Tech, la fraude bancaire sur Android est apparu en premier…",
-   "tags": [
-    "Mobile"
    ]
   }
  ]
