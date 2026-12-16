@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-16T11:05:39+00:00",
+ "maj": "2026-12-16T12:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,31 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "bcce8936e7bf",
+   "titre": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "lien": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T11:24:34+00:00",
+   "extrait": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
+  {
+   "id": "ef799d1e97e3",
+   "titre": "Ransomwares et VMware Tools - Verrouillez d'abord l'ESXi",
+   "lien": "https://korben.info/vmware-faille-ransomware-cisa.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-16T11:09:34+00:00",
+   "extrait": "La CISA range une faille VMware Tools de 2023 parmi celles utilisées par des ransomwares. Elle exige déjà un compte d'administration de l'ESXi, donc c'est l'hyperviseur qu'il faut verrouiller en…",
+   "tags": [
+    "Faille",
+    "Ransomware",
+    "Outil"
+   ]
+  },
+  {
    "id": "caa85775738d",
    "titre": "Microsoft fixes Windows Hello issues caused by December updates",
    "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
@@ -32,6 +57,19 @@
    "extrait": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
    "tags": [
     "Windows"
+   ]
+  },
+  {
+   "id": "33b1db43646d",
+   "titre": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T10:24:02+00:00",
+   "extrait": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données"
    ]
   },
   {
@@ -3370,41 +3408,6 @@
    "extrait": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The…",
    "tags": [
     "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "2a607b570be1",
-   "titre": "Synaptics tente de tuer Vino, le pilote libre pour DisplayLink",
-   "lien": "https://korben.info/vino-pilote-displaylink-rust-synaptics-brevets.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-07T12:52:31+00:00",
-   "extrait": "Menacé par Synaptics, Mike Lothian a remis son pilote DisplayLink libre Vino sur GitHub, sans les deux morceaux visés. Sans engagement écrit d'ici le 18 décembre, il demandera à l'office britannique…",
-   "tags": [
-    "Outil"
-   ]
-  },
-  {
-   "id": "c6a2f8f38b4f",
-   "titre": "DoorDash piraté avec l’aide de l’IA, des données clients dérobées",
-   "lien": "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/",
-   "source": "Zataz",
-   "date": "2026-12-07T12:45:03+00:00",
-   "extrait": "DoorDash a révélé le 3 décembre 2026 une fuite de données touchant des clients de sa plateforme de livraison. Selon l’entreprise, les pirates ont utilisé des outils automatisés d’intelligence…",
-   "tags": [
-    "Fuite de données",
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "09617e01f3be",
-   "titre": "TeamViewer urges customers to patch max severity RCE chain",
-   "lien": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T12:21:42+00:00",
-   "extrait": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-   "tags": [
     "Faille"
    ]
   }
