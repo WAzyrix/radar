@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-16T14:05:40+00:00",
+ "maj": "2026-12-16T15:05:46+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,28 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "d258602b7fee",
+   "titre": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "lien": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T15:00:10+00:00",
+   "extrait": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "39d70c309a38",
+   "titre": "App Xbox PC réécrite en Rust - -2 sec de démarrage et +70 % de mémoire en moins",
+   "lien": "https://korben.info/xbox-pc-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-16T14:17:27+00:00",
+   "extrait": "Les Insiders peuvent essayer une app Xbox PC réécrite en Rust qui s'affiche en 1,7 seconde selon Microsoft. Ses chiffres sont internes, et un essai extérieur signale des fermetures.",
+   "tags": [
+    "Windows"
+   ]
+  },
   {
    "id": "8c37dfe06094",
    "titre": "Geardox - L'émulateur DOS qui reconnaît les jeux pour utiliser la bonne config",
@@ -3377,28 +3399,6 @@
     "IA",
     "Outil",
     "Mobile"
-   ]
-  },
-  {
-   "id": "cfee0fa1eeb2",
-   "titre": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-   "lien": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T15:00:10+00:00",
-   "extrait": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the…",
-   "tags": [
-    "Malware"
-   ]
-  },
-  {
-   "id": "a127ecd0208e",
-   "titre": "DoorDash hack allegedly exposed 274 million email addresses",
-   "lien": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T14:51:42+00:00",
-   "extrait": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
