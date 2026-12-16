@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-16T13:05:39+00:00",
+ "maj": "2026-12-16T14:05:40+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,20 +19,392 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [
-  "France 24"
- ],
+ "erreurs": [],
  "articles": [
   {
-   "id": "f894ee57f6f4",
-   "titre": "Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé dès le \"début de 2027\", annonce Emmanuel Macron",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-16T13:01:33+00:00",
-   "extrait": "Le président français a accueilli, mercredi, une réunion de la \"coalition antibalistique\" qui travaille sur le projet Freyja, qui vise à mettre au point un système de défense alternatif au Patriot…",
+   "id": "53bd64df2f56",
+   "titre": "FDA approves blood test that can look for cancer in healthy people",
+   "lien": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
+   "source": "CBS News",
+   "date": "2026-12-16T14:05:46+00:00",
+   "extrait": "Grail Inc.'s Galleri becomes the first test cleared by the Food and Drug Administration to screen for dozens of types of cancer with a single blood draw.",
+   "tags": [
+    "Santé"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "5756973ba36a",
+   "titre": "Trump ends G20 by hosting family style dinner with Xi Jinping",
+   "lien": "https://www.cbsnews.com/video/trump-ends-g20-by-hosting-family-style-dinner-with-xi-jinping/",
+   "source": "CBS News",
+   "date": "2026-12-16T14:00:27+00:00",
+   "extrait": "President Trump and Chinese President Xi Jinping shared a family-style dinner to close out the G20 summit at Mr. Trump's Florida golf resort.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f0cc349bea0c",
+   "titre": "State charges in Alex Pretti murder case ignite tensions between federal and state governments",
+   "lien": "https://www.cbsnews.com/video/murder-charges-alex-pretti-murder-case/",
+   "source": "CBS News",
+   "date": "2026-12-16T13:58:57+00:00",
+   "extrait": "Alex Pretti was shot and killed amid weeks of protests against ICE detentions in Minnesota. Now, a Border Patrol agent faces state murder charges in his killing. CBS News legal analyst Rebecca…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "69735264d4f4",
+   "titre": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+   "lien": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+   "source": "NPR",
+   "date": "2026-12-16T13:58:16+00:00",
+   "extrait": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "9f3cec2e7a00",
+   "titre": "Key takeaways from Trump's dinner with Xi Jinping at G20 as global fears about AI fester",
+   "lien": "https://www.cbsnews.com/video/trump-dinner-with-chinas-xi-jinping-ai/",
+   "source": "CBS News",
+   "date": "2026-12-16T13:57:01+00:00",
+   "extrait": "Nvidia CEO Jensen Huang's affairs are back in the spotlight amid a new report from The New York Times. Meanwhile, President Trump dined with Chinese President Xi Jinping, but their dinner did not…",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "278db62e35c2",
+   "titre": "Jensen Huang admits to more affairs with foreign nationals, report shows",
+   "lien": "https://www.cbsnews.com/video/jensen-huang-admits-to-more-affairs-with-foreign-nationals-report-shows/",
+   "source": "CBS News",
+   "date": "2026-12-16T13:56:53+00:00",
+   "extrait": "Nvidia CEO Jensen Huang admitted to having other affairs with foreign nationals in last week's closed-door congressional hearing, according to a report from The New York Times. Jo Ling Kent has more.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "60949f34f025",
+   "titre": "Guerre hybride : une menace qui inquiète le gouvernement français",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-hybride-une-menace-qui-inqui%C3%A8te-le-gouvernement-fran%C3%A7ais",
+   "source": "France 24",
+   "date": "2026-12-16T13:55:53+00:00",
+   "extrait": "Alors que les cyberattaques se multiplient en France, l’Assemblée à adoptée, mardi 15 décembre, la loi résilience sur le renforcement de la cybersécurité. Retardé depuis deux ans, le texte multiplie…",
    "tags": [
     "Politique",
     "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "cd080b5a53dc",
+   "titre": "Guerre hybride : une menace russe qui pèse au quotidien sur l'Europe",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-hybride-une-menace-russe-qui-p%C3%A8se-au-quotidien-sur-l-europe",
+   "source": "France 24",
+   "date": "2026-12-16T13:52:43+00:00",
+   "extrait": "Cette guerre plus insidieuse dont les modes opératoires sont souvent qualifiées d'\"hybride\" est désormais bien documenté. Sabotages, déstabilisation du débat public, recrutement d'agents en ligne…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "0190455ce68e",
+   "titre": "Qu'est-ce que le projet de défense antibalistique Freyja, sur lequel travaillent l'Ukraine et les Européens ?",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/qu-est-ce-que-le-projet-de-defense-antibalistique-freyja-sur-lequel-travaillent-l-ukraine-et-les-europeens_8331456.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-16T13:52:25+00:00",
+   "extrait": "Le projet, lancé en juillet, vise à donner des moyens de défense supplémentaires à l'Ukraine pour protéger son espace aérien des missiles balistiques russes. Neuf pays européens, dont la France, se…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "6f5d926e0bb4",
+   "titre": "Guerre en Ukraine : Zelensky sollicite le soutien européen pour renforcer la défense du pays",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-zelensky-sollicite-le-soutien-europ%C3%A9en-pour-renforcer-la-d%C3%A9fense-du-pays",
+   "source": "France 24",
+   "date": "2026-12-16T13:49:42+00:00",
+   "extrait": "Au moins sept personnes ont été tuées mardi 15 décembre au soir dans une attaque de missiles balistiques russes ayant visé la capitale ukrainienne, Kiev, provoquant également des coupures de…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "dc6e5fbb7db1",
+   "titre": "Budget de la Sécu : les députés rejettent deux nouvelles motions de censure, le texte adopté va être transmis au Sénat",
+   "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-16T13:49:14+00:00",
+   "extrait": "L'ensemble du projet de loi de financement de la Sécurité sociale est considéré comme adopté par les députés. Après un dernier passage devant le Sénat, le texte reviendra devant l'Assemblée vendredi…",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "12b22cb210a2",
+   "titre": "Eye Opener: Jensen Huang admits to more affairs",
+   "lien": "https://www.cbsnews.com/video/eye-opener-jensen-huang-admits-to-more-affairs/",
+   "source": "CBS News",
+   "date": "2026-12-16T13:48:18+00:00",
+   "extrait": "Jensen Huang admitted to more affairs with foreign nationals in his closed-door hearing last week. All that and all that matters in today's Eye Opener.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "179a2e4806db",
+   "titre": "Senators expected to press Lutnick on Cantor ties to AI firm in Asia",
+   "lien": "https://www.cbsnews.com/news/congress-lutnick-cantor-fitzgerald-bitdeer-singapore/",
+   "source": "CBS News",
+   "date": "2026-12-16T13:48:00+00:00",
+   "extrait": "Commerce Secretary Howard Lutnick is testifying about AI chip and technology diversion to China before a Senate panel Thursday.",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "a82dac91fd00",
+   "titre": "Boxe : Imane Khelif de retour sur le ring, sa première victoire en professionnel",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-boxe-imane-khelif-de-retour-sur-le-ring-sa-premi%C3%A8re-victoire-en-professionnel",
+   "source": "France 24",
+   "date": "2026-12-16T13:45:43+00:00",
+   "extrait": "Plus de deux ans après son titre olympique, la boxeuse algérienne Imane Khelif a retrouvé le ring mardi 15 décembre à Paris avec une victoire par arrêt de l'arbitre contre la Française Elsa Hemat à…",
+   "tags": [
+    "Sport"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "2d23d3f35023",
+   "titre": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
+   "lien": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+   "source": "CBS News",
+   "date": "2026-12-16T13:43:15+00:00",
+   "extrait": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "277ef2470616",
+   "titre": "Israël : le nouveau gouvernement promet à l'UE d'agir contre les colons en Cisjordanie",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-isra%C3%ABl-le-gouvernement-promet-%C3%A0-l-ue-d-agir-contre-les-colons-en-cisjordanie-occup%C3%A9e",
+   "source": "France 24",
+   "date": "2026-12-16T13:43:05+00:00",
+   "extrait": "Le nouveau gouvernement israélien a affirmé, mardi 15 décembre, vouloir améliorer ses relations avec l'Union européenne (UE), disant qu'il allait agir contre les violences de colons en Cisjordanie…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "32e7f71a9d5f",
+   "titre": "Au Kenya, des jeux d'échecs fabriqués à partir de déchets pour les écoliers de Kibera",
+   "lien": "https://www.france24.com/fr/afrique/20261216-kenya-d%C3%A9chets-font-jeux-%C3%A9checs-%C3%A9coliers-kibera-bidonville",
+   "source": "France 24",
+   "date": "2026-12-16T13:40:37+00:00",
+   "extrait": "À Kibera, l’un des plus grands bidonvilles de Nairobi, une initiative communautaire a transformé 200 kg de déchets plastiques en 2 000 jeux d’échecs pour les écoles. Un projet qui combine recyclage…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "524dee8bfde6",
+   "titre": "La Russie a-t-elle vraiment livré le missile \"Satan 2\" au Burkina Faso ?",
+   "lien": "https://www.france24.com/fr/afrique/20261216-russie-a-elle-vraiment-livr%C3%A9-missile-satan-2-burkina-faso-ibrahim-traor%C3%A9",
+   "source": "France 24",
+   "date": "2026-12-16T13:36:04+00:00",
+   "extrait": "Alors que le Burkina Faso organisait le 11 décembre sa première célébration de l’indépendance du pays depuis 2020, de fausses vidéos d’un missile balistique russe ont été partagées sur les réseaux…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "b3c88e3bfed7",
+   "titre": "6 pet insurance mistakes that could cost you thousands",
+   "lien": "https://www.cbsnews.com/moneywatch/insurance/pet-insurance-mistakes-that-could-cost-you-thousands/",
+   "source": "CBS News",
+   "date": "2026-12-16T13:29:21+00:00",
+   "extrait": "Pet insurance can help offset expensive vet bills, but certain mistakes could leave you paying more than expected.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "2fe4e282c22d",
+   "titre": "Chase CD account rates for December 2026",
+   "lien": "https://www.cbsnews.com/moneywatch/banking/chase-cd-rates-how-they-compare/",
+   "source": "CBS News",
+   "date": "2026-12-16T13:29:00+00:00",
+   "extrait": "How do Chase CD account rates compare to what savers can find elsewhere? Here's what to know right now.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "820f824edfad",
+   "titre": "Inde : Narendra Modi signe un traité de libre-échange majeur avec l'Union Européenne",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-inde-narendra-modi-signe-un-trait%C3%A9-de-libre-%C3%A9change-majeur-avec-l-union-europ%C3%A9enne",
+   "source": "France 24",
+   "date": "2026-12-16T13:27:54+00:00",
+   "extrait": "En déplacement officiel à Bruxelles pour deux jours dès ce mercredi 16 décembre, Narendra Modi a scellé un traité de libre-échange majeur, qualifié par l'Union européenne de plus important accord…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "63f2942cdeaa",
+   "titre": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre",
+   "lien": "https://www.franceinfo.fr/societe/manifestations/reportage-des-qu-il-y-a-une-manif-tout-est-boucle-donc-on-ne-bosse-pas-a-paris-les-commercants-redoutent-la-journee-du-19-decembre_8331849.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-16T13:27:50+00:00",
+   "extrait": "Les appels à manifester samedi 19 décembre se multiplient. Dans les secteurs de République, Bastille et Nation, les commerçants parisiens, inquiets, demandent au maire Emmanuel Grégoire que la…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "bbc1fda4e346",
+   "titre": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+   "lien": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-16T13:27:46+00:00",
+   "extrait": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "009ac8f2845d",
+   "titre": "Guerre en Ukraine : Zelensky à Paris pour une réunion de la \"coalition antibalistique\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-zelensky-%C3%A0-paris-pour-une-r%C3%A9union-de-la-coalition-antibalistique",
+   "source": "France 24",
+   "date": "2026-12-16T13:21:41+00:00",
+   "extrait": "Le président ukrainien, Volodymyr Zelensky, assiste mercredi 16 décembre à Paris à une réunion de la \"coalition antibalistique\" portant sur le projet d’intercepteur de missiles balistiques appelé…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "96ee3411256b",
+   "titre": "What does 2027 hold for the economy? Experts predict 6 key issues.",
+   "lien": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/",
+   "source": "CBS News",
+   "date": "2026-12-16T13:20:18+00:00",
+   "extrait": "The economy kept growing in 2026, but many Americans weren't feeling it. Here's what consumers, businesses and investors can expect in 2027.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "d3e9e0445190",
+   "titre": "REPLAY - \"S'il il y a un pays qui veut la paix, c'est l'Ukraine\", répond Macron à Trump",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-replay-s-il-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-r%C3%A9pond-macron-%C3%A0-trump",
+   "source": "France 24",
+   "date": "2026-12-16T13:17:47+00:00",
+   "extrait": "Ecarté du sommet du G20, le président ukrainien Volodymyr Zelensky est à Paris ce mercredi 16 décembre pour faire le point avec son homologue français Emmanuel Macron sur l'état d'avancement d'un…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "09926e652ab2",
+   "titre": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "lien": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-16T13:16:43+00:00",
+   "extrait": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "6a12e7670c7e",
+   "titre": "Candidat à la présidence de la Fifa, Philippe Diallo craint des coups tordus de la part des soutiens de Gianni Infantino",
+   "lien": "https://www.franceinfo.fr/sports/foot/candidat-a-la-presidence-de-la-fifa-philippe-diallo-craint-des-coups-tordus-de-la-part-des-soutiens-de-gianni-infantino_8331894.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-16T13:15:56+00:00",
+   "extrait": "Désavoué lors d'un vote interne à la FFF, son président, Philippe Diallo, soupçonne son rival, Gianni Infantino, et son entourage, de vouloir saboter sa candidature à la présidence de la FIFA. Dans…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "98d07df2b472",
+   "titre": "Epinglé par des anti-Bolloré, le réseau Relay se défend, dans une charte, de tout parti pris ou de \"discrimination\"",
+   "lien": "https://www.franceinfo.fr/culture/livres/les-magasins-relay-cibles-des-anti-bollore-publient-une-charte-et-jouent-la-transparence_8331690.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-16T13:15:01+00:00",
+   "extrait": "Accusés de biais en faveur de l'extrême droite, les magasins Relay affirment respecter \"la pluralité\" et nient toute \"discrimination\" ou parti pris.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "51362fbc9222",
+   "titre": "Inondations dans l’Himalaya en août : le Népal confirme la mort ou la disparition de 4 627 personnes",
+   "lien": "https://www.lemonde.fr/planete/article/2026/12/16/inondations-dans-l-himalaya-le-nepal-confirme-la-mort-ou-la-disparition-de-4-627-personnes_6822198_3244.html",
+   "source": "Le Monde",
+   "date": "2026-12-16T13:12:38+00:00",
+   "extrait": "Des analyses ADN inédites mobilisent des experts internationaux pour identifier les victimes, tandis que de nouvelles lois accélèrent la reconnaissance officielle des disparus au Népal.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "c13cdcb7b633",
+   "titre": "Quand la Russie met en orbite sa guerre hybride",
+   "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261216-quand-russie-met-en-orbite-guerre-hybride-espace",
+   "source": "France 24",
+   "date": "2026-12-16T13:11:58+00:00",
+   "extrait": "La Russie ne mise pas seulement sur la Terre pour mener ses opérations de guerre hybride. Elle accélère aussi le rythme des opérations dans l’espace et se montre créative dans la manière de faire…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "f894ee57f6f4",
+   "titre": "Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", annonce Emmanuel Macron",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-16T13:10:24+00:00",
+   "extrait": "Le président de la République a accueilli mercredi une réunion de la \"coalition antibalistique\" qui travaille sur le projet Freyja, qui vise à mettre au point un système de défense alternatif au…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "1d0d48a5841b",
+   "titre": "Dans les MBA, face à la multiplicité des crises, le développement durable en perte de vitesse",
+   "lien": "https://www.lemonde.fr/campus/article/2026/12/16/dans-les-mba-face-a-la-multiplicite-des-crises-le-developpement-durable-en-perte-de-vitesse_6822196_4401467.html",
+   "source": "Le Monde",
+   "date": "2026-12-16T13:00:14+00:00",
+   "extrait": "Alors que la majorité des écoles de commerce ont intégré la transition écologique dans leurs cours, l’intérêt des étudiants pour les spécialisations en durabilité s’érode face à la montée d’autres…",
+   "tags": [
+    "Tech"
    ],
    "zone": "france"
   },
@@ -51,7 +423,7 @@
   },
   {
    "id": "effc1987acf4",
-   "titre": "La famille de Ginette Kolinka confirme sa présence à l'hommage national de jeudi",
+   "titre": "La famille de Ginette Kolinka confirme sa présence à l'hommage national demain",
    "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-16T12:49:01+00:00",
@@ -60,14 +432,14 @@
    "zone": "france"
   },
   {
-   "id": "09926e652ab2",
-   "titre": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
-   "lien": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-16T12:45:48+00:00",
-   "extrait": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+   "id": "0d4943f81d27",
+   "titre": "Manuel Valls : \"J'aime la clarté de Raphaël Glucksmann vis-à-vis de LFI\"",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261216-manuel-valls-j-aime-la-clart%C3%A9-de-rapha%C3%ABl-glucksmann-vis-%C3%A0-vis-de-lfi",
+   "source": "France 24",
+   "date": "2026-12-16T12:45:35+00:00",
+   "extrait": "Le candidat à l'Élysée David Lisnard, toujours en progression dans les sondages, \"démontre que l'élection présidentielle n'est pas jouée\", estime Manuel Valls. Concernant Raphaël Glucksmann, il…",
    "tags": [
-    "Conflits"
+    "Politique"
    ],
    "zone": "monde"
   },
@@ -83,11 +455,11 @@
   },
   {
    "id": "799438a4cd12",
-   "titre": "EN DIRECT, guerre en Ukraine : « Freyja », le projet de système antimissile, sera au centre des discussions de la « coalition antibalistique » entre Emmanuel Macron et Volodymyr Zelensky à Paris",
+   "titre": "EN DIRECT, guerre en Ukraine : Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l’Ukraine",
    "lien": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-freyja-le-projet-de-systeme-antimissile-sera-au-centre-des-discussions-de-la-coalition-antibalistique-entre-emmanuel-macron-et-volodymyr-zelensky-a-paris_6821338_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-16T12:37:15+00:00",
-   "extrait": "Le président ukrainien doit participer mercredi à l’Elysée à cette réunion autour de ce projet, initié par Kiev.",
+   "date": "2026-12-16T12:37:10+00:00",
+   "extrait": "« Freyja », le premier intercepteur antibalistique ukraino-européen, était au centre des discussions de la « coalition antibalistique » entre le président français et Volodymyr Zelensky, à Paris…",
    "tags": [
     "Politique",
     "Conflits"
@@ -99,13 +471,25 @@
    "titre": "EN DIRECT, présidentielle 2027 : le budget de la « Sécu » définitivement adopté par l’Assemblée après le rejet de deux motions de censure",
    "lien": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html",
    "source": "Le Monde",
-   "date": "2026-12-16T12:37:01+00:00",
-   "extrait": "Le texte doit être transmis désormais au Sénat, après le rejet des deux motions de censure déposées par la gauche.",
+   "date": "2026-12-16T12:37:00+00:00",
+   "extrait": "Le texte doit maintenant être transmis au Sénat, après le rejet des deux motions de censure déposées par la gauche.",
    "tags": [
     "Politique",
     "Économie"
    ],
    "zone": "france"
+  },
+  {
+   "id": "1b4bfee4df4b",
+   "titre": "🔴 En direct : Macron reçoit Zelensky à Paris, suivez leur prise de parole",
+   "lien": "https://www.france24.com/fr/europe/20261215-en-direct-ukraine-russie-attaques-missiles-balistiques-kiev-morts-zelensky-poutine",
+   "source": "France 24",
+   "date": "2026-12-16T12:36:29+00:00",
+   "extrait": "",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
   },
   {
    "id": "02105ac71cb9",
@@ -116,6 +500,18 @@
    "extrait": "Gannon Ken Van Dyke placed bets on the downfall of former Venezuelan leader Nicolás Maduro before joining the raid that resulted in Maduro's capture.",
    "tags": [],
    "zone": "usa"
+  },
+  {
+   "id": "d98dacafeb0d",
+   "titre": "Drones, désinformation, cyberattaques... les armes de la guerre hybride",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/aux-avant-postes/20261216-drones-d%C3%A9sinformation-cyberattaques-les-armes-de-la-guerre-hybride",
+   "source": "France 24",
+   "date": "2026-12-16T12:33:06+00:00",
+   "extrait": "Survols de drones, désinformation, déstabilisation économique, cyberattaques et même utilisation de migrants comme une arme : autant de procédés qui relèveraient de la guerre hybride. Maintenus sous…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
   },
   {
    "id": "3a4d88ca5c6b",
@@ -131,7 +527,7 @@
   },
   {
    "id": "f0f8ba2e37b1",
-   "titre": "Malgré les affaires visant le Stade toulousain, le rugby français estime que le « salary cap » fait toujours ses preuves",
+   "titre": "Le rugby français défend son « salary cap », et conforte ses ajustements aux demandes des clubs",
    "lien": "https://www.lemonde.fr/sport/article/2026/12/16/malgre-les-affaires-visant-le-stade-toulousain-le-rugby-francais-estime-que-le-salary-cap-fait-toujours-ses-preuves_6822193_3242.html",
    "source": "Le Monde",
    "date": "2026-12-16T12:20:09+00:00",
@@ -290,18 +686,6 @@
    "zone": "monde"
   },
   {
-   "id": "98d07df2b472",
-   "titre": "Les magasins Relay, cibles des anti-Bolloré, publient une charte et jouent la transparence",
-   "lien": "https://www.franceinfo.fr/culture/livres/les-magasins-relay-cibles-des-anti-bollore-publient-une-charte-et-jouent-la-transparence_8331690.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-16T11:59:44+00:00",
-   "extrait": "Accusés de biais en faveur de l'extrême droite, les magasins Relay affirment respecter \"la pluralité\" et nient toute \"discrimination\" ou parti pris.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
    "id": "59d759b08d80",
    "titre": "Une épidémie d’anthrax liée à la consommation de viande d’hippopotame au Kenya, au moins 5 personnes tuées",
    "lien": "https://www.lemonde.fr/afrique/article/2026/12/16/au-kenya-une-epidemie-d-anthrax-liee-a-la-consommation-de-viande-d-hippopotame-a-fait-cinq-morts_6822189_3212.html",
@@ -320,19 +704,6 @@
    "extrait": "Aux États-Unis, l'utilisation de l'IA est devenue quasiment une banalité. En France, les candidats l'ont adopté et les entreprises l'utilisent pour trier les CV notamment.",
    "tags": [
     "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "dc6e5fbb7db1",
-   "titre": "Budget de la Sécu : les députés rejettent deux nouvelles motions de censure, le texte adopté va être transmis au Sénat",
-   "lien": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-16T11:58:01+00:00",
-   "extrait": "L'ensemble du projet de loi de financement de la Sécurité sociale est considéré comme adopté par les députés. Après un dernier passage devant le Sénat, le texte reviendra devant l'Assemblée vendredi…",
-   "tags": [
-    "Politique",
-    "Économie"
    ],
    "zone": "france"
   },
@@ -360,11 +731,11 @@
   },
   {
    "id": "072d6e116a6d",
-   "titre": "Le budget de la Sécurité sociale adopté à l'Assemblée après l'échec des motions de censure",
+   "titre": "🔴 Le budget de la Sécurité sociale adopté à l'Assemblée après l'échec de nouvelles motions de censure",
    "lien": "https://www.france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
    "source": "France 24",
-   "date": "2026-12-16T11:54:24+00:00",
-   "extrait": "Les motions de censure de la gauche n'ont pas recueilli mercredi le nombre de suffrages nécessaires pour renverser le gouvernement, permettant par conséquent l'adoption par les députés du projet de…",
+   "date": "2026-12-16T11:55:03+00:00",
+   "extrait": "",
    "tags": [
     "Politique",
     "Économie"
@@ -413,18 +784,6 @@
    "date": "2026-12-16T11:37:50+00:00",
    "extrait": "Née à Strasbourg en 1922, l'actrice est morte à l'âge de 104 ans, indique mercredi l'Institut national des Invalides.",
    "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "0190455ce68e",
-   "titre": "Qu'est-ce que le projet de défense antibalistique Freyja, sur lequel travaillent l'Ukraine et les Européens ?",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/qu-est-ce-que-le-projet-de-defense-antibalistique-freyja-sur-lequel-travaillent-l-ukraine-et-les-europeens_8331456.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-16T11:37:15+00:00",
-   "extrait": "Le projet, lancé en juillet, cherche à donner des moyens de défense supplémentaires à l'Ukraine pour protéger son ciel des missiles balistiques russes. Neuf pays européens, dont la France, se sont…",
-   "tags": [
-    "Conflits"
-   ],
    "zone": "france"
   },
   {
@@ -560,18 +919,6 @@
    "zone": "france"
   },
   {
-   "id": "96ee3411256b",
-   "titre": "Will inflation ever drop, and other key economic questions for 2027",
-   "lien": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/",
-   "source": "CBS News",
-   "date": "2026-12-16T10:16:29+00:00",
-   "extrait": "The economy kept growing in 2026, but many Americans weren't feeling it. Here's what consumers, businesses and investors can expect in 2027.",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "84a3bb2f4b0b",
    "titre": "Ukraine : l'intensification des combats dans le Donbass provoque une \"vague d'évacuations\"",
    "lien": "https://www.france24.com/fr/europe/20261216-ukraine-intensification-combats-donbass-vague-%C3%A9vacuations",
@@ -692,7 +1039,7 @@
    "lien": "https://www.lemonde.fr/economie/article/2026/12/16/greve-tres-suivie-sur-la-ligne-l-du-transilien-premiere-ligne-ferroviaire-ouverte-a-la-concurrence-en-ile-de-france_6822174_3234.html",
    "source": "Le Monde",
    "date": "2026-12-16T09:36:21+00:00",
-   "extrait": "Le trafic est perturbé dans l’ouest de la région sur les lignes J et L de la SNCF, mais aussi sur la section du RER A, en raison d’une grève contre les transferts de personnels organisés dans le…",
+   "extrait": "Le trafic est perturbé dans l’ouest de la région sur les lignes J et L de la SNCF, mais aussi sur la section du RER A, en raison d’un mouvement contre les transferts de personnels organisés dans le…",
    "tags": [],
    "zone": "france"
   },
@@ -998,7 +1345,7 @@
   },
   {
    "id": "77b8eb7423b9",
-   "titre": "Budget : le président du Sénat dénonce une \"rupture de confiance\" avec le gouvernement, \"ce budget ne nous convient pas\"",
+   "titre": "\"Ce budget ne nous convient pas\" : le président du Sénat dénonce une \"rupture de confiance\" avec le gouvernement",
    "lien": "https://www.franceinfo.fr/economie/budget/budget-le-president-du-senat-denonce-une-rupture-de-confiance-avec-le-gouvernement-ce-budget-ne-nous-convient-pas_8331498.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-16T07:57:18+00:00",
@@ -1054,6 +1401,16 @@
    "extrait": "Rémy Groussard annonce sur ICI Occitanie mercredi le déplacement des lignes de production de la marque emblématique près de Béziers, alors que la fabrication des bonbons est à l'arrêt depuis 2024.",
    "tags": [],
    "zone": "france"
+  },
+  {
+   "id": "95a23282dc52",
+   "titre": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+   "lien": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-16T07:38:40+00:00",
+   "extrait": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+   "tags": [],
+   "zone": "monde"
   },
   {
    "id": "716c4ce3f3ad",
@@ -1214,6 +1571,16 @@
    "zone": "monde"
   },
   {
+   "id": "286a0c28ab56",
+   "titre": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+   "lien": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-16T06:09:13+00:00",
+   "extrait": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
    "id": "f557635987bf",
    "titre": "\"Je ne vais pas me mettre à sourire à une IA\" : aux Etats-Unis, des machines font passer des entretiens d'embauche",
    "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/reportage-je-ne-vais-pas-me-mettre-a-sourire-a-une-ia-aux-etats-unis-des-machines-font-passer-des-entretiens-d-embauche_8330850.html#xtor=RSS-3-[lestitres]",
@@ -1256,6 +1623,16 @@
    "extrait": "Les cartes-cadeaux pour des restaurants séduisent de plus en plus de Français en 2026. Si certains jeunes les jugent encore un peu contraignantes, clients et professionnels y voient l'occasion de…",
    "tags": [],
    "zone": "france"
+  },
+  {
+   "id": "2d3e6f339180",
+   "titre": "Five dead after eating anthrax-infected hippo meat in Kenya",
+   "lien": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-16T05:41:11+00:00",
+   "extrait": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+   "tags": [],
+   "zone": "monde"
   },
   {
    "id": "40b7416c61eb",
@@ -1887,18 +2264,6 @@
    "zone": "usa"
   },
   {
-   "id": "53bd64df2f56",
-   "titre": "FDA approves blood test that can look for cancer in healthy people",
-   "lien": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
-   "source": "CBS News",
-   "date": "2026-12-16T00:46:00+00:00",
-   "extrait": "Grail Inc.'s Galleri becomes the first test ever cleared by the Food and Drug Administration to screen for dozens of types of cancer with a single blood draw.",
-   "tags": [
-    "Santé"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "a7d81ef9047c",
    "titre": "Breaking down the new Medicaid work requirements",
    "lien": "https://www.cbsnews.com/video/breaking-down-the-new-medicaid-work-requirements/",
@@ -2135,6 +2500,16 @@
    "extrait": "Prosecutors on Tuesday announced charges against Border Patrol agent Jesus Ochoa in connection with Alex Pretti's January death. CBS News' Jonah Kaplan and Nicole Sganga report.",
    "tags": [],
    "zone": "usa"
+  },
+  {
+   "id": "a74e7a38afa2",
+   "titre": "US immigration agent charged with murder over Alex Pretti shooting",
+   "lien": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-16T00:07:01+00:00",
+   "extrait": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+   "tags": [],
+   "zone": "monde"
   },
   {
    "id": "5982837f455c",
@@ -2462,18 +2837,6 @@
     "Politique"
    ],
    "zone": "france"
-  },
-  {
-   "id": "1b4bfee4df4b",
-   "titre": "En direct : Witkoff et Kushneren Biélorussie pour un nouvel échange de prisonniers russes et ukrainiens",
-   "lien": "https://www.france24.com/fr/europe/20261215-en-direct-ukraine-russie-attaques-missiles-balistiques-kiev-morts-zelensky-poutine",
-   "source": "France 24",
-   "date": "2026-12-15T22:40:56+00:00",
-   "extrait": "Les émissaires de Donald Trump, Steve Witkoff et Jared Kushner, sont arrivés mercredi au Bélarus pour assister à un nouvel échange de prisonniers russes et ukrainiens, a constaté une journaliste de…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
   },
   {
    "id": "2b4d2ee5e287",
@@ -3096,374 +3459,6 @@
     "Politique"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "014243fc3d51",
-   "titre": "La baisse des naissances a ralenti en France, un possible « point de bascule »",
-   "lien": "https://www.lemonde.fr/societe/article/2026/12/15/demographie-la-baisse-de-la-natalite-en-recul-en-2026-un-possible-un-point-de-bascule_6821903_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T18:50:04+00:00",
-   "extrait": "Dans son rapport annuel, l’Institut national d’études démographiques relève que la baisse des naissances sur les dix premiers mois de 2026 n’est que de 1,1 % par rapport à 2025, contre 2,6 % en 2025…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "9adf8035a59f",
-   "titre": "Cocaïne : l’Europe est submergée par « un tsunami », alerte une agence internationale",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/15/l-europe-est-submergee-par-les-effets-d-un-tsunami-de-cocaine-selon-le-rapport-d-une-agence-internationale_6821902_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T18:48:24+00:00",
-   "extrait": "L’agence qui rend très rarement public ses rapports, tient à alerter l’opinion. Les réseaux de trafic évitent désormais au maximum les grands ports et utilisent des embarcations légères et rapides.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "d1cdade1a0f6",
-   "titre": "Le difficile équilibre de Philippe Diallo, entre la gestion d’une Fédération française de football sous tension et la campagne pour la présidence de la FIFA",
-   "lien": "https://www.lemonde.fr/sport/article/2026/12/15/le-difficile-equilibre-de-philippe-diallo-entre-la-gestion-d-une-federation-francaise-de-football-sous-tension-et-la-campagne-pour-la-presidence-de-la-fifa_6821901_3242.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T18:47:37+00:00",
-   "extrait": "Le président de la FFF doit faire face à des crispations internes relatives à la réforme des statuts de l’instance. Celles-ci ont eu raison d’un déplacement à l’étranger où il comptait engranger des…",
-   "tags": [
-    "Politique",
-    "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "fd0a1f07d3a7",
-   "titre": "Une trentaine d'organisations culturelles créent une alliance pour défendre l'audiovisuel public et alertent les candidats à l'élection présidentielle",
-   "lien": "https://www.franceinfo.fr/economie/medias/audiovisuel-public/une-trentaine-d-organisations-culturelles-creent-une-alliance-pour-defendre-l-audiovisuel-public-et-alertent-les-candidats-a-l-election-presidentielle_8330784.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T18:46:03+00:00",
-   "extrait": "Les signataires de cet appel demandent notamment aux candidats \"de reconnaître la culture et l'audiovisuel public comme des domaines d'expression privilégiée de la souveraineté nationale, dans un…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "07686f01a517",
-   "titre": "Banned Nvidia chips now powering several Chinese defense projects",
-   "lien": "https://www.cbsnews.com/video/banned-nvidia-chips-now-powering-some-chinese-defense-projects/",
-   "source": "CBS News",
-   "date": "2026-12-15T18:44:05+00:00",
-   "extrait": "Nvidia chips that were banned for sale to China are powering several of its defense projects, records show. CBS News investigative reporter Josh Boswell has more.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "6af0a1b5e854",
-   "titre": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
-   "lien": "https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T18:26:37+00:00",
-   "extrait": "Pourtant membres du camp gouvernemental à l'Assemblée nationale, les élus du groupe présidé par Gabriel Attal ont protesté, mardi, contre \"la volonté\" de Sébastien Lecornu \"de modifier…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "46670fd7007e",
-   "titre": "L’Agence spatiale européenne met le cap sur le vol spatial habité autonome",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/12/15/l-agence-spatiale-europeenne-met-le-cap-sur-le-vol-spatial-habite-autonome_6821898_1650684.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T18:25:39+00:00",
-   "extrait": "Réunis à Rome, mardi 15 décembre, les Etats membres de l’ESA ont approuvé le lancement immédiat de travaux préparatoires pour que l’agence fasse voler elle-même ses astronautes. La décision finale…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "6b3f8160f404",
-   "titre": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-   "lien": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T18:22:58+00:00",
-   "extrait": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "778c2d3d2958",
-   "titre": "Could Cuba see a Christmas coup? Journalist explains what could come next.",
-   "lien": "https://www.cbsnews.com/video/could-cuba-see-a-christmas-coup-journalist-explains-what-could-come-next/",
-   "source": "CBS News",
-   "date": "2026-12-15T18:21:43+00:00",
-   "extrait": "A new report from The Atlantic explores the possibility that the U.S. military could act in Cuba before 2026 ends. Vivian Salama, a staff writer for The Atlantic, comments on her team’s reporting.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "3081f981d14e",
-   "titre": "Entire police force resigns after bodycam shows woman's arrest",
-   "lien": "https://www.cbsnews.com/news/body-cam-footage-traffic-stop-ends-oklahoma-town-police-force-resigning/",
-   "source": "CBS News",
-   "date": "2026-12-15T18:12:14+00:00",
-   "extrait": "Disturbing body camera footage of a traffic stop in Oklahoma led a rural town's police force to resign after the video showed an officer pepper-spraying and tasering a 70-year-old woman.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "5071823acf5e",
-   "titre": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-   "lien": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T18:02:43+00:00",
-   "extrait": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "cbc5858be624",
-   "titre": "Nina Khrushcheva says Putin \"doesn't give a damn\" about objections to Ukraine war at G20",
-   "lien": "https://www.cbsnews.com/video/nina-khrushcheva-says-putin-doesnt-give-a-damn-about-objections-to-ukraine-war-at-g20/",
-   "source": "CBS News",
-   "date": "2026-12-15T18:01:37+00:00",
-   "extrait": "Nina Khrushcheva, a professor at The New School and the great-granddaughter of Nikita Khrushchev, joins CBS News 24/7 to discuss European leaders reprimanding Russian President Vladimir Putin during…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "cf88f8c701fb",
-   "titre": "La présidente de l'université de Nantes agressée par une personne masquée, l'établissement dénonce \"une montée des tensions\"",
-   "lien": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/elle-est-profondement-sideree-carine-bernault-la-presidente-de-l-universite-de-nantes-a-ete-agressee-3466874.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T17:55:07+00:00",
-   "extrait": "La présidente de Nantes Université a été victime d'une agression physique ce mardi 15 décembre, à trois jours de l'élection à la présidence à laquelle elle se représente. Choquée, elle porte plainte…",
-   "tags": [
-    "Politique",
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "46e19718958a",
-   "titre": "Prisoner swap begins between Russia and Ukraine",
-   "lien": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/",
-   "source": "CBS News",
-   "date": "2026-12-15T17:54:01+00:00",
-   "extrait": "Russia and Ukraine exchanged prisoners at the Belarus border Tuesday, with 500 captive troops from each side being handed over.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "b19ad18a1f13",
-   "titre": "Comment se débarrasser des aliments ultratransformés ?",
-   "lien": "https://www.lemonde.fr/podcasts/article/2026/12/15/comment-se-debarrasser-des-aliments-ultratransformes_6821895_5463015.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T17:44:31+00:00",
-   "extrait": "Plats préparés, biscuits, sauces, boissons : 80 % de l’offre des supermarchés sont des aliments ultratransformés, mauvais pour la santé. Il est urgent de les réguler, estime l’épidémiologiste…",
-   "tags": [
-    "Santé"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "374ad1c338cf",
-   "titre": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-   "lien": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T17:42:03+00:00",
-   "extrait": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "7e085b6862e4",
-   "titre": "Kaja Kallas, en visite en Israël, demande que les Palestiniens « voient la différence sur le terrain » après le départ du gouvernement Nétanyahou",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/15/le-nouveau-gouvernement-d-israel-promet-d-agir-contre-les-violences-des-colons-en-cisjordanie-occupee-un-phenomene-qui-nous-fait-honte-kaja-kallas-attend-des-actes_6821834_3211.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T17:38:51+00:00",
-   "extrait": "Le ministre des affaires étrangères israélien, Yaïr Lapid, a promis de mettre fin aux nombreuses violences de colons commises envers les Palestiniens en Cisjordanie occupée, en affirmant que ceux…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "7da0e3306714",
-   "titre": "L’explosion de l’usine en Serbie, une menace sur les munitions pour l'Ukraine ?",
-   "lien": "https://www.france24.com/fr/europe/20261215-l-explosion-de-l-usine-en-serbie-une-menace-sur-les-munitions-pour-ukraine",
-   "source": "France 24",
-   "date": "2026-12-15T17:36:32+00:00",
-   "extrait": "La tragédie qui a coûté la vie à 13 personnes lors d’un accident à l’usine d’explosifs Prva Iskra, en Serbie, risque d’avoir des conséquences bien au-delà du pays. Rares sont en effet les fabricants…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "8a6bdf4c2963",
-   "titre": "Des oiseaux, des fleuves, des bâtiments européens… Pourquoi ces choix sur les nouveaux billets d'euros ?",
-   "lien": "https://www.franceinfo.fr/monde/europe/union-europeenne/des-oiseaux-des-fleuves-des-batiments-europeens-pourquoi-ces-choix-sur-les-nouveaux-billets-d-euros_8330016.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T17:34:13+00:00",
-   "extrait": "Le nouveau design des billets d'euros, pourtant choisi par plus de neuf millions d'Européens, s'attire des critiques. Certains auraient préféré y voir les visages de personnalités.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "9d24481e0852",
-   "titre": "UN decries Haiti raids that killed nearly 300 people",
-   "lien": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T17:32:27+00:00",
-   "extrait": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "890bd5c62c4b",
-   "titre": "U.S. agrees to sell Turkey F-35s, Trump says",
-   "lien": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
-   "source": "CBS News",
-   "date": "2026-12-15T17:30:29+00:00",
-   "extrait": "Turkey has been banned from the F-35 program since 2019.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "53b4a7d26f33",
-   "titre": "« Carmen, l’oiseau rebelle » : Sébastien Laudenbach revisite l’héroïne de Bizet à travers le prisme de l’enfance",
-   "lien": "https://www.lemonde.fr/culture/article/2026/12/15/carmen-l-oiseau-rebelle-sebastien-laudenbach-revisite-l-heroine-de-bizet-a-travers-le-prisme-de-l-enfance_6821892_3246.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T17:30:18+00:00",
-   "extrait": "La femme séductrice et vénéneuse sort ici à peine de l’adolescence et nous apparaît à travers le regard plein d’innocence d’un groupe de gamins. Des choix qui changent toute la couleur du drame.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "fb285625706e",
-   "titre": "Le système de conduite assistée de Tesla devrait être fonctionnel en France en janvier 2027",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/15/le-systeme-de-conduite-assistee-de-tesla-devrait-etre-fonctionnel-en-france-en-janvier-2027_6821890_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T17:30:14+00:00",
-   "extrait": "Le comité technique des véhicules à moteur a validé, mardi 15 décembre, le système de Tesla qui permet la conduite assistée, mais oblige le conducteur à rester vigilant. La décision sera publiée en…",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "eaa1077ab70b",
-   "titre": "Hommage à Ginette Kolinka : quelles sont les règles d'invitation à un hommage national ?",
-   "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-quelles-sont-les-regles-d-invitation-a-un-hommage-national_8330616.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T17:24:59+00:00",
-   "extrait": "Le RN confirme son intention d'être présent à l'hommage national à Ginette Kolinka, rescapée d'Auschwitz, contrairement au souhait de sa famille. Quelles sont les règles d'invitation à ce type de…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "fcea265238bd",
-   "titre": "EN DIRECT, guerre en Ukraine : Kiev visée par une attaque de missiles balistiques, plusieurs explosions dans la capitale",
-   "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-le-plus-important-echange-de-prisonniers-entre-moscou-et-kiev-depuis-le-debut-de-la-guerre-en-2022-a-debute_6821338_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T17:23:33+00:00",
-   "extrait": "« Des explosions retentissent en ville. La capitale est la cible d’attaques balistiques », a déclaré le maire de Kiev, Vitali Klitschko.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "54d3a593842c",
-   "titre": "Que peut-on glisser dans les \"boîtes de Noël solidaires\" destinées aux plus démunis ?",
-   "lien": "https://www.franceinfo.fr/decouverte/noel/que-peut-on-glisser-dans-les-boites-de-noel-solidaires-destinees-aux-plus-demunis_8330460.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T17:23:09+00:00",
-   "extrait": "Importée des Etats-Unis, l'initiative s'est imposée en France depuis 2020 et consiste, avant les fêtes de fin d'année, à glisser dans une boîte des objets essentiels et des petits plaisirs à…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "b638fcffaad9",
-   "titre": "Best CD rates of December 2026: Up to 5.00% APY",
-   "lien": "https://www.cbsnews.com/moneywatch/banking/cd-rates/",
-   "source": "CBS News",
-   "date": "2026-12-15T17:23:00+00:00",
-   "extrait": "Want to open a CD account this month? These are the best interest rates to know right now.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "fb3e71273d59",
-   "titre": "Russie : les multinationales étrangères ont versé 80 milliards de dollars d'impôts depuis 2022",
-   "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261215-russie-multinationales-%C3%A9trang%C3%A8res-ont-vers%C3%A9-80-milliards-dollars-imp%C3%B4ts-depuis-2022",
-   "source": "France 24",
-   "date": "2026-12-15T17:20:30+00:00",
-   "extrait": "Dans un rapport publié la semaine dernière, l'organisation B4Ukraine et le KSE Institute dressent le bilan de la présence des entreprises étrangères en Russie. Malgré les sanctions et les appels au…",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "e97ba0c4eca3",
-   "titre": "L’UE veut interdire les licenciements par l’IA et consacrer le droit à la déconnexion, des élus de gauche restent sur leur faim",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-veut-interdire-les-licenciements-par-l-ia-et-consacrer-le-droit-a-la-deconnexion-des-elus-de-gauche-restent-sur-leur-faim_6821886_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T17:05:59+00:00",
-   "extrait": "La Comission européenne souhaite encadrer le management algorithmique pour que la gestion des ressources humaines reste entre les mains des êtres humains, et, par le même texte, veut consacrer le…",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "47bb1b7f4a8b",
-   "titre": "Entre appels à la régulation et concurrence internationale, l'intelligence artificielle est au centre des discussions lors du sommet du G20",
-   "lien": "https://www.franceinfo.fr/monde/g20/entre-appels-a-la-regulation-et-concurrence-internationale-l-intelligence-artificielle-est-au-centre-des-discussions-lors-du-sommet-du-g20_8330256.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T17:05:40+00:00",
-   "extrait": "Alors que les Etats-Unis de Donald Trump se livrent à une lutte effrénée sur le développement de l'IA avec la Chine de Xi Jinping, plusieurs dirigeants tentent d'imposer une régulation dont le…",
-   "tags": [
-    "Politique",
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "923a73003013",
-   "titre": "L'Union européenne veut interdire aux employeurs de se reposer sur l'IA pour licencier ou sanctionner des salariés",
-   "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-union-europeenne-veut-interdire-aux-employeurs-de-se-reposer-sur-l-ia-pour-licencier-ou-sanctionner-des-salaries_8330487.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T17:03:22+00:00",
-   "extrait": "Ce texte vise à encadrer le \"management algorithmique\", à savoir l'utilisation de l'intelligence artificielle pour gérer les employés au sein des entreprises.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "e0e525b01b79",
-   "titre": "AfD premier plans office to organise 'remigration' from eastern German state",
-   "lien": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T17:02:38+00:00",
-   "extrait": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-   "tags": [],
-   "zone": "monde"
   }
  ]
 }

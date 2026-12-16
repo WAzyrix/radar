@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-16T13:05:39+00:00",
+ "maj": "2026-12-16T14:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,12 +24,42 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "8c37dfe06094",
+   "titre": "Geardox - L'émulateur DOS qui reconnaît les jeux pour utiliser la bonne config",
+   "lien": "https://korben.info/geardox-emulateur-dos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-16T13:14:59+00:00",
+   "extrait": "Geardox émule un PC du 386 au Pentium et règle seul la machine des jeux de sa base. Essayé sur Quake shareware, il démarre direct sur un Pentium 133. Setup, ROM MIDI et préversion restent à gérer.",
+   "tags": []
+  },
+  {
    "id": "795c2344da19",
    "titre": "Webinar: How browser-based attacks bypass traditional security defenses",
    "lien": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
    "source": "BleepingComputer",
    "date": "2026-12-16T13:01:09+00:00",
    "extrait": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users…",
+   "tags": []
+  },
+  {
+   "id": "d0b6930b6246",
+   "titre": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "lien": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T12:54:08+00:00",
+   "extrait": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached…",
+   "tags": [
+    "Outil",
+    "Linux"
+   ]
+  },
+  {
+   "id": "23b8ce7265e2",
+   "titre": "GTA 6 - Jason joue à la PS2 mais vous pas encore",
+   "lien": "https://korben.info/gta-6-ps2-tele.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-16T12:49:17+00:00",
+   "extrait": "Selon son auteur, un émulateur PS2 fait tourner Vice City Stories sur la console du jeu, sur une PS5 Pro jailbreakée. Le mod est annoncé, mais pas encore disponible.",
    "tags": []
   },
   {
@@ -3369,37 +3399,6 @@
    "extrait": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "138887a2efe2",
-   "titre": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-   "lien": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-   "source": "The Hacker News",
-   "date": "2026-12-07T13:44:30+00:00",
-   "extrait": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "e356380667f9",
-   "titre": "Football : une nouvelle fausse billetterie imite la FFF",
-   "lien": "https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/",
-   "source": "Zataz",
-   "date": "2026-12-07T13:27:23+00:00",
-   "extrait": "Une fausse billetterie FFF propose des places pour les futurs matchs des équipes de France. Cet article Football : une nouvelle fausse billetterie imite la FFF est apparu en premier sur ZATAZ.COM .",
-   "tags": []
-  },
-  {
-   "id": "fc8c5baeb914",
-   "titre": "z86 - Le Pentium Pro est de retour sur FPGA",
-   "lien": "https://korben.info/pentium-pro-fpga-z86.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-07T13:21:56+00:00",
-   "extrait": "nand2mario a écrit de zéro un x86 classe Pentium Pro qui démarre Windows NT 4 et fait tourner Quake sur FPGA. Ce qu'il vaut, et comment l'essayer.",
-   "tags": [
-    "Windows"
    ]
   }
  ]
