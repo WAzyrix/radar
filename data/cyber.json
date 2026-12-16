@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-16T08:05:41+00:00",
+ "maj": "2026-12-16T08:50:51+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,19 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "cebddd228adc",
+   "titre": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T08:29:14+00:00",
+   "extrait": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+   "tags": [
+    "Faille",
+    "Ransomware",
+    "Outil"
+   ]
+  },
+  {
    "id": "35d941bfcc84",
    "titre": "VirtualBox - Bientôt la fin ?",
    "lien": "https://korben.info/virtualbox-oracle-fin.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -44,6 +57,15 @@
    "tags": [
     "Fuite de données"
    ]
+  },
+  {
+   "id": "c8ae27052736",
+   "titre": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "lien": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T07:14:09+00:00",
+   "extrait": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper…",
+   "tags": []
   },
   {
    "id": "14465fb702c6",
@@ -3386,30 +3408,6 @@
     "CVE",
     "Faille",
     "Windows"
-   ]
-  },
-  {
-   "id": "80850f42b870",
-   "titre": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07T09:34:17+00:00",
-   "extrait": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "e363591c099b",
-   "titre": "Gironde numérique : les pirates revendiquent le vol de milliers de docs et lancent des phishing",
-   "lien": "https://www.zataz.com/gironde-numerique-les-pirates-revendiquent-le-vol-de-milliers-de-documents/",
-   "source": "Zataz",
-   "date": "2026-12-07T09:27:57+00:00",
-   "extrait": "Gironde Numérique : des pirates revendiquent des centaines de milliers de données volées et exploitent les données pour du phishing.",
-   "tags": [
-    "Malware"
    ]
   }
  ]
