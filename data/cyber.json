@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-16T18:05:48+00:00",
+ "maj": "2026-12-16T19:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "b8d645fae336",
+   "titre": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T19:04:36+00:00",
+   "extrait": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete…",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "d48dfdfb3e97",
+   "titre": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "lien": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T18:15:05+00:00",
+   "extrait": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system…",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "9aeecdebea99",
    "titre": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
@@ -3356,29 +3380,6 @@
     "CVE",
     "Faille",
     "Fuite de données",
-    "Windows"
-   ]
-  },
-  {
-   "id": "6a72d12fd233",
-   "titre": "AARP takes systems offline over AI-related security concerns",
-   "lien": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T01:25:53+00:00",
-   "extrait": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "f17826acf2fd",
-   "titre": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
-   "source": "CERT-FR",
-   "date": "2026-12-08T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
-   "tags": [
-    "Faille",
     "Windows"
    ]
   }
