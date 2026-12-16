@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-16T04:05:40+00:00",
+ "maj": "2026-12-16T05:05:40+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,11 +22,74 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "5c5c76c30172",
+   "titre": "Child sexual abuse charges refiled against actor Timothy Busfield",
+   "lien": "https://www.cbsnews.com/news/timothy-busfield-child-sexual-abuse-charges-refiled-new-mexico/",
+   "source": "CBS News",
+   "date": "2026-12-16T05:02:25+00:00",
+   "extrait": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield about two months after similar charges were dismissed by a judge.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "ebfee5e362f4",
+   "titre": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "lien": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-16T04:49:00+00:00",
+   "extrait": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+   "tags": [
+    "Politique",
+    "Conflits",
+    "Tech"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "b73fa0c7b2fc",
+   "titre": "Au G20 de Miami, Donald Trump fait étalage de sa proximité avec Vladimir Poutine, au grand dam des Européens",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/16/au-g20-de-miami-donald-trump-fait-etalage-de-sa-proximite-avec-vladimir-poutine_6822135_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-16T04:31:29+00:00",
+   "extrait": "Après avoir offert une tribune au chef du Kremlin lors du rendez-vous des puissances économiques, le président américain a clôturé « son » sommet, mardi, en clouant au pilori son homologue…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "30a4064b671c",
+   "titre": "Grenoble met fin à son jumelage avec la ville israélienne de Rehovot en raison de son « silence » sur Gaza",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/16/grenoble-met-fin-a-son-jumelage-avec-la-ville-israelienne-de-rehovot-en-raison-de-son-silence-sur-gaza_6822132_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-16T04:21:22+00:00",
+   "extrait": "La motion présentée par la majorité de la maire écologiste Laurence Ruffin a été adoptée, mardi soir, avec les voix des élus d’opposition LFI, soulevant des critiques de la droite et du CRIF régional.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "757fd766f8f7",
+   "titre": "2 hurt after hammer attack in NYC subway station, police say",
+   "lien": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
+   "source": "CBS News",
+   "date": "2026-12-16T04:18:00+00:00",
+   "extrait": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
+   "tags": [
+    "Conflits",
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "38cbce8d2230",
    "titre": "La loi sur le logement revient à l’Assemblée nationale après un premier échec parlementaire",
    "lien": "https://www.lemonde.fr/societe/article/2026/12/16/la-loi-sur-le-logement-revient-a-l-assemblee-nationale-apres-un-premier-echec-parlementaire_6822061_3224.html",
    "source": "Le Monde",
-   "date": "2026-12-16T03:14:56+00:00",
+   "date": "2026-12-16T03:14:54+00:00",
    "extrait": "Ce projet de loi, dont une première version avait achoppé en commission paritaire mixte début décembre, vise à accélérer la construction, à remettre des biens immobiliers sur le marché et à élargir…",
    "tags": [
     "Politique",
@@ -43,33 +106,6 @@
    "extrait": "L'armée du Salvador, qui a déployé 2 500 militaires en Haïti, a annoncé mardi que de ses trois soldats avaient été tués dans une opération contre des gangs, les premiers morts au combat pour ce…",
    "tags": [
     "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "757fd766f8f7",
-   "titre": "2 hurt after hammer attack in NYC subway station, police say",
-   "lien": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
-   "source": "CBS News",
-   "date": "2026-12-16T02:52:43+00:00",
-   "extrait": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
-   "tags": [
-    "Conflits",
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "ebfee5e362f4",
-   "titre": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "lien": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-16T02:34:59+00:00",
-   "extrait": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-   "tags": [
-    "Politique",
-    "Conflits",
-    "Tech"
    ],
    "zone": "monde"
   },
@@ -3426,44 +3462,6 @@
    "date": "2026-12-15T10:43:35+00:00",
    "extrait": "Consommées crues ou insuffisamment cuites, les morilles peuvent provoquer de graves intoxications, à l'origine parfois de troubles digestifs, de complications rénales ou même d'atteintes…",
    "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "0d0e029d7a52",
-   "titre": "Publicité en ligne : Meta sanctionné en France à hauteur de 275 millions d'euros",
-   "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261215-publicit%C3%A9-en-ligne-meta-sanctionn%C3%A9-en-france-%C3%A0-hauteur-de-275-millions-d-euros",
-   "source": "France 24",
-   "date": "2026-12-15T10:40:40+00:00",
-   "extrait": "L'Autorité française de la concurrence a annoncé mardi avoir infligé une amende de 275 millions d'euros à Meta pour abus de position dominante sur le marché de la publicité en ligne sur les réseaux…",
-   "tags": [
-    "Économie",
-    "Tech"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "0e7ceb99fa9f",
-   "titre": "Une ville japonaise refuse de reconnaître le mariage d'un couple lesbien célébré en France, et fait appel d'une décision de justice",
-   "lien": "https://www.franceinfo.fr/monde/japon/une-ville-japonaise-fait-appel-de-la-reconnaissance-du-mariage-d-un-couple-lesbien-celebre-en-france_8330058.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T10:33:38+00:00",
-   "extrait": "Une Japonaise et une Française avaient saisi un tribunal en 2025 après un premier refus de la commune d'enregistrer leur certificat de mariage. Le Japon est le seul pays du G7 à ne pas reconnaître…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "ee2a452a0bd2",
-   "titre": "EN DIRECT, G20 de Miami : Vladimir Poutine a cessé de suivre les discours, et donc les critiques des Européens, au bout d’une « demi-heure », selon le Kremlin",
-   "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-donald-trump-doit-s-adresser-a-la-presse-mardi-avant-un-diner-avec-xi-jinping-l-ia-au-menu-de-la-journee_6821562_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T10:27:56+00:00",
-   "extrait": "Donald Trump, qui reçoit en Floride 35 dirigeants des pays membres du G20 et de 15 pays invités, doit s’adresser à la presse mardi après-midi, avant un dîner avec Xi Jinping. L’IA et sa régulation…",
-   "tags": [
-    "Politique",
-    "Tech"
-   ],
    "zone": "france"
   }
  ]
