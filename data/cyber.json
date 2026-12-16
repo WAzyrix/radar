@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-16T05:05:40+00:00",
+ "maj": "2026-12-16T06:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -84,6 +84,18 @@
    "id": "5ba57fb4012e",
    "titre": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
    "lien": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T16:18:25+00:00",
+   "extrait": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+   "tags": [
+    "Malware",
+    "Windows"
+   ]
+  },
+  {
+   "id": "1e485053084d",
+   "titre": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
    "source": "BleepingComputer",
    "date": "2026-12-15T16:18:25+00:00",
    "extrait": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
@@ -3395,17 +3407,6 @@
    "tags": [
     "Fuite de données",
     "Malware"
-   ]
-  },
-  {
-   "id": "6ee571b71f6c",
-   "titre": "Zimbra - Changer de mot de passe ne ferme pas la porte",
-   "lien": "https://korben.info/zimbra-failles-boites-mail.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-07T08:21:29+00:00",
-   "extrait": "Rapid7 détaille neuf failles Zimbra, cinq sans correctif public listé, dont une délégation loginAs qui survit au changement de mot de passe. Son tracker documente aussi une faille OnlyOffice notée…",
-   "tags": [
-    "Faille"
    ]
   }
  ]
