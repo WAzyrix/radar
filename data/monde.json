@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-16T00:05:45+00:00",
+ "maj": "2026-12-16T01:05:44+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,16 +19,122 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "franceinfo"
+ ],
  "articles": [
   {
-   "id": "5982837f455c",
-   "titre": "No charges filed in shooting of teen killed while camping",
-   "lien": "https://www.cbsnews.com/news/carey-vinson-florida-camping-shooting-no-charges/",
+   "id": "6a156fd60a8a",
+   "titre": "3 injured after 2 planes collide at John F. Kennedy airport",
+   "lien": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
    "source": "CBS News",
-   "date": "2026-12-15T23:54:00+00:00",
-   "extrait": "Santa Rosa County Sheriff Bob Johnson said that no criminal charges will be filed in the death of Carey Vinson, 19, after interviewing four men identified as persons of interest last month.",
+   "date": "2026-12-16T00:49:30+00:00",
+   "extrait": "Three injuries were reported after two plane tails made contact with each other on a taxiway at John F. Kennedy International Airport, authorities said.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "269dcfe99ad8",
+   "titre": "Attorney explains how Alex Pretti murder case could move to federal court",
+   "lien": "https://www.cbsnews.com/video/attorney-explains-how-alex-prettis-murder-case-could-move-to-federal-court/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:48:47+00:00",
+   "extrait": "Joe Tamburino, a Minneapolis-based criminal defense attorney, joins \"The Daily Report\" to explain the implications of Minnesota charging a Border Patrol agent in Alex Pretti's death.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "53bd64df2f56",
+   "titre": "FDA approves blood test that can look for cancer in healthy people",
+   "lien": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:46:00+00:00",
+   "extrait": "Grail Inc.'s Galleri becomes the first test ever cleared by the Food and Drug Administration to screen for dozens of types of cancer with a single blood draw.",
+   "tags": [
+    "Santé"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "a7d81ef9047c",
+   "titre": "Breaking down the new Medicaid work requirements",
+   "lien": "https://www.cbsnews.com/video/breaking-down-the-new-medicaid-work-requirements/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:44:57+00:00",
+   "extrait": "Changes to Medicaid, including more frequent eligibility checks and new work requirements, go into effect in January 2027. CBS News' Megan Cerullo explains.",
    "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "e1462ff4cf60",
+   "titre": "Morgan State University offers 10-year-old pre-admission after he became its youngest donor",
+   "lien": "https://www.cbsnews.com/video/morgan-state-university-offers-10-year-old-pre-admission-became-youngest-donor/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:42:30+00:00",
+   "extrait": "A 10-year-old kid from Baltimore had such a good time at the Morgan State University math and science camp that he's been donating 20% of his allowance to help it grow. Now, the school is offering…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "e76a4fb63cb3",
+   "titre": "Supreme Court won't intervene in fight over transgender athlete policy",
+   "lien": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:42:00+00:00",
+   "extrait": "Justices Samuel Alito and Clarence Thomas dissented from the Supreme Court's decision.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "154053766229",
+   "titre": "Pet raccoon kills baby at Florida daycare; 2 charged, including deputy",
+   "lien": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:41:36+00:00",
+   "extrait": "Cynthia and Robert Roe are both facing multiple charges, including aggravated manslaughter of a child and child neglect.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "ee2852bb7f86",
+   "titre": "Soldier accused of using classified information to bet on Maduro's capture testifies",
+   "lien": "https://www.cbsnews.com/video/soldier-accused-of-using-classified-information-to-bet-on-maduros-capture-testifies/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:40:51+00:00",
+   "extrait": "U.S. special forces soldier Gannon Ken Van Dyke, who is accused of using classified information to bet on Former Venezuelan President Nicolás Maduro's capture, testified in his own defense on…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "c73dd6f2b186",
+   "titre": "Nevada first responders execute daring rescue minutes before fire erupts out of tunnel",
+   "lien": "https://www.cbsnews.com/video/nevada-first-responders-execute-daring-rescue-minutes-before-fire-erupts-out-of-tunnel/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:40:17+00:00",
+   "extrait": "Nevada police responded to a fiery, multi-vehicle crash inside a tunnel on Friday, rushing through smoke to rescue at least one trapped driver and lead others to safety. Carter Evans has the details.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "785c4fc5756a",
+   "titre": "Raccoon mauls baby at unlicensed Florida daycare, police say",
+   "lien": "https://www.cbsnews.com/video/raccoon-mauls-baby-unlicensed-florida-daycare-police-say/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:37:24+00:00",
+   "extrait": "A four-month-old baby was killed on Tuesday by what police say was a pet raccoon, allowed to roam freely inside a Florida daycare. Mark Strassmann reports.",
+   "tags": [
+    "Justice"
+   ],
    "zone": "usa"
   },
   {
@@ -36,8 +142,166 @@
    "titre": "Border Patrol agent charged with murder in Alex Pretti's death",
    "lien": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/",
    "source": "CBS News",
-   "date": "2026-12-15T23:49:13+00:00",
+   "date": "2026-12-16T00:32:06+00:00",
    "extrait": "Jesus Ochoa, 44, is charged with second-degree murder in Pretti's killing, which was the second fatal shooting of a U.S. citizen by federal authorities in Minneapolis in less than three weeks.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "ec793cafcbd4",
+   "titre": "Couple arrested after pet raccoon kills 4-month-old baby girl at home daycare",
+   "lien": "https://www.cbsnews.com/video/daycare-owner-husband-arrested-after-pet-raccoon-kills-4-month-old-baby-girl/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:29:06+00:00",
+   "extrait": "A 4-month-old baby was killed by a pet raccoon at an unlicensed daycare in Florida, police said Monday. The daycare's owner and her husband have been arrested and charged. CBS News' Mark Strassmann…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "aafcbd015365",
+   "titre": "Large winter storm sweeps Midwest, causing vehicle crashes across Indiana",
+   "lien": "https://www.cbsnews.com/video/large-winter-storm-sweeps-midwest-causing-vehicle-crashes-across-indiana/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:28:49+00:00",
+   "extrait": "With less than a week to go until the official start of winter, the West is experiencing snow as another storm moves into the Central U.S. Skyler Henry has more.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "82b3aa2b4362",
+   "titre": "2 jets collide on JFK International Airport tarmac in \"very expensive fender bender\"",
+   "lien": "https://www.cbsnews.com/video/2-jets-collide-jfk-international-airport-tarmac-very-expensive-fender-bender/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:26:41+00:00",
+   "extrait": "The Federal Aviation Administration is investigating why two jets collided outside a terminal on Tuesday at New York's John F. Kennedy International Airport. Tom Hanson has more.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "d947f0118122",
+   "titre": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+   "lien": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-16T00:25:42+00:00",
+   "extrait": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "e1b93b5b4a36",
+   "titre": "San Francisco road rage confrontation turns deadly",
+   "lien": "https://www.cbsnews.com/video/san-francisco-road-rage-confrontation-turns-deadly/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:24:34+00:00",
+   "extrait": "An off-duty Customs and Border Protection officer fatally shot a 50-year-old woman following a road rage incident, San Francisco police said. Jonathan Vigliotti reports.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "1e86fa7cd634",
+   "titre": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+   "lien": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-16T00:23:55+00:00",
+   "extrait": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "89b747c41e35",
+   "titre": "L’université de Nantes condamne l’agression de sa présidente, Carine Bernault, par un « individu masqué »",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/16/l-universite-de-nantes-condamne-l-agression-de-sa-presidente-carine-bernault-par-un-individu-masque_6821962_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-16T00:23:40+00:00",
+   "extrait": "« Aucun désaccord, aucune revendication ne saurait justifier la violence, les intimidations ou les menaces », a souligné l’établissement dans un communiqué, ajoutant que Carine Bernault avait porté…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "15f17f3cf106",
+   "titre": "Trump says he and Xi will \"talk about things in order to avoid problems\"",
+   "lien": "https://www.cbsnews.com/video/trump-says-he-xi-talk-things-avoid-problems/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:22:41+00:00",
+   "extrait": "President Trump and Chinese President Xi Jinping have sat shoulder to shoulder in South Florida for two days at the G20 Summit. Ed O'Keefe has more details.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "3d6c7ac1577a",
+   "titre": "Hommage à Ginette Kolinka : malgré le refus de la famille, le RN maintient sa présence",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence",
+   "source": "France 24",
+   "date": "2026-12-16T00:21:08+00:00",
+   "extrait": "Un hommage national sera rendu jeudi 17 décembre aux Invalides à Ginette Kolinka, survivante d’Auschwitz-Birkenau décédée à l’âge de 101 ans. Sa famille s’oppose à la présence de représentants du…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "01db11eae565",
+   "titre": "Nationwide arrest warrant out for agent charged with Alex Pretti's murder",
+   "lien": "https://www.cbsnews.com/video/nationwide-arrest-warrant-out-agent-charged-alex-prettis-murder/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:20:46+00:00",
+   "extrait": "A federal Border Patrol agent was charged with murder on Tuesday for the shooting of Alex Pretti earlier this year in Minneapolis. It was the first time an agent has been charged with shooting…",
+   "tags": [
+    "Politique",
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "37a06561eb44",
+   "titre": "What to expect as Trump dines with China's Xi Jinping after G20",
+   "lien": "https://www.cbsnews.com/video/what-to-expect-as-trump-dines-with-chinas-xi-jinping-after-g20-to-talk-ai-more/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:20:32+00:00",
+   "extrait": "President Trump is set to dine with Chinese President Xi Jinping on Tuesday. Discussions are expected to cover AI, trade and more. CBS News' Olivia Rinaldi reports, and Jonathan Wachtel, a global…",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "66acaf97e0f4",
+   "titre": "Ukraine-Russie : le plus grand échange de prisonniers depuis le début de la guerre",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-ukraine-russie-le-plus-grand-%C3%A9change-de-prisonniers-depuis-le-d%C3%A9but-de-la-guerre",
+   "source": "France 24",
+   "date": "2026-12-16T00:17:31+00:00",
+   "extrait": "La Russie et l’Ukraine ont entamé mardi un échange massif de prisonniers à la frontière biélorusse. Cinq cents Ukrainiens et cinq cents Russes ont été libérés lors d’une première phase, avant un…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "c58d6e031df4",
+   "titre": "Why charges in Alex Pretti case came now, nearly a year after deadly shooting",
+   "lien": "https://www.cbsnews.com/video/why-pressing-charges-in-alex-prettis-death-took-so-long/",
+   "source": "CBS News",
+   "date": "2026-12-16T00:16:22+00:00",
+   "extrait": "Prosecutors on Tuesday announced charges against Border Patrol agent Jesus Ochoa in connection with Alex Pretti's January death. CBS News' Jonah Kaplan and Nicole Sganga report.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "5982837f455c",
+   "titre": "No charges filed in shooting of teen killed while camping",
+   "lien": "https://www.cbsnews.com/news/carey-vinson-florida-camping-shooting-no-charges/",
+   "source": "CBS News",
+   "date": "2026-12-15T23:54:00+00:00",
+   "extrait": "Santa Rosa County Sheriff Bob Johnson said that no criminal charges will be filed in the death of Carey Vinson, 19, after interviewing four men identified as persons of interest last month.",
    "tags": [],
    "zone": "usa"
   },
@@ -103,8 +367,8 @@
    "titre": "EN DIRECT, G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets lors de sa conférence de presse de clôture",
    "lien": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-15T23:29:31+00:00",
-   "extrait": "Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet du G20 organisé par Donald Trump, a été signé par la quasi-totalité des pays…",
+   "date": "2026-12-15T23:29:28+00:00",
+   "extrait": "Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet organisé par Donald Trump, a été signé par la totalité des membres, à…",
    "tags": [
     "Politique",
     "Conflits",
@@ -197,6 +461,19 @@
    "zone": "monde"
   },
   {
+   "id": "6604da9386a1",
+   "titre": "G20 : Donald Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA",
+   "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261215-g20-donald-trump-rejette-cat%C3%A9goriquement-toute-forme-de-r%C3%A9gulation-mondiale-de-l-ia",
+   "source": "France 24",
+   "date": "2026-12-15T23:13:39+00:00",
+   "extrait": "Donald Trump a exclu, mardi au dernier jour du G20, toute régulation \"mondialiste\" de l'IA, estimant que cette tâche revenait aux pays leaders, États-Unis et Chine, avant de se dire prêt à soutenir…",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "768d7e309ee0",
    "titre": "Sénégal : Pape Thiaw sort du silence après la finale polémique de la CAN",
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261215-s%C3%A9n%C3%A9gal-pape-thiaw-sort-du-silence-apr%C3%A8s-la-finale-pol%C3%A9mique-de-la-can",
@@ -215,16 +492,6 @@
    "extrait": "À Yopougon, des organisations féministes ont manifesté pour demander l’adoption d’une loi spécifique contre les féminicides. Au moins 15 femmes ont été tuées cette année en Côte d’Ivoire, selon les…",
    "tags": [],
    "zone": "monde"
-  },
-  {
-   "id": "154053766229",
-   "titre": "Pet raccoon kills baby at Florida daycare; 2 charged, including deputy",
-   "lien": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
-   "source": "CBS News",
-   "date": "2026-12-15T23:09:15+00:00",
-   "extrait": "Cynthia and Robert Roe are both facing multiple charges, including aggravated manslaughter of a child and child neglect.",
-   "tags": [],
-   "zone": "usa"
   },
   {
    "id": "c9793c7c14dc",
@@ -884,16 +1151,6 @@
    "zone": "usa"
   },
   {
-   "id": "babbcc75a5e3",
-   "titre": "« Un réseau fragile et figé depuis un siècle » : la Cour des comptes appelle à faire le ménage dans les sous-préfectures",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/15/un-reseau-fragile-et-fige-depuis-un-siecle-la-cour-des-comptes-appelle-a-faire-le-menage-dans-les-sous-prefectures_6821905_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T19:00:09+00:00",
-   "extrait": "La réduction des missions et des effectifs des 232 sous-préfectures « n’a pas entraîné de révision de leur maillage géographique », regrette la Cour des comptes, dans un rapport publié mardi 15…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
    "id": "a8692959e697",
    "titre": "Marché du timbre : un 1 franc vermillon à 150 000 euros et un 5 francs « Empire » rarissime à 125 000 euros",
    "lien": "https://www.lemonde.fr/argent/article/2026/12/15/marche-du-timbre-un-1-franc-vermillon-a-150-000-euros-et-un-5-francs-empire-rarissime-a-125-000-euros_6821904_1657007.html",
@@ -903,6 +1160,16 @@
    "tags": [
     "Économie"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "babbcc75a5e3",
+   "titre": "« Un réseau fragile et figé depuis un siècle » : la Cour des comptes appelle à faire le ménage dans les sous-préfectures",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/15/un-reseau-fragile-et-fige-depuis-un-siecle-la-cour-des-comptes-appelle-a-faire-le-menage-dans-les-sous-prefectures_6821905_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-15T19:00:05+00:00",
+   "extrait": "La réduction des missions et des effectifs des 232 sous-préfectures « n’a pas entraîné de révision de leur maillage géographique », regrette la Cour, dans un rapport publié mardi 15 décembre. La…",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -1070,6 +1337,18 @@
     "Justice"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "5071823acf5e",
+   "titre": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+   "lien": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-15T18:02:43+00:00",
+   "extrait": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "monde"
   },
   {
    "id": "cbc5858be624",
@@ -1460,10 +1739,10 @@
   },
   {
    "id": "757fd766f8f7",
-   "titre": "2 hurt after hammer attack in Rockefeller Center subway station, police say",
+   "titre": "2 hurt after hammer attack in NYC subway station, police say",
    "lien": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
    "source": "CBS News",
-   "date": "2026-12-15T16:35:57+00:00",
+   "date": "2026-12-15T16:35:00+00:00",
    "extrait": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
    "tags": [
     "Conflits",
@@ -1518,18 +1797,6 @@
     "Politique"
    ],
    "zone": "france"
-  },
-  {
-   "id": "6a156fd60a8a",
-   "titre": "3 injured after 2 planes collide at John F. Kennedy airport",
-   "lien": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
-   "source": "CBS News",
-   "date": "2026-12-15T16:17:20+00:00",
-   "extrait": "Three injuries were reported after two plane tails made contact with each other on a taxiway at John F. Kennedy International Airport, authorities said.",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "usa"
   },
   {
    "id": "500f1644e26a",
@@ -2012,6 +2279,18 @@
     "Tech"
    ],
    "zone": "france"
+  },
+  {
+   "id": "61d3b91c29c1",
+   "titre": "Israel and EU's top diplomats promise to repair strained relations",
+   "lien": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-15T14:46:47+00:00",
+   "extrait": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
   },
   {
    "id": "2fff586abc1d",
@@ -3174,285 +3453,6 @@
     "Justice"
    ],
    "zone": "france"
-  },
-  {
-   "id": "1c4075726780",
-   "titre": "AstraZeneca rachète le spécialiste de l’obésité Rhythm Pharmaceuticals pour plus de 10 milliards de dollars",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/15/astrazeneca-rachete-le-specialiste-de-l-obesite-rhythm-pour-plus-de-10-milliards-de-dollars_6821808_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T09:24:05+00:00",
-   "extrait": "L’américain Rhythm Pharmaceuticals développe des traitements pour des formes rares d’obésité. Son acquisition par le groupe pharmaceutique britannique AstraZeneca doit être bouclée au premier…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "ad54a2c915df",
-   "titre": "Recours judiciaires de Le Pen : les différents scénarios d'ici la présidentielle",
-   "lien": "https://www.france24.com/fr/info-en-continu/20261215-recours-judiciaires-de-le-pen-les-diff%C3%A9rents-sc%C3%A9narios-d-ici-la-pr%C3%A9sidentielle",
-   "source": "France 24",
-   "date": "2026-12-15T09:23:40+00:00",
-   "extrait": "La Cour de cassation doit examiner mercredi une question prioritaire de constitutionnalité (QPC) déposée par Marine Le Pen dans l'affaire des assistants d'eurodéputés du Front national, devenu…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "c94211d187d2",
-   "titre": "Recours judiciaires de Le Pen : les scénarios possibles d'ici la présidentielle",
-   "lien": "https://www.france24.com/fr/france/20261215-recours-judiciaires-de-le-pen-les-sc%C3%A9narios-possibles-d-ici-la-pr%C3%A9sidentielle",
-   "source": "France 24",
-   "date": "2026-12-15T09:23:40+00:00",
-   "extrait": "La Cour de cassation doit examiner mercredi une question prioritaire de constitutionnalité (QPC) déposée par Marine Le Pen dans l'affaire des assistants d'eurodéputés du Front national, devenu…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "fc879eb98127",
-   "titre": "Kaja Kallas en Israël pour relancer les relations entre l'UE et le gouvernement post-Netanyahu",
-   "lien": "https://www.france24.com/fr/moyen-orient/20261215-kaja-kallas-en-isra%C3%ABl-pour-relancer-les-relations-entre-l-ue-et-le-gouvernement-post-netanyahu",
-   "source": "France 24",
-   "date": "2026-12-15T09:15:38+00:00",
-   "extrait": "Le nouveau gouvernement israélien a affirmé, mardi, vouloir améliorer ses relations avec l'Union européenne (UE), disant qu'il allait agir contre les violences de colons en Cisjordanie occupée, lors…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "db2b2f74bd5f",
-   "titre": "Morning news brief",
-   "lien": "https://www.npr.org/2026/12/15/nx-s1-6075964/morning-news-brief",
-   "source": "NPR",
-   "date": "2026-12-15T09:08:35+00:00",
-   "extrait": "Trump is set to meet China's Xi in the second day of G20 summit, Judge dismisses case against ex-FBI director Comey, Supreme Court leaves in place laws requiring Ten Commandments in public schools.",
-   "tags": [
-    "Politique",
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "d822e483bf32",
-   "titre": "Pillages du 17 octobre à Paris : \"près de 230 personnes\" ont été présentées à la justice en deux mois, selon le parquet",
-   "lien": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/pillages-du-17-octobre-a-paris-pres-de-230-personnes-ont-ete-presentees-a-la-justice-en-deux-mois-selon-le-parquet_8329950.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T09:05:57+00:00",
-   "extrait": "Si la plupart ont été déférées dans les jours qui ont suivi les faits, une soixantaine de mis en cause l'ont été depuis. Les enquêteurs ont entamé lundi un vaste coup de filet dans le cadre de…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "3d2f71dd463d",
-   "titre": "Le Maroc nomme pour la première fois une ambassadrice en Israël",
-   "lien": "https://www.lemonde.fr/afrique/article/2026/12/15/le-maroc-nomme-pour-la-premiere-fois-une-ambassadrice-en-israel-alors-qu-un-nouveau-chapitre-s-ouvre-pour-les-deux-pays_6821805_3212.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T09:00:05+00:00",
-   "extrait": "Après l’investiture de Gadi Eisenkot, premier chef de gouvernement israélien d’origine marocaine, les deux pays souhaitent poursuivre le renforcement de leurs liens. Lundi 14 décembre, le roi…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "0af904ac9f69",
-   "titre": "\"On ne peut même pas passer dans la rue\" : en Martinique, Jean-Luc Mélenchon à la rencontre des habitants confrontés aux sargasses",
-   "lien": "https://www.franceinfo.fr/france/martinique/reportage-on-ne-peut-meme-pas-passer-dans-la-rue-en-martinique-jean-luc-melenchon-a-la-rencontre-des-habitants-confrontes-aux-sargasses_8329923.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T08:58:15+00:00",
-   "extrait": "En visite aux Antilles, le candidat insoumis s'est rendu, lundi, au port de Marigot, où ces algues polluantes prolifèrent. Les habitants ont témoigné des nuisances et des conséquences sur leur…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "3694c72bbd35",
-   "titre": "What's at stake as Trump and Xi meet for the fourth time this year?",
-   "lien": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T08:47:52+00:00",
-   "extrait": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "80531ad9e4dc",
-   "titre": "L’hommage national à Ginette Kolinka ne peut pas avoir lieu en « excluant » le RN, estime Marine Le Pen ; Emmanuel Macron en appelle à la « décence »",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T08:47:33+00:00",
-   "extrait": "La famille de l’une des dernières rescapées du camp d’Auschwitz-Birkenau, qui envisage de ne pas assister à la cérémonie si le parti d’extrême droite est présent, peut « refuser l’hommage national »…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "85f6bb58a676",
-   "titre": "Une enquête pour homicides volontaires ouverte après la découverte de deux corps à Serris en Seine-et-Marne",
-   "lien": "https://www.franceinfo.fr/faits-divers/une-enquete-pour-homicides-volontaires-ouverte-apres-la-decouverte-de-deux-corps-a-serris-en-seine-et-marne_8329956.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T08:46:34+00:00",
-   "extrait": "Les corps découverts sont ceux d'une femme de 40 ans et celui d'un homme de 28 ans.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "212d6aa9650d",
-   "titre": "Judge dismisses classified leak case against ex-FBI director James Comey",
-   "lien": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
-   "source": "NPR",
-   "date": "2026-12-15T08:38:01+00:00",
-   "extrait": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three…",
-   "tags": [
-    "Politique",
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "c10b79c4d335",
-   "titre": "Comité de suivi des salaires : \"139 branches\" sont désormais concernées et \"80% ouvrent des négociations\", annonce le ministre du Travail",
-   "lien": "https://www.franceinfo.fr/politique/comite-de-suivi-des-salaires-139-branches-sont-desormais-concernees-et-80-ouvrent-des-negociations-annonce-le-ministre-du-travail_8329869.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T08:24:33+00:00",
-   "extrait": "Sur le plateau des \"4 Vérités\", mardi 15 décembre, Jean-Pierre Farandou fait le point sur le comité de suivi des salaires et les négociations qui s'ouvrent au sein des branches professionnelles où…",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "186f37038ef4",
-   "titre": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
-   "lien": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
-   "source": "NPR",
-   "date": "2026-12-15T08:21:29+00:00",
-   "extrait": "Thousands of people are lured into Southeast Asia's scam compounds through fake job offers. A Thai couple tells NPR how they were trafficked to Cambodia and forced to help launder money from online…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "936bcca8076c",
-   "titre": "Les ventes immobilières freinées par la hausse des taux d'intérêt en 2026, selon les Notaires de France",
-   "lien": "https://www.franceinfo.fr/economie/immobilier/les-ventes-immobilieres-freinees-par-la-hausse-des-taux-d-interet-en-2026-selon-les-notaires-de-france_8329926.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T08:21:06+00:00",
-   "extrait": "Les prix reculent légèrement dans l'ancien et le marché de l'immobiliser tourne au ralenti, pointe l'organisme mardi dans son bilan annuel.",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "1d708f52c2c8",
-   "titre": "« Votre seule qualité de policier ne vous donne pas le droit de faire ce que vous voulez » : un à deux ans de prison avec sursis requis contre trois agents de la BAC de Noisiel",
-   "lien": "https://www.lemonde.fr/societe/article/2026/12/15/un-a-deux-ans-de-prison-avec-sursis-requis-contre-trois-policiers-auteurs-de-violences-et-de-faux-proces-verbaux-vous-etes-un-danger-pour-le-procureur-qui-doit-travailler-avec-vous_6821800_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T08:20:10+00:00",
-   "extrait": "En marge de troubles urbains, des membres de la brigade anticriminalité s’en étaient pris, en mars, à deux hommes, dont l’un qui patientait devant un fast-food de la ville de Seine-et-Marne. Lundi…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "d4fb1ebac3e5",
-   "titre": "Le soutien au futur programme de vol habité européen \"est un moment historique\", estime le directeur du Cnes",
-   "lien": "https://www.franceinfo.fr/sciences/espace/le-soutien-au-futur-programme-de-vol-habite-europeen-est-un-moment-historique-estime-le-directeur-du-cnes_8329896.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T08:01:13+00:00",
-   "extrait": "Ministres et pays membres de l'Agence spatiale européenne se réunissent mardi pour étudier une première aide au programme d'un vaisseau habitable européen.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "964129841be4",
-   "titre": "En Allemagne, le modèle de l’industrie automobile vacille, après les annonces de dizaines de milliers de suppressions de postes",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/15/en-allemagne-le-modele-de-l-industrie-automobile-remis-en-cause-apres-les-annonces-de-dizaines-de-milliers-de-suppressions-de-postes_6821797_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-15T08:00:01+00:00",
-   "extrait": "Au-delà des réductions d’effectifs des grands constructeurs, équipementiers et sous-traitants souffrent. L’automobile allemande vit un bouleversement structurel aux lourdes conséquences politiques…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "7523eea84047",
-   "titre": "Hope and anguish as Indian miners remain trapped since Sunday",
-   "lien": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T07:53:41+00:00",
-   "extrait": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "c0fbe7b11ab7",
-   "titre": "Ghana's controversial anti-LGBT bill heads to president for approval",
-   "lien": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T07:53:08+00:00",
-   "extrait": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "6cdca184db2d",
-   "titre": "\"Nous serons présents parce que nous sommes invités\", martèle Sébastien Chenu, malgré l'opposition de la famille de Ginette Kolinka à la venue du RN à l'hommage national",
-   "lien": "https://www.franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T07:51:57+00:00",
-   "extrait": "\"On est convoqués par le président de la République, pas par la famille\", a répondu Sébastien Chenu mardi 15 décembre, alors que les proches de Ginette Kolinka s'opposent à la présence du RN à…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "e4e5061d0711",
-   "titre": "'Some of them I do not like': Trump on G20 leaders",
-   "lien": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-15T07:42:28+00:00",
-   "extrait": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "b6f53bcc4891",
-   "titre": "La France insoumise n'a d'\"injonction\" à recevoir de personne sur l'antisémitisme, répond Clémence Guetté à Marine Tondelier",
-   "lien": "https://www.franceinfo.fr/politique/la-france-insoumise/nous-menons-cette-campagne-sans-avoir-a-recevoir-d-injonction-de-personne-repond-la-deputee-lfi-clemence-guette-apres-l-avertissement-de-marine-tondelier-sur-l-antisemitisme_8329872.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-15T07:39:55+00:00",
-   "extrait": "La députée LFI et vice-présidente de l'Assemblée nationale annonce mardi sur France Inter la création d'un organisme dédié à la lutte contre le complotisme et l'antisémitisme.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b9232dab4d01",
-   "titre": "Boxe : après l'or olympique et les polémiques, Imane Khelif ouvre un nouveau chapitre",
-   "lien": "https://www.france24.com/fr/info-en-continu/20261215-boxe-apr%C3%A8s-l-or-olympique-et-les-pol%C3%A9miques-imane-khelif-ouvre-un-nouveau-chapitre",
-   "source": "France 24",
-   "date": "2026-12-15T07:39:38+00:00",
-   "extrait": "Plus de deux ans après avoir décroché l'or olympique à Paris avec le poids d'une immense polémique sur les épaules, la boxeuse algérienne Imane Khelif remonte sur le ring mardi dans la capitale…",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "monde"
   }
  ]
 }
