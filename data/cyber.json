@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-17T20:05:38+00:00",
+ "maj": "2026-12-17T21:06:02+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,37 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "03ae1b5cd947",
+   "titre": "Booking.com warns of third-party breach exposing ID verification data",
+   "lien": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T20:19:23+00:00",
+   "extrait": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "18d9378281a1",
+   "titre": "Spotify va vous permettre de streamer en privé vos propres fichiers audio",
+   "lien": "https://korben.info/spotify-fichiers-audio-perso.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-17T20:18:06+00:00",
+   "extrait": "Spotify teste un import qui fait suivre vos fichiers audio sur tous vos appareils, avec partage de la musique éligible à dix personnes. Mais la bêta plafonne à 10 h en gratuit et 100 h en Premium…",
+   "tags": []
+  },
+  {
+   "id": "abc6c2fe5d52",
+   "titre": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "lien": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T19:48:21+00:00",
+   "extrait": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by…",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "2dd4c3192c33",
    "titre": "Redis suffers security breach exposing customer database backups",
@@ -3362,41 +3393,6 @@
    "source": "CERT-FR",
    "date": "2026-12-09T00:00:00+00:00",
    "extrait": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "c2ad67f08cdb",
-   "titre": "Multiples vulnérabilités dans Microsoft Edge (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/",
-   "source": "CERT-FR",
-   "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "4ef3c38154f7",
-   "titre": "Multiples vulnérabilités dans Google Pixel (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/",
-   "source": "CERT-FR",
-   "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Google Pixel. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "59530739af25",
-   "titre": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
-   "source": "CERT-FR",
-   "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
    "tags": [
     "Faille",
     "Windows"
