@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-17T12:05:38+00:00",
+ "maj": "2026-12-17T13:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,37 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "bbffb9068ad1",
+   "titre": "AstroNav Nano - Le cerveau de fusée qui tient sur le bout du doigt",
+   "lien": "https://korben.info/astronav-nano.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-17T12:49:15+00:00",
+   "extrait": "Plus petit qu'une pièce de 2 euros, l'AstroNav Nano enregistre le vol des petites fusées de modélisme et tient le parachute en laisse. Depuis la France, en avoir un reste compliqué.",
+   "tags": []
+  },
+  {
+   "id": "d38ef773975d",
+   "titre": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T12:21:42+00:00",
+   "extrait": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+   "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "3491929bf56a",
+   "titre": "Drupal - Si votre JSON:API n'est pas à jour, il faut patcher",
+   "lien": "https://korben.info/drupal-jsonapi-faille-exploitee.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-17T11:58:11+00:00",
+   "extrait": "Sur les versions non corrigées, une faille de JSON:API déjà exploitée laisse un visiteur anonyme lire des données non publiques. Voici quoi faire selon votre branche Drupal.",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "f5301bb035a0",
    "titre": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
@@ -3362,38 +3393,6 @@
    "extrait": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "7553aa309634",
-   "titre": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-   "lien": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T13:31:48+00:00",
-   "extrait": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "a4097a314387",
-   "titre": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-   "lien": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T12:50:20+00:00",
-   "extrait": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has…",
-   "tags": []
-  },
-  {
-   "id": "6e42c3d280e3",
-   "titre": "5 AI Attacks of 2026: What to Test on Your Website Now",
-   "lien": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T11:39:46+00:00",
-   "extrait": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed…",
-   "tags": [
-    "IA",
-    "Outil"
    ]
   }
  ]
