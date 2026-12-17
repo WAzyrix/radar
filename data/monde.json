@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-17T22:31:41+00:00",
+ "maj": "2026-12-17T23:06:02+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,6 +22,63 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "f5faf78c907f",
+   "titre": "Nvidia's \"no-sell\" list isn't the same as U.S. blacklist, experts say",
+   "lien": "https://www.cbsnews.com/news/lutnick-nvidia-no-sell-list-entity-list-megaspeed/",
+   "source": "CBS News",
+   "date": "2026-12-17T23:00:28+00:00",
+   "extrait": "Experts say the U.S. blacklist carries legal implications if violated, including hefty fines and criminal charges.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "f497f0b9660d",
+   "titre": "Présidentielle 2027 : \"David Lisnard ouvre la porte à une entente avec l'extrême droite\", considère François Bayrou",
+   "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-17T22:59:23+00:00",
+   "extrait": "Le patron du Modem estime qu'il y a \"des millions de Français qui ne veulent ni des deux extrêmes, ni d'un ultra qui met à bas l'équilibre de la société français\".",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "e0a88e5c37e9",
+   "titre": "9-year-old girl dies after being found inside school HVAC system",
+   "lien": "https://www.cbsnews.com/news/girl-dies-hvac-system-st-louis-elementary-school/",
+   "source": "CBS News",
+   "date": "2026-12-17T22:58:15+00:00",
+   "extrait": "A large HVAC fan fatally injured the child, the St. Louis Metropolitan Police Department said. It's unclear how the third grader accessed the HVAC system.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "0747ab2ffe17",
+   "titre": "Ce serait \"super\" : Donald Trump enthousiaste à l'idée d'un ticket Vance-Rubio pour 2028",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261217-etats-unis-donald-trump-presidentielle-2028-ticket-vance-rubio",
+   "source": "France 24",
+   "date": "2026-12-17T22:47:03+00:00",
+   "extrait": "Le président américain Donald Trump a accueilli jeudi favorablement l'idée d'une candidature commune de son vice-président J.D. Vance et de son chef de la diplomatie Marco Rubio à la présidentielle…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "294972425fb7",
+   "titre": "15-year-old charged in the Jacky Liang attack to be released from custody",
+   "lien": "https://www.cbsnews.com/news/jacky-liang-murder-parole-court-hearing-teen-charged/",
+   "source": "CBS News",
+   "date": "2026-12-17T22:42:54+00:00",
+   "extrait": "A New York judge ruled that the 15-year-old charged in connection with the killing of Jacky Liang will be released from custody.",
+   "tags": [
+    "Conflits",
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "a45d76803c66",
    "titre": "Heiress tied to pardon controversy appeared at Trump's G20 dinner",
    "lien": "https://www.cbsnews.com/news/billionaire-heiress-trump-pardon-controversy-g20-dinner/",
@@ -30,6 +87,18 @@
    "extrait": "Isabela Herrera, who donated millions to a pro-Trump super PAC before her father was pardoned, dined at Mar-a-Lago on Monday.",
    "tags": [
     "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "9560c59baac3",
+   "titre": "Expert explains difference between federal entity list and Nvidia no-sell list amid Lutnick hearing",
+   "lien": "https://www.cbsnews.com/video/expert-explains-the-difference-between-an-entity-list-and-a-no-sell-list-amid-lutnick-hearing/",
+   "source": "CBS News",
+   "date": "2026-12-17T22:23:43+00:00",
+   "extrait": "Commerce Secretary Howard Lutnick claimed there is technically no difference between the federal entity list and Nvidia's no-sell list as he was grilled by senators on AI chip exports Thursday…",
+   "tags": [
+    "Tech"
    ],
    "zone": "usa"
   },
@@ -57,18 +126,6 @@
     "Justice"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "294972425fb7",
-   "titre": "15-year-old charged in Jacky Liang's killing to be released from custody",
-   "lien": "https://www.cbsnews.com/news/jacky-liang-murder-parole-court-hearing-teen-charged/",
-   "source": "CBS News",
-   "date": "2026-12-17T22:12:34+00:00",
-   "extrait": "A New York judge ruled that the 15-year-old charged in connection with the killing of Jacky Liang will be released from custody.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
   },
   {
    "id": "6165507150ee",
@@ -149,14 +206,27 @@
    "zone": "usa"
   },
   {
-   "id": "f497f0b9660d",
-   "titre": "Présidentielle 2027 : \"David Lisnard ouvre la porte à une entente avec l'extrême droite\", considère François Bayrou",
-   "lien": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-17T21:48:38+00:00",
-   "extrait": "Le patron du Modem estime qu'il y a \"des millions de Français qui ne veulent ni des deux extrêmes, ni d'un ultra qui met à bas l'équilibre de la société français\".",
+   "id": "b0c85c0dcfc9",
+   "titre": "Des milliers de personnes ont manifesté à Tunis pour dénoncer la politique du pouvoir",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261217-des-milliers-de-personnes-ont-manifest%C3%A9-%C3%A0-tunis-pour-d%C3%A9noncer-la-politique-du-pouvoir",
+   "source": "France 24",
+   "date": "2026-12-17T21:45:24+00:00",
+   "extrait": "En Tunisie, entre 2000 et 3000 personnes ont répondu à l'appel de la centrale syndicale l'UGTT et neuf organisations de la société civile pour commémorer le 16ème anniversaire de la révolution mais…",
    "tags": [],
-   "zone": "france"
+   "zone": "monde"
+  },
+  {
+   "id": "76055dac363a",
+   "titre": "Burkina Faso : Ibrahim Traoré a-t-il vraiment reçu des missiles Satan 2 de la Russie ?",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261217-burkina-faso-ibrahim-traor%C3%A9-a-t-il-vraiment-re%C3%A7u-des-missiles-satan-2-de-la-russie",
+   "source": "France 24",
+   "date": "2026-12-17T21:44:25+00:00",
+   "extrait": "Après le grand défilé militaire organisé à Ouagadougou pour le 66e anniversaire de l’indépendance, des images virales affirment que le Burkina Faso aurait reçu de la Russie le missile balistique…",
+   "tags": [
+    "Conflits",
+    "Tech"
+   ],
+   "zone": "monde"
   },
   {
    "id": "900d7b582e70",
@@ -165,6 +235,16 @@
    "source": "CBS News",
    "date": "2026-12-17T21:43:30+00:00",
    "extrait": "The House Ethics Committee on Thursday found \"substantial evidence\" that Republican Rep. Andy Ogles violated campaign finance laws by falsely claiming to lend his campaign hundreds of thousands of…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "da6e008f01f7",
+   "titre": "A California law was supposed to protect your drink at bars. Has it?",
+   "lien": "https://www.cbsnews.com/losangeles/news/california-law-alcohol-drink-lids-safety-bars-nighclubs-ab-2375/",
+   "source": "CBS News",
+   "date": "2026-12-17T21:37:00+00:00",
+   "extrait": "CBS California Investigates went undercover at more than a dozen bars and nightclubs in Los Angeles and found many bartenders don't even know the law exists.",
    "tags": [],
    "zone": "usa"
   },
@@ -208,7 +288,7 @@
    "lien": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-17T21:20:29+00:00",
-   "extrait": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "extrait": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
    "tags": [],
    "zone": "monde"
   },
@@ -718,10 +798,10 @@
   },
   {
    "id": "82c436f6a0b8",
-   "titre": "SpaceX gears up for first Florida launch of Starship-Super Heavy rocket",
+   "titre": "SpaceX gears up for first Florida launch of Super Heavy rocket",
    "lien": "https://www.cbsnews.com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-rocket/",
    "source": "CBS News",
-   "date": "2026-12-17T18:22:20+00:00",
+   "date": "2026-12-17T18:22:00+00:00",
    "extrait": "The first Starship booster to reach Florida was hauled to the launch pad for a fueling test in a major milestone for Elon Musk's rocket company.",
    "tags": [
     "Tech"
@@ -1018,6 +1098,16 @@
     "Conflits"
    ],
    "zone": "monde"
+  },
+  {
+   "id": "33461802102f",
+   "titre": "OC pastor charged with wire fraud for allegedly stealing millions of donations",
+   "lien": "https://www.cbsnews.com/news/orange-county-pastor-federal-charges-wire-fraud-donations/",
+   "source": "CBS News",
+   "date": "2026-12-17T17:28:00+00:00",
+   "extrait": "Matthew Luis Wirgler, 55, allegedly solicited more than $3.3 million from congregants and other donors for church ministries but ended up using most of it on personal expenses, including rent…",
+   "tags": [],
+   "zone": "usa"
   },
   {
    "id": "21111e69b7df",
@@ -3340,99 +3430,6 @@
    "date": "2026-12-17T08:42:08+00:00",
    "extrait": "L’auteur, qui avait publié des recueils de poésie, des romans, des essais sur la littérature et l’art, ainsi que neuf volumes de son journal, s’est éteint mardi 15 décembre, à l’âge de 92 ans.",
    "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "a38b5a652d36",
-   "titre": "Hommage à Ginette Kolinka : la présence du RN malgré l'opposition de la famille est \"totalement indigne\", réagit Éric Dupond-Moretti",
-   "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-la-presence-du-rn-malgre-l-opposition-de-la-famille-est-totalement-indigne-reagit-eric-dupond-moretti_8333112.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-17T08:36:42+00:00",
-   "extrait": "L'ancien ministre de la Justice, invité de franceinfo jeudi, fustige la présence du RN à l'hommage national qui se tiendra dans la cour d'honneur des Invalides.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "587f5fff088b",
-   "titre": "Présidentielle 2027 : en Martinique, Jean-Luc Mélenchon assume son alliance de campagne avec les indépendantistes",
-   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/17/presidentielle-2027-en-martinique-jean-luc-melenchon-assume-son-alliance-de-campagne-avec-les-independantistes_6822515_6205049.html",
-   "source": "Le Monde",
-   "date": "2026-12-17T08:34:05+00:00",
-   "extrait": "Sur l’île des Antilles qui l’avait placé largement en tête du premier tour en 2022, le candidat « insoumis » bénéficie du soutien du parti Péyi-A, qui compte deux députés à l’Assemblée et prône la…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "5b8e6be878b0",
-   "titre": "\"Raconter ce qu'elle a dit et ne rien déformer\" : des lycéens marqués par leur rencontre avec Ginette Kolinka",
-   "lien": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-raconter-ce-qu-elle-a-dit-et-ne-rien-deformer-des-lyceens-marques-par-leur-rencontre-avec-ginette-kolinka_8333028.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-17T08:14:31+00:00",
-   "extrait": "Des élèves du lycée professionnel Eugène-Montel, près de Toulouse, gardent un souvenir marquant de la rencontre avec la rescapée d'Auschwitz-Birkenau. À l'annonce de sa mort, ils mesurent…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "5a77a3242241",
-   "titre": "Grippe : \"Pour les plus de 65 ans, on est à moins de 1 sur 2 vaccinés\", alerte la ministre de la Santé",
-   "lien": "https://www.franceinfo.fr/politique/grippe-pour-les-plus-de-65-ans-on-est-a-moins-de-1-sur-2-vaccines-alerte-la-ministre-de-la-sante_8333097.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-17T07:58:57+00:00",
-   "extrait": "Malgré une \"augmentation de 5% de la vaccination par rapport à l'année dernière, on reste dans des chiffres trop bas\", déplore Stéphanie Rist, invitée des \"4 Vérités\" ce jeudi 17 décembre. \"On…",
-   "tags": [
-    "Politique",
-    "Santé"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "956570181df3",
-   "titre": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-   "lien": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-17T07:58:48+00:00",
-   "extrait": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "6b523d90eb9f",
-   "titre": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-   "lien": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-17T07:52:54+00:00",
-   "extrait": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "5738b738224e",
-   "titre": "EN DIRECT, hommage national à Ginette Kolinka, survivante de la Shoah : la cérémonie débute, Emmanuel Macron est arrivé aux Invalides",
-   "lien": "https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-rescapee-de-la-shoah-les-dernieres-informations-sur-la-ceremonie-aux-invalides_6822513_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-17T07:44:46+00:00",
-   "extrait": "La survivante d’Auschwitz-Birkenau, devenue passeuse de mémoire des déportés, est morte le 9 décembre à l’âge de 101 ans. Si sa famille sera aux Invalides, selon l’Elysée, un des petits-fils de…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "caf090257229",
-   "titre": "\"Les jeunes générations doivent savoir\" : à Moscou, la guerre en Ukraine s'affiche",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-jeunes-generations-doivent-savoir-a-moscou-la-guerre-en-ukraine-s-affiche_7968122.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-17T07:43:03+00:00",
-   "extrait": "Dans la capitale russe, les références à \"l'opération militaire spéciale\" se multiplient dans l'espace public. Des boutiques de souvenirs aux lieux de mémoire, la guerre en Ukraine devient de plus…",
-   "tags": [
-    "Conflits"
-   ],
    "zone": "france"
   }
  ]
