@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-17T06:05:38+00:00",
+ "maj": "2026-12-17T06:40:27+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,20 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "bd106659f970",
+   "titre": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T05:16:22+00:00",
+   "extrait": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données",
+    "Malware"
+   ]
+  },
   {
    "id": "25817a02b56c",
    "titre": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -3372,17 +3386,6 @@
    "extrait": "NHN Cloud confirme une intrusion liée à des pilotes NVIDIA. L’hébergeur enquête sur les données exposées. Cet article Des failles dans des pilotes NVIDIA secondent des pirates est apparu en premier…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "e3e6b43d2664",
-   "titre": "Quand l’IA s’attaque aux retraités",
-   "lien": "https://www.zataz.com/quand-lia-sattaque-aux-retraites/",
-   "source": "Zataz",
-   "date": "2026-12-08T08:05:53+00:00",
-   "extrait": "Une association de retraités suspend des services en ligne pour renforcer sa sécurité face à l’IA et alerte ses adhérents sur les fraudes. Cet article Quand l’IA s’attaque aux retraités est apparu…",
-   "tags": [
-    "IA"
    ]
   }
  ]
