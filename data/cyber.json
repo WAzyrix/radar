@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-17T13:05:40+00:00",
+ "maj": "2026-12-17T13:49:21+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,38 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "9c7e44635632",
+   "titre": "Vestiaire Collective : fuite de données d’anciens clients",
+   "lien": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
+   "source": "Zataz",
+   "date": "2026-12-17T13:34:28+00:00",
+   "extrait": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d’anciens clients est apparu en premier…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "6183de788c54",
+   "titre": "TikTok fined $2 bilion in Europe over addictive design",
+   "lien": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T13:24:48+00:00",
+   "extrait": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects…",
+   "tags": []
+  },
+  {
+   "id": "f0b359787748",
+   "titre": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+   "lien": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T12:57:41+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the…",
+   "tags": [
+    "Fuite de données",
+    "Malware"
+   ]
+  },
+  {
    "id": "bbffb9068ad1",
    "titre": "AstroNav Nano - Le cerveau de fusée qui tient sur le bout du doigt",
    "lien": "https://korben.info/astronav-nano.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -31,6 +63,18 @@
    "date": "2026-12-17T12:49:15+00:00",
    "extrait": "Plus petit qu'une pièce de 2 euros, l'AstroNav Nano enregistre le vol des petites fusées de modélisme et tient le parachute en laisse. Depuis la France, en avoir un reste compliqué.",
    "tags": []
+  },
+  {
+   "id": "09daa46bdf04",
+   "titre": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+   "lien": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T12:40:00+00:00",
+   "extrait": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern…",
+   "tags": [
+    "Faille",
+    "IA"
+   ]
   },
   {
    "id": "d38ef773975d",
@@ -52,6 +96,17 @@
    "extrait": "Sur les versions non corrigées, une faille de JSON:API déjà exploitée laisse un visiteur anonyme lire des données non publiques. Voici quoi faire selon votre branche Drupal.",
    "tags": [
     "Faille"
+   ]
+  },
+  {
+   "id": "ec7ab52d85d4",
+   "titre": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+   "lien": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T11:30:39+00:00",
+   "extrait": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode…",
+   "tags": [
+    "IA"
    ]
   },
   {
@@ -3339,60 +3394,6 @@
    "extrait": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
    "tags": [
     "Malware"
-   ]
-  },
-  {
-   "id": "032368f92379",
-   "titre": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T18:41:02+00:00",
-   "extrait": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "96a0210c0843",
-   "titre": "Test du HOTO SNAPBLOQ I-A06, le fer à souder sans fil portable qui chauffe vraiment vite",
-   "lien": "https://korben.info/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-08T17:19:00+00:00",
-   "extrait": "Le HOTO SNAPBLOQ I-A06 est un fer à souder sans fil qui chauffe vite jusqu'au bout de la panne. Sa batterie de 2 000 mAh délivre jusqu'à 60 W (140 W avec une alimentation adaptée), la température se…",
-   "tags": []
-  },
-  {
-   "id": "a4adf45fc6d3",
-   "titre": "Nestlé investigates cyberattack claimed by two hacking groups",
-   "lien": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T16:41:24+00:00",
-   "extrait": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "2da8441cf1ff",
-   "titre": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-   "lien": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T16:41:03+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "02d9e4e0324b",
-   "titre": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T15:01:11+00:00",
-   "extrait": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect…",
-   "tags": [
-    "Faille"
    ]
   }
  ]
