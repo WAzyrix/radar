@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-17T10:00:11+00:00",
+ "maj": "2026-12-17T10:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "94b0f5e33b2f",
+   "titre": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "lien": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T10:00:00+00:00",
+   "extrait": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+   "tags": [
+    "Faille",
+    "Malware",
+    "Mobile"
+   ]
+  },
   {
    "id": "7852360d63cf",
    "titre": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
@@ -3381,17 +3394,6 @@
     "CVE",
     "Faille",
     "Linux"
-   ]
-  },
-  {
-   "id": "ef865790853a",
-   "titre": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-   "lien": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T10:49:13+00:00",
-   "extrait": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades…",
-   "tags": [
-    "Mobile"
    ]
   }
  ]
