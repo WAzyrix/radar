@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-17T11:05:39+00:00",
+ "maj": "2026-12-17T12:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "f5301bb035a0",
+   "titre": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T11:19:46+00:00",
+   "extrait": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+   "tags": [
+    "Faille",
+    "Linux",
+    "Windows"
+   ]
+  },
+  {
+   "id": "e73d000fb1eb",
+   "titre": "GPT-6.3 Astra devine votre code de téléphone sans voir l'écran",
+   "lien": "https://korben.info/gpt-6-3-astra-devine-votre-code-de-telephone-sans-voir-lecran.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-17T11:18:39+00:00",
+   "extrait": "GPT-6.3 Astra d'OpenAI aurait deviné le code à quatre chiffres d'un téléphone dans quatre vidéos sur cinq, sans voir l'écran, selon le labo Intelligence. Le bon code était classé 1er, 3e, 4e et 8e…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "94b0f5e33b2f",
    "titre": "New GhostBroker Android malware uses 133 exploits to root devices",
@@ -3370,30 +3394,6 @@
    "tags": [
     "IA",
     "Outil"
-   ]
-  },
-  {
-   "id": "85e6e5cbc307",
-   "titre": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
-   "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T11:35:20+00:00",
-   "extrait": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "053de5e9cbbe",
-   "titre": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-   "lien": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T11:20:18+00:00",
-   "extrait": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Linux"
    ]
   }
  ]
