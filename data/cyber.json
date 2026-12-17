@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-17T08:05:39+00:00",
+ "maj": "2026-12-17T10:00:11+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,39 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "7852360d63cf",
+   "titre": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "lien": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T08:47:35+00:00",
+   "extrait": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for…",
+   "tags": []
+  },
+  {
+   "id": "7829509fb294",
+   "titre": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T08:36:28+00:00",
+   "extrait": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said…",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "f999c1ba40bf",
+   "titre": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "lien": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T08:30:11+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab…",
+   "tags": [
+    "Fuite de données",
+    "Malware"
+   ]
+  },
   {
    "id": "13cb8a387c28",
    "titre": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
@@ -1338,6 +1371,18 @@
    "id": "1df7dbce5b6e",
    "titre": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
    "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+   "source": "Zataz",
+   "date": "2026-12-13T07:32:24+00:00",
+   "extrait": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les…",
+   "tags": [
+    "IA",
+    "Windows"
+   ]
+  },
+  {
+   "id": "6db48df798e3",
+   "titre": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+   "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-ministere-des-finances-lia-accelere-les-intrusions/",
    "source": "Zataz",
    "date": "2026-12-13T07:32:24+00:00",
    "extrait": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les…",
@@ -3347,48 +3392,6 @@
    "extrait": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades…",
    "tags": [
     "Mobile"
-   ]
-  },
-  {
-   "id": "1163ce3ad3d7",
-   "titre": "Australia Post discloses data breach affecting 5 million customers",
-   "lien": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T09:57:06+00:00",
-   "extrait": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "1c2631b64c5d",
-   "titre": "2FAuth - Vos codes 2FA servis par votre propre serveur",
-   "lien": "https://korben.info/2fauth.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-08T09:35:00+00:00",
-   "extrait": "2FAuth range vos comptes 2FA sur votre propre serveur et vous sert les codes dans le navigateur, extension comprise. Activez le chiffrement de la base, désactivé par défaut, et sauvegardez la clé…",
-   "tags": []
-  },
-  {
-   "id": "f562cdbc1273",
-   "titre": "Prelude 9B - Un LLM européen ouvert jusqu'aux logs",
-   "lien": "https://korben.info/openeurollm-prelude-9b.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-08T09:16:07+00:00",
-   "extrait": "OpenEuroLLM sort Prelude 9B, un modèle en 35 langues publié avec son code, ses logs et presque toutes ses données. Ce qu'il vaut, et pourquoi ce n'est pas encore un chatbot.",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "c82e2030ea7a",
-   "titre": "Des identifiants Azure API Management dérobés",
-   "lien": "https://www.zataz.com/des-identifiants-azure-api-management-derobes/",
-   "source": "Zataz",
-   "date": "2026-12-08T09:15:09+00:00",
-   "extrait": "Une faille exploitée dans Azure API Management a exposé des identifiants. Cet article Des identifiants Azure API Management dérobés est apparu en premier sur ZATAZ.COM .",
-   "tags": [
-    "Faille"
    ]
   }
  ]
