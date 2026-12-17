@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-17T07:05:42+00:00",
+ "maj": "2026-12-17T08:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,72 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "13cb8a387c28",
+   "titre": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "lien": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T08:01:26+00:00",
+   "extrait": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the…",
+   "tags": [
+    "Fuite de données",
+    "IA",
+    "Outil"
+   ]
+  },
+  {
+   "id": "6da7241a8110",
+   "titre": "Le cyberdeck Polly Pocket",
+   "lien": "https://korben.info/cyberdeck-polly-pocket.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-17T07:33:25+00:00",
+   "extrait": "Chaos Theory a glissé un Raspberry Pi 4, un clavier mécanique et une trackball dans un sac Polly Pocket. Fichiers et tutoriel sont gratuits, mais il faudra imprimante 3D, fer à souder et patience.",
+   "tags": [
+    "Outil"
+   ]
+  },
+  {
+   "id": "511a52e92f8e",
+   "titre": "Windows 11 - La connexion VPN arrive dans la recherche",
+   "lien": "https://korben.info/windows-11-vpn-recherche.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-17T07:25:28+00:00",
+   "extrait": "Microsoft teste dans le canal Insider Experimental une action qui connecte un VPN depuis la recherche de Windows 11. Reste à savoir quels VPN elle reconnaîtra.",
+   "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "d8320cc8fcca",
+   "titre": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "lien": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T07:14:15+00:00",
+   "extrait": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "fe7f9ddfde32",
+   "titre": "En 2027, votre sécurité sur Internet ne doit plus être une option #sponso",
+   "lien": "https://korben.info/votre-securite-ne-doit-plus-etre-une-option.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-17T07:04:53+00:00",
+   "extrait": "Les fuites de données ne s'arrêteront pas en 2027. Ménage numérique, double authentification, mises à jour et VPN : de quoi limiter la casse, avec les nouveautés Surfshark.",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "88bae75712c9",
+   "titre": "Anna's Archive, coupé de ses serveurs, annonce sa probable fin",
+   "lien": "https://korben.info/annas-archive-fermeture.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-17T07:04:27+00:00",
+   "extrait": "Coupée de ses serveurs, la bibliothèque fantôme annonce sa fin probable. Les dons ne seront pas remboursés, et une clé PGP doit authentifier toute annonce officielle.",
+   "tags": []
+  },
   {
    "id": "9cae86f41831",
    "titre": "Prélèvement apple.com/bill Cork - Qu'avez-vous payé ?",
@@ -3323,67 +3389,6 @@
    "extrait": "Une faille exploitée dans Azure API Management a exposé des identifiants. Cet article Des identifiants Azure API Management dérobés est apparu en premier sur ZATAZ.COM .",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "3535579c41a5",
-   "titre": "Le Raspberry Pi 5 apprend enfin à faire dodo",
-   "lien": "https://korben.info/raspberry-pi-5-suspend-to-ram.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-08T09:01:13+00:00",
-   "extrait": "Raspberry Pi publie en préversion une vraie mise en veille pour le Pi 5, à moins de 600 mW à la prise, soit moins qu'un Pi éteint avec ses réglages d'usine. Sur quel matériel elle marche, et comment…",
-   "tags": []
-  },
-  {
-   "id": "c7ccdf82657a",
-   "titre": "NRG Energy divulgue un vol de données clients",
-   "lien": "https://www.zataz.com/nrg-energy-divulgue-un-vol-de-donnees-clients/",
-   "source": "Zataz",
-   "date": "2026-12-08T09:00:10+00:00",
-   "extrait": "NRG Energy signale un vol de données de clients et de prospects. Ses centrales électriques restent opérationnelles. Cet article NRG Energy divulgue un vol de données clients est apparu en premier…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "8ca80c056943",
-   "titre": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-   "lien": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-   "source": "The Hacker News",
-   "date": "2026-12-08T08:48:17+00:00",
-   "extrait": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in…",
-   "tags": []
-  },
-  {
-   "id": "dc67830f2927",
-   "titre": "Woolworths shuts down website, online shopping after new breach",
-   "lien": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T08:38:40+00:00",
-   "extrait": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "64c6b2cd42a1",
-   "titre": "LG Energy Solution relance ses usines après une attaque",
-   "lien": "https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/",
-   "source": "Zataz",
-   "date": "2026-12-08T08:37:35+00:00",
-   "extrait": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle. Cet article LG Energy Solution relance ses usines après une attaque est apparu en…",
-   "tags": []
-  },
-  {
-   "id": "b78ae789713b",
-   "titre": "Zero Breach Toolkit - Traquez Pegasus sur PC et smartphone",
-   "lien": "https://korben.info/zero-breach-toolkit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-08T08:27:31+00:00",
-   "extrait": "Zero Breach Toolkit cherche hors ligne les traces publiées de Pegasus ou Predator sur votre PC et dans la sauvegarde de votre téléphone. Un résultat vert ne prouve rien, et l'exécutable non signé se…",
-   "tags": [
-    "Fuite de données",
-    "Mobile"
    ]
   }
  ]
