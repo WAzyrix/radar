@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-17T17:05:39+00:00",
+ "maj": "2026-12-17T18:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,27 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "099115c88672",
+   "titre": "Germany sends Android device alerts to Keenadu malware victims",
+   "lien": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T17:32:37+00:00",
+   "extrait": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected…",
+   "tags": [
+    "Malware",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "a093f78fcc0d",
+   "titre": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
+   "lien": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
+   "source": "Zataz",
+   "date": "2026-12-17T17:08:28+00:00",
+   "extrait": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en…",
+   "tags": []
+  },
   {
    "id": "4c405e0a3b38",
    "titre": "PHP fixes two critical RCE flaws in Apache mod_php",
@@ -65,6 +86,18 @@
    "extrait": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can…",
    "tags": [
     "Ransomware"
+   ]
+  },
+  {
+   "id": "d7e5f9e72ae7",
+   "titre": "Ce que l’IA change dans le métier d’expert en cybersécurité",
+   "lien": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
+   "source": "Zataz",
+   "date": "2026-12-17T15:00:09+00:00",
+   "extrait": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences. Cet article Ce que l’IA change dans le métier d’expert en cybersécurité est…",
+   "tags": [
+    "IA",
+    "Outil"
    ]
   },
   {
@@ -3367,39 +3400,6 @@
     "CVE",
     "Faille",
     "Windows"
-   ]
-  },
-  {
-   "id": "824ce6f2d8fd",
-   "titre": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
-   "source": "CERT-FR",
-   "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "ab78d5a88692",
-   "titre": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
-   "source": "CERT-FR",
-   "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "3b3ba4c36b87",
-   "titre": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
-   "source": "CERT-FR",
-   "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données…",
-   "tags": [
-    "Faille"
    ]
   }
  ]
