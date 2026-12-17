@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-17T15:05:42+00:00",
+ "maj": "2026-12-17T16:06:17+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,17 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "9620e9e43540",
+   "titre": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "lien": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T15:29:51+00:00",
+   "extrait": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
    "id": "0a2deefea720",
    "titre": "NemesIIS exploitation: From reconnaissance to ransomware",
    "lien": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
@@ -32,6 +43,28 @@
    "extrait": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can…",
    "tags": [
     "Ransomware"
+   ]
+  },
+  {
+   "id": "a82e564db209",
+   "titre": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+   "lien": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T14:55:00+00:00",
+   "extrait": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "d5942b39bff0",
+   "titre": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "lien": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T14:49:19+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their…",
+   "tags": [
+    "IA"
    ]
   },
   {
@@ -47,6 +80,17 @@
    ]
   },
   {
+   "id": "f585c5791cb6",
+   "titre": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "lien": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T14:24:20+00:00",
+   "extrait": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
    "id": "830ccbebec0b",
    "titre": "openpilot 1.0 - L'IA de comma passe la vitesse supérieure",
    "lien": "https://korben.info/openpilot-1-0.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -55,6 +99,19 @@
    "extrait": "Sur les voitures où openpilot tient l'accélérateur et le frein, la 1.0 confie par défaut la vitesse au modèle. Au tag v1.0, cela ne concerne que 66 lignes sur 335 du tableau des voitures compatibles.",
    "tags": [
     "IA"
+   ]
+  },
+  {
+   "id": "7df030751b5e",
+   "titre": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "lien": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "source": "The Hacker News",
+   "date": "2026-12-17T13:51:19+00:00",
+   "extrait": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the…",
+   "tags": [
+    "Faille",
+    "Malware",
+    "Mobile"
    ]
   },
   {
@@ -3341,65 +3398,6 @@
    "extrait": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "0c0457b131dc",
-   "titre": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
-   "source": "CERT-FR",
-   "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "d24c33238878",
-   "titre": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
-   "source": "CERT-FR",
-   "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance…",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "0e490394aacf",
-   "titre": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
-   "source": "CERT-FR",
-   "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une…",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "b21369048237",
-   "titre": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
-   "source": "CERT-FR",
-   "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2026-147577 affectant FortiManager et FortiAnalyzer. Elle permet à un attaquant non authentifié de provoquer…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "d889040e2603",
-   "titre": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T22:56:57+00:00",
-   "extrait": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a…",
-   "tags": [
-    "IA"
    ]
   }
  ]
