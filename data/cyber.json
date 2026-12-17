@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-17T14:05:44+00:00",
+ "maj": "2026-12-17T15:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,40 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "0a2deefea720",
+   "titre": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "lien": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T15:01:11+00:00",
+   "extrait": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can…",
+   "tags": [
+    "Ransomware"
+   ]
+  },
+  {
+   "id": "4c83a0ad4a3d",
+   "titre": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17T14:27:54+00:00",
+   "extrait": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "830ccbebec0b",
+   "titre": "openpilot 1.0 - L'IA de comma passe la vitesse supérieure",
+   "lien": "https://korben.info/openpilot-1-0.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-17T14:12:07+00:00",
+   "extrait": "Sur les voitures où openpilot tient l'accélérateur et le frein, la 1.0 confie par défaut la vitesse au modèle. Au tag v1.0, cela ne concerne que 66 lignes sur 335 du tableau des voitures compatibles.",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "9c7e44635632",
    "titre": "Vestiaire Collective : fuite de données d’anciens clients",
@@ -3367,36 +3401,6 @@
    "tags": [
     "IA"
    ]
-  },
-  {
-   "id": "dfc49212c98e",
-   "titre": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T22:26:09+00:00",
-   "extrait": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
-   "tags": [
-    "Fuite de données",
-    "IA"
-   ]
-  },
-  {
-   "id": "22e2fb28a2b5",
-   "titre": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-   "lien": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T21:55:55+00:00",
-   "extrait": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
-   "tags": []
-  },
-  {
-   "id": "2bc4ae3d49c2",
-   "titre": "ExtendThemes supply chain attack creates rogue WordPress admins",
-   "lien": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08T20:55:48+00:00",
-   "extrait": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
-   "tags": []
   }
  ]
 }
