@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-18T10:05:45+00:00",
+ "maj": "2026-12-18T11:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,35 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "f06129ea5c9c",
+   "titre": "Mes pages vues explosaient. Mais qui lisait vraiment le site ?",
+   "lien": "https://korben.info/meta-webindexer-stats-gonflees.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T10:47:01+00:00",
+   "extrait": "Mon trafic grimpait, mes visiteurs uniques non. Une fois les robots vérifiés mis de côté, Meta-WebIndexer pesait à lui seul un tiers des pages servies. Voici comment faire le tri chez vous.",
+   "tags": []
+  },
+  {
+   "id": "f23de44869f1",
+   "titre": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "lien": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T10:20:40+00:00",
+   "extrait": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "aae4d5dc5e90",
+   "titre": "GPT 6-3 recolle les papiers déchiquetés d'Epstein",
+   "lien": "https://korben.info/epstein-papiers-dechiquetes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T10:17:45+00:00",
+   "extrait": "Un développeur dit avoir replacé avec GPT-6.3 Astra 8 768 pièces des papiers déchiquetés d'Epstein. Son comparatif avec le FBI ne repose pas sur la même base, et des lamelles semblent mal placées.",
+   "tags": []
+  },
   {
    "id": "2b015a6c456f",
    "titre": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
@@ -3348,41 +3377,6 @@
    "extrait": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to…",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "53ea0e988448",
-   "titre": "Emperador ransomware uses new SystemKiller tool to disable security",
-   "lien": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T11:00:00+00:00",
-   "extrait": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-   "tags": [
-    "Ransomware",
-    "Outil",
-    "Windows"
-   ]
-  },
-  {
-   "id": "b71f0a258b7b",
-   "titre": "Ivanti warns of max-severity ITSM remote code execution flaw",
-   "lien": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T10:50:25+00:00",
-   "extrait": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "80f8fe46f525",
-   "titre": "Microsoft fixes boot issues caused by recent Windows updates",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T09:44:22+00:00",
-   "extrait": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
-   "tags": [
-    "Windows"
    ]
   }
  ]
