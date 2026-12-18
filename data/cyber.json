@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-18T19:05:43+00:00",
+ "maj": "2026-12-18T21:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,27 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "8e65929329f3",
+   "titre": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "lien": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T20:12:09+00:00",
+   "extrait": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+   "tags": []
+  },
+  {
+   "id": "80944e86e423",
+   "titre": "Side-channel attack could leak 1Password vault data to any site",
+   "lien": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T19:54:51+00:00",
+   "extrait": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault…",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "3f7cfb7c7d37",
    "titre": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -3351,28 +3372,6 @@
    "source": "CERT-FR",
    "date": "2026-12-10T00:00:00+00:00",
    "extrait": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "f479d8eadf28",
-   "titre": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
-   "source": "CERT-FR",
-   "date": "2026-12-10T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "95eecfe40165",
-   "titre": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
-   "source": "CERT-FR",
-   "date": "2026-12-10T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
    "tags": [
     "Faille"
    ]
