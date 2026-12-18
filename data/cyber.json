@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-18T09:05:44+00:00",
+ "maj": "2026-12-18T10:05:45+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,60 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "2b015a6c456f",
+   "titre": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
+   "lien": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
+   "source": "Zataz",
+   "date": "2026-12-18T10:06:09+00:00",
+   "extrait": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en…",
+   "tags": []
+  },
+  {
+   "id": "b71b5f3623eb",
+   "titre": "macOS livrait son trousseau Système à tout programme local qui en faisait la demande",
+   "lien": "https://korben.info/macos-securityd-cle-trousseau-systeme.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T09:54:11+00:00",
+   "extrait": "Le service securityd remettait la clé maître du trousseau Système à n'importe quel programme local, sans mot de passe. Apple a corrigé la faille dans macOS 27.3 — et non, ce ne sont pas vos mots de…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "25e0d8a38b91",
+   "titre": "Comment faire taire un créateur de contenu en 6 étapes",
+   "lien": "https://korben.info/faire-taire-createur-contenu-tuto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T09:22:34+00:00",
+   "extrait": "Un faux tuto pour apprenti dictateur : attendre la story de trop, sortir le bélier à 7 h, garder au chaud, puis couper le micro avant tout jugement. Parfaitement théorique, évidemment.",
+   "tags": [
+    "Outil"
+   ]
+  },
+  {
+   "id": "3a41d3cb0e15",
+   "titre": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T09:16:32+00:00",
+   "extrait": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "73d77e45cf9b",
+   "titre": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "lien": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T08:56:08+00:00",
+   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
   {
    "id": "1ed0966b0f5b",
    "titre": "UnhobbleX - Le PhysX CPU passe au multicœur",
@@ -610,7 +664,7 @@
   },
   {
    "id": "a1a1f392d3ea",
-   "titre": "Evolution des publications vulnérabilités du CERT FR (17 décembre 2026)",
+   "titre": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
    "source": "CERT-FR",
    "date": "2026-12-17T00:00:00+00:00",
@@ -651,6 +705,28 @@
    "extrait": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance…",
    "tags": [
     "CVE",
+    "Faille"
+   ]
+  },
+  {
+   "id": "400db384f1ea",
+   "titre": "Vulnérabilité dans Keycloak (17 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
+   "source": "CERT-FR",
+   "date": "2026-12-17T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "f7e9c117b917",
+   "titre": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+   "source": "CERT-FR",
+   "date": "2026-12-17T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et…",
+   "tags": [
     "Faille"
    ]
   },
@@ -3306,94 +3382,6 @@
    "date": "2026-12-09T09:44:22+00:00",
    "extrait": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
    "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "27bfce7b1d8f",
-   "titre": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T09:00:37+00:00",
-   "extrait": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données",
-    "Windows"
-   ]
-  },
-  {
-   "id": "904d25cbadad",
-   "titre": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-   "lien": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T08:25:38+00:00",
-   "extrait": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "c85c672db550",
-   "titre": "NFS III - Les courses-poursuites de 1998 sur PS3, Vita et PC récent",
-   "lien": "https://korben.info/nfs3-hot-pursuit-recompile-natif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-09T08:00:00+00:00",
-   "extrait": "Need for Speed III: Hot Pursuit, version PC, tourne en natif sur PS3, PS Vita et Windows grâce à une recompilation en C. Il faut son CD, le Modern Patch 1.6.1 et une console déverrouillée, et le jeu…",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "fa695100ad14",
-   "titre": "Le VPN gratuit de Firefox arrive sur iPhone",
-   "lien": "https://korben.info/firefox-vpn-gratuit-ios.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-09T07:12:00+00:00",
-   "extrait": "Firefox déploie son VPN gratuit sur iPhone, sans compte et avec 5 Go par mois. Seul le trafic du navigateur est protégé, et à cause de WebKit, Firefox coupe la visio WebRTC et certaines passkeys…",
-   "tags": [
-    "Mobile"
-   ]
-  },
-  {
-   "id": "6348a63569da",
-   "titre": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-   "lien": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T07:04:21+00:00",
-   "extrait": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "Windows"
-   ]
-  },
-  {
-   "id": "134cf6f58fbc",
-   "titre": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-   "lien": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T06:42:54+00:00",
-   "extrait": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS)…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "694b664bacc6",
-   "titre": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-   "lien": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T06:22:36+00:00",
-   "extrait": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "Outil",
     "Windows"
    ]
   }
