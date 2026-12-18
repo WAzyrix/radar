@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-18T13:05:43+00:00",
+ "maj": "2026-12-18T13:25:43+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,12 +22,66 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "80d4ea5c2593",
+   "titre": "Plane reported missing in New Hampshire found abandoned in Canada",
+   "lien": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/",
+   "source": "CBS News",
+   "date": "2026-12-18T13:18:22+00:00",
+   "extrait": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "42986ae64e40",
+   "titre": "Remembering artist, writer and filmmaker Frank Miller",
+   "lien": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+   "source": "NPR",
+   "date": "2026-12-18T13:12:39+00:00",
+   "extrait": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil . Originally broadcast in 2005.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "a23ede57b57a",
+   "titre": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "lien": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-18T13:12:29+00:00",
+   "extrait": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "f1f8259a0cd3",
+   "titre": "Luigi Mangione faces up to life in prison at Friday sentencing",
+   "lien": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-18T13:07:59+00:00",
+   "extrait": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "e6045eabd9be",
+   "titre": "The organization Charlie Kirk founded looks to a post-Trump future",
+   "lien": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+   "source": "NPR",
+   "date": "2026-12-18T13:03:38+00:00",
+   "extrait": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "cb7bf6169a0c",
-   "titre": "Expulsion par Israël de Salah Hamouri : un juge français mène une enquête pour \"déportation\"",
+   "titre": "Expulsion par Israël de Salah Hamouri : un juge français enquête pour \"déportation\"",
    "lien": "https://www.france24.com/fr/moyen-orient/20261218-expulsion-militant-avocat-salah-hamouri-juge-fran%C3%A7ais-enqu%C3%AAte-isra%C3%ABl-pour-crime-guerre",
    "source": "France 24",
    "date": "2026-12-18T13:01:56+00:00",
-   "extrait": "Une enquête a été ouverte par un juge d'instruction français sur l'expulsion de l'avocat et militant Salah Hamouri, renvoyé d'Israël vers la France en 2022. Les investigations portent sur le \"chef…",
+   "extrait": "Une enquête a été ouverte par un juge d'instruction français sur l'expulsion de l'avocat et militant Salah Hamouri, renvoyé d'Israël vers la France en 2022. Il enquête pour \"déportation\", un \"crime…",
    "tags": [
     "Conflits",
     "Justice"
@@ -552,18 +606,6 @@
    "extrait": "La circonstance aggravante de discrimination envers « la race blanche et la nation française », fondée sur des propos rapportés par 19 témoins, expose les accusés à une condamnation à la perpétuité.",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "a23ede57b57a",
-   "titre": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-   "lien": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-18T10:55:10+00:00",
-   "extrait": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
   },
   {
    "id": "584173641287",
@@ -1681,16 +1723,6 @@
    "zone": "france"
   },
   {
-   "id": "80d4ea5c2593",
-   "titre": "Plane reported missing in New Hampshire found abandoned in Canada",
-   "lien": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/",
-   "source": "CBS News",
-   "date": "2026-12-18T04:15:00+00:00",
-   "extrait": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "32f298c98388",
    "titre": "Le maire communiste de Noisy-le-Sec a été placé en garde à vue pour « apologie du terrorisme »",
    "lien": "https://www.lemonde.fr/politique/article/2026/12/18/le-maire-communiste-de-noisy-le-sec-en-garde-a-vue-pour-apologie-du-terrorisme_6822722_823448.html",
@@ -1722,16 +1754,6 @@
    "tags": [
     "Justice"
    ],
-   "zone": "monde"
-  },
-  {
-   "id": "f1f8259a0cd3",
-   "titre": "Luigi Mangione faces up to life in prison at Friday sentencing",
-   "lien": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-18T03:13:59+00:00",
-   "extrait": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-   "tags": [],
    "zone": "monde"
   },
   {
@@ -3433,29 +3455,6 @@
     "Politique"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "2d6f76e637fa",
-   "titre": "Slain woman identified over 50 years after her remains found",
-   "lien": "https://www.cbsnews.com/news/slain-woman-identified-half-century-remains-found-oil-worker-dna/",
-   "source": "CBS News",
-   "date": "2026-12-17T17:06:36+00:00",
-   "extrait": "Advanced DNA testing helped authorities identify a woman whose remains were discovered in a shallow grave in Oklahoma in 1974.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "29aeaff6a50a",
-   "titre": "Watch: Van Hollen accuses Lutnick of \"complete negligence\" of U.S. national security",
-   "lien": "https://www.cbsnews.com/video/watch-van-hollen-accuses-lutnick-of-complete-negligence-of-u-s-national-security/",
-   "source": "CBS News",
-   "date": "2026-12-17T17:02:49+00:00",
-   "extrait": "During a Senate Banking Committee hearing, Democratic Sen. Van Hollen pressed Commerce Secretary Howard Lutnick on why his department canceled the \"AI diffusion rule.\"",
-   "tags": [
-    "Politique",
-    "Tech"
-   ],
-   "zone": "usa"
   }
  ]
 }
