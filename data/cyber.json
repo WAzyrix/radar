@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-18T05:05:45+00:00",
+ "maj": "2026-12-18T05:56:49+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,43 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "e20f692d93d6",
+   "titre": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "lien": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T05:21:43+00:00",
+   "extrait": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "IA"
+   ]
+  },
+  {
+   "id": "7ad7d1ad5b67",
+   "titre": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "lien": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T05:21:26+00:00",
+   "extrait": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
+  {
+   "id": "559a1aa04ff3",
+   "titre": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "lien": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T05:18:19+00:00",
+   "extrait": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
   {
    "id": "3b2fcd3998bd",
    "titre": "Booking.com - Les data des pièces d'identité vérifiées ont fuité",
@@ -3362,39 +3399,6 @@
    "tags": [
     "Faille",
     "Windows"
-   ]
-  },
-  {
-   "id": "790fa995aa31",
-   "titre": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
-   "source": "CERT-FR",
-   "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "c3e266271b5d",
-   "titre": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
-   "source": "CERT-FR",
-   "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "4d4e329992b0",
-   "titre": "Multiples vulnérabilités dans les produits Mattermost (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1694/",
-   "source": "CERT-FR",
-   "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Mattermost. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un problème de sécurité…",
-   "tags": [
-    "Faille"
    ]
   }
  ]
