@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-18T14:05:43+00:00",
+ "maj": "2026-12-18T15:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,47 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "21ab7510fabb",
+   "titre": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "lien": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T15:00:10+00:00",
+   "extrait": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "f59cd7878f39",
+   "titre": "Enshittification Index - Quand les services web empirent",
+   "lien": "https://korben.info/everything-is-shit-now-enshittification.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T14:49:21+00:00",
+   "extrait": "Un site recense 477 dégradations de services en ligne, datées et sourcées avec des liens d'archives. Six fiches tirées au hasard tiennent face à leurs sources.",
+   "tags": []
+  },
+  {
+   "id": "c30d0e4cf11e",
+   "titre": "Just the Links - L'extension de l'EFF qui vire les résumés IA",
+   "lien": "https://korben.info/eff-just-the-links-resumes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T14:24:19+00:00",
+   "extrait": "L'EFF sort une extension libre qui retire les résumés IA de Google et Bing en modifiant l'adresse de recherche. Côté Google, l'astuce n'a rien d'officiel.",
+   "tags": [
+    "IA",
+    "Outil"
+   ]
+  },
+  {
+   "id": "2477c232960d",
+   "titre": "Test du SanDisk Extreme PRO V3, 2 To en USB4 pour les gros transferts",
+   "lien": "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T13:58:06+00:00",
+   "extrait": "Le SanDisk Extreme PRO Portable SSD V3 en 2 To fonctionne en USB4 à 40 Gbit/s, avec des débits annoncés jusqu'à 4 000 Mo/s en lecture et 3 800 Mo/s en écriture, et environ 2 500 Mo/s constatés. Il…",
+   "tags": []
+  },
   {
    "id": "9a8de26280be",
    "titre": "macOS sur Raspberry Pi 5 - Le doute tombe, la lenteur reste",
@@ -3334,53 +3375,6 @@
    "extrait": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity…",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "81dfed710ef9",
-   "titre": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-   "lien": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T15:52:58+00:00",
-   "extrait": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données",
-    "Windows"
-   ]
-  },
-  {
-   "id": "3d7622148349",
-   "titre": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-   "lien": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T15:01:11+00:00",
-   "extrait": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks…",
-   "tags": []
-  },
-  {
-   "id": "948d6f5b32c2",
-   "titre": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-   "lien": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T14:54:01+00:00",
-   "extrait": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Linux"
-   ]
-  },
-  {
-   "id": "8723576118b6",
-   "titre": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-   "lien": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T14:27:04+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic…",
-   "tags": [
-    "Malware"
    ]
   }
  ]
