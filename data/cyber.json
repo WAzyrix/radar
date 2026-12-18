@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-18T11:05:44+00:00",
+ "maj": "2026-12-18T12:05:45+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,28 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "6536eaddc32d",
+   "titre": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T11:24:48+00:00",
+   "extrait": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "e1dc9bae8138",
+   "titre": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "lien": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T11:13:35+00:00",
+   "extrait": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most…",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "f06129ea5c9c",
    "titre": "Mes pages vues explosaient. Mais qui lisait vraiment le site ?",
@@ -209,11 +231,11 @@
   },
   {
    "id": "559a1aa04ff3",
-   "titre": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "titre": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
    "lien": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
    "source": "The Hacker News",
    "date": "2026-12-18T05:18:19+00:00",
-   "extrait": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be…",
+   "extrait": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that…",
    "tags": [
     "CVE",
     "Faille"
@@ -3358,26 +3380,6 @@
    "date": "2026-12-09T11:21:09+00:00",
    "extrait": "Carte live affiche en direct ce que captent vos passerelles Meshtastic et MeshCore, puis recale un modèle de relief sur ces mesures pour choisir où poser un relais. Libre, auto-hébergé avec Docker…",
    "tags": []
-  },
-  {
-   "id": "88701cdba05e",
-   "titre": "FRITZ!Box 4690 - Le routeur qui donne des ailes à votre box #sponso",
-   "lien": "https://korben.info/fritz-box-4690-test.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-09T11:12:08+00:00",
-   "extrait": "J'ai branché le pack FRITZ! (FRITZ!Box 4690, deux répéteurs Repeater 2700 et deux prises Smart Energy 200) derrière ma box opérateur. Mesh, prises qui mesurent, filtre DNS, sauvegarde : voilà ce que…",
-   "tags": []
-  },
-  {
-   "id": "1726a447b555",
-   "titre": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-   "lien": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T11:07:42+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to…",
-   "tags": [
-    "Fuite de données"
-   ]
   }
  ]
 }
