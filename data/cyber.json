@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-18T08:05:42+00:00",
+ "maj": "2026-12-18T09:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,40 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "1ed0966b0f5b",
+   "titre": "UnhobbleX - Le PhysX CPU passe au multicœur",
+   "lien": "https://korben.info/physx-cpu-multicoeur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T08:34:23+00:00",
+   "extrait": "Un outil open source répartit sur plusieurs cœurs le PhysX CPU de sept jeux comme Borderlands 2 ou Metro (hors Redux). Les gains affichés sont ceux de l'auteur, et c'est surtout sur Radeon ou Arc…",
+   "tags": [
+    "Outil"
+   ]
+  },
+  {
+   "id": "d188e5713eff",
+   "titre": "1Password links November security breach to fake job interview",
+   "lien": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18T08:13:51+00:00",
+   "extrait": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+   "tags": [
+    "Fuite de données",
+    "Malware"
+   ]
+  },
+  {
+   "id": "a814808b3a03",
+   "titre": "Windows 11 - Réinstaller via Windows Update vous permet de garder vos fichiers",
+   "lien": "https://korben.info/windows-11-mise-a-jour-echec-99.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T08:09:34+00:00",
+   "extrait": "La mise à jour de décembre de Windows 11 échoue sur certains PC avec l'erreur 0x800f081f. La réinstallation proposée par Microsoft garde applications, fichiers et paramètres.",
+   "tags": [
+    "Windows"
+   ]
+  },
   {
    "id": "2671e576d741",
    "titre": "Magnolia - Bientôt des certificats post-quantiques gratuits",
@@ -3360,40 +3394,6 @@
     "Faille",
     "Fuite de données",
     "Outil",
-    "Windows"
-   ]
-  },
-  {
-   "id": "31259a415776",
-   "titre": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-   "lien": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T06:22:09+00:00",
-   "extrait": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "2e324e0132d8",
-   "titre": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-   "lien": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T04:52:38+00:00",
-   "extrait": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "dd297983bfb6",
-   "titre": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
-   "source": "CERT-FR",
-   "date": "2026-12-09T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
-   "tags": [
-    "Faille",
     "Windows"
    ]
   }
