@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-18T12:05:45+00:00",
+ "maj": "2026-12-18T13:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,52 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "9a8de26280be",
+   "titre": "macOS sur Raspberry Pi 5 - Le doute tombe, la lenteur reste",
+   "lien": "https://korben.info/projectmalum-macos-raspberry-pi-5.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T12:02:32+00:00",
+   "extrait": "Jeff Geerling a fait démarrer macOS 27.2 sur son Raspberry Pi 5 avec Project Malum, à 1 ou 2 images par seconde au départ. Le nouvel installateur, qui exige un Mac Apple silicon, n'a pas encore été…",
+   "tags": []
+  },
+  {
+   "id": "3ae866dfddc0",
+   "titre": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "lien": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T12:02:23+00:00",
+   "extrait": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the…",
+   "tags": [
+    "Faille",
+    "IA"
+   ]
+  },
+  {
+   "id": "12db1dfe5357",
+   "titre": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "lien": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T11:37:38+00:00",
+   "extrait": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the…",
+   "tags": [
+    "Fuite de données",
+    "Malware",
+    "Windows"
+   ]
+  },
+  {
+   "id": "8a086d7abc34",
+   "titre": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "lien": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "source": "The Hacker News",
+   "date": "2026-12-18T11:25:19+00:00",
+   "extrait": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls…",
+   "tags": [
+    "Jailbreak",
+    "IA"
+   ]
+  },
   {
    "id": "6536eaddc32d",
    "titre": "New Barracuda ESG vulnerability exploited in zero-day attacks",
@@ -236,6 +282,18 @@
    "source": "The Hacker News",
    "date": "2026-12-18T05:18:19+00:00",
    "extrait": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
+  {
+   "id": "9573f03c5725",
+   "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+   "source": "CERT-FR",
+   "date": "2026-12-18T00:00:00+00:00",
+   "extrait": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme…",
    "tags": [
     "CVE",
     "Faille"
@@ -3324,62 +3382,6 @@
    "tags": [
     "Malware"
    ]
-  },
-  {
-   "id": "5c89b66aa0e5",
-   "titre": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-   "lien": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T12:40:00+00:00",
-   "extrait": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "5f31af369b4c",
-   "titre": "Microsoft resolves SQL Server issues caused by Windows updates",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T11:56:28+00:00",
-   "extrait": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "e1edf236ba72",
-   "titre": "The Top 5 Predictions for AI Penetration Testing in 2027",
-   "lien": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T11:30:00+00:00",
-   "extrait": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "738d16ee7a81",
-   "titre": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-   "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T11:26:24+00:00",
-   "extrait": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "dd3045f87287",
-   "titre": "Carte live - Où poser vos relais Meshtastic et MeshCore",
-   "lien": "https://korben.info/live-mesh-map-meshtastic-meshcore.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-09T11:21:09+00:00",
-   "extrait": "Carte live affiche en direct ce que captent vos passerelles Meshtastic et MeshCore, puis recale un modèle de relief sur ces mesures pour choisir où poser un relais. Libre, auto-hébergé avec Docker…",
-   "tags": []
   }
  ]
 }
