@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-18T15:05:42+00:00",
+ "maj": "2026-12-18T16:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,52 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "14cf865ee48c",
+   "titre": "hotd0g - Une faille iPhone ouvre vos photos aux apps piégées",
+   "lien": "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T15:31:27+00:00",
+   "extrait": "Déposée sur GitHub avec son code le 11 décembre, la faille hotd0g permet à une app installée puis lancée de lire vos photos et les données des autres apps. Aucun correctif identifié pour l'instant.",
+   "tags": [
+    "Faille",
+    "Outil",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "4ac1a0fb6b55",
+   "titre": "Booking.com : alerte sur les données d’identité",
+   "lien": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
+   "source": "Zataz",
+   "date": "2026-12-18T15:25:28+00:00",
+   "extrait": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ?",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "1803fe7d0923",
+   "titre": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
+   "lien": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
+   "source": "Zataz",
+   "date": "2026-12-18T15:10:38+00:00",
+   "extrait": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies.",
+   "tags": []
+  },
+  {
+   "id": "6820dc76aa81",
+   "titre": "TableTop-Beamer - Pour animer vos jeux de plateau",
+   "lien": "https://korben.info/tabletop-beamer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T15:04:25+00:00",
+   "extrait": "TableTop-Beamer anime vos plateaux avec un projecteur courte focale au plafond, un Raspberry Pi et un PC sous Linux ou Windows. Caméra et adversaire IA sont réservés à Nemesis et Nemesis: Lockdown.",
+   "tags": [
+    "IA",
+    "Linux",
+    "Windows"
+   ]
+  },
   {
    "id": "21ab7510fabb",
    "titre": "Chatbots Are Your Frontline and Your Biggest Risk",
@@ -62,6 +108,15 @@
    "source": "Korben",
    "date": "2026-12-18T13:58:06+00:00",
    "extrait": "Le SanDisk Extreme PRO Portable SSD V3 en 2 To fonctionne en USB4 à 40 Gbit/s, avec des débits annoncés jusqu'à 4 000 Mo/s en lecture et 3 800 Mo/s en écriture, et environ 2 500 Mo/s constatés. Il…",
+   "tags": []
+  },
+  {
+   "id": "5012bdd65138",
+   "titre": "Paiement en ligne : cloisonner pour mieux se protéger",
+   "lien": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
+   "source": "Zataz",
+   "date": "2026-12-18T13:31:00+00:00",
+   "extrait": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude.",
    "tags": []
   },
   {
@@ -167,7 +222,7 @@
    "lien": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
    "source": "Zataz",
    "date": "2026-12-18T10:06:09+00:00",
-   "extrait": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en…",
+   "extrait": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie.",
    "tags": []
   },
   {
@@ -341,6 +396,29 @@
    ]
   },
   {
+   "id": "20aa3363962c",
+   "titre": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+   "source": "CERT-FR",
+   "date": "2026-12-18T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+   "tags": [
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "f1e1b1ed1067",
+   "titre": "Vulnérabilité dans Node.js (18 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+   "source": "CERT-FR",
+   "date": "2026-12-18T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
    "id": "3b2fcd3998bd",
    "titre": "Booking.com - Les data des pièces d'identité vérifiées ont fuité",
    "lien": "https://korben.info/booking-com-fuite-prestataire-verification-identite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -424,7 +502,7 @@
    "lien": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
    "source": "Zataz",
    "date": "2026-12-17T17:08:28+00:00",
-   "extrait": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en…",
+   "extrait": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises.",
    "tags": []
   },
   {
@@ -444,7 +522,7 @@
    "lien": "https://www.zataz.com/nis2-victimes-cyberattaques/",
    "source": "Zataz",
    "date": "2026-12-17T16:28:19+00:00",
-   "extrait": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la…",
+   "extrait": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ.",
    "tags": [
     "Fuite de données"
    ]
@@ -477,7 +555,7 @@
    "lien": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
    "source": "Zataz",
    "date": "2026-12-17T15:00:09+00:00",
-   "extrait": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences. Cet article Ce que l’IA change dans le métier d’expert en cybersécurité est…",
+   "extrait": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences.",
    "tags": [
     "IA",
     "Outil"
@@ -558,7 +636,7 @@
    "lien": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
    "source": "Zataz",
    "date": "2026-12-17T13:34:28+00:00",
-   "extrait": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d’anciens clients est apparu en premier…",
+   "extrait": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs.",
    "tags": [
     "Fuite de données"
    ]
@@ -1442,7 +1520,7 @@
    "lien": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
    "source": "Zataz",
    "date": "2026-12-15T15:00:04+00:00",
-   "extrait": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année…",
+   "extrait": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année.",
    "tags": [
     "Fuite de données"
    ]
@@ -1520,7 +1598,7 @@
    "lien": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
    "source": "Zataz",
    "date": "2026-12-15T10:41:15+00:00",
-   "extrait": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. Cet article NIS2 et fuites de données : ce que change le texte est apparu…",
+   "extrait": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données.",
    "tags": [
     "Fuite de données"
    ]
@@ -3296,85 +3374,6 @@
    "extrait": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "364e2bc2e0fd",
-   "titre": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
-   "source": "CERT-FR",
-   "date": "2026-12-10T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "ddf27f3ad18a",
-   "titre": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
-   "source": "CERT-FR",
-   "date": "2026-12-10T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "eda4ea016d98",
-   "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
-   "source": "CERT-FR",
-   "date": "2026-12-10T00:00:00+00:00",
-   "extrait": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "022dcbb71982",
-   "titre": "HashiCorp confirms Terraform cloud breach, suspends services",
-   "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T23:05:10+00:00",
-   "extrait": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "c85185f57036",
-   "titre": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T20:57:15+00:00",
-   "extrait": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "ec4d3306f132",
-   "titre": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-   "lien": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09T20:11:08+00:00",
-   "extrait": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-   "tags": [
-    "IA",
-    "Windows"
-   ]
-  },
-  {
-   "id": "9bb4bb039a5d",
-   "titre": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-   "lien": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-   "source": "The Hacker News",
-   "date": "2026-12-09T17:28:54+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity…",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
