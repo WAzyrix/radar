@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-19T00:05:54+00:00",
+ "maj": "2026-12-19T01:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,12 +22,102 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "5ad1cbd4686a",
+   "titre": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
+   "lien": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/",
+   "source": "CBS News",
+   "date": "2026-12-19T00:54:05+00:00",
+   "extrait": "Luigi Mangione was sentenced Friday to 35 years and five months in prison in the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "9d3aae27a893",
+   "titre": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+   "lien": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-19T00:33:50+00:00",
+   "extrait": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+   "tags": [
+    "Conflits",
+    "Justice"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "5235b0ec7e22",
+   "titre": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+   "lien": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-19T00:28:59+00:00",
+   "extrait": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+   "tags": [
+    "Santé"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "fee7ce3048b5",
+   "titre": "24-year-old intern on his capture of viral Trump photo",
+   "lien": "https://www.cbsnews.com/video/24-year-old-intern-captures-viral-photo-of-trump/",
+   "source": "CBS News",
+   "date": "2026-12-19T00:19:45+00:00",
+   "extrait": "A Getty Images intern captured an incredible, zoomed in close-up of President Trump where you can see members of the press corps reflected in his eye. Finn Gomez joins CBS News to discuss his shot.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "3bdb2a355098",
+   "titre": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+   "lien": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-19T00:16:22+00:00",
+   "extrait": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
    "id": "c063edf98118",
    "titre": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
    "lien": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-19T00:00:47+00:00",
+   "date": "2026-12-19T00:12:39+00:00",
    "extrait": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "982ea1cdae24",
+   "titre": "Judge says Trump effort to hold ICE detainees at Guantanamo Bay is illegal",
+   "lien": "https://www.cbsnews.com/video/judge-says-trump-effort-to-hold-ice-detainees-at-guantanamo-bay-is-illegal/",
+   "source": "CBS News",
+   "date": "2026-12-19T00:08:39+00:00",
+   "extrait": "A federal judge has ruled that President Trump's plan to hold people who were detained on immigration charges at Guantanamo Bay is illegal. The administration has been converting the infamous naval…",
+   "tags": [
+    "Politique",
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f0ee243731cd",
+   "titre": "Un homme condamné à perpétuité pour les viols et le meurtre de Vanesa, 14 ans, en 2022 dans le Lot-et-Garonne",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/19/un-homme-condamne-a-perpetuite-pour-les-viols-et-le-meurtre-de-vanesa-14-ans-en-2022-dans-le-lot-et-garonne_6822952_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-19T00:06:20+00:00",
+   "extrait": "L’adolescente, enlevée à la sortie de son collège à Tonneins, avait été violée puis étranglée avec une ceinture de sécurité. La défense a pointé des dysfonctionnements dans la prise en charge de son…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "4d8d4994bfcd",
+   "titre": "A little boy's thank you letter takes this Indian film to Oscars",
+   "lien": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-19T00:01:55+00:00",
+   "extrait": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
    "tags": [],
    "zone": "monde"
   },
@@ -42,19 +132,6 @@
     "Justice"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "9d3aae27a893",
-   "titre": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-   "lien": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-18T23:55:21+00:00",
-   "extrait": "The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-   "tags": [
-    "Conflits",
-    "Justice"
-   ],
-   "zone": "monde"
   },
   {
    "id": "4b35dddc92d3",
@@ -115,7 +192,7 @@
    "titre": "What to know after Luigi Mangione gets 35 years, 5 months in killing of Brian Thompson",
    "lien": "https://www.cbsnews.com/video/what-to-know-after-luigi-mangione-gets-35-years-5-months-in-killing-of/",
    "source": "CBS News",
-   "date": "2026-12-18T23:49:45+00:00",
+   "date": "2026-12-18T23:49:00+00:00",
    "extrait": "Luigi Mangione was sentenced Friday in federal court to 35 years and five months in prison 2024 killing of UnitedHealthcare CEO Brian Thompson. CBS News' Katrina Kaufman reports and criminal trial…",
    "tags": [
     "Justice"
@@ -147,7 +224,7 @@
    "titre": "6 faith leaders, all Democrats, to join new Congress in January",
    "lien": "https://www.cbsnews.com/video/6-faith-leaders-to-join-new-congress-in-january/",
    "source": "CBS News",
-   "date": "2026-12-18T23:35:49+00:00",
+   "date": "2026-12-18T23:35:00+00:00",
    "extrait": "Five Christian pastors and a seminarian, all of whom are Democrats, are set to join the new Congress in January 2027. Washington Bishop Mariann Budde joins \"The Takeout\" to discuss the impact of that.",
    "tags": [
     "Politique"
@@ -201,21 +278,11 @@
    "zone": "france"
   },
   {
-   "id": "5ad1cbd4686a",
-   "titre": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
-   "lien": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/",
-   "source": "CBS News",
-   "date": "2026-12-18T23:11:17+00:00",
-   "extrait": "Luigi Mangione was sentenced Friday to 35 years and five months in prison in the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "11b80da7a21c",
-   "titre": "3 arrested in deadly Florida campsite shooting",
+   "titre": "3 arrests made in deadly campsite shooting",
    "lien": "https://www.cbsnews.com/news/carey-vinson-florida-campsite-shooting-arrests/",
    "source": "CBS News",
-   "date": "2026-12-18T23:05:09+00:00",
+   "date": "2026-12-18T23:05:00+00:00",
    "extrait": "Three people have been arrested, and a fourth person is wanted, in connection with the fatal shooting​ of a 19-year-old college student last month at a campsite in the Florida Panhandle, sheriff's…",
    "tags": [
     "Justice"
@@ -3366,68 +3433,6 @@
    "source": "Le Monde",
    "date": "2026-12-18T09:30:09+00:00",
    "extrait": "Les sites français de Sochaux et Mulhouse ferment vendredi pour trois semaines. Les salariés seront placés au chômage technique. Les usines italiennes de Fiat sont aussi durement touchées.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "c94928dd5d4d",
-   "titre": "Malgré la guerre, l'Ukraine rave encore",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/reporters/20261218-malgr%C3%A9-la-guerre-l-ukraine-rave-encore-techno",
-   "source": "France 24",
-   "date": "2026-12-18T09:27:29+00:00",
-   "extrait": "Dans l'Ukraine en guerre, la techno est devenue, pour toute une génération, une manière de tenir debout. De Kiev à Kharkiv, malgré les couvre-feux, les coupures d'électricité et les bombardements…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "53dc19b55978",
-   "titre": "Le chanteur et compositeur William Sheller est mort à 80 ans",
-   "lien": "https://www.france24.com/fr/culture/20261218-le-chanteur-et-compositeur-william-sheller-est-mort-%C3%A0-80-ans",
-   "source": "France 24",
-   "date": "2026-12-18T09:23:55+00:00",
-   "extrait": "Le chanteur et compositeur William Sheller, artiste prolifique des années 1970 et 1980 avec des titres comme \"Rock'n'Dollars\" et \"Un Homme heureux\", est décédé jeudi dans son sommeil, à l'âge de 80…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "796db04d3cff",
-   "titre": "L'ancien champion du monde de boxe Anaclet Wamba est mort à l'âge de 66 ans",
-   "lien": "https://www.franceinfo.fr/sports/boxe/l-ancien-champion-du-monde-de-boxe-anaclet-wamba-est-mort-a-l-age-de-66-ans_8334714.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-18T09:18:45+00:00",
-   "extrait": "Le corps du franco-congolais, ancien roi des lourds-légers, a été retrouvé sur un chemin de Saint-Brieuc, dans les Côtes-d'Armor, rapportait, jeudi soir, le quotidien Ouest-France.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "000028c301f3",
-   "titre": "William Sheller et \"les filles de l'aurore\" : un titre phare inspiré par une nuit de tournée à Lyon",
-   "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/william-sheller-et-les-filles-de-l-aurore-un-titre-phare-inspire-par-une-nuit-de-tournee-a-lyon-3468299.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-18T09:15:39+00:00",
-   "extrait": "Le chanteur et compositeur William Sheller, artiste des années 1970 et 1980 avec des titres comme \"Un homme heureux\" ou \"les filles de l'aurore\", est décédé jeudi 17 décembre à 80 ans, a annoncé…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "8ad36dd45d3e",
-   "titre": "En Inde, au moins 42 mineurs sont morts dans un coup de grisou",
-   "lien": "https://www.france24.com/fr/asie-pacifique/20261218-inde-au-moins-42-mineurs-meurent-dans-coup-de-grisou-mine-charbon-explosion-recherches-secours",
-   "source": "France 24",
-   "date": "2026-12-18T09:15:36+00:00",
-   "extrait": "Au moins 42 personnes sont mortes dans la violente explosion qui s'est produite dimanche dans une mine de charbon en Inde, ont indiqué vendredi les autorités. Elle a été causée par une accumulation…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "6b0d8f022669",
-   "titre": "A Nantes, le projet de construction d’un Centre de rétention pour les étrangers ravive la colère des zadistes de Notre-Dame-des-Landes",
-   "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/18/a-nantes-le-projet-de-construction-d-un-centre-de-retention-pour-les-etrangers-ravive-la-colere-des-zadistes-de-notre-dame-des-landes_6822795_4500055.html",
-   "source": "Le Monde",
-   "date": "2026-12-18T09:12:00+00:00",
-   "extrait": "Pour compenser le rasage d’une zone humide et boisée de 4 hectares, l’Etat a choisi de restaurer écologiquement un site historique de la ZAD, provoquant une levée de boucliers.",
    "tags": [],
    "zone": "france"
   }
