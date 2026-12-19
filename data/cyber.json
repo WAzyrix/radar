@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-19T15:05:41+00:00",
+ "maj": "2026-12-19T16:05:57+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,31 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "854a0a1dc090",
+   "titre": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "lien": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "source": "BleepingComputer",
+   "date": "2026-12-19T15:26:32+00:00",
+   "extrait": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's…",
+   "tags": [
+    "Faille",
+    "Malware",
+    "IA",
+    "Outil"
+   ]
+  },
+  {
+   "id": "dd53c142f6d7",
+   "titre": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "lien": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "source": "BleepingComputer",
+   "date": "2026-12-19T15:17:34+00:00",
+   "extrait": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "df61a0e8a562",
    "titre": "Leocare piraté : les données d’assurés dérobées",
@@ -3343,28 +3368,6 @@
    "extrait": "Claude ouvre Explore, une vitrine d'artefacts dont on fait sa propre version sans coder, et des profils publics claude.ai/u/pseudo pour exposer jusqu'à 100 de ses créations. D'après Anthropic, c'est…",
    "tags": [
     "IA"
-   ]
-  },
-  {
-   "id": "1a055b32b537",
-   "titre": "ibou - Le moteur de recherche français est enfin ouvert !",
-   "lien": "https://korben.info/ibou-moteur-recherche-ouvert-test.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-10T09:09:20+00:00",
-   "extrait": "Le moteur de recherche français ibou est ouvert à tous depuis le 7 décembre. Je l'ai essayé : synthèse IA sourcée qu'on peut couper, filtres par date, mais surtout francophone et sans images pour…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "f42e019d3dca",
-   "titre": "Microsoft confirms Bluetooth issues after December Windows updates",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T08:40:20+00:00",
-   "extrait": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
-   "tags": [
-    "Windows"
    ]
   }
  ]

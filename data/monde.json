@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-19T15:05:41+00:00",
+ "maj": "2026-12-19T16:05:57+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,8 +19,112 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "franceinfo",
+  "France 24"
+ ],
  "articles": [
+  {
+   "id": "c7d11f1e8687",
+   "titre": "Kentucky inmates rescue family from home engulfed in flame and smoke",
+   "lien": "https://www.cbsnews.com/video/kentucky-inmates-rescue-family-from-home-engulfed-in-flame-and-smoke/",
+   "source": "CBS News",
+   "date": "2026-12-19T15:57:01+00:00",
+   "extrait": "Three men serving time in Kentucky were on a work detail when they spotted smoke and flames coming from a nearby home. The inmates rescued the family inside.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "075fc38110a0",
+   "titre": "Trump says he'll sign farm bill amid congressional Epstein files rebuke",
+   "lien": "https://www.cbsnews.com/video/trump-says-hell-sign-farm-bill-amid-congressional-epstein-files-rebuke/",
+   "source": "CBS News",
+   "date": "2026-12-19T15:44:31+00:00",
+   "extrait": "Republicans turned against President Trump by overriding his veto of an Epstein bill and joining Democrats in grilling Commerce Secretary Howard Lutnick on the Nvidia chip-smuggling scandal…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "8939c85d49a3",
+   "titre": "EN DIRECT, guerre en Ukraine : Emmanuel Macron dénonce la poursuite de l’« escalade » russe en mer Noire après l’attaque de navires marchands",
+   "lien": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-la-poursuite-de-l-escalade-russe-en-mer-noire-apres-l-attaque-de-navires-marchands_6821338_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-19T15:40:15+00:00",
+   "extrait": "L’Union européenne a également « fermement » condamné, samedi, ces attaques à proximité des côtes roumaines. « Ces actions irresponsables constituent une grave menace pour la sécurité maritime et la…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "634e33d308f8",
+   "titre": "Several charged in connection with fatal campsite shooting",
+   "lien": "https://www.cbsnews.com/video/several-charged-in-connection-with-fatal-campsite-shooting/",
+   "source": "CBS News",
+   "date": "2026-12-19T15:31:03+00:00",
+   "extrait": "After initially saying there would be no charges filed, investigators have arrested three men and are looking for a fourth in connection with the fatal shooting of a 19-year-old college student at a…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "5d1bfc6df847",
+   "titre": "NYC community, family mourns Jacky Liang, man killed in subway attack",
+   "lien": "https://www.cbsnews.com/video/nyc-community-family-mourns-jacky-liang-man-killed-in-subway-attack/",
+   "source": "CBS News",
+   "date": "2026-12-19T15:27:04+00:00",
+   "extrait": "Funeral attendees gathered to mourn Jacky Liang, the man who died after being fatally beaten in a New York City subway station.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "af3fdbf887e8",
+   "titre": "Luigi Mangione sentenced to 35 years in prison",
+   "lien": "https://www.cbsnews.com/video/luigi-mangione-sentenced-to-35-years-in-prison/",
+   "source": "CBS News",
+   "date": "2026-12-19T15:23:11+00:00",
+   "extrait": "Luigi Mangione was sentenced to 35 years and five months in prison for charges related to the killing of UnitedHealthcare CEO Brian Thompson.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "fbe31c817b16",
+   "titre": "Holiday travel troubles",
+   "lien": "https://www.cbsnews.com/video/holiday-travel-troubles-3/",
+   "source": "CBS News",
+   "date": "2026-12-19T15:21:58+00:00",
+   "extrait": "Millions will travel to visit loved ones this holiday season. Kris Van Cleave has more on travel conditions, plus John Elliott has the forecast.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "e718f89d8303",
+   "titre": "Eye Opener: Severe weather threatens holiday travel",
+   "lien": "https://www.cbsnews.com/video/eye-opener-severe-weather-threatens-holiday-travel/",
+   "source": "CBS News",
+   "date": "2026-12-19T15:19:00+00:00",
+   "extrait": "Severe weather could cause travel troubles for some making their way home for the holidays. All that and all that matters in today's Eye Opener.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "c4348ed74727",
+   "titre": "EN DIRECT, mobilisations du 19 décembre : de nombreuses interpellations place de la République à Paris ; situation tendue à Marseille, Lyon ou encore Nantes",
+   "lien": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-de-nombreuses-interpellations-place-de-la-republique-a-paris-des-corteges-sauvages-a-marseille_6823412_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-19T15:09:27+00:00",
+   "extrait": "Le ministère de l’intérieur recensait 3 600 manifestants en France, dont 600 à Paris, peu avant 14 heures. Dans la capitale, un énorme dispositif est présent place de la République, où les gendarmes…",
+   "tags": [],
+   "zone": "france"
+  },
   {
    "id": "19d5fb45d90c",
    "titre": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -32,6 +136,18 @@
     "Conflits"
    ],
    "zone": "monde"
+  },
+  {
+   "id": "838341c4dc2e",
+   "titre": "Ukraine charges suspect for car bomb that killed military commander",
+   "lien": "https://www.cbsnews.com/news/ukraine-car-bomb-suspect-charged-russia/",
+   "source": "CBS News",
+   "date": "2026-12-19T15:02:51+00:00",
+   "extrait": "The Security Service of Ukraine said in a statement that the suspect planted the car bomb on the orders of Russian intelligence services.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
   },
   {
    "id": "37237c20b084",
@@ -308,6 +424,16 @@
    "zone": "monde"
   },
   {
+   "id": "a8a6694cd74f",
+   "titre": "« Etre un bandit, c’est presque un honneur » : le cinéaste Rabah Ameur-Zaïmeche dévoile ses « paysages alternatifs »",
+   "lien": "https://www.lemonde.fr/culture/article/2026/12/19/etre-un-bandit-c-est-presque-un-honneur-le-cineaste-rabah-ameur-zaimeche-devoile-ses-paysages-alternatifs_6823425_3246.html",
+   "source": "Le Monde",
+   "date": "2026-12-19T13:00:27+00:00",
+   "extrait": "Le réalisateur de « Route algéricaine » raconte comment son cinéma est né à la cité des Bosquets, à Montfermeil, en Seine-Saint-Denis, où il a grandi.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "4f6883beebec",
    "titre": "Woman diagnosed with rare, painful condition after \"weird\" rash",
    "lien": "https://www.cbsnews.com/news/adult-onset-stills-disease-cleveland-clinic-chronic-pain-autoimmune/",
@@ -327,6 +453,18 @@
    "tags": [
     "Politique",
     "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "4b41ae0edbee",
+   "titre": "IA et mathématiques : « Un résultat n’existe vraiment que s’il est adopté par la communauté scientifique »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/19/ia-et-mathematiques-un-resultat-n-existe-vraiment-que-s-il-est-adopte-par-la-communaute-scientifique_6823422_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-19T13:00:09+00:00",
+   "extrait": "L’intelligence artificielle multiplie régulièrement les prouesses de calcul. Or, rappelle le physicien Jean-Philippe Bouchaud dans une tribune au « Monde », la vérité en sciences se construit…",
+   "tags": [
+    "Tech"
    ],
    "zone": "france"
   },
@@ -443,7 +581,7 @@
   },
   {
    "id": "441bd2091eb0",
-   "titre": "These widows lost nearly everything. They want to ensure that never happens to others",
+   "titre": "As in-laws take their property, these widows have no time to mourn",
    "lien": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
    "source": "NPR",
    "date": "2026-12-19T11:58:09+00:00",
@@ -961,6 +1099,16 @@
    "tags": [
     "Politique"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "84095cad6fff",
+   "titre": "Un jour, une visite, spécial bac : découvrir le poste de commandement de Rol-Tanguy, à 20 mètres sous Paris",
+   "lien": "https://www.lemonde.fr/intimites/article/2026/12/19/un-jour-une-visite-special-bac-decouvrir-le-poste-de-commandement-de-rol-tanguy-a-20-metres-sous-paris_6823394_6190330.html",
+   "source": "Le Monde",
+   "date": "2026-12-19T08:00:00+00:00",
+   "extrait": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés…",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -1533,6 +1681,18 @@
    "extrait": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
    "tags": [],
    "zone": "monde"
+  },
+  {
+   "id": "ce3bcb52e78e",
+   "titre": "Présidentielle 2027 : David Lisnard, une vision du monde à géométrie variable",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-david-lisnard-une-vision-du-monde-a-geometrie-variable_6823150_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-19T03:00:11+00:00",
+   "extrait": "Les positions du candidat Nouvelle Energie sur les questions européennes et internationales sont floues et changeantes. Par exemple, s’il se veut « intransigeant sur le soutien à l’Ukraine »…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
   },
   {
    "id": "77d117d75005",
@@ -3271,161 +3431,6 @@
     "Économie"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "3834dc29bb54",
-   "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit avoir proposé à Donald Trump d’allonger le cessez-le-feu",
-   "lien": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-volodymyr-zelensky-dit-avoir-propose-a-donald-trump-d-allonger-le-cessez-le-feu_6821338_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-18T16:34:20+00:00",
-   "extrait": "Les trois trêves entre la Russie et l’Ukraine prévues entre fin décembre et début janvier offrent une « très bonne chance » pour un cessez-le-feu permanent en Ukraine, à condition que la Russie le…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "49a120e68bba",
-   "titre": "La saison des croisières s'annonce prometteuse aux Antilles",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/outre-mer/20261218-la-saison-des-croisi%C3%A8res-s-annonce-prometteuse-aux-antilles",
-   "source": "France 24",
-   "date": "2026-12-18T16:34:11+00:00",
-   "extrait": "En Martinique, la saison des croisières s'annonce prometteuse. Des paquebots de plus en plus grands accostent à Fort-de-France. Mais leur impact environnemental inquiète. La compagnie MSC Croisières…",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "b43cd15b6dbb",
-   "titre": "What defined the health industry in 2026 — and what to expect in 2027",
-   "lien": "https://www.cbsnews.com/news/health-news-2026-2027-glp-1-costs-outbreaks/",
-   "source": "CBS News",
-   "date": "2026-12-18T16:32:00+00:00",
-   "extrait": "Here's a look back on the health developments that made headlines in 2026, and what might make the news in 2027.",
-   "tags": [
-    "Santé"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "442e374472ac",
-   "titre": "« Le Conte de deux cités » sur Prime Video : le regard de Dickens sur la Révolution française",
-   "lien": "https://www.lemonde.fr/culture/article/2026/12/18/le-conte-de-deux-cites-sur-prime-video-le-regard-de-dickens-sur-la-revolution-francaise_6822859_3246.html",
-   "source": "Le Monde",
-   "date": "2026-12-18T16:30:11+00:00",
-   "extrait": "Cette adaptation du roman de 1859, avec François Civil et Kit Harington représentant les deux faces d’un même personnage, préserve aussi bien la vision politique de l’auteur que la force d’émotion…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "d706d14cb8a2",
-   "titre": "Sans électricité, ni eau, ni internet, les habitants de Crimée annexée lancent des appels collectifs à Vladimir Poutine",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/crimee/sans-electricite-eau-ni-internet-les-habitants-de-crimee-annexee-lancent-des-appels-collectifs-a-vladimir-poutine_8335392.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-18T16:29:55+00:00",
-   "extrait": "Chauffages défaillants, problèmes d'électricité et d'eau, ou accès à Internet… En Crimée, des habitants adressent des appels à Vladimir Poutine et aux autorités d'occupation. Pour Refat Tchoubarov…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "3b806410f206",
-   "titre": "Ce que l'on sait de la disparition du Français Luka Gaugein à la sortie d'une boîte de nuit en Allemagne",
-   "lien": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-disparition-du-francais-luka-gaugein-a-la-sortie-d-une-boite-de-nuit-en-allemagne_8335122.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-18T16:28:03+00:00",
-   "extrait": "Le jeune homme de 21 ans a disparu après une soirée à Kehl, ville allemande frontalière avec Strasbourg. Une information judiciaire contre X pour \"enlèvement et séquestration\" a été ouverte jeudi.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "03c63dd3fbdc",
-   "titre": "We have never seen this many cyber-attacks. This is why they're happening",
-   "lien": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-18T16:25:48+00:00",
-   "extrait": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "54358e75fde0",
-   "titre": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-   "lien": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-18T16:24:32+00:00",
-   "extrait": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "789e8fbabbf6",
-   "titre": "Tunisie : des manifestations à Tunis à l'occasion des 16 ans de la révolution",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261218-tunisie-des-manifestations-%C3%A0-tunis-%C3%A0-l-occasion-des-16-ans-de-la-r%C3%A9volution",
-   "source": "France 24",
-   "date": "2026-12-18T16:24:14+00:00",
-   "extrait": "🇹🇳 À Tunis, près de 2 500 personnes ont manifesté pour les 16 ans de la révolution. Elles dénoncent la dégradation des conditions de vie et les atteintes aux libertés. À l’appel de l’UGTT et de la…",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "50446f7705a9",
-   "titre": "Samuel L. Jackson talks \"Frisco King,\" career, success in long marriage",
-   "lien": "https://www.cbsnews.com/video/samuel-l-jackson-talks-frisco-king-career-success-in-long-marriage/",
-   "source": "CBS News",
-   "date": "2026-12-18T16:22:00+00:00",
-   "extrait": "Samuel L. Jackson stars in \"Frisco King,\" a spinoff of the wildly successful show \"Tulsa King.\"",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "5dfe98b64cdd",
-   "titre": "Liquidation judiciaire du BHV : \"un immense gâchis\", déplore la direction du magasin",
-   "lien": "https://www.france24.com/fr/france/20261218-liquidation-judiciaire-du-bhv-un-immense-g%C3%A2chis-d%C3%A9plore-la-direction-du-magasin",
-   "source": "France 24",
-   "date": "2026-12-18T16:21:53+00:00",
-   "extrait": "Le BHV se dirige vers une liquidation judiciaire, à défaut d'un accord entre les derniers repreneurs potentiels et le propriétaire des murs. Malgré un projet de relance, l’enseigne historique…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "9dc74190ce89",
-   "titre": "Marine Le Pen ne voit \"aucune raison pour l'instant\" de retirer son pourvoi en cassation dans l'affaire des assistants d'eurodéputés du FN",
-   "lien": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation_8335329.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-18T16:20:46+00:00",
-   "extrait": "La candidate du RN à la présidentielle a fait savoir vendredi que ses avocats allaient demander à la plus haute juridiction de l'ordre judiciaire de clarifier \"les conséquences\" d'une éventuelle…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "614b738bd5a6",
-   "titre": "\"Ses chansons sont comme un ruisseau clair\" : vague d'émotions après la mort de William Sheller",
-   "lien": "https://www.franceinfo.fr/culture/musique/ses-chansons-sont-comme-un-ruisseau-clair-vague-d-emotions-apres-la-mort-de-william-sheller_8334774.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-18T16:15:02+00:00",
-   "extrait": "Les hommages à cet orfèvre de la chanson française, décédé jeudi, à l'âge de 80 ans, se multiplient.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "efac896ac8a5",
-   "titre": "Olivia Rodrigo says she skipped teen rebellion",
-   "lien": "https://www.cbsnews.com/video/olivia-rodrigo-says-she-skipped-teen-rebellion/",
-   "source": "CBS News",
-   "date": "2026-12-18T16:14:42+00:00",
-   "extrait": "Olivia Rodrigo jokes that she had no chance of using a fake ID after \"drivers license\" came out. \"I think everyone kinda knew how old I was,\" she said. \"I kinda shot myself in the foot with that one.\"",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "usa"
   }
  ]
 }
