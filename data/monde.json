@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-19T21:43:10+00:00",
+ "maj": "2026-12-19T22:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -21,6 +21,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "43ff8fe4f5a1",
+   "titre": "Diplomats sounded alarms before firm added to chip smuggling blacklist",
+   "lien": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
+   "source": "CBS News",
+   "date": "2026-12-19T21:52:31+00:00",
+   "extrait": "The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's failure to blacklist companies accused of helping…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "3a13ab449a22",
+   "titre": "Potential cross-country storm threatens holiday travel ahead of Christmas",
+   "lien": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+   "source": "CBS News",
+   "date": "2026-12-19T21:50:38+00:00",
+   "extrait": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
   {
    "id": "8094947a9d24",
    "titre": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
@@ -67,6 +91,19 @@
     "Économie"
    ],
    "zone": "monde"
+  },
+  {
+   "id": "56ca4ba41c3c",
+   "titre": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-19T21:19:27+00:00",
+   "extrait": "Alors que Donald Trump a prédit des événements « spectaculaires » à Cuba dans les deux prochaines années, son homologue cubain dénonce une « guerre multidimensionnelle » menée par Washington, mêlant…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
   },
   {
    "id": "545d38e47f04",
@@ -122,11 +159,12 @@
    "titre": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot",
    "lien": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-19T20:05:41+00:00",
-   "extrait": "Alors que la tension monte à Tel-Aviv, la fracture entre communautés s’exacerbe, sur fond d’accusations de trahison et de violences visant la minorité arabe.",
+   "date": "2026-12-19T20:05:37+00:00",
+   "extrait": "Des manifestants ont bloqué l’un des principaux axes routiers de la métropole de Tel-Aviv. Selon la police, six policiers ont été blessés et ont nécessité des soins médicaux.",
    "tags": [
     "Politique",
-    "Conflits"
+    "Conflits",
+    "Justice"
    ],
    "zone": "france"
   },
@@ -3377,43 +3415,6 @@
     "Politique"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "c1076d3da942",
-   "titre": "4 states sue AI companies to halt \"high-risk AI models\"",
-   "lien": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
-   "source": "CBS News",
-   "date": "2026-12-18T20:22:13+00:00",
-   "extrait": "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "2ff04a5da5d0",
-   "titre": "Le président de l'Olympique de Marseille se dit \"extrêmement choqué\" par la sanction de l'UEFA, après les affrontements en tribunes contre le Levski Sofia",
-   "lien": "https://www.franceinfo.fr/sports/foot/om/le-president-de-l-olympique-de-marseille-se-dit-extremement-choque-par-la-sanction-de-l-uefa-apres-les-affrontements-en-tribunes-contre-le-levski-sofia_8335773.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-18T20:19:12+00:00",
-   "extrait": "\"Priver des dizaines de milliers de supporters qui n'ont absolument pas participé à ces débordements de la possibilité de soutenir leur équipe est quelque chose d'assez violent\", déplore Stéphane…",
-   "tags": [
-    "Politique",
-    "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "2a8d7af21c8e",
-   "titre": "Air traffic controller alleges FAA's AI rollout endangers flyers",
-   "lien": "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety/",
-   "source": "CBS News",
-   "date": "2026-12-18T20:17:00+00:00",
-   "extrait": "The system, rolled out nationwide in November, is meant to reduce flight delays. The FAA says it thoroughly investigates all safety reports.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "usa"
   }
  ]
 }
