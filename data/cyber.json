@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-19T18:05:41+00:00",
+ "maj": "2026-12-19T19:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "4a1f63795db2",
+   "titre": "Livres piratés - Meta rattrapé par son client BitTorrent",
+   "lien": "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-19T18:13:40+00:00",
+   "extrait": "Les auteurs qui poursuivent Meta l'accusent d'avoir redistribué des livres piratés en les téléchargeant via BitTorrent. Meta a jusqu'au 12 janvier pour répondre.",
+   "tags": []
+  },
   {
    "id": "854a0a1dc090",
    "titre": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
@@ -3360,17 +3369,6 @@
    "extrait": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "773f05d8d1f5",
-   "titre": "Jouez à Call of Duty: Black Ops II en 60 fps sur Mac Silicon",
-   "lien": "https://korben.info/bo2-mac-black-ops-2-apple-silicon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-10T09:34:07+00:00",
-   "extrait": "bo2-mac traduit à l'avance les trois exécutables Windows de Black Ops II en code ARM64, avec un rendu Metal, et la campagne, Zombies et le multi contre des bots tournent le plus souvent entre 50 et…",
-   "tags": [
-    "Windows"
    ]
   }
  ]
