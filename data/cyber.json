@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-19T11:05:45+00:00",
+ "maj": "2026-12-19T12:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,26 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "7dff5ca5493f",
+   "titre": "Banque alimentaire : une fuite de données revendiquée",
+   "lien": "https://www.zataz.com/banque-alimentaire-pirate/",
+   "source": "Zataz",
+   "date": "2026-12-19T11:42:24+00:00",
+   "extrait": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire. Cet article Banque alimentaire : une fuite de données revendiquée est apparu en…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "85d68f359844",
+   "titre": "Manifestations : les réseaux sociaux sous surveillance",
+   "lien": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
+   "source": "Zataz",
+   "date": "2026-12-19T11:19:45+00:00",
+   "extrait": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux. Cet article Manifestations : les réseaux sociaux sous surveillance est apparu…",
+   "tags": []
+  },
   {
    "id": "d45e49e2f8b4",
    "titre": "Origami Studio est libre, mais pas encore dispo ailleurs que sous Mac",
@@ -3347,28 +3367,6 @@
    "tags": [
     "Faille",
     "Windows"
-   ]
-  },
-  {
-   "id": "921bc8301b09",
-   "titre": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-   "lien": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-   "source": "The Hacker News",
-   "date": "2026-12-10T07:27:01+00:00",
-   "extrait": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "24d4d37e051c",
-   "titre": "Routeur maison - Une heure dans les entrailles du réseau",
-   "lien": "https://korben.info/routeur-maison-wifi-7-xdp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-10T07:25:29+00:00",
-   "extrait": "Dennis, de la chaîne Made By Dennis, a fabriqué son propre routeur Wi-Fi 7, de la carte mère au logiciel de routage bâti sur AF_XDP. Sa vidéo d'une heure explique au passage ce que fait un routeur…",
-   "tags": [
-    "Outil"
    ]
   }
  ]
