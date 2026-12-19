@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-19T12:48:12+00:00",
+ "maj": "2026-12-19T13:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -21,10 +21,37 @@
   "Windows",
   "Mobile"
  ],
- "erreurs": [
-  "Zataz"
- ],
+ "erreurs": [],
  "articles": [
+  {
+   "id": "a81916a9f236",
+   "titre": "Jacquie et Michel : deux fuites affichées !",
+   "lien": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
+   "source": "Zataz",
+   "date": "2026-12-19T13:05:38+00:00",
+   "extrait": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion. Cet article Jacquie et Michel : deux fuites affichées ! est apparu en premier sur ZATAZ.COM .",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "4c080e4344c2",
+   "titre": "Auchan et Waltio : la vengeance d’un pirate informatique",
+   "lien": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
+   "source": "Zataz",
+   "date": "2026-12-19T12:51:40+00:00",
+   "extrait": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier…",
+   "tags": []
+  },
+  {
+   "id": "8309822930ba",
+   "titre": "Magic Box : quand les pirates jouent à la boîte mystère",
+   "lien": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
+   "source": "Zataz",
+   "date": "2026-12-19T12:29:11+00:00",
+   "extrait": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. Cet article Magic Box : quand les pirates jouent à la boîte mystère est apparu en premier sur ZATAZ.COM .",
+   "tags": []
+  },
   {
    "id": "7dff5ca5493f",
    "titre": "Banque alimentaire : une fuite de données revendiquée",
@@ -3337,39 +3364,6 @@
    "date": "2026-12-10T08:30:36+00:00",
    "extrait": "NovAtlas, c'est une carte 2026 tirée d'OpenStreetMap et de la Base Adresse Nationale pour le GPS à DVD des Volvo de 2001 à 2009. Les mesures de son auteur, faites contre le disque Volvo de 2005…",
    "tags": []
-  },
-  {
-   "id": "081b0cf5ae6e",
-   "titre": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-   "lien": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T08:01:11+00:00",
-   "extrait": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has…",
-   "tags": []
-  },
-  {
-   "id": "6f577e5804d1",
-   "titre": "WSM - Le macOS caché qui fait tourner Xcode sur votre PC Windows",
-   "lien": "https://korben.info/windows-subsystem-for-macos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-10T07:37:56+00:00",
-   "extrait": "WSM fait tourner la version Intel de macOS 26 Tahoe dans une machine virtuelle cachée sous Windows et ouvre les applis Mac prises en charge, Xcode et le simulateur iOS compris, dans leurs propres…",
-   "tags": [
-    "Windows",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "e25416299ef7",
-   "titre": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T07:35:31+00:00",
-   "extrait": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
   }
  ]
 }
