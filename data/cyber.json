@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-19T16:05:57+00:00",
+ "maj": "2026-12-19T17:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -27,6 +27,20 @@
    "id": "854a0a1dc090",
    "titre": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
    "lien": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "source": "BleepingComputer",
+   "date": "2026-12-19T15:26:32+00:00",
+   "extrait": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's…",
+   "tags": [
+    "Faille",
+    "Malware",
+    "IA",
+    "Outil"
+   ]
+  },
+  {
+   "id": "f595eb2636fc",
+   "titre": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "lien": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
    "source": "BleepingComputer",
    "date": "2026-12-19T15:26:32+00:00",
    "extrait": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's…",
@@ -3357,17 +3371,6 @@
    "extrait": "bo2-mac traduit à l'avance les trois exécutables Windows de Black Ops II en code ARM64, avec un rendu Metal, et la campagne, Zombies et le multi contre des bots tournent le plus souvent entre 50 et…",
    "tags": [
     "Windows"
-   ]
-  },
-  {
-   "id": "2c2bbd21a403",
-   "titre": "Claude Explore - Réservez vite votre pseudo !",
-   "lien": "https://korben.info/claude-profils-publics-explore-artefacts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-10T09:18:37+00:00",
-   "extrait": "Claude ouvre Explore, une vitrine d'artefacts dont on fait sa propre version sans coder, et des profils publics claude.ai/u/pseudo pour exposer jusqu'à 100 de ses créations. D'après Anthropic, c'est…",
-   "tags": [
-    "IA"
    ]
   }
  ]
