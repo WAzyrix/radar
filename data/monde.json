@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-20T13:05:47+00:00",
+ "maj": "2026-12-20T14:05:41+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,14 +22,203 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "d9c3f00887b9",
+   "titre": "This week on \"Sunday Morning\" (Dec. 20)",
+   "lien": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
+   "source": "CBS News",
+   "date": "2026-12-20T14:04:32+00:00",
+   "extrait": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "8d882345e4df",
+   "titre": "Senate approves spy authority while defense bill falls short",
+   "lien": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
+   "source": "CBS News",
+   "date": "2026-12-20T14:02:03+00:00",
+   "extrait": "The Senate approved the reauthorization of a key spy authority, while failing to advance a defense policy bill in a marathon overnight session to finalize their work for the year.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "e40e12e3aef2",
+   "titre": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+   "lien": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+   "source": "CBS News",
+   "date": "2026-12-20T14:01:31+00:00",
+   "extrait": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under a directive issued by Secretary of State…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "eb8a9e6b2dbe",
+   "titre": "Holiday book recommendations from The Reader and \"Sunday Morning\" (2026)",
+   "lien": "https://www.cbsnews.com/news/holiday-book-recommendations-from-the-reader-and-sunday-morning-2026/",
+   "source": "CBS News",
+   "date": "2026-12-20T14:00:18+00:00",
+   "extrait": "Looking for last-minute gift ideas? Washington Monthly's online resource for book lovers suggests new releases recommended by some of the world's top writers.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "9168b30c9be0",
+   "titre": "Deux hommes tués par balle et un autre blessé près d'un point de deal à Lille",
+   "lien": "https://www.franceinfo.fr/societe/drogue/un-homme-tue-par-balles-et-deux-autres-blesses-pres-d-un-point-de-deal-a-lille_8337411.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-20T13:52:16+00:00",
+   "extrait": "Une enquête criminelle a été ouverte des chefs d'homicide et tentative d'homicide en bande organisée et association de malfaiteurs criminelle.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "cb31ffcafa98",
+   "titre": "Timothée Chalamet calls for AI guardrails on SNL appearance",
+   "lien": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
+   "source": "CBS News",
+   "date": "2026-12-20T13:46:59+00:00",
+   "extrait": "The star of \"Dune\" made the appeal in an impassioned speech that included an on-air expletive.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "0831dc0313aa",
+   "titre": "Hezbollah supporters stream into Beirut for anti-government protest",
+   "lien": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+   "source": "NPR",
+   "date": "2026-12-20T13:41:34+00:00",
+   "extrait": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "6ef1bc00189c",
+   "titre": "Lycéen éborgné à Tours : les propos des policiers \"sont inappropriés, mais il y a des moments de décompensation dans l'action de la police\", estime Laurent Nuñez",
+   "lien": "https://www.franceinfo.fr/faits-divers/police/violences-policieres/lyceen-eborgne-a-tours-les-propos-des-policiers-sont-inappropries-mais-il-y-a-des-moments-de-decompensation-dans-l-action-de-la-police-estime-laurent-nunez_8337579.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-20T13:40:26+00:00",
+   "extrait": "Le ministre de l'Intérieur était l'invité samedi de l'émission \"Franc-jeu\" sur France 2 et France Inter. Il a réagi aux enregistrements des caméras-piétons qui montrent le tir de LBD qui a touché un…",
+   "tags": [
+    "Politique",
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "84c9c1f44624",
+   "titre": "Recipe: Martha Stewart's Hazelnut Sandwich Cookies",
+   "lien": "https://www.cbsnews.com/news/recipe-martha-stewarts-hazelnut-sandwich-cookies/",
+   "source": "CBS News",
+   "date": "2026-12-20T13:29:10+00:00",
+   "extrait": "Fruit jam or melted dark chocolate peek out from the cutouts of these cinnamon-spiced hazelnut cookies.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "410ef1ff6347",
+   "titre": "Recipe: Martha Stewart's Original Eggnog",
+   "lien": "https://www.cbsnews.com/news/recipe-martha-stewarts-original-eggnog/",
+   "source": "CBS News",
+   "date": "2026-12-20T13:28:15+00:00",
+   "extrait": "This ultra-rich and potent holiday cocktail is a classic for good reason.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "1a7f87289ec7",
+   "titre": "France : Laurent Nuñez confirme un projet d’attentat déjoué visant des politiques et des médias",
+   "lien": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+   "source": "France 24",
+   "date": "2026-12-20T13:27:12+00:00",
+   "extrait": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués pour association de malfaiteurs terroriste, a indiqué dimanche le Pnat. Suspectés d'avoir préparé des actions violentes visant…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
    "id": "b7025e1e0ad7",
-   "titre": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat déjoué visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
+   "titre": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
    "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
-   "date": "2026-12-20T12:59:16+00:00",
+   "date": "2026-12-20T13:24:17+00:00",
    "extrait": "\"Pour l'un d’entre eux, il y a des références à l’ultradroite, voire au nazisme\", a précisé le ministre de l'Intérieur.",
    "tags": [
     "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "b634843989f8",
+   "titre": "Aux États-Unis, J.D. Vance chahuté par de jeunes conservateurs à l’approche de 2028",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-aux-%C3%A9tats-unis-j-d-vance-chahut%C3%A9-par-de-jeunes-conservateurs-%C3%A0-l-approche-de-2028",
+   "source": "France 24",
+   "date": "2026-12-20T13:18:59+00:00",
+   "extrait": "Attendu en terrain favorable au congrès de Turning Point USA, en Arizona, J.D. Vance a été hué et interpellé par une partie du public, notamment sur la guerre en Iran. À moins de deux ans de…",
+   "tags": [
+    "Politique",
+    "Conflits",
+    "Justice"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "4a9843c1e6a0",
+   "titre": "À Kramatorsk, la guerre vide la ville mais les habitants tiennent bon",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-kramatorsk-la-guerre-vide-la-ville-mais-les-habitants-tiennent-bon",
+   "source": "France 24",
+   "date": "2026-12-20T13:17:35+00:00",
+   "extrait": "Dans le Donbass, Kramatorsk reste sous contrôle ukrainien mais subit de plein fouet les offensives russes. La ville, qui comptait environ 150 000 habitants avant la guerre, n’en abrite plus…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "8c3c3ebb5e3c",
+   "titre": "\"Il fallait choisir entre les deux\" : entre \"Dune\" et \"Avengers\", la bataille du box-office est lancée",
+   "lien": "https://www.franceinfo.fr/culture/cinema/il-fallait-choisir-entre-les-deux-entre-dune-et-avengers-la-bataille-du-box-office-est-lancee_8337330.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-20T13:12:27+00:00",
+   "extrait": "Sortis le même jour, les deux blockbusters attirent déjà les spectateurs et pourraient donner un coup d'accélérateur à la fréquentation des salles de cinéma en cette fin d'année.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "e88997ce62ac",
+   "titre": "Jacques Peyrat, ancien maire de Nice, est mort",
+   "lien": "https://www.lemonde.fr/disparitions/article/2026/12/20/jacques-peyrat-ancien-maire-de-nice-est-mort_6823746_3382.html",
+   "source": "Le Monde",
+   "date": "2026-12-20T13:11:49+00:00",
+   "extrait": "Ancien avocat, député et sénateur, Jacques Peyrat était un proche de Jean-Marie Le Pen et a été élu notamment sous l’étiquette du FN. Il est mort dimanche à l’âge de 95 ans.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "300b5b98c334",
+   "titre": "Maldives says it has documents showing historic claim to Chagos Islands",
+   "lien": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-20T13:11:23+00:00",
+   "extrait": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "cf20a3013e08",
+   "titre": "Geneviève Bujold, la légende du cinéma canadien révélée par \"La Guerre est finie\" et \"Anne des mille jours\", est morte à 84 ans",
+   "lien": "https://www.franceinfo.fr/culture/cinema/genevieve-bujold-la-legende-du-cinema-canadien-revelee-par-la-guerre-est-finie-et-anne-des-mille-jours-est-morte-a-84-ans_8336922.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-20T13:11:05+00:00",
+   "extrait": "La filmographie de l'actrice témoigne de la liberté et de l'exigence d'une artiste qui a collaboré avec les plus talentueux de ses pairs. Sa carrière avait pris son envol en France.",
+   "tags": [
+    "Conflits"
    ],
    "zone": "france"
   },
@@ -39,7 +228,7 @@
    "lien": "https://www.franceinfo.fr/nice/l-ancien-senateur-et-maire-de-nice-jacques-peyrat-est-mort-a-l-age-de-95-ans_8337546.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-20T12:59:08+00:00",
-   "extrait": "Eric Ciotti, actuel maire de Nice, affirme qu'une \"grande page de l’histoire niçoise se tourne\".",
+   "extrait": "Eric Ciotti, actuel maire de Nice, affirme qu'une \"grande page de l’histoire niçoise se tourne\" après la mort de celui qui a été membre du Front national de 1973 à 1994.",
    "tags": [],
    "zone": "france"
   },
@@ -51,18 +240,6 @@
    "date": "2026-12-20T12:51:53+00:00",
    "extrait": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this…",
    "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "cb31ffcafa98",
-   "titre": "Timothée Chalamet calls for AI guardrails on SNL appearance",
-   "lien": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
-   "source": "CBS News",
-   "date": "2026-12-20T12:48:32+00:00",
-   "extrait": "The star of \"Dune\" made the appeal in an impassioned speech that included an on-air expletive.",
-   "tags": [
-    "Tech"
-   ],
    "zone": "usa"
   },
   {
@@ -83,18 +260,6 @@
    "date": "2026-12-20T12:41:35+00:00",
    "extrait": "Un couple de buralistes récemment installé a été victime d’un cambriolage mardi 15 décembre dans le Nord. 15 000 euros de marchandises ont été dérobés. Autour d’eux, un élan de générosité s’est mis…",
    "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "9168b30c9be0",
-   "titre": "Un homme tué par balles et deux autres blessés près d'un point de deal à Lille",
-   "lien": "https://www.franceinfo.fr/societe/drogue/un-homme-tue-par-balles-et-deux-autres-blesses-pres-d-un-point-de-deal-a-lille_8337411.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-20T12:17:30+00:00",
-   "extrait": "Une enquête criminelle a été ouverte des chefs d'homicide et tentatives d'homicide en bande organisée et association de malfaiteurs criminelle.",
-   "tags": [
-    "Justice"
-   ],
    "zone": "france"
   },
   {
@@ -431,13 +596,12 @@
   },
   {
    "id": "73b26297a1d8",
-   "titre": "EN DIRECT, guerre en Ukraine : la ville de Zaporijia « est soumise à des bombardements constants et brutaux de la part de la Russie », déplore Volodymyr Zelensky",
+   "titre": "EN DIRECT, guerre en Ukraine : Le pape, Léon XIV, dit espérer un « cessez-le-feu » définitif en Ukraine après les trêves prévues pour les fêtes",
    "lien": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-la-ville-de-zaporijia-est-soumise-a-des-bombardements-constants-et-brutaux-de-la-part-de-la-russie-deplore-volodymyr-zelensky_6823647_3210.html",
    "source": "Le Monde",
    "date": "2026-12-20T10:02:11+00:00",
-   "extrait": "Au total, au cours des dernières vingt-quatre heures, quatre personnes ont été tuées dans l’oblast et 65 ont été blessées, précise le président ukrainien sur Telegram. Plus tôt dans la matinée, les…",
+   "extrait": "Léon XIV s’est exprimé sur le sujet après la prière dominicale. La Russie et l’Ukraine ont confirmé lundi que leurs forces armées allaient observer trois trêves à Noël, pour le Nouvel An et à…",
    "tags": [
-    "Politique",
     "Conflits"
    ],
    "zone": "france"
@@ -953,16 +1117,6 @@
    "zone": "monde"
   },
   {
-   "id": "d9c3f00887b9",
-   "titre": "This week on \"Sunday Morning\" (Dec. 20)",
-   "lien": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
-   "source": "CBS News",
-   "date": "2026-12-20T05:02:24+00:00",
-   "extrait": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "7bcb32e0ed9c",
    "titre": "Plus de 18 000 signatures pour sauver Tirelire, une truie corse menacée d’euthanasie",
    "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/plus-de-18-000-signatures-pour-sauver-tirelire-une-truie-corse-menacee-d-euthanasie-3469127.html#xtor=RSS-3-[lestitres]",
@@ -1090,6 +1244,16 @@
    "tags": [
     "Conflits"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "c28aa0573c39",
+   "titre": "Christine Ferber, pâtissière : « Mon père m’a permis de trouver mon propre chemin »",
+   "lien": "https://www.lemonde.fr/m-styles/article/2026/12/20/christine-ferber-patissiere-mon-pere-m-a-permis-de-trouver-mon-propre-chemin_6823646_4497319.html",
+   "source": "Le Monde",
+   "date": "2026-12-20T04:30:13+00:00",
+   "extrait": "« Je ne serais pas arrivée là si… » Chaque semaine, « Le Monde » interroge une personnalité sur un moment décisif de son existence. La confiturière revient sur l’injonction paternelle qui l’a fait…",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -1254,18 +1418,6 @@
     "Conflits"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "e40e12e3aef2",
-   "titre": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
-   "lien": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
-   "source": "CBS News",
-   "date": "2026-12-19T23:56:26+00:00",
-   "extrait": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under a directive issued by Secretary of State…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
   },
   {
    "id": "5fc6980c602f",
@@ -3282,158 +3434,6 @@
    "tags": [
     "Politique"
    ],
-   "zone": "france"
-  },
-  {
-   "id": "84095cad6fff",
-   "titre": "Un jour, une visite, spécial bac : découvrir le poste de commandement de Rol-Tanguy, à 20 mètres sous Paris",
-   "lien": "https://www.lemonde.fr/intimites/article/2026/12/19/un-jour-une-visite-special-bac-decouvrir-le-poste-de-commandement-de-rol-tanguy-a-20-metres-sous-paris_6823394_6190330.html",
-   "source": "Le Monde",
-   "date": "2026-12-19T08:00:00+00:00",
-   "extrait": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "dcab7eb683ac",
-   "titre": "\"Un acte de résistance à LFI\" : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
-   "lien": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-19T07:39:55+00:00",
-   "extrait": "Près de 2 000 participants étaient réunis vendredi soir, autour de longues tablées. Certains, déjà familiers des banquets du Canon français, retrouvent dans ce rendez-vous l'occasion de célébrer les…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "a381bd346c2d",
-   "titre": "L'avant-première officielle de \"Dune 3\" annulée en Chine, après une polémique autour d'un costume inspiré du dalaï-lama",
-   "lien": "https://www.franceinfo.fr/culture/cinema/l-avant-premiere-officielle-de-dune-3-annulee-en-chine-apres-une-polemique-autour-d-un-costume-inspire-du-dalai-lama_8336250.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-19T07:38:52+00:00",
-   "extrait": "Le dirigeant bouddhiste tibétain est considéré comme un séparatiste par les autorités chinoises.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "1a4242b8b395",
-   "titre": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-19T07:34:46+00:00",
-   "extrait": "Pour valider l’accord sur la préférence européenne dans certains secteurs industriels, les Vingt-Sept risquent d’autoriser les ventes de voitures neuves à moteurs thermiques alimentés aux…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "dca1a19b3c32",
-   "titre": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-   "lien": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
-   "source": "NPR",
-   "date": "2026-12-19T07:29:05+00:00",
-   "extrait": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "9f9ea390459e",
-   "titre": "Au Liban, l’ONU acte le retrait d’une Finul affaiblie, laissant craindre un « vide sécuritaire » dans le sud du pays",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-onu-acte-le-retrait-d-une-finul-affaiblie-laissant-craindre-un-vide-securitaire-dans-le-sud-du-pays_6823391_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-19T07:27:44+00:00",
-   "extrait": "La résolution adoptée, vendredi, par le Conseil de sécurité des Nations unies réduit les prérogatives de la Force intérimaire déployée au Liban depuis 2006. Mais elle ne règle pas la question…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "309b41b52f86",
-   "titre": "US says thousands of Somali refugees could be deported",
-   "lien": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-19T07:27:23+00:00",
-   "extrait": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "2e529a880f6b",
-   "titre": "Un vol d'Air France reliant Paris à Miami a atterri en urgence en Islande \"à la suite du déclenchement d'une alarme en soute\"",
-   "lien": "https://www.franceinfo.fr/economie/transports/un-vol-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande-a-la-suite-du-declenchement-d-une-alarme-en-soute_8336226.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-19T07:16:59+00:00",
-   "extrait": "L'appareil a atterri à Keflavik dans la soirée et les passagers ont pu être pris en charge.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "8563a5ba6332",
-   "titre": "Ce qui change pour les entreprises dans le budget 2027",
-   "lien": "https://www.franceinfo.fr/economie/budget/ce-qui-change-pour-les-entreprises-dans-le-budget-2027_8335800.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-19T07:07:59+00:00",
-   "extrait": "Si les très grandes entreprises, les concessionnaires d'autoroutes ou encore Canal+ voient leur fiscalité alourdie, les patrons et les industriels de l'agroalimentaire ont obtenu d'importants…",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "8d776bf70f01",
-   "titre": "Manifestations du 19 décembre : la CGT « n’appelle pas » à rejoindre le rassemblement parisien, des manifestations interdites dans de nombreux centres-villes",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/19/manifestations-du-19-decembre-a-quoi-s-attendre-pour-cette-nouvelle-journee-de-mobilisation_6823390_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-19T07:04:53+00:00",
-   "extrait": "De nombreux messages publiés sur les réseaux sociaux appellent à un « acte X » de la mobilisation contre la vie chère. Le ministère de l’intérieur, qui juge cette journée « à haut risque », a mis en…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "ee4b55a848c9",
-   "titre": "Débris de drones, hérissons antichars, carcasses de dauphins, nids de flamants roses abandonnés… Au cœur du parc national des limans de Touzly, les ravages de la guerre en Ukraine",
-   "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/debris-de-drones-herissons-antichars-carcasses-de-dauphins-nids-de-flamants-roses-abandonnes-au-c-ur-du-parc-national-des-limans-de-touzly-les-ravages-de-la-guerre-en-ukraine_6823389_4500055.html",
-   "source": "Le Monde",
-   "date": "2026-12-19T07:00:15+00:00",
-   "extrait": "Originaire d’Odessa, la photographe Daria Svertilova, 30 ans, documente depuis 2024 les stigmates de la guerre sur le parc national des limans de Touzly, dans le sud-ouest de l’Ukraine. Ses images…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "dc71d4f06852",
-   "titre": "Dans le vestiaire des maisons closes du XIXᵉ siècle et du XXᵉ siècle, les dessous d’une économie de la prostitution",
-   "lien": "https://www.lemonde.fr/m-styles/article/2026/12/19/dans-le-vestiaire-des-maisons-closes-du-xix-siecle-et-du-xx-siecle-les-dessous-d-une-economie-de-la-prostitution_6823388_4497319.html",
-   "source": "Le Monde",
-   "date": "2026-12-19T07:00:11+00:00",
-   "extrait": "Dans un essai très documenté et richement illustré, Marie Baret pointe le rôle central joué par le vêtement dans l’histoire des prostituées, entre 1850 et 1946, à la fois outil de séduction et…",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "cb790b1d5927",
-   "titre": "Lors de la mobilisation du 19 décembre, les forces de l'ordre misent sur un dispositif \"massif\" et \"mobile\" pour éviter les violences, indique la porte-parole de la police nationale",
-   "lien": "https://www.franceinfo.fr/societe/manifestations/video-lors-de-la-mobilisation-du-19-decembre-les-forces-de-l-ordre-misent-sur-un-dispositif-massif-et-mobile-pour-eviter-les-violences-indique-la-porte-parole-de-la-police-nationale_8336229.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-19T06:53:00+00:00",
-   "extrait": "De nombreux contrôles sont prévus, notamment dans les gares et sur les axes routiers en amont des manifestations. 70 000 policiers et gendarmes sont mobilisés samedi.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "3b900203b8ec",
-   "titre": "Des pluies liées au phénomène El Niño font 11 morts et 12 disparus en Equateur",
-   "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/des-pluies-liees-au-phenomene-el-nino-font-11-morts-et-12-disparus-en-equateur_8336202.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-19T06:36:30+00:00",
-   "extrait": "Le pays sud-américain a déclaré l'état d'urgence pour renforcer ses moyens face à ces intempéries.",
-   "tags": [],
    "zone": "france"
   }
  ]
