@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-20T22:05:41+00:00",
+ "maj": "2026-12-20T23:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,14 +22,85 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "a723c92401bb",
+   "titre": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
+   "lien": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
+   "source": "CBS News",
+   "date": "2026-12-20T22:51:52+00:00",
+   "extrait": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "176e204daf70",
+   "titre": "La junte malienne interdit les ONG critiques des autorités",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s",
+   "source": "France 24",
+   "date": "2026-12-20T22:22:30+00:00",
+   "extrait": "Le Mali où la conduite de la guerre et le recul des libertés publiques en question. Dix civils, dont au moins quatre enfants, ont été tués dans une frappe de drone attribuée à l'armée malienne. Dans…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "daffa6237b6b",
+   "titre": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "lien": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-20T22:19:15+00:00",
+   "extrait": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "084b1da8896b",
+   "titre": "Coupe de France : Sochaux surprend le Paris FC, les autres cadors de Ligue 1 qualifiés, la belle histoire pour Endoume",
+   "lien": "https://www.franceinfo.fr/sports/foot/coupe-de-france/coupe-de-france-sochaux-cree-la-surprise-en-eliminant-le-paris-fc-l-ol-s-en-sort-aux-tirs-au-but-contre-nancy-l-om-et-rennes-en-promenade_8337600.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-20T22:06:35+00:00",
+   "extrait": "Les derniers matchs des 32es de finale de Coupe de France se tiennent sur les pelouses de l'Hexagone, dimanche.",
+   "tags": [
+    "Sport"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "ada7d07ecf46",
    "titre": "Le sacre des « Etouffeuses » : les Françaises à nouveau reines d’Europe du handball",
    "lien": "https://www.lemonde.fr/sport/article/2026/12/20/le-sacre-des-etouffeuses-les-francaises-a-nouveau-reines-d-europe-du-handball_6823788_3242.html",
    "source": "Le Monde",
-   "date": "2026-12-20T21:56:06+00:00",
-   "extrait": "Au terme d’une campagne en dents de scie, l’équipe de France féminine de handball a remporté, dimanche à Katowice (Pologne) son deuxième championnat d’Europe, en livrant une leçon de handball face à…",
+   "date": "2026-12-20T21:56:03+00:00",
+   "extrait": "Au terme d’une campagne en dents de scie, l’équipe de France féminine de handball a remporté, dimanche à Katowice, en Pologne, son deuxième championnat d’Europe, en livrant une leçon face à…",
    "tags": [],
    "zone": "france"
+  },
+  {
+   "id": "c60a59072ec1",
+   "titre": "Marie-Cécile Zinsou : quand les arbres d'Afrique nous racontent le monde",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-marie-c%C3%A9cile-zinsou-quand-les-arbres-d-afrique-nous-racontent-le-monde",
+   "source": "France 24",
+   "date": "2026-12-20T21:22:42+00:00",
+   "extrait": "Et si les arbres pouvaient nous raconter l'histoire du monde ? C'est dans un jardin à Ouidah, au Bénin, que Marie-Cécile Zinsou, fondatrice de la Fondation Zinsou et figure majeure de l'art…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "73d07268574a",
+   "titre": "Karim Emile Bitar : \"le Hezbollah est d'autant plus défiant envers l'Etat qu'il est affaibli\"",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261220-karim-emile-bitar-le-hezbollah-est-d-autant-plus-d%C3%A9fiant-envers-l-etat-qu-il-est-affaibli",
+   "source": "France 24",
+   "date": "2026-12-20T21:18:12+00:00",
+   "extrait": "Démonstration de force ce dimanche du Hezbollah à Beyrouth, 200 000 partisans rassemblés près du siège du gouvernement. Depuis 3 semaines, le mouvement chiite conteste la volonté gouvernementale de…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
   },
   {
    "id": "e7239592278a",
@@ -74,18 +145,6 @@
    "extrait": "On this \"Face the Nation with Margaret Brennan\" broadcast, Sens. John Kennedy and Bernie Sanders join Margaret Brennan.",
    "tags": [],
    "zone": "usa"
-  },
-  {
-   "id": "084b1da8896b",
-   "titre": "Coupe de France : Sochaux surprend le Paris FC, les autres cadors de Ligue 1 qualifiés, la belle histoire pour Endoume",
-   "lien": "https://www.franceinfo.fr/sports/foot/coupe-de-france/coupe-de-france-sochaux-cree-la-surprise-en-eliminant-le-paris-fc-l-ol-s-en-sort-aux-tirs-au-but-contre-nancy-l-om-et-rennes-en-promenade_8337600.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-20T19:58:48+00:00",
-   "extrait": "Les derniers matchs des 32es de finale de Coupe de France se tiennent sur les pelouses de l'Hexagone, dimanche.",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "france"
   },
   {
    "id": "8974e8f1779e",
@@ -357,11 +416,11 @@
   },
   {
    "id": "3f3a7a7c170a",
-   "titre": "Soudan : des dizaines de morts, dont enfants tués en plein match de football dans un camp",
+   "titre": "Soudan : des dizaines de morts, dont des enfants, tués en plein match de football dans un camp",
    "lien": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
    "source": "France 24",
    "date": "2026-12-20T17:56:50+00:00",
-   "extrait": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, selon l'ONU. Parmi les victimes, plusieurs enfants qui jouaient au football sur un terrain de Nyala, ont été…",
+   "extrait": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l'ONU dimanche. Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de…",
    "tags": [
     "Économie",
     "Sport"
@@ -576,6 +635,18 @@
    "zone": "france"
   },
   {
+   "id": "db7b4a006a83",
+   "titre": "« Nelson Mandela apparaît, tenant la main de son épouse. Apothéose de sanglots » : le jour où Anne a pleuré de joie",
+   "lien": "https://www.lemonde.fr/intimites/article/2026/12/20/nelson-mandela-apparait-tenant-la-main-de-son-epouse-apotheose-de-sanglots-le-jour-ou-anne-a-pleure-de-joie_6823771_6190330.html",
+   "source": "Le Monde",
+   "date": "2026-12-20T17:00:00+00:00",
+   "extrait": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Anne Bobin, 57 ans, responsable marketing à Courbevoie…",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "49a807e9d855",
    "titre": "Rubio says Somalis without permanent residence can be deported",
    "lien": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
@@ -739,30 +810,6 @@
    "extrait": "Rachetée fin 2014 par le géant de l’édition d’Etat en Chine, la plus ancienne librairie sinophile de France avait jusqu’ici gardé son indépendance. Mi-novembre, elle a subi un nettoyage confus…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "a723c92401bb",
-   "titre": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
-   "lien": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
-   "source": "CBS News",
-   "date": "2026-12-20T16:00:00+00:00",
-   "extrait": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "daffa6237b6b",
-   "titre": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "lien": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-20T15:50:30+00:00",
-   "extrait": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
   },
   {
    "id": "7a5ed4f5fcee",
@@ -3350,50 +3397,6 @@
    "date": "2026-12-19T16:01:03+00:00",
    "extrait": "D'une salle à l'autre, on évoque \"Le Chat botté, \"Le Petit Chaperon rouge\" ou encore le \"Peau d'âne\" de Jacques Demy.",
    "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "28137f2fbcde",
-   "titre": "Lucas Chevalier, déclassé au PSG, retrouve la cage parisienne pour la parenthèse de la Coupe de France",
-   "lien": "https://www.lemonde.fr/sport/article/2026/12/19/lucas-chevalier-declasse-au-psg-retrouve-la-cage-parisienne-pour-la-parenthese-de-la-coupe-de-france_6823431_3242.html",
-   "source": "Le Monde",
-   "date": "2026-12-19T16:00:13+00:00",
-   "extrait": "Le gardien français de 25 ans, qui n’a plus disputé de match officiel depuis janvier et dont l’avenir est particulièrement incertain, sera titulaire avec le club champion d’Europe pour son entrée en…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "f83b97031807",
-   "titre": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-19T16:00:12+00:00",
-   "extrait": "Comme chaque année, les Sud-Coréens s’arrachent les calendriers offerts dans les agences des cinq plus grands établissements du pays, au motif qu’en posséder un dans son domicile profite aux…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "d5b9ba2a7444",
-   "titre": "D’où vient l’uranium dont a besoin la France pour faire tourner ses réacteurs nucléaires ? Les graphiques pour comprendre",
-   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/19/d-ou-vient-l-uranium-dont-a-besoin-la-france-pour-faire-tourner-ses-reacteurs-nucleaires-les-graphiques-pour-comprendre_6823430_4355770.html",
-   "source": "Le Monde",
-   "date": "2026-12-19T16:00:09+00:00",
-   "extrait": "Alors qu’Emmanuel Macron appelle à la relance d’une filière nucléaire souveraine, la France dépend toujours à 100 % des importations d’uranium pour alimenter ses réacteurs. Où va-t-elle chercher ce…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "84c5cc4ca649",
-   "titre": "Présidentielle 2027 : « Si le vieillissement électoral s’impose à l’ensemble des partis, c’est à la gauche qu’il porte plus préjudice »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/19/presidentielle-2027-si-le-vieillissement-electoral-s-impose-a-l-ensemble-des-partis-c-est-a-la-gauche-qu-il-porte-plus-prejudice_6823429_3232.html",
-   "source": "Le Monde",
-   "date": "2026-12-19T16:00:06+00:00",
-   "extrait": "En protégeant à grands frais l’électorat retraité qui vote assez peu pour elle, la gauche risque d’affaiblir sa capacité à porter les politiques publiques dont dépendent l’amélioration des…",
-   "tags": [
-    "Politique"
-   ],
    "zone": "france"
   }
  ]
