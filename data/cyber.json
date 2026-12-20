@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-20T16:05:41+00:00",
+ "maj": "2026-12-20T17:05:45+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,35 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "6ec312f7d0c4",
+   "titre": "Yuri's Revenge - Le jeu refait à l'octet près grâce à l'IA",
+   "lien": "https://korben.info/yuris-revenge-code-source-reconstruit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-20T16:32:40+00:00",
+   "extrait": "Pas un code officiel d'EA : une décompilation menée avec des agents Claude, fonction par fonction. L'exécutable identique exige les ressources de votre copie.",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "5a53b3200e18",
+   "titre": "SpannerCG ou CodeGraph - Quel graphe de code pour vos agents ?",
+   "lien": "https://korben.info/google-code-graph-agents-tokens.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-20T16:00:31+00:00",
+   "extrait": "Google annonce jusqu'à 50 % de tokens en moins pour les agents de code avec SpannerCG, qui partage l'index d'une équipe dans Spanner, un service payant. En solo, CodeGraph a indexé et servi le même…",
+   "tags": []
+  },
+  {
+   "id": "17f1d5c43e34",
+   "titre": "Bield - Pour gérer au même endroit vos machines Tailscale ou Headscale",
+   "lien": "https://korben.info/bield-tableau-de-bord-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-20T15:43:49+00:00",
+   "extrait": "Bield réunit l'état, la santé, le terminal et Docker de vos machines Tailscale ou Headscale. En échange, ses admins ont un shell sur chaque machine qu'il joint en SSH.",
+   "tags": []
+  },
   {
    "id": "4c1e91f01a2e",
    "titre": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
@@ -3332,40 +3361,6 @@
     "CVE",
     "Faille",
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "7e2d51d3e332",
-   "titre": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-   "lien": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-   "source": "The Hacker News",
-   "date": "2026-12-10T16:23:21+00:00",
-   "extrait": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user…",
-   "tags": [
-    "Faille",
-    "Linux"
-   ]
-  },
-  {
-   "id": "fc8150cb31ac",
-   "titre": "Nestlé confirms cyberattack impacting customer, partner data",
-   "lien": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T14:04:41+00:00",
-   "extrait": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-   "tags": []
-  },
-  {
-   "id": "1cd8bdcd9266",
-   "titre": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-   "lien": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-   "source": "The Hacker News",
-   "date": "2026-12-10T14:00:57+00:00",
-   "extrait": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Windows"
    ]
   }
  ]
