@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-20T19:05:45+00:00",
+ "maj": "2026-12-20T20:05:56+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "9d82cb2e6ba9",
+   "titre": "Qu'est-ce que je fais en ce moment ?",
+   "lien": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-20T19:25:22+00:00",
+   "extrait": "Dernière mise à jour : 20 décembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. NOËL APPROCHE ! (non pas lui) Et ici on a dû annuler tous nos plans pour cause de…",
+   "tags": []
+  },
   {
    "id": "139ff70b7244",
    "titre": "Un patch pour détecter la nourriture avariée mieux que ne le ferait votre nez",
@@ -3346,19 +3355,6 @@
    "tags": [
     "Faille",
     "IA"
-   ]
-  },
-  {
-   "id": "34dab9bee9c4",
-   "titre": "Threat hunting with Wazuh: Finding threats that evade detection",
-   "lien": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T17:28:06+00:00",
-   "extrait": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised…",
-   "tags": [
-    "Outil",
-    "Linux",
-    "Windows"
    ]
   }
  ]
