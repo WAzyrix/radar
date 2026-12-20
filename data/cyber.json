@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-20T15:05:50+00:00",
+ "maj": "2026-12-20T16:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,28 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "4c1e91f01a2e",
+   "titre": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "lien": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "source": "BleepingComputer",
+   "date": "2026-12-20T15:26:44+00:00",
+   "extrait": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "20333ddb7ca3",
+   "titre": "OpenBattlenet - Un Battle.net libre sous Linux, à vos risques et périls",
+   "lien": "https://korben.info/openbattlenet-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-20T15:11:22+00:00",
+   "extrait": "Le créateur de GE-Proton publie un launcher Battle.net libre pour Linux. Il se passe de l'appli officielle, mais Blizzard ne l'autorise pas et votre compte reste exposé.",
+   "tags": [
+    "Linux"
+   ]
+  },
   {
    "id": "9e6a87dbf2d2",
    "titre": "Mortal Kombat Platinum - Reptile enfin jouable dans le MK de 92",
@@ -3345,24 +3367,6 @@
     "Faille",
     "Windows"
    ]
-  },
-  {
-   "id": "6e4ebad3f18e",
-   "titre": "Korben News Tab - Ne ratez plus jamais un seul de mes articles",
-   "lien": "https://korben.info/extension-firefox-actualites-korben-nouvel-onglet.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-10T13:28:19+00:00",
-   "extrait": "Korben News Tab remplace le nouvel onglet de Chrome et Firefox par mes derniers articles. La version 1.5 parle 8 langues, soigne la lisibilité et ne piste rien.",
-   "tags": []
-  },
-  {
-   "id": "6029ea729fde",
-   "titre": "Le foot pirate prive les Belges du DNS 1.1.1.1",
-   "lien": "https://korben.info/cloudflare-1111-belgique.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-10T13:02:54+00:00",
-   "extrait": "Le 2 janvier, Cloudflare coupe 1.1.1.1 en Belgique plutôt que de filtrer le foot pirate pour DAZN. Voici comment savoir si vous êtes touché et quoi faire avant.",
-   "tags": []
   }
  ]
 }
