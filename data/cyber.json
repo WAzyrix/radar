@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-20T17:05:45+00:00",
+ "maj": "2026-12-20T18:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "139ff70b7244",
+   "titre": "Un patch pour détecter la nourriture avariée mieux que ne le ferait votre nez",
+   "lien": "https://korben.info/capteur-aliments-avaries.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-20T16:57:58+00:00",
+   "extrait": "Des chercheurs de Caltech ont conçu un patch qui évalue en labo l'altération d'un aliment par simple contact. Sa capacité à repérer les pathogènes n'est pas démontrée : au réveillon, ce sont encore…",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "6ec312f7d0c4",
    "titre": "Yuri's Revenge - Le jeu refait à l'octet près grâce à l'IA",
@@ -3348,19 +3359,6 @@
     "Outil",
     "Linux",
     "Windows"
-   ]
-  },
-  {
-   "id": "2ed658a90509",
-   "titre": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T17:14:11+00:00",
-   "extrait": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données"
    ]
   }
  ]
