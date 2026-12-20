@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-20T00:05:43+00:00",
+ "maj": "2026-12-20T01:05:44+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -21,6 +21,28 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "dd7c89ed4ab2",
+   "titre": "This family share a home with young offenders - and say it's tougher than regular prison",
+   "lien": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-20T00:49:44+00:00",
+   "extrait": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "305e5975f5f8",
+   "titre": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+   "lien": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+   "source": "NPR",
+   "date": "2026-12-20T00:38:41+00:00",
+   "extrait": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "usa"
+  },
   {
    "id": "85851b371345",
    "titre": "L'Ukraine rave encore : \"On voulait montrer cette soif de vivre\" en Ukraine",
@@ -292,7 +314,7 @@
   },
   {
    "id": "633d774ffe07",
-   "titre": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+   "titre": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
    "lien": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-19T20:38:17+00:00",
@@ -304,11 +326,11 @@
   },
   {
    "id": "5ca910570a0c",
-   "titre": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Nétanyahou contre le gouvernement Eisenkot",
+   "titre": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Benyamin Nétanyahou contre le gouvernement Eisenkot",
    "lien": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
    "source": "Le Monde",
    "date": "2026-12-19T20:05:37+00:00",
-   "extrait": "Des manifestants ont bloqué, samedi soir, l’un des principaux axes routiers de la métropole de Tel-Aviv. La police a annoncé l’interpellation de plus de 20 personnes et un bilan de 29 policiers…",
+   "extrait": "Des manifestants ont bloqué, samedi soir, l’un des principaux axes routiers de la métropole. La police a annoncé l’interpellation de plus de vingt personnes et un bilan de vingt-neuf policiers…",
    "tags": [
     "Politique",
     "Conflits",
@@ -805,22 +827,22 @@
    "zone": "france"
   },
   {
-   "id": "f83b97031807",
-   "titre": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-19T16:00:16+00:00",
-   "extrait": "Comme chaque année, les Sud-Coréens s’arrachent les calendriers offerts dans les agences des cinq plus grandes banques du pays, au motif qu’en posséder un dans son domicile porte chance et profite…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
    "id": "28137f2fbcde",
    "titre": "Lucas Chevalier, déclassé au PSG, retrouve la cage parisienne pour la parenthèse de la Coupe de France",
    "lien": "https://www.lemonde.fr/sport/article/2026/12/19/lucas-chevalier-declasse-au-psg-retrouve-la-cage-parisienne-pour-la-parenthese-de-la-coupe-de-france_6823431_3242.html",
    "source": "Le Monde",
    "date": "2026-12-19T16:00:13+00:00",
    "extrait": "Le gardien français de 25 ans, qui n’a plus disputé de match officiel depuis janvier et dont l’avenir est particulièrement incertain, sera titulaire avec le club champion d’Europe pour son entrée en…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "f83b97031807",
+   "titre": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-19T16:00:12+00:00",
+   "extrait": "Comme chaque année, les Sud-Coréens s’arrachent les calendriers offerts dans les agences des cinq plus grands établissements du pays, au motif qu’en posséder un dans son domicile profite aux…",
    "tags": [],
    "zone": "france"
   },
@@ -3394,26 +3416,6 @@
     "Économie"
    ],
    "zone": "france"
-  },
-  {
-   "id": "a9b6e1f27561",
-   "titre": "CNews lit à l’antenne un communiqué de l’Arcom évoquant des « propos à caractère discriminatoire » tenus sur la chaîne",
-   "lien": "https://www.lemonde.fr/actualite-medias/article/2026/12/18/cnews-lit-a-l-antenne-un-communique-de-l-arcom-evoquant-des-propos-a-caractere-discriminatoire-tenus-sur-la-chaine_6822895_3236.html",
-   "source": "Le Monde",
-   "date": "2026-12-18T20:57:10+00:00",
-   "extrait": "Dans sa décision rendue publique, l’Autorité de régulation de l’audiovisuel et du numérique obligeait la lecture à l’antenne sous huit jours de ce communiqué à portée pédagogique.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "490fa1752167",
-   "titre": "Missing this year-end retirement deadline can cost you thousands",
-   "lien": "https://www.cbsnews.com/news/rmd-deadline-retirees-irs-penalty-vanguard/",
-   "source": "CBS News",
-   "date": "2026-12-18T20:56:13+00:00",
-   "extrait": "Americans 73 and older have until Dec. 31 to complete a mandatory withdrawal from their 401(k) accounts or risk getting stuck with a hefty fine.",
-   "tags": [],
-   "zone": "usa"
   }
  ]
 }
