@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-20T09:05:51+00:00",
+ "maj": "2026-12-20T10:05:51+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,38 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "b1e89de86bf5",
+   "titre": "Faux iPhone 18 Pro Max : attention à l’arnaque",
+   "lien": "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
+   "source": "Zataz",
+   "date": "2026-12-20T09:28:51+00:00",
+   "extrait": "ZATAZ détecte des ventes de faux iPhone 18 Pro Max. Découvrez les dangers et les recours possibles. Cet article Faux iPhone 18 Pro Max : attention à l’arnaque est apparu en premier sur ZATAZ.COM .",
+   "tags": [
+    "Malware",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "733975974f0b",
+   "titre": "Toyota France : 15 000 données B2B revendiquées par un pirate",
+   "lien": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
+   "source": "Zataz",
+   "date": "2026-12-20T09:19:00+00:00",
+   "extrait": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles. Cet article Toyota France : 15 000 données B2B revendiquées par un pirate est…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "ee32aae4bf7c",
+   "titre": "Leboncoin : pourquoi changer votre mot de passe ?",
+   "lien": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
+   "source": "Zataz",
+   "date": "2026-12-20T09:17:55+00:00",
+   "extrait": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte. Cet article Leboncoin : pourquoi changer votre mot de passe ? est apparu en…",
+   "tags": []
+  },
   {
    "id": "5550b3b9b87f",
    "titre": "Fuites de données : la NBA et la LNB dans le viseur",
@@ -3331,43 +3363,6 @@
    "extrait": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell…",
    "tags": [
     "Fuite de données",
-    "Windows"
-   ]
-  },
-  {
-   "id": "6decf2022111",
-   "titre": "Microsoft fixes printing issues triggered by security updates",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T10:52:26+00:00",
-   "extrait": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "9c30a7e47502",
-   "titre": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-   "lien": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-   "source": "The Hacker News",
-   "date": "2026-12-10T10:45:54+00:00",
-   "extrait": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The…",
-   "tags": [
-    "Fuite de données",
-    "IA",
-    "Outil",
-    "Windows"
-   ]
-  },
-  {
-   "id": "b34b75b8181d",
-   "titre": "Trojan Simulator - Pour revivre les heures de gloire de SubSeven, BackOrifice et NetBus",
-   "lien": "https://korben.info/trojan-simulator-subseven-netbus-navigateur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-10T09:51:50+00:00",
-   "extrait": "Trojan Simulator reconstitue SubSeven 2.2 et NetBus 1.70 sur un bureau Windows XP simulé dans le navigateur : on fabrique le serveur, on le lance côté victime, puis on s'y connecte côté pirate, sans…",
-   "tags": [
-    "Malware",
     "Windows"
    ]
   }
