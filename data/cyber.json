@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-20T11:05:41+00:00",
+ "maj": "2026-12-20T12:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,27 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "9e6a87dbf2d2",
+   "titre": "Mortal Kombat Platinum - Reptile enfin jouable dans le MK de 92",
+   "lien": "https://korben.info/mortal-kombat-platinum-remaster-fan.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-20T11:40:06+00:00",
+   "extrait": "Une refonte HD du Mortal Kombat d'arcade de 1992, faite par des fans, est sur GitHub avec Reptile jouable. Ce sont des exécutables en preview, sans code source ni licence déclarée, et le paquet…",
+   "tags": [
+    "Outil",
+    "Linux"
+   ]
+  },
+  {
+   "id": "315d66e76d98",
+   "titre": "1Password - Un réglage pour ne pas faire fuiter vos adresses e-mails",
+   "lien": "https://korben.info/1password-extension-emails-sites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-20T11:21:30+00:00",
+   "extrait": "Selon Terra, une page web peut encore reconstituer vos adresses e-mail via le menu de l'extension 1Password. Voici le réglage à couper, et la réserve qui va avec.",
+   "tags": []
+  },
   {
    "id": "b1e89de86bf5",
    "titre": "Faux iPhone 18 Pro Max : attention à l’arnaque",
@@ -3342,29 +3363,6 @@
    "date": "2026-12-10T13:02:54+00:00",
    "extrait": "Le 2 janvier, Cloudflare coupe 1.1.1.1 en Belgique plutôt que de filtrer le foot pirate pour DAZN. Voici comment savoir si vous êtes touché et quoi faire avant.",
    "tags": []
-  },
-  {
-   "id": "6f35db08a1d7",
-   "titre": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-   "lien": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T12:15:11+00:00",
-   "extrait": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "11f6e9ca51d7",
-   "titre": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-   "lien": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-   "source": "The Hacker News",
-   "date": "2026-12-10T11:19:29+00:00",
-   "extrait": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell…",
-   "tags": [
-    "Fuite de données",
-    "Windows"
-   ]
   }
  ]
 }
