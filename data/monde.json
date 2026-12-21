@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-21T21:05:45+00:00",
+ "maj": "2026-12-21T22:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,6 +22,95 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "d4277ca61d8c",
+   "titre": "SpaceX launches Starship to orbit in latest test",
+   "lien": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/",
+   "source": "CBS News",
+   "date": "2026-12-21T21:58:58+00:00",
+   "extrait": "SpaceX engineers hope to recover the rocket's two stages in a first for orbit-class space vehicles.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "1a40b7bcd608",
+   "titre": "Frankie Valli, Four Seasons frontman, dies at 92",
+   "lien": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/",
+   "source": "CBS News",
+   "date": "2026-12-21T21:42:00+00:00",
+   "extrait": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "d0e8aa10f66d",
+   "titre": "Congress passes package aimed at tightening AI chip exports",
+   "lien": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+   "source": "CBS News",
+   "date": "2026-12-21T21:41:57+00:00",
+   "extrait": "A trio of bills had wide bipartisan support and passed both chambers in recent days as lawmakers wrapped up their work for the year.",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "7aeedc214bf7",
+   "titre": "Lance Henriksen, figure du cinéma fantastique et héros de la série « Millennium », est mort",
+   "lien": "https://www.lemonde.fr/disparitions/article/2026/12/21/lance-henriksen-figure-du-cinema-fantastique-et-heros-de-la-serie-millennium-est-mort_6824137_3382.html",
+   "source": "Le Monde",
+   "date": "2026-12-21T21:29:24+00:00",
+   "extrait": "L’acteur, qui avait tourné sous la direction de James Cameron, Kathryn Bigelow, Sidney Lumet ou encore Steven Spielberg, avait plus de cinquante ans de carrière et quelque 250 rôles à son actif.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "012b8cf5e15b",
+   "titre": "Le trafic sur la ligne Intercités Paris-Toulouse (POLT) reprendra le 24 décembre",
+   "lien": "https://www.franceinfo.fr/economie/transports/le-trafic-sur-la-ligne-intercites-paris-toulouse-polt-reprendra-le-24-decembre_8339174.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T21:27:27+00:00",
+   "extrait": "Les travaux avancent plus vite que prévu, a annoncé la SNCF lundi. Le tronçon Brive-Cahors sera lui bien ouvert à partir de mardi, comme programmé précédemment.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "3e02cb624ba2",
+   "titre": "Le Conseil de sécurité de l'ONU désigne Catherine Pollard pour prendre la direction par intérim",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres",
+   "source": "France 24",
+   "date": "2026-12-21T21:18:24+00:00",
+   "extrait": "La haute responsable de l'ONU Catherine Pollard a été choisie par le Conseil de sécurité, lundi, pour prendre le poste de dirigeante par intérim des Nations unies. Si l'Assemblée générale des…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "699fe46c07a4",
+   "titre": "\"Suffisamment d'argent liquide pour les urgences\" : face à la hausse des cyberattaques bancaires, la BCE conseille d'avoir des espèces chez soi",
+   "lien": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T21:13:17+00:00",
+   "extrait": "Les incidents informatiques signalés par les banques à la BCE ont doublé en 2026, passant de 45 à 90, a précisé lundi une responsable de la BCE.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "59188e5ffcd9",
+   "titre": "Loophole lets Chinese firms access AI chips on U.S. soil",
+   "lien": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/",
+   "source": "CBS News",
+   "date": "2026-12-21T21:09:09+00:00",
+   "extrait": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "4521ccd72254",
    "titre": "More staffers departing as Miller puts his mark on White House",
    "lien": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/",
@@ -32,6 +121,32 @@
     "Politique"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "2022e3c0e221",
+   "titre": "En Irak, un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe",
+   "lien": "https://www.franceinfo.fr/monde/proche-orient/irak/en-irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-dans-une-frappe_8339120.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T20:49:26+00:00",
+   "extrait": "Le Premier ministre irakien Ali al-Zaïdi a dénoncé lundi une \"attaque criminelle violant la souveraineté de l'Irak\"et ordonné une \"enquête immédiate\" pour déterminer les responsables.",
+   "tags": [
+    "Politique",
+    "Conflits",
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "9fb1afe08cdc",
+   "titre": "Au Liban, les Casques bleus français préparent leur retrait",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/au-liban-les-casques-bleus-francais-preparent-leur-retrait_8339105.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T20:41:42+00:00",
+   "extrait": "Emmanuel Macron est ce lundi 21 décembre auprès des Casques bleus au Liban. La FINUL, la Force intérimaire des Nations unies au Liban, voit sa mission se terminer dans 10 jours, après 48 ans de…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
   },
   {
    "id": "81e10775fa47",
@@ -108,18 +223,6 @@
     "Politique"
    ],
    "zone": "france"
-  },
-  {
-   "id": "59188e5ffcd9",
-   "titre": "Loophole lets Chinese firms access AI chips on U.S. soil",
-   "lien": "https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/",
-   "source": "CBS News",
-   "date": "2026-12-21T20:17:35+00:00",
-   "extrait": "Chinese firms are exploiting a legal loophole to access advanced Nvidia AI chips through data centers on U.S. soil.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "usa"
   },
   {
    "id": "53fc5a90e139",
@@ -361,7 +464,7 @@
    "lien": "https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html",
    "source": "Le Monde",
    "date": "2026-12-21T18:50:03+00:00",
-   "extrait": "Lors de son premier déplacement en Israël, le ministre français des affaires étrangères a été autorisé à effectuer quelques pas dans l’enclave palestinienne. La France veut croire à un changement…",
+   "extrait": "Lors de son premier déplacement en Israël depuis la chute de Benyamin Nétanyahou, le ministre des affaires étrangères français a été autorisé à effectuer quelques pas dans l’enclave palestinienne…",
    "tags": [
     "Politique",
     "Conflits"
@@ -1365,16 +1468,6 @@
    "zone": "france"
   },
   {
-   "id": "1a40b7bcd608",
-   "titre": "Frankie Valli, Four Seasons frontman, dies at 92",
-   "lien": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/",
-   "source": "CBS News",
-   "date": "2026-12-21T15:12:24+00:00",
-   "extrait": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "486c449aac70",
    "titre": "Thousands rally against Israel's new government amid rising tensions",
    "lien": "https://www.cbsnews.com/video/thousands-rally-against-israels-new-government-amid-rising-tensions/",
@@ -1592,18 +1685,6 @@
     "Conflits"
    ],
    "zone": "france"
-  },
-  {
-   "id": "d0e8aa10f66d",
-   "titre": "House to take up bills aimed at tightening AI export controls",
-   "lien": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
-   "source": "CBS News",
-   "date": "2026-12-21T14:20:05+00:00",
-   "extrait": "A trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session as senators wrapped up their work for the year.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "usa"
   },
   {
    "id": "baf37401c928",
@@ -3343,83 +3424,6 @@
    "source": "CBS News",
    "date": "2026-12-21T01:05:39+00:00",
    "extrait": "The blockbuster showdown between \"Avengers: Doomsday\" and \"Dune: Part Three\" has a winner. Carter Evans has the details.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "e59d5cf392f8",
-   "titre": "Prospective homeowners finding \"huge gamechanger\" workarounds amid high mortgage rates",
-   "lien": "https://www.cbsnews.com/video/prospective-homeowners-finding-huge-gamechanger-workarounds-amid-high-mortgage-rates/",
-   "source": "CBS News",
-   "date": "2026-12-21T00:56:00+00:00",
-   "extrait": "Historically, high mortgage rates have kept prospective homeowners on the sidelines, but some are finding success by opting to buy a fraction of a home. Akiko Fujita explains.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "da5ece19f071",
-   "titre": "60 Minutes Transcript: Olivia Rodrigo on songwriting, performing",
-   "lien": "https://www.cbsnews.com/news/olivia-rodrigo-on-songwriting-performing-musical-inspirations-60-minutes-transcript/",
-   "source": "CBS News",
-   "date": "2026-12-21T00:32:33+00:00",
-   "extrait": "Olivia Rodrigo, who spins her own heartache into chart-topping songs, breaks down how she wrote her newest Grammy-nominated album. She also describes her favorite part of every show on her sold-out…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "a719a252905e",
-   "titre": "Singapore prepared to change its laws to protect U.S. chips",
-   "lien": "https://www.cbsnews.com/news/singapore-nvidia-us-chips-60-minutes/",
-   "source": "CBS News",
-   "date": "2026-12-21T00:32:31+00:00",
-   "extrait": "A top Singapore minister says his country is appointing a new inspector to look into Megaspeed and other firms in the wake of the Nvidia scandal, saying: \"We have never tolerated any kind of…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "cc5e82b8cf03",
-   "titre": "Former FDA head says federal government caved to vaping industry",
-   "lien": "https://www.cbsnews.com/news/fruit-flavored-e-cigarettes-vaping-policy-change-fda-60-minutes/",
-   "source": "CBS News",
-   "date": "2026-12-21T00:32:27+00:00",
-   "extrait": "Former health officials who resigned in the wake of a federal government decision on flavored vapes allege senior officials catered to tobacco and vaping companies.",
-   "tags": [
-    "Santé"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "2c022a6d01f7",
-   "titre": "60 Minutes Transcript: Singapore, the U.S. and Nvidia AI chips",
-   "lien": "https://www.cbsnews.com/news/singapore-the-us-china-and-nvidia-ai-chips-60-minutes-transcript/",
-   "source": "CBS News",
-   "date": "2026-12-21T00:32:00+00:00",
-   "extrait": "Singapore is caught between the U.S. and China amid investigations into the diversion of Nvidia chips to China. Singapore's Home Affairs minister says he will do what's needed to protect U.S. AI…",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "d99b15b3deec",
-   "titre": "60 Minutes Transcript: The FDA's stance change on flavored vapes",
-   "lien": "https://www.cbsnews.com/news/investigating-fdas-sharp-reversal-on-flavored-vape-restrictions-60-minutes-transcript/",
-   "source": "CBS News",
-   "date": "2026-12-21T00:32:00+00:00",
-   "extrait": "The FDA this year made it easier for companies to enter the flavored vaping market. Former health officials accuse the federal government of catering to the tobacco and vaping industries.",
-   "tags": [
-    "Économie",
-    "Santé"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "adf08734802f",
-   "titre": "Songwriting keeps Olivia Rodrigo sane, she says",
-   "lien": "https://www.cbsnews.com/news/olivia-rodrigo-takeaways-60-minutes/",
-   "source": "CBS News",
-   "date": "2026-12-21T00:32:00+00:00",
-   "extrait": "Here are some of the takeaways from our interview with singer Olivia Rodrigo during her \"Unraveled\" tour.",
    "tags": [],
    "zone": "usa"
   }

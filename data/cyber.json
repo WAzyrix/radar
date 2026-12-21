@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-21T21:05:45+00:00",
+ "maj": "2026-12-21T22:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "1b0d940f5065",
+   "titre": "ShinyHunters : deux Français inculpés aux États-Unis",
+   "lien": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
+   "source": "Zataz",
+   "date": "2026-12-21T21:46:33+00:00",
+   "extrait": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier…",
+   "tags": [
+    "Ransomware",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "4280acacd89b",
    "titre": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
@@ -3327,18 +3339,6 @@
    "extrait": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "7a2c7fe020c7",
-   "titre": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-   "lien": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T06:35:13+00:00",
-   "extrait": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit…",
-   "tags": [
-    "Fuite de données",
-    "Windows"
    ]
   }
  ]
