@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-21T22:05:42+00:00",
+ "maj": "2026-12-21T23:06:02+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -21,8 +21,21 @@
   "Windows",
   "Mobile"
  ],
- "erreurs": [],
+ "erreurs": [
+  "Zataz"
+ ],
  "articles": [
+  {
+   "id": "3b27e6fce4fe",
+   "titre": "Yazio data breach exposes personal data of 26.5 million users",
+   "lien": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T23:00:16+00:00",
+   "extrait": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "1b0d940f5065",
    "titre": "ShinyHunters : deux Français inculpés aux États-Unis",
@@ -37,7 +50,7 @@
   },
   {
    "id": "4280acacd89b",
-   "titre": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+   "titre": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
    "lien": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
    "source": "BleepingComputer",
    "date": "2026-12-21T21:02:55+00:00",
@@ -3328,17 +3341,6 @@
    "tags": [
     "Faille",
     "IA"
-   ]
-  },
-  {
-   "id": "f905860283a3",
-   "titre": "Hackers reportedly breach US Cyber Command, target Pentagon",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T07:04:46+00:00",
-   "extrait": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
