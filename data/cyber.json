@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-21T13:05:45+00:00",
+ "maj": "2026-12-21T14:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,17 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "1475d06312bc",
+   "titre": "KORBEN DNS - Plus d'intermédiaire, résolvez vos DNS vous-même",
+   "lien": "https://korben.info/dns-local-unbound.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-21T13:54:23+00:00",
+   "extrait": "KORBEN DNS fait tourner Unbound sur votre Mac, votre PC ou votre Linux pour résoudre les noms sans passer par le DNS du FAI ni par un DNS public. Filtres, noms privés, racine locale, et ce que ça ne…",
+   "tags": [
+    "Linux"
+   ]
+  },
+  {
    "id": "fc6d92de1dd5",
    "titre": "Nestlé data breach exposed information of 1 million accounts",
    "lien": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
@@ -32,6 +43,30 @@
    "extrait": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more…",
    "tags": [
     "Fuite de données"
+   ]
+  },
+  {
+   "id": "e28c0645ad00",
+   "titre": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "lien": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T12:29:54+00:00",
+   "extrait": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install…",
+   "tags": [
+    "Malware",
+    "IA",
+    "Windows"
+   ]
+  },
+  {
+   "id": "448dec40e642",
+   "titre": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "lien": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T12:21:36+00:00",
+   "extrait": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed…",
+   "tags": [
+    "IA"
    ]
   },
   {
@@ -3308,40 +3343,6 @@
    "source": "CERT-FR",
    "date": "2026-12-11T00:00:00+00:00",
    "extrait": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "6ec03b995eda",
-   "titre": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
-   "source": "CERT-FR",
-   "date": "2026-12-11T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "2a67482d8c89",
-   "titre": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "lien": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T23:15:51+00:00",
-   "extrait": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate…",
-   "tags": [
-    "Ransomware",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "1b4ba6ffeb55",
-   "titre": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T22:37:40+00:00",
-   "extrait": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
    "tags": [
     "Faille"
    ]

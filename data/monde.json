@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-21T13:05:45+00:00",
+ "maj": "2026-12-21T14:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,8 +19,155 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "France 24"
+ ],
  "articles": [
+  {
+   "id": "9566b8252962",
+   "titre": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
+   "lien": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
+   "source": "NPR",
+   "date": "2026-12-21T14:02:39+00:00",
+   "extrait": "U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "1a40b7bcd608",
+   "titre": "Frankie Valli, Four Seasons frontman, dies at 92",
+   "lien": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/",
+   "source": "CBS News",
+   "date": "2026-12-21T13:50:14+00:00",
+   "extrait": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "21cf58b226c4",
+   "titre": "Emmanuel Macron est arrivé au Liban pour fêter Noël avec les Casques bleus français de la Finul",
+   "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T13:41:46+00:00",
+   "extrait": "Si les Etats-Unis et Israël voulaient le départ de cette force de l'ONU, Paris s'est battu pour obtenir un prolongement de certaines de ses missions jusqu'à la fin 2027.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "7ad7c5fc9ae9",
+   "titre": "Explosion meurtrière dans une usine en Serbie : l'Union européenne se dit \"profondément préoccupée\" par les informations évoquant l'implication de la Russie",
+   "lien": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-meurtriere-dans-une-usine-en-serbie-l-union-europeenne-se-dit-profondement-preoccupee-par-les-informations-evoquant-l-implication-de-la-russie_8338667.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T13:36:54+00:00",
+   "extrait": "De son côté, Moscou a dit souhaiter être associée à l'enquête, tout en dénonçant des \"insinuations\" de \"certains médias occidentaux\".",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "ba10e294fe1f",
+   "titre": "Ce que l'on sait des violences dans le Morbihan après le placement par la justice d'un enfant de la communauté des gens du voyage",
+   "lien": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-des-violences-dans-le-morbihan-apres-le-placement-par-la-justice-d-un-enfant-de-la-communaute-des-gens-du-voyage_8338380.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T13:32:58+00:00",
+   "extrait": "Agé de 9 ans, Denzel a dénoncé des violences intrafamiliales que contestent ses proches et le collectif des voyageurs du département.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "406c35372812",
+   "titre": "\"Le CNRS a besoin d'un soutien de l'État\", plaide son directeur Thierry Dauxois",
+   "lien": "https://www.franceinfo.fr/societe/education/le-cnrs-a-besoin-d-un-soutien-de-l-etat-plaide-son-directeur-thierry-dauxois_8338664.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T13:30:11+00:00",
+   "extrait": "Le président-directeur général du plus grand organisme de recherche français salue toutefois l'adoption, dans le cadre du budget 2027, de l'augmentation de la subvention pour charge de service…",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "d8d183613099",
+   "titre": "Four Seasons singer Frankie Valli dies aged 92",
+   "lien": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-21T13:26:08+00:00",
+   "extrait": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "c6642ccd6c17",
+   "titre": "En Azerbaïdjan, mort en prison d’un journaliste incarcéré depuis deux ans dans le cadre d’une campagne de répression",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/21/en-azerbaidjan-mort-en-prison-d-un-journaliste-incarcere-depuis-deux-ans-dans-le-cadre-d-une-campagne-de-repression_6824081_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-21T13:18:22+00:00",
+   "extrait": "La mort de Natig Javadli relance les appels d’ONG à enquêter sur les conditions de détention des journalistes en Azerbaïdjan, où la répression contre la presse indépendante s’intensifie.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "df179b63ab25",
+   "titre": "Israël nomme pour la première fois un ambassadeur au Maroc",
+   "lien": "https://www.franceinfo.fr/monde/israel/israel-nomme-pour-la-premiere-fois-un-ambassadeur-au-maroc_8338619.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T13:15:44+00:00",
+   "extrait": "Cette décision historique intervient une semaine après une mesure similaire de la part du Maroc.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "1d90b449e353",
+   "titre": "Appel à témoignages : vous êtes prof stagiaire depuis la rentrée ? Racontez-nous",
+   "lien": "https://www.lemonde.fr/campus/appel-temoignages/2026/12/21/appel-a-temoignages-vous-etes-prof-stagiaire-depuis-la-rentree-racontez-nous_6824080_4401467.html",
+   "source": "Le Monde",
+   "date": "2026-12-21T13:13:51+00:00",
+   "extrait": "Vous avez été admis au nouveau concours des enseignants ou vous êtes actuellement en master M2E ? Racontez-nous vos débuts de formation ou de carrière.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "57399f16994d",
+   "titre": "Promotion des filières professionnelles, valeur du bac, autonomie des universités… Ce que dit la note de la Cour des comptes sur l'enseignement supérieur",
+   "lien": "https://www.franceinfo.fr/societe/education/promotion-des-filieres-professionnelles-valeur-du-bac-autonomie-des-universites-ce-que-l-on-sait-de-la-note-de-la-cour-des-comptes-sur-l-enseignement-superieur_8338607.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T13:13:13+00:00",
+   "extrait": "La Cour des comptes publie lundi une note de synthèse listant ses recommandations pour l'enseignement supérieur. Elle préconise notamment d'orienter davantage les jeunes vers les filières…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "28a1b3b04d77",
+   "titre": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "lien": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-21T13:12:53+00:00",
+   "extrait": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "143a2ec0a704",
+   "titre": "European investigators to help Serbia establish cause of deadly explosion",
+   "lien": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-21T13:08:30+00:00",
+   "extrait": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
   {
    "id": "d0e8aa10f66d",
    "titre": "House to take up bill aimed at tightening AI export controls",
@@ -34,6 +181,16 @@
    "zone": "usa"
   },
   {
+   "id": "6e4386ddde0e",
+   "titre": "Aliens and Terminator actor Lance Henriksen dies at 86",
+   "lien": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-21T13:01:36+00:00",
+   "extrait": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
    "id": "22953138d091",
    "titre": "Olivia Rodrigo, unplugged: two songs from her latest album at the piano",
    "lien": "https://www.cbsnews.com/video/olivia-rodrigo-unplugged-stupid-song-honeybee-60-minutes/",
@@ -42,6 +199,16 @@
    "extrait": "In an interview with 60 Minutes correspondent Jon Wertheim, Olivia Rodrigo plays songs from her latest album, \"you seem pretty sad for a girl so in love.\" She explains why she tries to write…",
    "tags": [],
    "zone": "usa"
+  },
+  {
+   "id": "264d01a3b366",
+   "titre": "La Commission de la carte de presse victime d'un vol de données touchant les informations \"personnelles\" de \"dizaines de milliers de journalistes\"",
+   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-commission-de-la-carte-de-presse-victime-d-un-vol-de-donnees-touchant-les-informations-personnelles-de-dizaines-de-milliers-de-journalistes_8338631.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T12:57:56+00:00",
+   "extrait": "Un compte se faisant appeler \"Hanot1\" revendique lundi le vol massif de données personnelles de dizaines de milliers de journalistes. Le cybercriminel affirme notamment avoir dérobé près de 100 000…",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "6aaaac2feca4",
@@ -65,18 +232,6 @@
    "extrait": "Le jeune skieur français avait obtenu le meilleur résultat de sa carrière, une deuxième place le 13 décembre dernier, avant de demander à en être destitué, une requête validée dimanche par la…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "143a2ec0a704",
-   "titre": "European investigators to help Serbia establish cause of deadly explosion",
-   "lien": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-21T12:51:24+00:00",
-   "extrait": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
   },
   {
    "id": "6b9a607cb388",
@@ -113,6 +268,18 @@
    "zone": "usa"
   },
   {
+   "id": "05f2dad3fbec",
+   "titre": "En Thaïlande, une enquête ouverte pour traite d’êtres humains après la découverte de 240 migrants sur des îles au large de la province de Krabi",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/21/en-thailande-une-enquete-ouverte-pour-traite-d-etres-humains-apres-la-decouverte-de-240-migrants-sur-des-iles-au-large-de-la-province-de-krabi_6824078_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-21T12:43:42+00:00",
+   "extrait": "Des migrants retenus contre rançon sur des îles isolées de Krabi témoignent de violences et de privations, révélant l’ampleur du trafic humain dans la région.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "f1c9f6d95583",
    "titre": "Pourquoi Emmanuel Macron se rend-il au Liban à la rencontre des soldats français de la Finul ?",
    "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/pourquoi-emmanuel-macron-se-rend-il-au-liban-a-la-rencontre-des-soldats-francais-de-la-finul_8338254.html#xtor=RSS-3-[lestitres]",
@@ -124,32 +291,6 @@
     "Conflits"
    ],
    "zone": "france"
-  },
-  {
-   "id": "21cf58b226c4",
-   "titre": "Emmanuel Macron est arrivé au Liban pour fêter Noël avec les Casques bleus français de la Finul",
-   "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-21T12:42:27+00:00",
-   "extrait": "Si les Etats-Unis et Israël voulaient le départ de cette force de l'ONU, Paris s'est battu pour obtenir un prolongement de certaines de ses missions jusqu'à la fin 2027.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "28a1b3b04d77",
-   "titre": "China threatens 'measures' against US laws to restrict AI chip exports",
-   "lien": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-21T12:40:14+00:00",
-   "extrait": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "tags": [
-    "Politique",
-    "Tech"
-   ],
-   "zone": "monde"
   },
   {
    "id": "c1bdf5f890a2",
@@ -857,6 +998,30 @@
    "zone": "monde"
   },
   {
+   "id": "ddf8d464014b",
+   "titre": "Explosion dans le port de Beyrouth en 2020 : des hauts gradés arrêtés, et plusieurs ex-responsables politiques sous mandats d’arrêt",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/21/explosion-dans-le-port-de-beyrouth-quatre-hauts-grades-arretes-l-enquete-relancee-apres-des-annees-de-blocage_6824057_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-21T09:28:33+00:00",
+   "extrait": "Le magistrat Tarek Bitar, dont l’enquête a été entravée pendant des années par des pressions politiques, avait délivré, le 14 décembre, des citations à comparaître à 30 personnes.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "a49f29d213d9",
+   "titre": "En Espagne, la gauche se recompose autour des identités régionales",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/21/en-espagne-la-gauche-se-recompose-autour-des-identites-regionales_6824055_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-21T09:00:10+00:00",
+   "extrait": "Si la droite et l’extrême droite sont sorties victorieuses des élections législatives du 29 novembre, les formations de gauche indépendantistes et régionalistes gagnent du terrain. Un résultat qui…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "46e6e2e1fda3",
    "titre": "Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir \"à la mouvance du nihilisme violent\" et qui voulaient s'en prendre à des politiques et des médias",
    "lien": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]",
@@ -1038,8 +1203,8 @@
    "titre": "Le projet d'attentat visant notamment LFI n'était pas \"imminent\", mais \"envisageable à relativement court terme\", selon le procureur national antiterroriste",
    "lien": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
-   "date": "2026-12-21T07:33:55+00:00",
-   "extrait": "Olivier Christen précise sur franceinfo lundi que le projet d'attaque terroriste déjoué visant LFI, et des personnalités d'autres bords politiques, était envisageable à court terme, avec des…",
+   "date": "2026-12-21T07:42:53+00:00",
+   "extrait": "Olivier Christen précise sur franceinfo, lundi, que le projet d'attaque terroriste déjoué visant LFI et des personnalités d'autres bords politiques était envisageable à court terme, avec des…",
    "tags": [
     "Conflits",
     "Justice"
@@ -1239,16 +1404,6 @@
    "zone": "france"
   },
   {
-   "id": "d8d183613099",
-   "titre": "Four Seasons singer Frankie Valli dies aged 92",
-   "lien": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-21T05:35:00+00:00",
-   "extrait": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
    "id": "731fc5c61e33",
    "titre": "Pour les vacances de Noël, les Français réservent moins, mais vont davantage dans les Pyrénées, selon une étude",
    "lien": "https://www.franceinfo.fr/decouverte/vacances/pour-les-vacances-de-noel-les-francais-reservent-moins-mais-vont-davantage-dans-les-pyrenees-selon-une-etude_8338125.html#xtor=RSS-3-[lestitres]",
@@ -1375,6 +1530,30 @@
    "zone": "france"
   },
   {
+   "id": "8e092d966f48",
+   "titre": "Mykhaïlo Fedorov, ex-ministre de la défense ukrainien : « Nous vivons la dernière guerre faite par des humains »",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/21/mykhailo-fedorov-ex-ministre-de-la-defense-ukrainien-nous-vivons-la-derniere-guerre-faite-par-des-humains_6823980_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-21T05:00:14+00:00",
+   "extrait": "L’ancien ministre a créé une entreprise de défense financée par la société américaine Palantir, et demande à l’Europe de le rejoindre « dans cette aventure ». Il explique que « se déroulent de…",
+   "tags": [
+    "Politique",
+    "Conflits",
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "06d11fb13a97",
+   "titre": "Maisons fissurées : « La prévention doit être encouragée, mais elle ne peut devenir une condition d’accès à l’indemnisation »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/21/maisons-fissurees-la-prevention-doit-etre-encouragee-mais-elle-ne-peut-devenir-une-condition-d-acces-a-l-indemnisation_6823978_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-21T05:00:14+00:00",
+   "extrait": "Un collectif d’associations et d’organisations de sinistrés alerte, dans une tribune au « Monde », sur l’ampleur du risque de fissuration des demeures causé par le retrait-gonflement des argiles, et…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "7f085a4bf3ac",
    "titre": "Le sacre européen des handballeuses françaises, des surprises en Coupe de France, Pau nouveau leader du Top 14… Le récap sport du week-end",
    "lien": "https://www.franceinfo.fr/sports/le-sacre-europeen-des-handballeuses-francaises-des-surprises-en-coupe-de-france-pau-nouveau-leader-du-top-14-le-recap-sport-du-week-end_8337309.html#xtor=RSS-3-[lestitres]",
@@ -1417,16 +1596,6 @@
     "Politique"
    ],
    "zone": "france"
-  },
-  {
-   "id": "1a40b7bcd608",
-   "titre": "Frankie Valli, Four Seasons frontman, dies at 92",
-   "lien": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/",
-   "source": "CBS News",
-   "date": "2026-12-21T04:59:47+00:00",
-   "extrait": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades.",
-   "tags": [],
-   "zone": "usa"
   },
   {
    "id": "8d6733c43a00",
@@ -3232,173 +3401,6 @@
    "tags": [
     "Santé",
     "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "cb31ffcafa98",
-   "titre": "Timothée Chalamet calls for AI guardrails on SNL appearance",
-   "lien": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
-   "source": "CBS News",
-   "date": "2026-12-20T13:46:59+00:00",
-   "extrait": "The star of \"Dune\" made the appeal in an impassioned speech that included an on-air expletive.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "0831dc0313aa",
-   "titre": "Hezbollah supporters stream into Beirut for anti-government protest",
-   "lien": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-   "source": "NPR",
-   "date": "2026-12-20T13:41:34+00:00",
-   "extrait": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "6ef1bc00189c",
-   "titre": "Lycéen éborgné à Tours : les propos des policiers \"sont inappropriés, mais il y a des moments de décompensation dans l'action de la police\", estime Laurent Nuñez",
-   "lien": "https://www.franceinfo.fr/faits-divers/police/violences-policieres/lyceen-eborgne-a-tours-les-propos-des-policiers-sont-inappropries-mais-il-y-a-des-moments-de-decompensation-dans-l-action-de-la-police-estime-laurent-nunez_8337579.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-20T13:40:26+00:00",
-   "extrait": "Le ministre de l'Intérieur était l'invité samedi de l'émission \"Franc-jeu\" sur France 2 et France Inter. Il a réagi aux enregistrements des caméras-piétons qui montrent le tir de LBD qui a touché un…",
-   "tags": [
-    "Politique",
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "1a7f87289ec7",
-   "titre": "🔴 France : Laurent Nuñez confirme qu’un projet d’attentat visant des personnalités politiques et des médias a été déjoué",
-   "lien": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
-   "source": "France 24",
-   "date": "2026-12-20T13:30:09+00:00",
-   "extrait": "",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "b634843989f8",
-   "titre": "Aux États-Unis, J.D. Vance chahuté par de jeunes conservateurs à l’approche de 2028",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-aux-%C3%A9tats-unis-j-d-vance-chahut%C3%A9-par-de-jeunes-conservateurs-%C3%A0-l-approche-de-2028",
-   "source": "France 24",
-   "date": "2026-12-20T13:18:59+00:00",
-   "extrait": "Attendu en terrain favorable au congrès de Turning Point USA, en Arizona, J.D. Vance a été hué et interpellé par une partie du public, notamment sur la guerre en Iran. À moins de deux ans de…",
-   "tags": [
-    "Politique",
-    "Conflits",
-    "Justice"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "4a9843c1e6a0",
-   "titre": "À Kramatorsk, la guerre vide la ville mais les habitants tiennent bon",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-kramatorsk-la-guerre-vide-la-ville-mais-les-habitants-tiennent-bon",
-   "source": "France 24",
-   "date": "2026-12-20T13:17:35+00:00",
-   "extrait": "Dans le Donbass, Kramatorsk reste sous contrôle ukrainien mais subit de plein fouet les offensives russes. La ville, qui comptait environ 150 000 habitants avant la guerre, n’en abrite plus…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "8c3c3ebb5e3c",
-   "titre": "\"Il fallait choisir entre les deux\" : entre \"Dune\" et \"Avengers\", la bataille du box-office est lancée",
-   "lien": "https://www.franceinfo.fr/culture/cinema/il-fallait-choisir-entre-les-deux-entre-dune-et-avengers-la-bataille-du-box-office-est-lancee_8337330.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-20T13:12:27+00:00",
-   "extrait": "Sortis le même jour, les deux blockbusters attirent déjà les spectateurs et pourraient donner un coup d'accélérateur à la fréquentation des salles de cinéma en cette fin d'année.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "e88997ce62ac",
-   "titre": "Jacques Peyrat, ancien maire de Nice, est mort",
-   "lien": "https://www.lemonde.fr/disparitions/article/2026/12/20/jacques-peyrat-ancien-maire-de-nice-est-mort_6823746_3382.html",
-   "source": "Le Monde",
-   "date": "2026-12-20T13:11:49+00:00",
-   "extrait": "Ancien avocat, député et sénateur, Jacques Peyrat était un proche de Jean-Marie Le Pen et a été élu notamment sous l’étiquette du FN. Il est mort dimanche à l’âge de 95 ans.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "300b5b98c334",
-   "titre": "Maldives says it has documents showing historic claim to Chagos Islands",
-   "lien": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-20T13:11:23+00:00",
-   "extrait": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "cf20a3013e08",
-   "titre": "Geneviève Bujold, la légende du cinéma canadien révélée par \"La Guerre est finie\" et \"Anne des mille jours\", est morte à 84 ans",
-   "lien": "https://www.franceinfo.fr/culture/cinema/genevieve-bujold-la-legende-du-cinema-canadien-revelee-par-la-guerre-est-finie-et-anne-des-mille-jours-est-morte-a-84-ans_8336922.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-20T13:11:05+00:00",
-   "extrait": "La filmographie de l'actrice témoigne de la liberté et de l'exigence d'une artiste qui a collaboré avec les plus talentueux de ses pairs. Sa carrière avait pris son envol en France.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "bf35807f0955",
-   "titre": "L'ancien sénateur et maire de Nice Jacques Peyrat est mort à l'âge de 95 ans",
-   "lien": "https://www.franceinfo.fr/nice/l-ancien-senateur-et-maire-de-nice-jacques-peyrat-est-mort-a-l-age-de-95-ans_8337546.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-20T12:59:08+00:00",
-   "extrait": "Eric Ciotti, actuel maire de Nice, affirme qu'une \"grande page de l’histoire niçoise se tourne\" après la mort de celui qui a été membre du Front national de 1973 à 1994.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "b74eee770e79",
-   "titre": "Thousands of anti-government protesters rally in Tel Aviv",
-   "lien": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
-   "source": "CBS News",
-   "date": "2026-12-20T12:51:53+00:00",
-   "extrait": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "6eaddcd5f572",
-   "titre": "Piratage du Crédit Mutuel Arkéa : le préjudice réévalué à 220 millions d'euros, neuf personnes mises en examen pour association de malfaiteurs et blanchiment aggravé",
-   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-20T12:42:04+00:00",
-   "extrait": "Ce piratage n'a pas eu de répercussion sur les clients, leurs comptes en banque n'étant pas concernés.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "bc581ff86613",
-   "titre": "La CRS 8, spécialisée dans les violences urbaines, déployée à Paris au lendemain de la mobilisation sociale",
-   "lien": "https://www.franceinfo.fr/societe/manifestations/la-crs-8-specialisee-dans-les-violences-urbaines-deployee-a-paris-au-lendemain-de-la-mobilisation-sociale_8337522.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-20T12:13:40+00:00",
-   "extrait": "\"De nombreux appels aux pillages et à la violence ont été relayés sur les réseaux sociaux pour le week-end des 19 et 20 décembre\", a déclaré la préfecture de police.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b51f80034e0c",
-   "titre": "Plus de 120 migrants découverts sur une île inhabitée de Thaïlande, une enquête ouverte pour traite d'êtres humains",
-   "lien": "https://www.franceinfo.fr/monde/asie/plus-de-120-migrants-decouverts-sur-une-ile-inhabitee-de-thailande-une-enquete-ouverte-pour-traite-d-etres-humains_8337447.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-20T12:02:39+00:00",
-   "extrait": "Aucun trafiquant présumé n'a été trouvé pour l'heure, a ajouté la police.",
-   "tags": [
-    "Justice"
    ],
    "zone": "france"
   }
