@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-21T17:05:41+00:00",
+ "maj": "2026-12-21T18:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "1cc4823f46aa",
+   "titre": "Carte de presse - Une fuite expose adresses et pseudos de journalistes",
+   "lien": "https://korben.info/fuite-ccijp-carte-de-presse.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-21T17:04:29+00:00",
+   "extrait": "Publiée le 21 décembre sur un forum, une base attribuée à la CCIJP relie noms, pseudonymes, adresses et numéros de carte de presse. ZATAZ en authentifie une partie.",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "3c7afcbaeff3",
    "titre": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
@@ -3334,17 +3345,6 @@
    "tags": [
     "Faille",
     "Windows"
-   ]
-  },
-  {
-   "id": "cf3c198849ce",
-   "titre": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
-   "source": "CERT-FR",
-   "date": "2026-12-11T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance…",
-   "tags": [
-    "Faille"
    ]
   }
  ]
