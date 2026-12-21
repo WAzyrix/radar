@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-21T12:05:45+00:00",
+ "maj": "2026-12-21T13:05:45+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "fc6d92de1dd5",
+   "titre": "Nestlé data breach exposed information of 1 million accounts",
+   "lien": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T12:56:24+00:00",
+   "extrait": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "3be4202b51c6",
    "titre": "European railway operator Eurostar discloses data breach",
@@ -3333,17 +3344,6 @@
    "extrait": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "5e68968e1c4f",
-   "titre": "New TurnTag ICS malware changed settings in attacks on water utilities",
-   "lien": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T21:38:10+00:00",
-   "extrait": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and…",
-   "tags": [
-    "Malware"
    ]
   }
  ]
