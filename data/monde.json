@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-21T06:25:41+00:00",
+ "maj": "2026-12-21T07:05:40+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,8 +19,76 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "France 24"
+ ],
  "articles": [
+  {
+   "id": "fa10a440d42d",
+   "titre": "Face à la \"crise profonde\" dans l'enseignement supérieur, la Cour des comptes appelle à une \"réforme structurelle\"",
+   "lien": "https://www.franceinfo.fr/societe/education/face-a-la-crise-profonde-dans-l-enseignement-superieur-la-cour-des-comptes-appelle-a-une-reforme-structurelle_8338137.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T06:49:04+00:00",
+   "extrait": "Les magistrats appellent \"à définir une stratégie nationale pour les cinq prochaines années\", en passant notamment par une revalorisation des filières techniques et professionnelles.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "89d1aa24c9c5",
+   "titre": "En Guyane, un pêcheur disparu et trois autres secourus après un naufrage",
+   "lien": "https://www.franceinfo.fr/faits-divers/en-guyane-un-pecheur-disparu-et-trois-autres-secourus-apres-un-naufrage_8338236.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T06:44:10+00:00",
+   "extrait": "Suite au naufrage d'un bateau de pêche au large de Sinnamary dans la nuit de vendredi à samedi, un pêcheur est toujours porté disparu.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "daffa6237b6b",
+   "titre": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "lien": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-21T06:32:34+00:00",
+   "extrait": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "b9384ec5feda",
+   "titre": "Plus de 150 000 partisans du Hezbollah ont manifesté au Liban, une personne tuée par balle en marge du cortège",
+   "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T06:30:46+00:00",
+   "extrait": "L'armée a annoncé avoir arrêté l'auteur des tirs, qui ont eu lieu en marge de ce mouvement de contestation contre les autorités libanaises.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "6086432dc2f9",
+   "titre": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+   "lien": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-21T06:24:40+00:00",
+   "extrait": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "48173d04c255",
+   "titre": "Le tribunal de Saint-Etienne visé par cinq engins incendiaires artisanaux",
+   "lien": "https://www.franceinfo.fr/faits-divers/le-tribunal-de-saint-etienne-vise-par-cinq-engins-incendiaires-artisanaux_8338224.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-21T06:22:00+00:00",
+   "extrait": "La façade du bâtiment a été endommagée par cinq engins incendiaires dimanche. Des vitres du tribunal ont notamment fondu.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
+  },
   {
    "id": "b5fd82d0988d",
    "titre": "\"Ici, tu vis l'instant présent\" : Oleh, officier blessé au combat, raconte ses raves à Kiev",
@@ -115,11 +183,11 @@
   },
   {
    "id": "a5914fa36651",
-   "titre": "Frankie Valli, le chanteur des Four Seasons, est mort",
+   "titre": "Frankie Valli, voix emblématique des Four Seasons, interprète du tube « Can’t Take My Eyes Off You », est mort à l’âge de 92 ans",
    "lien": "https://www.lemonde.fr/disparitions/article/2026/12/21/frankie-valli-le-chanteur-des-four-seasons-est-mort_6824008_3382.html",
    "source": "Le Monde",
    "date": "2026-12-21T05:21:48+00:00",
-   "extrait": "L’artiste américain, membre du célèbre quatuor créé en 1960, avait prêté sa voix de tête à plusieurs chansons populaires, comme « Can’t Take My Eyes Off You ». Il s’est éteint dimanche 20 décembre…",
+   "extrait": "L’artiste américain, membre du célèbre quatuor créé en 1960, avait prêté sa voix de tête à plusieurs chansons populaires, comme « December 1963 (Oh What a Night) ». Il s’est éteint dimanche 20…",
    "tags": [],
    "zone": "france"
   },
@@ -164,16 +232,6 @@
    "zone": "france"
   },
   {
-   "id": "082c23ff883b",
-   "titre": "A Marseille, la longue mise au ban de l’« insoumis » Sébastien Delogu, « député du peuple »",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/21/a-marseille-la-longue-mise-au-ban-de-l-insoumis-sebastien-delogu-depute-du-peuple_6823976_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-21T05:00:06+00:00",
-   "extrait": "L’élu des Bouches-du-Rhône a fait appel de sa condamnation à deux ans de prison avec sursis et un an d’inéligibilité. Mais il n’est plus la tête de gondole de LFI dans la cité phocéenne.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
    "id": "7f085a4bf3ac",
    "titre": "Le sacre européen des handballeuses françaises, des surprises en Coupe de France, Pau nouveau leader du Top 14… Le récap sport du week-end",
    "lien": "https://www.franceinfo.fr/sports/le-sacre-europeen-des-handballeuses-francaises-des-surprises-en-coupe-de-france-pau-nouveau-leader-du-top-14-le-recap-sport-du-week-end_8337309.html#xtor=RSS-3-[lestitres]",
@@ -183,6 +241,16 @@
    "tags": [
     "Sport"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "082c23ff883b",
+   "titre": "A Marseille, la longue mise au ban de l’« insoumis » Sébastien Delogu, « député du peuple »",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/21/a-marseille-la-longue-mise-au-ban-de-l-insoumis-sebastien-delogu-depute-du-peuple_6823976_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-21T05:00:02+00:00",
+   "extrait": "L’élu des Bouches-du-Rhône a fait appel de sa condamnation à deux ans de prison avec sursis et un an d’inéligibilité. Mais il n’est plus la tête de gondole de LFI dans la cité phocéenne.",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -275,6 +343,16 @@
    "extrait": "In an extended interview with 60 Minutes correspondent Jon Wertheim, Olivia Rodrigo talks about why love songs are harder to write than breakup songs. Rodrigo discusses the reasons she founded Daisy…",
    "tags": [],
    "zone": "usa"
+  },
+  {
+   "id": "5fddae5582f8",
+   "titre": "Le sort d’Eleni, retraitée de 91 ans expulsée de son logement, émeut la Grèce",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/21/le-sort-d-eleni-retraitee-de-91-ans-expulsee-de-son-logement-emeut-la-grece_6823876_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-21T03:30:09+00:00",
+   "extrait": "Chassée de son appartement alors qu’elle dormait, Eleni Vasilaki a trouvé refuge dans un centre municipal pour sans-abri avant d’être prise en charge par une fondation privée. Son histoire, qui a…",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "0f99f101285d",
@@ -690,7 +768,7 @@
   },
   {
    "id": "5c86640841bd",
-   "titre": "Dans le Morbihan, les tensions persistent après le placement d’un enfant de la communauté des gens du voyage",
+   "titre": "Dans le Morbihan, les tensions persistent à la suite du placement d’un enfant de la communauté des gens du voyage",
    "lien": "https://www.lemonde.fr/societe/article/2026/12/21/dans-le-morbihan-les-tensions-persistent-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_6823810_3224.html",
    "source": "Le Monde",
    "date": "2026-12-20T23:38:20+00:00",
@@ -740,18 +818,6 @@
    "source": "France 24",
    "date": "2026-12-20T22:22:30+00:00",
    "extrait": "Le Mali où la conduite de la guerre et le recul des libertés publiques en question. Dix civils, dont au moins quatre enfants, ont été tués dans une frappe de drone attribuée à l'armée malienne. Dans…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "daffa6237b6b",
-   "titre": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "lien": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-20T22:19:15+00:00",
-   "extrait": "Services across the bridge have been suspended as officials inspect the structure for damage.",
    "tags": [
     "Conflits"
    ],
@@ -1009,18 +1075,6 @@
    "zone": "france"
   },
   {
-   "id": "b9384ec5feda",
-   "titre": "Plus de 150 000 partisans du Hezbollah ont manifesté au Liban, une personne tuée par balle en marge du cortège",
-   "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-20T18:50:49+00:00",
-   "extrait": "L'armée a annoncé avoir arrêté l'auteur des tirs, qui ont eu lieu en marge de ce mouvement de contestation contre les autorités libanaises.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
    "id": "e8fe29a7c313",
    "titre": "Un site gazier de Djeddah visé par une attaque des houthis, annonce la coalition dirigée par l'Arabie saoudite",
    "lien": "https://www.franceinfo.fr/monde/moyen-orient/un-site-gazier-a-djeddah-vise-par-une-attaque-houthie-annonce-la-coalition-dirigee-par-l-arabie-saoudite_8337618.html#xtor=RSS-3-[lestitres]",
@@ -1034,11 +1088,11 @@
   },
   {
    "id": "6adceba60428",
-   "titre": "L'écrivain Pierre Lemaitre appelle les boomers à ne pas voter \"contre\" les jeunes à la présidentielle 2027",
+   "titre": "L'écrivain Pierre Lemaitre appelle les \"boomers\" à ne pas voter \"contre\" les jeunes à la présidentielle 2027",
    "lien": "https://www.franceinfo.fr/elections/l-ecrivain-pierre-lemaitre-appelle-les-boomers-a-ne-pas-voter-contre-les-jeunes-a-la-presidentielle-2027_8337825.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-20T18:42:19+00:00",
-   "extrait": "Dans une tribune au \"Monde\", le prix Goncourt s'adresse à sa génération, née dans les années 1950 et lui enjoint de soutenir les jeunes générations qui manifestent et dénoncent le monde qui leur est…",
+   "extrait": "Dans une tribune publiée par \"LE Monde\", le prix Goncourt s'adresse à sa génération, née dans les années 1950, et lui enjoint de soutenir les jeunes qui manifestent et dénoncent le monde qui leur…",
    "tags": [
     "Économie"
    ],
@@ -3339,61 +3393,6 @@
    "date": "2026-12-19T23:40:16+00:00",
    "extrait": "Le chef de la Maison du Chocolat, Nicolas Cloiseau, présente ses dernières créations à quelques jours du réveillon de Noël !",
    "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "80d4ea5c2593",
-   "titre": "Plane reported missing in NH found in Canada, pilot may be in Russia",
-   "lien": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/",
-   "source": "CBS News",
-   "date": "2026-12-19T23:37:32+00:00",
-   "extrait": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "822c9c7ad900",
-   "titre": "Mobilisations du 19 décembre : en France, un samedi de manifestations empêchées et éclatées en cortèges spontanés et volatils",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-19T23:25:51+00:00",
-   "extrait": "Les autorités avaient alerté sur le risque d’un nouveau 17 octobre et déployé un dispositif de sécurité très important. La journée de samedi s’est déroulée dans l’ensemble sans incident majeur, à…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "85b987025d77",
-   "titre": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-   "lien": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-19T23:05:29+00:00",
-   "extrait": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "46f87fb5eff4",
-   "titre": "Le dessinateur François Walthéry, créateur de \"Natacha\" et figure majeure de l’histoire du Journal \"Spirou\", est mort à l'âge de 80 ans",
-   "lien": "https://www.franceinfo.fr/culture/bd/le-dessinateur-francois-walthery-createur-de-natacha-et-figure-majeure-de-l-histoire-du-journal-spirou-est-mort-a-l-age-de-80-ans_8336715.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-19T22:47:17+00:00",
-   "extrait": "L'artiste a fait rayonner la bande dessinée franco-belge notamment grâce à Natacha, une hôtesse de l'air qui incarne l'aventure au féminin depuis plus de cinquante ans.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "1fb9e70c3aca",
-   "titre": "Israël : une manifestation pro-Netanyahu dégénère, 29 policiers blessés",
-   "lien": "https://www.france24.com/fr/info-en-continu/20261219-isra%C3%ABl-netanyahu-promet-de-continuer-%C3%A0-se-battre-heurts-entre-manifestants-et-policiers-%C3%A0-tel-aviv",
-   "source": "France 24",
-   "date": "2026-12-19T22:39:47+00:00",
-   "extrait": "Une manifestation pro-Netanyahu a dégénéré samedi soir à Tel-Aviv, tournant à l'affrontement avec la police qui a interpellé plus de 20 personnes après des heurts d'une intensité inhabituelle en…",
-   "tags": [
-    "Conflits",
-    "Justice"
-   ],
    "zone": "monde"
   }
  ]
