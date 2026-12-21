@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-21T19:05:42+00:00",
+ "maj": "2026-12-21T20:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -25,7 +25,7 @@
  "articles": [
   {
    "id": "58779bbaf7ae",
-   "titre": "AI-Powered ARTEX attacks target US chipmakers, federal agencies",
+   "titre": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
    "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
    "source": "BleepingComputer",
    "date": "2026-12-21T19:02:59+00:00",
@@ -128,6 +128,17 @@
    "id": "cee293d629be",
    "titre": "Coinbase data breach exposes customer KYC verification information",
    "lien": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T15:26:55+00:00",
+   "extrait": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer)…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "7bc36d9fc6b6",
+   "titre": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "lien": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
    "source": "BleepingComputer",
    "date": "2026-12-21T15:26:55+00:00",
    "extrait": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer)…",
@@ -3326,19 +3337,6 @@
    "source": "The Hacker News",
    "date": "2026-12-11T05:03:54+00:00",
    "extrait": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "fbbdcf568361",
-   "titre": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
-   "source": "CERT-FR",
-   "date": "2026-12-11T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519…",
    "tags": [
     "CVE",
     "Faille",
