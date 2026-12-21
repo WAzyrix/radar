@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-21T18:05:42+00:00",
+ "maj": "2026-12-21T19:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,63 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "58779bbaf7ae",
+   "titre": "AI-Powered ARTEX attacks target US chipmakers, federal agencies",
+   "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T19:02:59+00:00",
+   "extrait": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "dfc95b7439e7",
+   "titre": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "lien": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T18:53:31+00:00",
+   "extrait": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer…",
+   "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "9adcd3568737",
+   "titre": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "lien": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T18:33:29+00:00",
+   "extrait": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "9559a4de8ece",
+   "titre": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "lien": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T18:09:44+00:00",
+   "extrait": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele…",
+   "tags": [
+    "Faille",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "31472bf1e922",
+   "titre": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "lien": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T17:56:57+00:00",
+   "extrait": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity…",
+   "tags": [
+    "Fuite de données",
+    "Malware"
+   ]
+  },
   {
    "id": "1cc4823f46aa",
    "titre": "Carte de presse - Une fuite expose adresses et pseudos de journalistes",
@@ -3284,65 +3341,6 @@
    "extrait": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519…",
    "tags": [
     "CVE",
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "268ebba5c62e",
-   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
-   "source": "CERT-FR",
-   "date": "2026-12-11T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données…",
-   "tags": [
-    "Faille",
-    "Linux"
-   ]
-  },
-  {
-   "id": "e22701a3a6e2",
-   "titre": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
-   "source": "CERT-FR",
-   "date": "2026-12-11T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de…",
-   "tags": [
-    "Faille",
-    "Linux"
-   ]
-  },
-  {
-   "id": "abfbd315410f",
-   "titre": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
-   "source": "CERT-FR",
-   "date": "2026-12-11T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "f99fb39c3a21",
-   "titre": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
-   "source": "CERT-FR",
-   "date": "2026-12-11T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "a8c2a2461c3b",
-   "titre": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
-   "source": "CERT-FR",
-   "date": "2026-12-11T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et…",
-   "tags": [
     "Faille",
     "Windows"
    ]
