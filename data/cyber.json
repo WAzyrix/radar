@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-21T15:05:46+00:00",
+ "maj": "2026-12-21T16:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,63 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "1467247adfd3",
+   "titre": "LastPass warns of new phishing attacks targeting master passwords",
+   "lien": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T16:01:21+00:00",
+   "extrait": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+   "tags": [
+    "Malware"
+   ]
+  },
+  {
+   "id": "9f263e5cd38d",
+   "titre": "Carte de presse : une fuite menace les journalistes",
+   "lien": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
+   "source": "Zataz",
+   "date": "2026-12-21T15:45:30+00:00",
+   "extrait": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français. Cet article Carte de presse : une fuite menace les journalistes est apparu en premier…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "cee293d629be",
+   "titre": "Coinbase data breach exposes customer KYC verification information",
+   "lien": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T15:26:55+00:00",
+   "extrait": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer)…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "2bfa370fefb6",
+   "titre": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "lien": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T15:10:41+00:00",
+   "extrait": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff…",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "Malware",
+    "IA",
+    "Windows"
+   ]
+  },
+  {
+   "id": "d98fb7b16961",
+   "titre": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "lien": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T15:01:11+00:00",
+   "extrait": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat…",
+   "tags": []
+  },
   {
    "id": "1475d06312bc",
    "titre": "KORBEN DNS - Plus d'intermédiaire, résolvez vos DNS vous-même",
@@ -130,6 +187,18 @@
    "extrait": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without…",
    "tags": [
     "Faille"
+   ]
+  },
+  {
+   "id": "4761b7df2219",
+   "titre": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+   "source": "CERT-FR",
+   "date": "2026-12-21T00:00:00+00:00",
+   "extrait": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de…",
+   "tags": [
+    "IA",
+    "Outil"
    ]
   },
   {
@@ -882,7 +951,7 @@
   },
   {
    "id": "3b2fcd3998bd",
-   "titre": "Booking.com - Les data des pièces d'identité vérifiées ont fuité",
+   "titre": "Booking.com - Les data des pièces d'identité collectées et vérifiées par son prestataire ont fuité",
    "lien": "https://korben.info/booking-com-fuite-prestataire-verification-identite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "source": "Korben",
    "date": "2026-12-17T22:52:20+00:00",
@@ -3274,75 +3343,6 @@
    "source": "CERT-FR",
    "date": "2026-12-11T00:00:00+00:00",
    "extrait": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "e42f34ae5b75",
-   "titre": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
-   "source": "CERT-FR",
-   "date": "2026-12-11T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "b12179fde21e",
-   "titre": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
-   "source": "CERT-FR",
-   "date": "2026-12-11T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une…",
-   "tags": [
-    "Faille",
-    "Linux"
-   ]
-  },
-  {
-   "id": "58cc8c6abc28",
-   "titre": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
-   "source": "CERT-FR",
-   "date": "2026-12-11T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des…",
-   "tags": [
-    "Faille",
-    "Linux"
-   ]
-  },
-  {
-   "id": "ad0d023fbf2a",
-   "titre": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
-   "source": "CERT-FR",
-   "date": "2026-12-11T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la…",
-   "tags": [
-    "Faille",
-    "Linux"
-   ]
-  },
-  {
-   "id": "73b59e77afee",
-   "titre": "Vulnérabilité dans Traefik (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
-   "source": "CERT-FR",
-   "date": "2026-12-11T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "f11c63cca832",
-   "titre": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
-   "source": "CERT-FR",
-   "date": "2026-12-11T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
    "tags": [
     "Faille"
    ]
