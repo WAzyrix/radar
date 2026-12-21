@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-21T11:05:41+00:00",
+ "maj": "2026-12-21T12:05:45+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,40 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "3be4202b51c6",
+   "titre": "European railway operator Eurostar discloses data breach",
+   "lien": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T11:38:02+00:00",
+   "extrait": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "993e626fc65e",
+   "titre": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "lien": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T11:30:25+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the…",
+   "tags": [
+    "Malware",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "5d21b2cf1a70",
+   "titre": "Your Post-Quantum Migration Needs Five Deadlines",
+   "lien": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T11:30:00+00:00",
+   "extrait": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "0f446e01b3ea",
    "titre": "Saarbar - Le chien de garde de vos dépendances, chez vous",
@@ -3310,41 +3344,6 @@
    "extrait": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and…",
    "tags": [
     "Malware"
-   ]
-  },
-  {
-   "id": "df5ee73f28a9",
-   "titre": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T20:18:19+00:00",
-   "extrait": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-   "tags": [
-    "Faille",
-    "Windows"
-   ]
-  },
-  {
-   "id": "a5106e5cf597",
-   "titre": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-   "lien": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10T19:39:59+00:00",
-   "extrait": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "e05dc292a20c",
-   "titre": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-   "lien": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-   "source": "The Hacker News",
-   "date": "2026-12-10T18:44:25+00:00",
-   "extrait": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6)…",
-   "tags": [
-    "CVE",
-    "Faille"
    ]
   }
  ]
