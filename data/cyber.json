@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-21T03:05:44+00:00",
+ "maj": "2026-12-21T04:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "922b219737d5",
+   "titre": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "lien": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T03:53:54+00:00",
+   "extrait": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without…",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "9d82cb2e6ba9",
    "titre": "Qu'est-ce que je fais en ce moment ?",
@@ -3343,18 +3354,6 @@
     "IA",
     "Outil",
     "Linux"
-   ]
-  },
-  {
-   "id": "5788999d8be2",
-   "titre": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-   "lien": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-   "source": "The Hacker News",
-   "date": "2026-12-10T17:43:18+00:00",
-   "extrait": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and…",
-   "tags": [
-    "Faille",
-    "IA"
    ]
   }
  ]
