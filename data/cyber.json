@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-22T21:05:43+00:00",
+ "maj": "2026-12-22T22:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "084bd074643d",
+   "titre": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T21:25:12+00:00",
+   "extrait": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several…",
+   "tags": [
+    "Fuite de données",
+    "Windows"
+   ]
+  },
   {
    "id": "2011bb0ebc6d",
    "titre": "German police investigate teen behind AI-built Prime Market drug platform",
@@ -3332,15 +3344,6 @@
    "source": "BleepingComputer",
    "date": "2026-12-11T19:28:28+00:00",
    "extrait": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other…",
-   "tags": []
-  },
-  {
-   "id": "3e6a960f865f",
-   "titre": "Czech government shuts down IT systems to contain cyberattack",
-   "lien": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T18:20:25+00:00",
-   "extrait": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
    "tags": []
   }
  ]
