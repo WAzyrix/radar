@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-22T00:05:42+00:00",
+ "maj": "2026-12-22T01:01:51+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -21,10 +21,35 @@
   "Windows",
   "Mobile"
  ],
- "erreurs": [
-  "Zataz"
- ],
+ "erreurs": [],
  "articles": [
+  {
+   "id": "27cfa41c6696",
+   "titre": "Telegram : 7,6 millions de données sur les cadeaux échangés",
+   "lien": "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
+   "source": "Zataz",
+   "date": "2026-12-22T00:07:00+00:00",
+   "extrait": "Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs. Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est apparu en…",
+   "tags": []
+  },
+  {
+   "id": "16ceab983bda",
+   "titre": "ShinyHunters : les révélations de la justice néerlandaise",
+   "lien": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
+   "source": "Zataz",
+   "date": "2026-12-21T23:38:19+00:00",
+   "extrait": "ShinyHunters : un \"chef\" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir. Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier…",
+   "tags": []
+  },
+  {
+   "id": "facfadd3d190",
+   "titre": "Cyberattaque : les données d’AlphaTango dérobées",
+   "lien": "https://www.zataz.com/alphatango/",
+   "source": "Zataz",
+   "date": "2026-12-21T23:11:33+00:00",
+   "extrait": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur…",
+   "tags": []
+  },
   {
    "id": "3b27e6fce4fe",
    "titre": "Yazio data breach exposes personal data of 26.5 million users",
@@ -3308,40 +3333,6 @@
    "date": "2026-12-11T08:00:00+00:00",
    "extrait": "HC, une app Mac gratuite sous licence MIT, rouvre les piles HyperCard de 1987 à 1998, et une bonne partie repartent sans retoucher leurs scripts HyperTalk. Les XCMD doivent avoir été refaits et les…",
    "tags": []
-  },
-  {
-   "id": "5b27becd0999",
-   "titre": "Earth 64 - Votre quartier en niveau Mario 64, gore compris",
-   "lien": "https://korben.info/earth-64-lieux-reels-mario-64.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-11T07:39:53+00:00",
-   "extrait": "Earth 64 transforme un coin de carte en niveau Super Mario 64 jouable. Mais depuis le 9 décembre, armes, passants tuables et un temple sur l'île d'Epstein s'invitent.",
-   "tags": []
-  },
-  {
-   "id": "b8d2019336fb",
-   "titre": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-   "lien": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T07:19:57+00:00",
-   "extrait": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a…",
-   "tags": [
-    "Fuite de données",
-    "Malware",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "a51ebae2e51f",
-   "titre": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-   "lien": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T07:06:30+00:00",
-   "extrait": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to…",
-   "tags": [
-    "Faille",
-    "IA"
-   ]
   }
  ]
 }
