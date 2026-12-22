@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-22T03:05:42+00:00",
+ "maj": "2026-12-22T04:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,42 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "faf1780da4d8",
+   "titre": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "lien": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T02:39:40+00:00",
+   "extrait": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "abccb1d5f0ad",
+   "titre": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "lien": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T02:28:11+00:00",
+   "extrait": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants…",
+   "tags": [
+    "IA",
+    "Windows"
+   ]
+  },
+  {
+   "id": "42169fa881ff",
+   "titre": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "lien": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T02:26:28+00:00",
+   "extrait": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "27cfa41c6696",
    "titre": "Telegram : 7,6 millions de données sur les cadeaux échangés",
@@ -3304,35 +3340,6 @@
    "tags": [
     "Windows"
    ]
-  },
-  {
-   "id": "a10399d12c89",
-   "titre": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-   "lien": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T08:13:21+00:00",
-   "extrait": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "752e9223cd59",
-   "titre": "Sankaigo Downhill - La montagne qui vous gagne sans quitter votre canapé",
-   "lien": "https://korben.info/sankaigo-downhill-ski-navigateur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-11T08:11:12+00:00",
-   "extrait": "Sankaigo Downhill fait dévaler 17 vraies pistes dans le navigateur, tracé OpenStreetMap et relief relevé à l'appui. Gratuit, sans compte, avec un mode reconnaissance.",
-   "tags": []
-  },
-  {
-   "id": "9e97dfcbaaf7",
-   "titre": "HC - Vos vieilles piles HyperCard à nouveau fonctionnelles",
-   "lien": "https://korben.info/hc-hypercard-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-11T08:00:00+00:00",
-   "extrait": "HC, une app Mac gratuite sous licence MIT, rouvre les piles HyperCard de 1987 à 1998, et une bonne partie repartent sans retoucher leurs scripts HyperTalk. Les XCMD doivent avoir été refaits et les…",
-   "tags": []
   }
  ]
 }
