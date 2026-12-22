@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-22T16:06:02+00:00",
+ "maj": "2026-12-22T17:05:59+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "b40b89471608",
+   "titre": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "lien": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T16:32:08+00:00",
+   "extrait": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and…",
+   "tags": [
+    "Malware",
+    "IA",
+    "Windows"
+   ]
+  },
   {
    "id": "cd20216b17a8",
    "titre": "USPS confirms cyberattack after 'The Cabal' claims data theft",
@@ -3326,20 +3339,6 @@
    "extrait": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware…",
    "tags": [
     "Ransomware"
-   ]
-  },
-  {
-   "id": "ebb69547bdd2",
-   "titre": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T16:41:37+00:00",
-   "extrait": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données",
-    "Outil"
    ]
   }
  ]
