@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-22T15:05:43+00:00",
+ "maj": "2026-12-22T16:06:02+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,28 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "cd20216b17a8",
+   "titre": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "lien": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T15:36:47+00:00",
+   "extrait": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data…",
+   "tags": []
+  },
+  {
+   "id": "7633dadf49bd",
+   "titre": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "lien": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T14:53:38+00:00",
+   "extrait": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido…",
+   "tags": [
+    "Fuite de données",
+    "Malware",
+    "IA"
+   ]
+  },
   {
    "id": "34a0837d72df",
    "titre": "Archetyp dark web marketplace admin gets nine years in prison",
@@ -188,6 +210,50 @@
    "date": "2026-12-22T00:07:00+00:00",
    "extrait": "Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs. Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est apparu en…",
    "tags": []
+  },
+  {
+   "id": "5dc8da257090",
+   "titre": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+   "source": "CERT-FR",
+   "date": "2026-12-22T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "1ea800cec1cb",
+   "titre": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+   "source": "CERT-FR",
+   "date": "2026-12-22T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "4cc719b5e6af",
+   "titre": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+   "source": "CERT-FR",
+   "date": "2026-12-22T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans PingIdentity PingAM. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "53df8a037f8e",
+   "titre": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+   "source": "CERT-FR",
+   "date": "2026-12-22T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans les produits Vitejs. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
+    "Faille"
+   ]
   },
   {
    "id": "16ceab983bda",
@@ -3274,69 +3340,6 @@
     "Faille",
     "Fuite de données",
     "Outil"
-   ]
-  },
-  {
-   "id": "e7d9fe4217df",
-   "titre": "Printemps et Le Five : des données personnelles en vente, par un pirate informatique ?",
-   "lien": "https://www.zataz.com/printemps-et-le-five-des-donnees-personnelles-en-vente-par-un-pirate-informatique/",
-   "source": "Zataz",
-   "date": "2026-12-11T16:24:22+00:00",
-   "extrait": "Printemps.com et LeFive.fr : un pirate informatique revendique la vente de centaines de milliers de données personnelles en France. Cet article Printemps et Le Five : des données personnelles en…",
-   "tags": []
-  },
-  {
-   "id": "cfc008bb3cca",
-   "titre": "RuView détecte les mouvements par Wi-Fi, sans caméra",
-   "lien": "https://www.zataz.com/ruview-detecte-les-mouvements-par-wi-fi-sans-camera/",
-   "source": "Zataz",
-   "date": "2026-12-11T15:43:34+00:00",
-   "extrait": "RuView détecte des mouvements par Wi-Fi sans caméra. Ce que montrent ses tests et ce que la domotique peut révéler. Cet article RuView détecte les mouvements par Wi-Fi, sans caméra est apparu en…",
-   "tags": []
-  },
-  {
-   "id": "403cfd5d7412",
-   "titre": "Cyberattaques assistées par l’IA : la piste Artex",
-   "lien": "https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/",
-   "source": "Zataz",
-   "date": "2026-12-11T15:18:45+00:00",
-   "extrait": "De DoorDash au Cyber Command, ZATAZ revient sur les cyberattaques assistées par l’IA et vérifie la piste Artex. Cet article Cyberattaques assistées par l’IA : la piste Artex est apparu en premier…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "23ad25e8c432",
-   "titre": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-   "lien": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T15:01:11+00:00",
-   "extrait": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile…",
-   "tags": []
-  },
-  {
-   "id": "8ed90557dfb1",
-   "titre": "Fuites à la DGFiP : six mois pour répondre à la CNIL",
-   "lien": "https://www.zataz.com/fuites-a-la-dgfip-six-mois-pour-repondre-a-la-cnil/",
-   "source": "Zataz",
-   "date": "2026-12-11T14:46:32+00:00",
-   "extrait": "Fuites à la DGFiP : la CNIL impose six mois de mise en conformité. Décryptage des manquements et des priorités. Cet article Fuites à la DGFiP : six mois pour répondre à la CNIL est apparu en premier…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "84420e3b9d5b",
-   "titre": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-   "lien": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T13:37:18+00:00",
-   "extrait": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données",
-    "Windows"
    ]
   }
  ]
