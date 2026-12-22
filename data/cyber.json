@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-22T18:05:43+00:00",
+ "maj": "2026-12-22T19:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,41 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "2011bb0ebc6d",
+   "titre": "German police investigate teen behind AI-built Prime Market drug platform",
+   "lien": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T18:50:58+00:00",
+   "extrait": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "b0131a4859cc",
+   "titre": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "lien": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T17:42:41+00:00",
+   "extrait": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store…",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "4e3d83064b28",
+   "titre": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "lien": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T17:31:20+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts…",
+   "tags": [
+    "Malware",
+    "Windows"
+   ]
+  },
   {
    "id": "b40b89471608",
    "titre": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
@@ -3307,39 +3342,6 @@
    "date": "2026-12-11T18:20:25+00:00",
    "extrait": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
    "tags": []
-  },
-  {
-   "id": "77674185e21a",
-   "titre": "Unpatched critical orjson Python library flaws allow code execution",
-   "lien": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T17:48:35+00:00",
-   "extrait": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "8102d41cb9df",
-   "titre": "FL Studio tells users 'please update' to fix code execution flaw",
-   "lien": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T17:30:58+00:00",
-   "extrait": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "3dc86ab79ec4",
-   "titre": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-   "lien": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T17:09:20+00:00",
-   "extrait": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware…",
-   "tags": [
-    "Ransomware"
-   ]
   }
  ]
 }
