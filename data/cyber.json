@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-22T07:05:48+00:00",
+ "maj": "2026-12-22T08:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "bc872b7ed567",
+   "titre": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "lien": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T07:33:08+00:00",
+   "extrait": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "faf1780da4d8",
    "titre": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -291,7 +302,7 @@
   },
   {
    "id": "e28c0645ad00",
-   "titre": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "titre": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
    "lien": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
    "source": "The Hacker News",
    "date": "2026-12-21T12:29:54+00:00",
@@ -3329,17 +3340,6 @@
    "date": "2026-12-11T08:51:22+00:00",
    "extrait": "Manni L. Perez a remporté le prix de la meilleure performance pour Lucia. Derrière, des acteurs tenus par NDA, noms de code et combinaisons à velcro.",
    "tags": []
-  },
-  {
-   "id": "432a74b117e6",
-   "titre": "Microsoft confirms Windows Hello issues after December updates",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T08:23:15+00:00",
-   "extrait": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-   "tags": [
-    "Windows"
-   ]
   }
  ]
 }
