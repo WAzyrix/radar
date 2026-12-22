@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-22T12:05:45+00:00",
+ "maj": "2026-12-22T13:05:48+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,38 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "34a0837d72df",
+   "titre": "Archetyp dark web marketplace admin gets nine years in prison",
+   "lien": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T12:17:34+00:00",
+   "extrait": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+   "tags": []
+  },
+  {
+   "id": "8823f98bd34d",
+   "titre": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "lien": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T12:01:04+00:00",
+   "extrait": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "1d74cd32766a",
+   "titre": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "lien": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T12:00:00+00:00",
+   "extrait": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language…",
+   "tags": [
+    "Faille",
+    "IA"
+   ]
+  },
   {
    "id": "5c9dde347603",
    "titre": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
@@ -81,7 +113,7 @@
   },
   {
    "id": "d036d4c5678e",
-   "titre": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "titre": "US charges ShinyHunters members with operating BreachForums hacker forum",
    "lien": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
    "source": "BleepingComputer",
    "date": "2026-12-22T09:01:11+00:00",
@@ -3305,38 +3337,6 @@
     "Faille",
     "Fuite de données",
     "Windows"
-   ]
-  },
-  {
-   "id": "8fba3a2e44bd",
-   "titre": "Vshell, des serveurs pirates exposent leurs cibles",
-   "lien": "https://www.zataz.com/vshell-des-serveurs-pirates-exposent-leurs-cibles/",
-   "source": "Zataz",
-   "date": "2026-12-11T12:50:36+00:00",
-   "extrait": "Des consoles Vshell révèlent des cibles en Afrique, en Asie et en Amérique latine. Cet article Vshell, des serveurs pirates exposent leurs cibles est apparu en premier sur ZATAZ.COM .",
-   "tags": []
-  },
-  {
-   "id": "890cda0046bc",
-   "titre": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-   "lien": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T12:40:00+00:00",
-   "extrait": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "1a680db5bbb6",
-   "titre": "Piratage de GitHub - On connaît enfin les détails",
-   "lien": "https://korben.info/github-incident-mai-depots-internes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-11T12:14:02+00:00",
-   "extrait": "GitHub boucle l'enquête sur l'intrusion de mai : environ 4 300 dépôts internes copiés, des infos clients dedans, et une chaîne de tokens volés partie de TanStack.",
-   "tags": [
-    "Fuite de données",
-    "Outil"
    ]
   }
  ]
