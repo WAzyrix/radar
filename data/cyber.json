@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-22T22:05:42+00:00",
+ "maj": "2026-12-22T23:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "51f151ad4a65",
+   "titre": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "lien": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22T22:32:06+00:00",
+   "extrait": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "084bd074643d",
    "titre": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -3336,15 +3347,6 @@
    "tags": [
     "Fuite de données"
    ]
-  },
-  {
-   "id": "30ed5b6cb3a6",
-   "titre": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-   "lien": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T19:28:28+00:00",
-   "extrait": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other…",
-   "tags": []
   }
  ]
 }
