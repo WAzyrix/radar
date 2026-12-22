@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-22T09:05:56+00:00",
+ "maj": "2026-12-22T10:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,39 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "9759cb1e849f",
+   "titre": "Le lecteur AVI de Windows NT 4.0 cachait un secret",
+   "lien": "https://korben.info/easter-egg-windows-nt4-pilote-avi.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-22T09:49:11+00:00",
+   "extrait": "Un écran de crédits dort dans le pilote AVI de Windows NT 4.0. L'auteur du signalement publie le déclencheur et la ressource à décoder, que nous n'avons pas testés.",
+   "tags": [
+    "Windows"
+   ]
+  },
+  {
+   "id": "9897315e911c",
+   "titre": "GPT-6.2 Cyber retrouve les failles corrigées",
+   "lien": "https://korben.info/openai-gpt-6-2-cyber-binaires.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-22T09:30:55+00:00",
+   "extrait": "Sur le test Binary ExploitBench, GPT-6.2 Cyber compare deux versions compilées d'un logiciel, avant et après correctif, puis exploite la faille dans 93,3 % des tentatives, selon OpenAI. Il est…",
+   "tags": [
+    "Faille",
+    "IA",
+    "Outil"
+   ]
+  },
+  {
+   "id": "4a123f8b0cb6",
+   "titre": "Une balade virtuelle dans les vieux bureaux d'Apple",
+   "lien": "https://korben.info/apple-premiers-bureaux-3d.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-22T09:11:36+00:00",
+   "extrait": "Visitez en 3D les locaux d'Apple de 1977 et 1978, gratuitement et sans rien installer. À faire en premier : le trajet du bureau de Jobs à celui de Woz.",
+   "tags": []
+  },
+  {
    "id": "d036d4c5678e",
    "titre": "US charges ShinyHunters members of operating BreachForums hacker forum",
    "lien": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
@@ -32,6 +65,17 @@
    "extrait": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
    "tags": [
     "Fuite de données"
+   ]
+  },
+  {
+   "id": "6897a54dd161",
+   "titre": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "lien": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "source": "The Hacker News",
+   "date": "2026-12-22T08:51:20+00:00",
+   "extrait": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in…",
+   "tags": [
+    "Faille"
    ]
   },
   {
@@ -3294,53 +3338,6 @@
    "extrait": "Un chercheur a trouvé 12 clés privées HDCP 2.x dans les firmwares de 303 modèles d'écrans. De quoi enregistrer Netflix ? Pas vraiment, et voici pourquoi.",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "66a252309adc",
-   "titre": "GitHub says hackers breached 4,300 internal repos in May incident",
-   "lien": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T10:58:58+00:00",
-   "extrait": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-   "tags": [
-    "Fuite de données",
-    "Outil"
-   ]
-  },
-  {
-   "id": "6e2d929bf506",
-   "titre": "Luciole - Le LLM ouvert qui cause français",
-   "lien": "https://korben.info/openllm-france-luciole-llm.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-11T10:00:00+00:00",
-   "extrait": "Luciole, la famille de LLM ouverts de LINAGORA et OpenLLM-France, se lance dans Ollama en une commande. Trois tailles entraînées sur Jean Zay, poids, code et données publiés, et un essai sur mon Mac…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "5d221824c4b5",
-   "titre": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T09:34:17+00:00",
-   "extrait": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-   "tags": [
-    "Faille",
-    "IA"
-   ]
-  },
-  {
-   "id": "1108d4cb65c7",
-   "titre": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "lien": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-   "source": "The Hacker News",
-   "date": "2026-12-11T09:19:37+00:00",
-   "extrait": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was…",
-   "tags": [
-    "Faille",
-    "Windows"
    ]
   }
  ]
