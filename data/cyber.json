@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-23T14:24:38+00:00",
+ "maj": "2026-12-23T15:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,51 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "df3144809d9f",
+   "titre": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T15:00:10+00:00",
+   "extrait": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit…",
+   "tags": [
+    "Faille",
+    "IA"
+   ]
+  },
+  {
+   "id": "367030132ef6",
+   "titre": "Une seule appli pour virer toutes vos applis sous Ubuntu / ZorinOS",
+   "lien": "https://korben.info/desinstalleur-linux-ubuntu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-23T14:53:42+00:00",
+   "extrait": "Florian, un lecteur, a développé un désinstalleur en français pour Ubuntu qui réunit APT, Snap, Flatpak, AppImage et Pipx. Attention à ce que chaque mode efface.",
+   "tags": [
+    "Linux"
+   ]
+  },
+  {
+   "id": "d9cb8e47bea5",
+   "titre": "Syncthing - Mettez à jour, vos dossiers pouvaient fuiter",
+   "lien": "https://korben.info/syncthing-faille-isolation-dossiers.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-23T14:46:00+00:00",
+   "extrait": "Un appareil invité sur un seul dossier Syncthing pouvait lire des données des autres. La 2.2.0 corrige ça, mais elle n'arrive pas toute seule partout.",
+   "tags": []
+  },
+  {
+   "id": "a8305dd68270",
+   "titre": "LiteBox - Pourquoi ça ne remplacera pas encore WSL",
+   "lien": "https://korben.info/litebox-microsoft-linux-windows.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-23T14:30:40+00:00",
+   "extrait": "LiteBox, projet open source de Microsoft, lance des programmes Linux sous Windows sans machine virtuelle. Sa version 0.2 n'y gère encore ni fork ni réseau.",
+   "tags": [
+    "Outil",
+    "Linux",
+    "Windows"
+   ]
+  },
   {
    "id": "b818d4dd1419",
    "titre": "Game marketplace itch.io discloses data breach affecting early users",
@@ -3284,50 +3329,6 @@
     "Malware",
     "IA",
     "Outil"
-   ]
-  },
-  {
-   "id": "42c9ac6e168d",
-   "titre": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-   "lien": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T07:48:35+00:00",
-   "extrait": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "460c229d42b0",
-   "titre": "Korben Remote Desktop - Mon bureau à distance passe sur iPhone",
-   "lien": "https://korben.info/korben-remote-desktop-nouveautes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-14T06:47:05+00:00",
-   "extrait": "Présentée en octobre, mon app de prise de contrôle à distance est arrivée gratuitement sur iPhone et iPad le 29 novembre, et sa version Mac encaisse mieux les coupures, la veille et les plantages. À…",
-   "tags": [
-    "Mobile"
-   ]
-  },
-  {
-   "id": "50dc8b349cbc",
-   "titre": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
-   "source": "CERT-FR",
-   "date": "2026-12-14T00:00:00+00:00",
-   "extrait": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "6dfb061eb4fc",
-   "titre": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
-   "source": "CERT-FR",
-   "date": "2026-12-14T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-   "tags": [
-    "Faille"
    ]
   }
  ]
