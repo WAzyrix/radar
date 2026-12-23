@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-23T17:05:43+00:00",
+ "maj": "2026-12-23T18:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "eddce57f8f85",
+   "titre": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "lien": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T17:40:49+00:00",
+   "extrait": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "8c199f247f37",
    "titre": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -3319,20 +3330,6 @@
    "date": "2026-12-14T10:16:37+00:00",
    "extrait": "Portable Markdown range texte, polices et pagination dans un seul fichier qu'on corrige au clavier. Essai sur une facture : les totaux faux sont bloqués, mais le œ coince avec la police par défaut…",
    "tags": []
-  },
-  {
-   "id": "e783a32bf305",
-   "titre": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-   "lien": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T10:03:00+00:00",
-   "extrait": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données",
-    "Windows"
-   ]
   }
  ]
 }
