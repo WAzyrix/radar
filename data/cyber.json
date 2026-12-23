@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-23T18:05:43+00:00",
+ "maj": "2026-12-23T19:05:55+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,29 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "8d1f8756c5c1",
+   "titre": "Un employé de Tailscale bricole un client pour Windows 98",
+   "lien": "https://korben.info/tailscale-windows-98-hack-week.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-23T18:38:38+00:00",
+   "extrait": "TS98 a été montré pendant la Hack Week de Tailscale, sans lien de téléchargement. Mais vous pouvez déjà joindre un vieux PC autrement.",
+   "tags": [
+    "Fuite de données",
+    "Windows"
+   ]
+  },
+  {
+   "id": "c14f20ea4642",
+   "titre": "W3C resets all account passwords after hackers breach its systems",
+   "lien": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T18:33:14+00:00",
+   "extrait": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "eddce57f8f85",
    "titre": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
@@ -3310,26 +3333,6 @@
     "Malware",
     "Windows"
    ]
-  },
-  {
-   "id": "35d88e5af934",
-   "titre": "Deloitte discloses data breach affecting employee payroll info",
-   "lien": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-   "source": "BleepingComputer",
-   "date": "2026-12-14T10:40:07+00:00",
-   "extrait": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "e27a3a8926d3",
-   "titre": "Portable Markdown - Un remplaçant au format PDF qui auto-vérifie son contenu",
-   "lien": "https://korben.info/portable-markdown-pmd.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-14T10:16:37+00:00",
-   "extrait": "Portable Markdown range texte, polices et pagination dans un seul fichier qu'on corrige au clavier. Essai sur une facture : les totaux faux sont bloqués, mais le œ coince avec la police par défaut…",
-   "tags": []
   }
  ]
 }
