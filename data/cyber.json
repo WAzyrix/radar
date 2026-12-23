@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-23T13:05:42+00:00",
+ "maj": "2026-12-23T14:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,26 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "b818d4dd1419",
+   "titre": "Game marketplace itch.io discloses data breach affecting early users",
+   "lien": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T13:54:39+00:00",
+   "extrait": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "43a932ea264e",
+   "titre": "J'ai remplacé mon fidèle Apple Studio Display par cet écran 6K de 31,5 pouces à prix canon",
+   "lien": "https://korben.info/jai-remplace-mon-fidele-apple-studio-display-par-cet-ecran-6k-de-315-pouces-a-prix-canon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-23T12:59:06+00:00",
+   "extrait": "JAPANNEXT propose un écran mat de 31,5 pouces en 6K (6016 x 3384, 60 Hz) à moins de 900 euros, avec environ 219 pixels par pouce. Il offre USB-C avec recharge jusqu'à 90 W, KVM et fixation VESA, et…",
+   "tags": []
+  },
   {
    "id": "09d44830e466",
    "titre": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
@@ -3306,26 +3326,6 @@
    "source": "CERT-FR",
    "date": "2026-12-14T00:00:00+00:00",
    "extrait": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "ee9febba20f1",
-   "titre": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "lien": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-   "source": "BleepingComputer",
-   "date": "2026-12-13T15:26:13+00:00",
-   "extrait": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-   "tags": []
-  },
-  {
-   "id": "34e279963a98",
-   "titre": "Votre routeur MediaTek est-il une passoire Wi-Fi ?",
-   "lien": "https://korben.info/mediatek-mt-wifi-faille-wpa3.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-13T09:31:04+00:00",
-   "extrait": "Un chercheur a ouvert une session WPA3 sans le mot de passe sur un routeur GL.iNet, à cause du pilote Wi-Fi fermé de MediaTek. Les firmwares qu'il a examinés ne corrigent pas cette faille : voici…",
    "tags": [
     "Faille"
    ]
