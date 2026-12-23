@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-22T23:34:37+00:00",
+ "maj": "2026-12-23T00:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -21,6 +21,38 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "f0d6bdc411b3",
+   "titre": "NASA astronauts gear up for unexpected Christmas Eve spacewalk",
+   "lien": "https://www.cbsnews.com/news/christmas-eve-spacewalk-space-station-cooling-system-repair/",
+   "source": "CBS News",
+   "date": "2026-12-22T23:46:36+00:00",
+   "extrait": "A minimum of two spacewalks will be needed to replace a failed ammonia pump and restore the system to normal operation.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "971764b4e0b4",
+   "titre": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "lien": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-22T23:41:27+00:00",
+   "extrait": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "a4e891b90b8d",
+   "titre": "Consumer Confidence Index sees biggest 1-month drop since April 2020",
+   "lien": "https://www.cbsnews.com/video/consumer-confidence-index-sees-biggest-1-month-drop-since-april-2020/",
+   "source": "CBS News",
+   "date": "2026-12-22T23:37:38+00:00",
+   "extrait": "The U.S. Consumer Confidence Index dropped by more than 10 points this month, the largest decline since the start of COVID lockdowns in April 2020. Michael Brown, principal U.S. economist for Visa…",
+   "tags": [],
+   "zone": "usa"
+  },
   {
    "id": "b8f959262a81",
    "titre": "Ukraine en direct : tirs de missiles balistiques russes sur Kiev, frappes meurtrières sur Zaporijjia",
@@ -229,18 +261,6 @@
    "zone": "france"
   },
   {
-   "id": "971764b4e0b4",
-   "titre": "Trump confirms deal to sell historic building near White House to his library foundation",
-   "lien": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-22T21:08:21+00:00",
-   "extrait": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
    "id": "d4277ca61d8c",
    "titre": "SpaceX Starship lands in Texas, completing first full recovery of rocket",
    "lien": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/",
@@ -375,6 +395,19 @@
     "Tech"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "12fdff92b480",
+   "titre": "Flavio Bolsonaro visé par une opération de police contre le blanchiment, au Brésil",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/22/flavio-bolsonaro-vise-par-une-operation-de-police-contre-le-blanchiment-au-bresil_6824565_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-22T20:10:07+00:00",
+   "extrait": "Après sa défaite face à Lula, le 25 octobre, lors de l’élection présidentielle, Flavio Bolsonaro avait fui aux Etats-Unis, où il se trouve toujours.",
+   "tags": [
+    "Politique",
+    "Justice"
+   ],
+   "zone": "france"
   },
   {
    "id": "f3276b2697bf",
@@ -1333,16 +1366,6 @@
    "zone": "france"
   },
   {
-   "id": "d5a9eb1adbf6",
-   "titre": "Odyssey beams back final Mars images after 25-year mission ends",
-   "lien": "https://www.cbsnews.com/news/odyssey-mars-final-images-mission-gale-crater-mount-sharp/",
-   "source": "CBS News",
-   "date": "2026-12-22T15:56:24+00:00",
-   "extrait": "The new images​ show notable geographic features on the Red Planet, including sand dunes and crater-pocked landscapes.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "8dff87505499",
    "titre": "Mort de Diego Maradona : des peines de dix, neuf et huit ans de prison pour les trois principaux accusés de l’équipe soignante",
    "lien": "https://www.lemonde.fr/international/article/2026/12/22/proces-de-la-mort-de-diego-maradona-des-peines-de-dix-neuf-et-huit-ans-de-prison-pour-les-trois-principaux-accuses-de-l-equipe-soignante_6824532_3210.html",
@@ -1351,6 +1374,16 @@
    "extrait": "Le 25 novembre 2020, le footballeur argentin avait été retrouvé sans vie sur son lit dans une résidence louée pour une convalescence après une neurochirurgie bénigne. Les conditions de…",
    "tags": [],
    "zone": "france"
+  },
+  {
+   "id": "d5a9eb1adbf6",
+   "titre": "Odyssey beams back final Mars images after 25-year mission ends",
+   "lien": "https://www.cbsnews.com/news/odyssey-mars-final-images-mission-gale-crater-mount-sharp/",
+   "source": "CBS News",
+   "date": "2026-12-22T15:56:00+00:00",
+   "extrait": "The new images​ show notable geographic features on the Red Planet, including sand dunes and crater-pocked landscapes.",
+   "tags": [],
+   "zone": "usa"
   },
   {
    "id": "010b79d7a462",
@@ -3150,6 +3183,18 @@
    "zone": "france"
   },
   {
+   "id": "34bea5398e37",
+   "titre": "De Kant au code : que font des philosophes dans les entreprises d’IA ?",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/22/de-kant-au-code-que-font-des-philosophes-dans-les-entreprises-d-ia_6824473_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-22T07:00:08+00:00",
+   "extrait": "Le développement des intelligences artificielles génératives suscite une appétence croissante pour les compétences philosophiques, qu’il s’agisse d’utiliser la logique afin d’améliorer les langages…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "77d4a74c4e17",
    "titre": "Le crash industriel de Bolloré dans les bus électriques, « c’est un choc dans l’histoire du groupe »",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/22/le-crash-industriel-de-bollore-dans-les-bus-electriques-c-est-un-choc-dans-l-histoire-du-groupe_6824472_3234.html",
@@ -3400,50 +3445,6 @@
    "tags": [
     "Tech"
    ],
-   "zone": "france"
-  },
-  {
-   "id": "2f3ec0c416db",
-   "titre": "\"Il ne faut pas sous-estimer le risque de vide sécuritaire\" : que va-t-il se passer dans le sud du Liban avec le départ progressif de la Finul ?",
-   "lien": "https://www.franceinfo.fr/monde/proche-orient/guerre/il-ne-faut-pas-sous-estimer-le-risque-de-vide-securitaire-que-va-t-il-se-passer-dans-le-sud-du-liban-avec-le-depart-progressif-de-la-finul_8338634.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-22T04:59:29+00:00",
-   "extrait": "Après le 31 décembre, les Casques bleus doivent entamer leur désengagement du terrain, faisant craindre une intensification du conflit entre Israël et le Hezbollah.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b98764333f10",
-   "titre": "Comment la destruction d'une usine d'explosifs en Serbie met en lumière les vulnérabilités européennes en matière d'armement",
-   "lien": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/comment-la-destruction-d-une-usine-d-explosifs-en-serbie-met-en-lumiere-les-vulnerabilites-europeennes-en-matiere-d-armement_8338406.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-22T04:58:52+00:00",
-   "extrait": "L'usine Prva Iskra, localisée à Baric, avait un rôle crucial dans la fourniture de TNT au reste de l'Europe. Sa destruction risque de poser des problèmes logistiques sur le continent.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "50fa2634e759",
-   "titre": "\"Dune\" en Chine : \"pourquoi flatter un dirigeant qui a peur d'un moine ?\"",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261222-dune-en-chine-pourquoi-flatter-un-dirigeant-qui-a-peur-d-un-moine",
-   "source": "France 24",
-   "date": "2026-12-22T04:53:44+00:00",
-   "extrait": "À la Une de la presse, ce mardi 22 décembre, trois femmes à l’honneur de cette dernière Revue de presse de l’année ; le blocage de l’ONU, dans un contexte de fortes tensions et de grandes…",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "998f07a99ce1",
-   "titre": "Comptines et crèches de Noël sèment la discorde dans des communes dirigées par l’extrême droite",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/22/comptines-et-creches-de-noel-sement-la-discorde-dans-des-communes-dirigees-par-l-extreme-droite_6824371_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-22T04:45:08+00:00",
-   "extrait": "Rivesaltes, La Flèche, Castres, Perpignan, Beaucaire… Ces communes dirigées par des maires Rassemblement National sont secouées par des polémiques parfois violentes autour des fêtes de fin d’année…",
-   "tags": [],
    "zone": "france"
   }
  ]
