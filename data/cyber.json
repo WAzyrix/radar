@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-23T12:05:43+00:00",
+ "maj": "2026-12-23T13:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,62 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "09d44830e466",
+   "titre": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "lien": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T12:56:04+00:00",
+   "extrait": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "56c3806de4bc",
+   "titre": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "lien": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T12:16:48+00:00",
+   "extrait": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an…",
+   "tags": [
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "f8548b41fbc0",
+   "titre": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "lien": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T12:09:21+00:00",
+   "extrait": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "08dce0da6b43",
+   "titre": "Why Helpdesk Verification Has to Work Both Ways",
+   "lien": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T11:43:04+00:00",
+   "extrait": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session…",
+   "tags": []
+  },
+  {
+   "id": "519f96845a14",
+   "titre": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "lien": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T11:41:17+00:00",
+   "extrait": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej…",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "Mobile"
+   ]
+  },
   {
    "id": "f6fb6af5f977",
    "titre": "Figure - 400 robots remplissent des lave-vaisselle jour et nuit",
@@ -3270,64 +3326,6 @@
    "source": "Korben",
    "date": "2026-12-13T09:31:04+00:00",
    "extrait": "Un chercheur a ouvert une session WPA3 sans le mot de passe sur un routeur GL.iNet, à cause du pilote Wi-Fi fermé de MediaTek. Les firmwares qu'il a examinés ne corrigent pas cette faille : voici…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "1df7dbce5b6e",
-   "titre": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
-   "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
-   "source": "Zataz",
-   "date": "2026-12-13T07:32:24+00:00",
-   "extrait": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les…",
-   "tags": [
-    "IA",
-    "Windows"
-   ]
-  },
-  {
-   "id": "6db48df798e3",
-   "titre": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
-   "lien": "https://www.zataz.com/nouvelle-cyber-attaque-au-ministere-des-finances-lia-accelere-les-intrusions/",
-   "source": "Zataz",
-   "date": "2026-12-13T07:32:24+00:00",
-   "extrait": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les…",
-   "tags": [
-    "IA",
-    "Windows"
-   ]
-  },
-  {
-   "id": "56a924eb7a65",
-   "titre": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "lien": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-   "source": "The Hacker News",
-   "date": "2026-12-13T06:14:43+00:00",
-   "extrait": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted…",
-   "tags": [
-    "Fuite de données",
-    "Malware"
-   ]
-  },
-  {
-   "id": "d39a5d4bbfae",
-   "titre": "EVE Online data breach exposes players' real-world identities",
-   "lien": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-   "source": "BleepingComputer",
-   "date": "2026-12-12T17:50:56+00:00",
-   "extrait": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "4242cce86101",
-   "titre": "Faille Ledger - Certains comptes Taproot doivent déménager",
-   "lien": "https://korben.info/ledger-faille-signature-applis-crypto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-12T17:39:22+00:00",
-   "extrait": "Un biais dans les signatures de Ledger peut exposer des clés privées. Compte Taproot ayant envoyé avec l'appli Bitcoin avant la 2.6.0 : mise à jour puis transfert, ou transfert immédiat vers bc1q…",
    "tags": [
     "Faille"
    ]
