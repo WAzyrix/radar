@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-23T07:05:43+00:00",
+ "maj": "2026-12-23T08:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "7bb08b7c2dc0",
+   "titre": "Proxmox - Un simple accès console menait au root sur l'hôte",
+   "lien": "https://korben.info/proxmox-cve-2026-157312-console-root.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-23T07:45:15+00:00",
+   "extrait": "Un compte limité à la console d'un conteneur Proxmox pouvait devenir root sur l'hyperviseur. Le correctif est sorti le 22 décembre : qui est exposé, quelles versions vérifier et pourquoi n'utiliser…",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "51f151ad4a65",
    "titre": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -3335,17 +3346,6 @@
    "tags": [
     "Fuite de données",
     "Malware"
-   ]
-  },
-  {
-   "id": "4de1312a6e4e",
-   "titre": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "lien": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11T20:16:48+00:00",
-   "extrait": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
