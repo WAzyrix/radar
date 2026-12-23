@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-23T20:05:42+00:00",
+ "maj": "2026-12-23T21:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,41 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "213f4ab6d70f",
+   "titre": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "lien": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T20:56:29+00:00",
+   "extrait": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "32a326985973",
+   "titre": "Australian agencies pause online services over holidays to thwart hackers",
+   "lien": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T20:19:22+00:00",
+   "extrait": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "81ab2af2103d",
+   "titre": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "lien": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T19:36:16+00:00",
+   "extrait": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was…",
+   "tags": [
+    "Faille",
+    "IA",
+    "Outil"
+   ]
+  },
   {
    "id": "8d1f8756c5c1",
    "titre": "Un employé de Tailscale bricole un client pour Windows 98",
@@ -3299,38 +3334,6 @@
    "date": "2026-12-14T11:46:23+00:00",
    "extrait": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
    "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "7c671f720882",
-   "titre": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-   "lien": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T11:40:03+00:00",
-   "extrait": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should…",
-   "tags": []
-  },
-  {
-   "id": "110557c2d8b9",
-   "titre": "Des jeux vidéo pour ralentir les cyberattaques par agent IA",
-   "lien": "https://www.zataz.com/agent-ia-jeu-video/",
-   "source": "Zataz",
-   "date": "2026-12-14T11:14:17+00:00",
-   "extrait": "Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "e79eb756a4d3",
-   "titre": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-   "lien": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T10:59:08+00:00",
-   "extrait": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The…",
-   "tags": [
-    "Malware",
     "Windows"
    ]
   }
