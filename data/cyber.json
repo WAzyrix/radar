@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-23T15:05:43+00:00",
+ "maj": "2026-12-23T16:05:45+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,40 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "def381b68415",
+   "titre": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "lien": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T15:43:25+00:00",
+   "extrait": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\"…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "f53af1ab990d",
+   "titre": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "lien": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T15:29:06+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming…",
+   "tags": [
+    "Malware",
+    "IA",
+    "Outil",
+    "Windows"
+   ]
+  },
+  {
+   "id": "2a2c649d7567",
+   "titre": "Apollo Ambient - Houston vous tient compagnie au boulot",
+   "lien": "https://korben.info/apollo-ambient.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-23T15:05:14+00:00",
+   "extrait": "Un fond sonore gratuit dans le navigateur, qui mêle musique générée en direct et vraies voix du centre de contrôle d'Apollo 11. Et les voix se coupent.",
+   "tags": []
+  },
   {
    "id": "df3144809d9f",
    "titre": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -271,6 +305,28 @@
    "source": "Korben",
    "date": "2026-12-23T07:45:15+00:00",
    "extrait": "Un compte limité à la console d'un conteneur Proxmox pouvait devenir root sur l'hyperviseur. Le correctif est sorti le 22 décembre : qui est exposé, quelles versions vérifier et pourquoi n'utiliser…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "e9daf9d68979",
+   "titre": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+   "source": "CERT-FR",
+   "date": "2026-12-23T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Evidian Web Access Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "09c7712296d2",
+   "titre": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+   "source": "CERT-FR",
+   "date": "2026-12-23T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans MongoDB Ops Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
    "tags": [
     "Faille"
    ]
@@ -3272,64 +3328,6 @@
    "date": "2026-12-14T09:28:23+00:00",
    "extrait": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1…",
    "tags": []
-  },
-  {
-   "id": "615867aa5807",
-   "titre": "Piratage de l’OM et du RN : le pirate était déjà en prison !",
-   "lien": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
-   "source": "Zataz",
-   "date": "2026-12-14T09:27:11+00:00",
-   "extrait": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées. Cet article Piratage de l’OM et du RN : le pirate était déjà en prison ! est apparu en…",
-   "tags": [
-    "Fuite de données",
-    "IA"
-   ]
-  },
-  {
-   "id": "2f1bb8801339",
-   "titre": "AI Hulud - Le ver qui attend votre prochain git pull",
-   "lien": "https://korben.info/ai-hulud-ver-agents-ia-depots.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-14T09:19:44+00:00",
-   "extrait": "AI Hulud glisse des fichiers d'agents dans des dépôts déjà utilisés. Essai sur Claude Code : un hook arrivé après coup part sans question.",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "641291873c57",
-   "titre": "France / Algérie : un pirate revendique des vols de données",
-   "lien": "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/",
-   "source": "Zataz",
-   "date": "2026-12-14T08:47:54+00:00",
-   "extrait": "Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud. Cet article France / Algérie : un pirate revendique des vols de données…",
-   "tags": []
-  },
-  {
-   "id": "17c50380101b",
-   "titre": "Microsoft releases emergency fix for Windows Bluetooth issues",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-   "source": "BleepingComputer",
-   "date": "2026-12-14T08:44:29+00:00",
-   "extrait": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "3e56e12bb5cf",
-   "titre": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-   "lien": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T07:57:25+00:00",
-   "extrait": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Malware",
-    "IA",
-    "Outil"
-   ]
   }
  ]
 }
