@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-23T16:05:45+00:00",
+ "maj": "2026-12-23T17:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,29 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "8c199f247f37",
+   "titre": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "lien": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T16:50:51+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a…",
+   "tags": [
+    "Malware"
+   ]
+  },
+  {
+   "id": "280c9be8135b",
+   "titre": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "lien": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T16:09:00+00:00",
+   "extrait": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
   {
    "id": "def381b68415",
    "titre": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
@@ -3310,24 +3333,6 @@
     "Fuite de données",
     "Windows"
    ]
-  },
-  {
-   "id": "07540ddddd79",
-   "titre": "macOS tourne maintenant sur Raspberry Pi 5... d'après son auteur",
-   "lien": "https://korben.info/macos-raspberry-pi-5-malum.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-14T09:50:37+00:00",
-   "extrait": "Project Malum affirme faire démarrer macOS 27.2.1 sur un Raspberry Pi 5. Les preuves publiées sont celles de l'auteur, aucun guide d'installation n'est encore publié et la licence d'Apple réserve…",
-   "tags": []
-  },
-  {
-   "id": "fc1e3e0a311a",
-   "titre": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-   "lien": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T09:28:23+00:00",
-   "extrait": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1…",
-   "tags": []
   }
  ]
 }
