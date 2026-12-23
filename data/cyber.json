@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-23T10:05:43+00:00",
+ "maj": "2026-12-23T11:05:54+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,76 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "6a2f2ad436db",
+   "titre": "Financial services giant Voya discloses data breach affecting advisors",
+   "lien": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T10:40:05+00:00",
+   "extrait": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "855312a7335b",
+   "titre": "La petite feuille à coller sur le frigo de vos parents à Noël",
+   "lien": "https://korben.info/feuille-frigo-noel-arnaques-numeros-a-imprimer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-23T10:30:21+00:00",
+   "extrait": "Une feuille A4 gratuite à imprimer pour vos parents : le premier geste en cas d'arnaque, de virus ou de panne, et les vrais numéros à appeler.",
+   "tags": [
+    "Malware"
+   ]
+  },
+  {
+   "id": "f75cb417d406",
+   "titre": "ShieldBattery - Enfin un StarCraft en ligne sans lag",
+   "lien": "https://korben.info/shieldbattery-starcraft.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-23T10:08:05+00:00",
+   "extrait": "Des fans ont ajouté à StarCraft le rollback des jeux de baston pour réduire le délai en ligne. C'est gratuit, et la version offerte du jeu suffit.",
+   "tags": []
+  },
+  {
+   "id": "a6a7ee3ff325",
+   "titre": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "lien": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T10:00:46+00:00",
+   "extrait": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the…",
+   "tags": []
+  },
+  {
+   "id": "e9d4b43fe533",
+   "titre": "UTM 5 - Cassez vos VM sur Mac, puis revenez en arrière",
+   "lien": "https://korben.info/utm-5-snapshots-vm-jetables.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-23T09:53:16+00:00",
+   "extrait": "UTM 5 permet de revenir en arrière dans vos VM sur Mac. Avec le moteur d'Apple, snapshots et mode jetable exigent macOS 27, et le premier snapshot vous engage.",
+   "tags": []
+  },
+  {
+   "id": "b86f155adb81",
+   "titre": "NVIDIA App - Quand une simple capture d'écran matraque votre SSD",
+   "lien": "https://korben.info/nvidia-app-capture-reindexation.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-23T09:34:46+00:00",
+   "extrait": "Après une capture, l'overlay de NVIDIA App peut réindexer toute votre galerie au lancement suivant. Voici comment vérifier et limiter la casse.",
+   "tags": []
+  },
+  {
+   "id": "d4b7e7c996af",
+   "titre": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T09:34:17+00:00",
+   "extrait": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+   "tags": [
+    "Faille",
+    "IA"
+   ]
+  },
   {
    "id": "672677e58c7c",
    "titre": "USTM-1 - Le chatbot grognon qui tient dans une Casio",
@@ -3261,86 +3331,6 @@
    "date": "2026-12-12T17:13:57+00:00",
    "extrait": "Ce remake gratuit de SimCity 2000, tiré d'OpenSC2K, livre ses propres graphismes et sons. Votre vieille copie du jeu devient facultative.",
    "tags": []
-  },
-  {
-   "id": "ee8d883b4bf6",
-   "titre": "Agents de code IA : imposez une validation humaine avant chaque mise en production",
-   "lien": "https://www.zataz.com/agents-de-code-ia-imposez-une-validation-humaine-avant-chaque-mise-en-production/",
-   "source": "Zataz",
-   "date": "2026-12-12T15:51:34+00:00",
-   "extrait": "Les agents de code comme Claude Code, Codex ou OpenCode produisent désormais de vraies modifications. La difficulté n’est plus d’écrire le code. Elle consiste à répondre à quatre questions : qui a…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "eb2a7f886e20",
-   "titre": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-   "source": "BleepingComputer",
-   "date": "2026-12-12T15:16:54+00:00",
-   "extrait": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "45b7d51f5c3c",
-   "titre": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-   "lien": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-   "source": "BleepingComputer",
-   "date": "2026-12-12T14:10:19+00:00",
-   "extrait": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "eb9f99f2e292",
-   "titre": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-   "lien": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-   "source": "The Hacker News",
-   "date": "2026-12-12T11:48:35+00:00",
-   "extrait": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "9fa454409913",
-   "titre": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-   "lien": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-   "source": "The Hacker News",
-   "date": "2026-12-12T10:53:27+00:00",
-   "extrait": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "a998381d83f7",
-   "titre": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-   "lien": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-   "source": "The Hacker News",
-   "date": "2026-12-12T10:10:06+00:00",
-   "extrait": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "IA",
-    "Windows"
-   ]
-  },
-  {
-   "id": "ce76145040e8",
-   "titre": "Agence de communication piratée, journalistes ciblés",
-   "lien": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
-   "source": "Zataz",
-   "date": "2026-12-12T09:50:51+00:00",
-   "extrait": "Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes. Cet article Agence de communication piratée, journalistes ciblés est…",
-   "tags": [
-    "Malware"
-   ]
   }
  ]
 }
