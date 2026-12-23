@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-23T08:05:43+00:00",
+ "maj": "2026-12-23T09:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,38 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "3645aa37409d",
+   "titre": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "lien": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23T08:30:49+00:00",
+   "extrait": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "e5428efaa32f",
+   "titre": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "lien": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T08:21:46+00:00",
+   "extrait": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the…",
+   "tags": []
+  },
+  {
+   "id": "d99de7097230",
+   "titre": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "lien": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "source": "The Hacker News",
+   "date": "2026-12-23T08:06:55+00:00",
+   "extrait": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with…",
+   "tags": [
+    "Fuite de données",
+    "Windows"
+   ]
+  },
   {
    "id": "7bb08b7c2dc0",
    "titre": "Proxmox - Un simple accès console menait au root sur l'hôte",
@@ -3311,41 +3343,6 @@
    "tags": [
     "Malware",
     "Windows"
-   ]
-  },
-  {
-   "id": "b6aaa63d7df5",
-   "titre": "Neuromancer - Le roman culte des hackers enfin adapté en série",
-   "lien": "https://korben.info/neuromancer-serie-apple-tv.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-12T09:30:24+00:00",
-   "extrait": "Nouveau teaser pour Neuromancer, l'adaptation en série du roman culte de William Gibson : dix épisodes sur Apple TV à partir du 22 janvier 2027.",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "5c019d69b87b",
-   "titre": "Olo - Le bureau BeOS revient sous Linux, en Rust",
-   "lien": "https://korben.info/olo-bureau-linux-beos-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-12T08:31:50+00:00",
-   "extrait": "Olo reprend les onglets jaunes, la Deskbar et le Tracker de BeOS dans un bureau Wayland en Rust pour Fedora, avec des outils pour piloter vos agents de code.",
-   "tags": [
-    "Outil",
-    "Linux"
-   ]
-  },
-  {
-   "id": "0e204c372323",
-   "titre": "Fuite Ryanair - Méfiez-vous des faux mails de réservation",
-   "lien": "https://korben.info/ryanair-fuite-donnees-apexx.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-12T08:12:42+00:00",
-   "extrait": "Environ 500 000 passagers Ryanair ont vu fuiter nom, coordonnées et référence de réservation chez APEXX, son prestataire de paiement. Ce que Ryanair a bloqué et comment éviter le phishing qui va…",
-   "tags": [
-    "Fuite de données",
-    "Malware"
    ]
   }
  ]
