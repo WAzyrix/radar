@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-24T22:05:44+00:00",
+ "maj": "2026-12-24T23:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -21,6 +21,77 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "b10bc71a1588",
+   "titre": "Trump says he will sign export controls bill into law",
+   "lien": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+   "source": "CBS News",
+   "date": "2026-12-24T23:03:00+00:00",
+   "extrait": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully,\" and then \"I'll sign it.\"",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "5ca1dddab68e",
+   "titre": "NORAD tracks Santa on his trip around the globe",
+   "lien": "https://www.cbsnews.com/news/santa-tracker-2026/",
+   "source": "CBS News",
+   "date": "2026-12-24T23:00:40+00:00",
+   "extrait": "In a Christmas Eve tradition, NORAD's map is tracking Santa's journey from the North Pole to deliver gifts to children around the world.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "e77ea4d595e6",
+   "titre": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
+   "lien": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
+   "source": "CBS News",
+   "date": "2026-12-24T22:59:00+00:00",
+   "extrait": "Ernesto Soberón Guzmán, Cuba's ambassador to the U.N., says his country is ready to face a military operation, but is focused on dialogue.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "a0741be7b35f",
+   "titre": "Where's Santa? Trump answers kids' calls to Norad tracker",
+   "lien": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-24T22:55:49+00:00",
+   "extrait": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "4bb1c300b5e9",
+   "titre": "Watch: Trump talks to kids about Santa, takes questions from reporters on Cuba, Nvidia and more",
+   "lien": "https://www.cbsnews.com/video/watch-trump-talks-to-kids-about-santa-takes-questions-from-reporters-on-nvidia-ukraine-and-more/",
+   "source": "CBS News",
+   "date": "2026-12-24T22:41:00+00:00",
+   "extrait": "President Trump and first lady Melania Trump participated in Norad Santa calls with children to mark Christmas Eve. Following the calls, the president took questions from reporters on a number of…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "fdbd0227af45",
+   "titre": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté",
+   "lien": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-24T22:36:26+00:00",
+   "extrait": "La Russie ne pourra pas « voler » Noël aux Ukrainiens, a affirmé Volodymyr Zelensky qui a fait état d’une situation globalement « calme » à l’occasion de la trêve de Noël entre Moscou et Kiev, tout…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
   {
    "id": "aece8122b963",
    "titre": "Diesel prices dip below $5 for the first time since July",
@@ -82,6 +153,19 @@
    "extrait": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
    "tags": [],
    "zone": "usa"
+  },
+  {
+   "id": "8691af84f9c3",
+   "titre": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
+   "source": "France 24",
+   "date": "2026-12-24T21:25:59+00:00",
+   "extrait": "Au Sénégal, les déclarations d'Ousmane Sonko sont dans le viseur de l'Office nationale de lutte contre la corruption. Ce mardi lors d'une conférence de presse, le Président de l'Assemblée nationale…",
+   "tags": [
+    "Politique",
+    "Justice"
+   ],
+   "zone": "monde"
   },
   {
    "id": "853ba80b35da",
@@ -159,16 +243,6 @@
    "tags": [
     "Conflits"
    ],
-   "zone": "usa"
-  },
-  {
-   "id": "5ca1dddab68e",
-   "titre": "NORAD tracks Santa on his trip around the globe",
-   "lien": "https://www.cbsnews.com/news/santa-tracker-2026/",
-   "source": "CBS News",
-   "date": "2026-12-24T20:31:25+00:00",
-   "extrait": "In a Christmas Eve tradition, NORAD's map is tracking Santa's journey from the North Pole to deliver gifts to children around the world.",
-   "tags": [],
    "zone": "usa"
   },
   {
@@ -388,6 +462,18 @@
    "zone": "france"
   },
   {
+   "id": "0906188ab5b1",
+   "titre": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "lien": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-24T19:16:27+00:00",
+   "extrait": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "414639436ae4",
    "titre": "Des célébrations de Noël plus festives à Bethléem",
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-des-c%C3%A9l%C3%A9brations-de-no%C3%ABl-plus-festives-%C3%A0-bethl%C3%A9em",
@@ -477,18 +563,6 @@
    "zone": "france"
   },
   {
-   "id": "b10bc71a1588",
-   "titre": "Trump says he will sign export controls bill into law",
-   "lien": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
-   "source": "CBS News",
-   "date": "2026-12-24T18:32:41+00:00",
-   "extrait": "President Trump told NBC News that he would sign the export controls bill into law \"soon, as it gets sent to me.\"",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "d3702ec6f38a",
    "titre": "Officer who used Taser on 70-year-old woman wasn't fully certified",
    "lien": "https://www.cbsnews.com/news/oklahoma-officer-taser-woman-not-certified/",
@@ -536,18 +610,6 @@
     "Climat"
    ],
    "zone": "france"
-  },
-  {
-   "id": "a0741be7b35f",
-   "titre": "Where's Santa? Follow his sleigh with US military's annual tracker",
-   "lien": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-24T18:08:52+00:00",
-   "extrait": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
   },
   {
    "id": "b31bc0a5f179",
@@ -3345,62 +3407,6 @@
     "Économie"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "30661f388afd",
-   "titre": "Trump says U.S., China agreed to 6-month extension of trade truce",
-   "lien": "https://www.cbsnews.com/news/trump-u-s-china-trade-truce-6-month-extension/",
-   "source": "CBS News",
-   "date": "2026-12-23T22:02:00+00:00",
-   "extrait": "President Trump said the extension would allow both sides to avoid \"further escalation — that means tariffs.\"",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "5b806c76534b",
-   "titre": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
-   "source": "France 24",
-   "date": "2026-12-23T21:44:19+00:00",
-   "extrait": "Les autorités kényanes ont déclaré mercredi la fin de la première épidémie d'Ebola au Kenya, qui a fait deux morts dans ce pays d'Afrique de l'Est, 42 jours après la sortie de l'hôpital du dernier…",
-   "tags": [
-    "Santé"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "3d53e39eb31a",
-   "titre": "\"C'est beaucoup trop cher\" : pourquoi certains automobilistes boudent l'autoroute A69 ?",
-   "lien": "https://www.franceinfo.fr/environnement/crise-climatique/chantier-de-l-autoroute-a69/c-est-beaucoup-trop-cher-pourquoi-certains-automobilistes-boudent-l-autoroute-a69_8342060.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-23T21:28:41+00:00",
-   "extrait": "Ouverte le 6 novembre, l'autoroute A69 entre Toulouse et Castres divise toujours les automobilistes. Si certains apprécient le temps gagné sur leurs trajets quotidiens, la plupart jugent le péage…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "22a8770093d9",
-   "titre": "Le Français Paco Rassat remporte le slalom de Madonna di Campiglio, Clément Noël au pied du podium",
-   "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/le-francais-paco-rassat-remporte-le-slalom-de-madonna-di-campiglio-clement-noel-au-pied-du-podium_8341931.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-23T21:25:30+00:00",
-   "extrait": "Impérial lors de la première manche, le Savoyard de 28 ans s'est imposé, mercredi, lors de la cinquième épreuve de Coupe du monde, en Italie.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "93d3c212d0ee",
-   "titre": "Guerre en Ukraine : la trêve de 48 heures entre Kiev et Moscou vient de commencer",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-23T21:21:04+00:00",
-   "extrait": "Elle doit durer jusqu'au 25 décembre alors que des bombardements russes dans la nuit de mardi à mercredi ont fait au moins deux morts à Kiev et huit dans d'autres régions du pays.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
   }
  ]
 }
