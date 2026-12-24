@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-24T14:05:42+00:00",
+ "maj": "2026-12-24T14:27:53+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "36b882b9de62",
+   "titre": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "lien": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T14:09:37+00:00",
+   "extrait": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300…",
+   "tags": [
+    "Fuite de données",
+    "Malware"
+   ]
+  },
+  {
+   "id": "85146fb91c01",
+   "titre": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "lien": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T14:06:20+00:00",
+   "extrait": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have…",
+   "tags": [
+    "Malware",
+    "IA"
+   ]
+  },
   {
    "id": "0bdc250ceaea",
    "titre": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -3306,30 +3330,6 @@
    "extrait": "Apple commencerait à renouveler en 2027 les serveurs de Private Cloud Compute, selon Mark Gurman de Bloomberg. Des puces basées sur la M5 Ultra succéderaient aux M2 Ultra qui font tourner une partie…",
    "tags": [
     "IA"
-   ]
-  },
-  {
-   "id": "9fcdb2188011",
-   "titre": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-   "lien": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T17:01:55+00:00",
-   "extrait": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email…",
-   "tags": [
-    "Faille",
-    "Outil",
-    "Windows"
-   ]
-  },
-  {
-   "id": "f63cd4f7b08e",
-   "titre": "iFixit Workbench, un carnet d'entretien gratuit pour vos appareils et votre voiture",
-   "lien": "https://korben.info/ifixit-workbench-un-carnet-dentretien-gratuit-pour-vos-appareils-et-votre-voiture.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-14T16:55:56+00:00",
-   "extrait": "iFixit lance Workbench (l'Établi en français), un carnet d'entretien gratuit où l'on enregistre ses appareils ou sa voiture par recherche ou photo de l'étiquette. La fiche réunit manuel, tutos et…",
-   "tags": [
-    "Outil"
    ]
   }
  ]

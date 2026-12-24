@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-24T14:05:42+00:00",
+ "maj": "2026-12-24T14:27:53+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,12 +22,93 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "46d73c7ec340",
+   "titre": "US and China agree to extend trade truce by six months",
+   "lien": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-24T14:25:11+00:00",
+   "extrait": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "4a1e077b512a",
+   "titre": "Secret Santa joins the Kindness Mob to deliver $100 gifts to strangers",
+   "lien": "https://www.cbsnews.com/video/secret-santa-joins-the-kindness-mob-to-deliver-100-gifts-to-strangers/",
+   "source": "CBS News",
+   "date": "2026-12-24T14:11:24+00:00",
+   "extrait": "A Secret Santa in Kansas City wanted to help Kindness Mob founder Tyler Brickley assist those in need. Together, they gave around $10,000 to random strangers. Steve Hartman goes on the road for this…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "b582a73f3642",
+   "titre": "Présidentielle française avancée d'une semaine, des réactions mitigées",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-pr%C3%A9sidentielle-fran%C3%A7aise-avanc%C3%A9e-d-une-semaine-des-r%C3%A9actions-mitig%C3%A9es",
+   "source": "France 24",
+   "date": "2026-12-24T14:10:16+00:00",
+   "extrait": "L'élection présidentielle ⁠de 2027 en France ​a été avancée d'une semaine et se déroulera désormais les 11 et 25 avril, a annoncé mercredi l'Elysée ​après plusieurs semaines de controverses sur le…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "ed5e2561e63a",
+   "titre": "Le cessez-le-feu de Noël en place entre la Russie et l'Ukraine",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-cessez-le-feu-de-no%C3%ABl-en-place-entre-la-russie-et-l-ukraine",
+   "source": "France 24",
+   "date": "2026-12-24T14:05:19+00:00",
+   "extrait": "Le cessez-le-feu à l'occasion de Noël entre Moscou et Kiev tient bon dans l'ensemble jeudi, malgré des violations rapportées par les deux camps, le président ukrainien Volodymyr Zelensky et les…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "16c217365844",
+   "titre": "A Pantin, après le drame des jumelles défenestrées, les habitants du quartier n'imaginent pas fêter Noël",
+   "lien": "https://www.franceinfo.fr/faits-divers/a-pantin-apres-le-drame-des-jumelles-defenestrees-les-habitants-du-quartier-n-imaginent-pas-feter-noel_8342888.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-24T14:05:15+00:00",
+   "extrait": "Les habitants témoins du drame survenu à la veille de Noël se recueillent devant leur immeuble, après l'annonce du décès d'une des sœurs jumelles.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "2af47bb27894",
+   "titre": "Le changement des dates de l'élection présidentielle est \"plutôt favorable pour les municipalités\", estime le vice-président de l'AMF",
+   "lien": "https://www.franceinfo.fr/elections/le-changement-des-dates-de-l-election-presidentielle-est-plutot-favorable-pour-les-municipalites-estime-le-vice-president-de-l-amf_8341946.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-24T14:03:41+00:00",
+   "extrait": "Nicolas Daragon, maire de Valence, explique que cela va permettre d'\"éviter d'avoir à faire travailler (leurs) employés municipaux le premier et le 2 mai\", un casse-tête organisationnel lors de la…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "5ee4e07d3117",
+   "titre": "Hazardous winter storm system disrupts holiday travel",
+   "lien": "https://www.cbsnews.com/video/hazardous-winter-storm-system-disrupts-holiday-travel/",
+   "source": "CBS News",
+   "date": "2026-12-24T14:02:23+00:00",
+   "extrait": "A huge storm system is bringing snow, rain and flooding to parts of the U.S., disrupting holiday travel and plans for many. Lilia Luciano reports, and meteorologist Tony Sadiku has the forecast.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "4bd41f07da1d",
-   "titre": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser “impérativement” les “actions hostiles” contre la France",
+   "titre": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
    "lien": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-24T13:59:59+00:00",
-   "extrait": "Le président s'est entretenu avec le président iranien Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz.",
+   "extrait": "Le chef de l'Etat s'est entretenu avec le président iranien, Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz.",
    "tags": [
     "Politique"
    ],
@@ -91,8 +172,8 @@
    "titre": "Agression raciste à Lisieux : un homme en détention provisoire, soupçonné d’avoir voulu percuter trois enfants noirs avec sa voiture",
    "lien": "https://www.lemonde.fr/societe/article/2026/12/24/agression-raciste-a-lisieux-un-homme-en-detention-provisoire-soupconne-d-avoir-voulu-percuter-trois-enfants-noirs-avec-sa-voiture_6825093_3224.html",
    "source": "Le Monde",
-   "date": "2026-12-24T13:51:30+00:00",
-   "extrait": "Un homme de 33 ans a été interpellé le 17 décembre dans la ville normande, soupçonné de gestes racistes et d’avoir menacé de renverser avec sa voiture trois enfants noirs d’une même famille, le 15…",
+   "date": "2026-12-24T13:51:27+00:00",
+   "extrait": "Un homme de 33 ans a été interpellé le 17 décembre dans la ville normande, soupçonné de gestes racistes et d’avoir menacé de renverser avec sa voiture trois enfants noirs d’une même famille le 15…",
    "tags": [
     "Justice"
    ],
@@ -317,7 +398,7 @@
    "lien": "https://www.france24.com/fr/moyen-orient/20261224-violences-en-cisjordanie-bethl%C3%A9em-f%C3%AAte-no%C3%ABl-dans-l-espoir-de-jours-meilleurs",
    "source": "France 24",
    "date": "2026-12-24T12:57:53+00:00",
-   "extrait": "Bethléem où, selon la tradition, est né Jésus-Christ, a lancé jeudi les célébrations de Noël dans l'espoir de jours meilleurs. La guerre au Moyen-Orient, marquée en 2026 par une hausse des violences…",
+   "extrait": "Bethléem où, selon la tradition, est né Jésus-Christ, a lancé jeudi les célébrations de Noël. La guerre au Moyen-Orient, marquée en 2026 par une hausse des violences en Cisjordanie, a fait fuir les…",
    "tags": [
     "Conflits"
    ],
@@ -985,11 +1066,11 @@
   },
   {
    "id": "72d9c53f4650",
-   "titre": "Bébés défenestrés à Pantin : l’une des jumelles est morte, un homme a été placé en garde à vue",
+   "titre": "Bébés défenestrés à Pantin : l’une des jumelles est morte ; le suspect, ex-conjoint de la mère des deux enfants, placé en garde à vue",
    "lien": "https://www.lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html",
    "source": "Le Monde",
    "date": "2026-12-24T09:38:28+00:00",
-   "extrait": "L’autre jumelle est toujours en soins intensifs, et l’homme soupçonné, passé à tabac après les faits, sera entendu par les enquêteurs dans la matinée.",
+   "extrait": "Le second nourrisson est toujours en soins intensifs. Les faits ont été requalifiés en « homicide volontaire sur mineur » de moins de 15 ans et « tentative d’homicide aggravé », a fait savoir le…",
    "tags": [],
    "zone": "france"
   },
@@ -1186,6 +1267,18 @@
    "extrait": "L’Agence nationale de la sécurité des systèmes d’information (Anssi) a alerté de connexions \"suspectes malveillantes\" le ministère de l'Intérieur, qui a décidé jeudi de suspendre son système…",
    "tags": [],
    "zone": "france"
+  },
+  {
+   "id": "e197fc8ef117",
+   "titre": "🔴 Ukraine en direct : cinq pays de l'UE, dont la France, appellent à un cessez-le-feu en continu jusqu'au 8 janvier",
+   "lien": "https://www.france24.com/fr/europe/20261224-en-direct-russie-affirme-frappes-drones-ukrainiennes-font-mort-malgr%C3%A9-tr%C3%AAve-no%C3%ABl-cessez-le-feu-guerre",
+   "source": "France 24",
+   "date": "2026-12-24T08:57:20+00:00",
+   "extrait": "",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
   },
   {
    "id": "0b9c33b018bd",
@@ -1453,18 +1546,6 @@
    "zone": "france"
   },
   {
-   "id": "e197fc8ef117",
-   "titre": "Ukraine en direct : des pays européens et l'UE appellent à \"un cessez-le-feu total\" jusqu'au 8 janvier",
-   "lien": "https://www.france24.com/fr/europe/20261224-en-direct-russie-affirme-frappes-drones-ukrainiennes-font-mort-malgr%C3%A9-tr%C3%AAve-no%C3%ABl-cessez-le-feu-guerre",
-   "source": "France 24",
-   "date": "2026-12-24T06:46:15+00:00",
-   "extrait": "Premier jour de trêve entre l'Ukraine et la Russie, jeudi, pour les fêtes de fin d'année. L'Union européenne et cinq pays (la France, l'Allemagne, le Royaume-Uni, l'Italie et la Pologne) ont, dans…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
    "id": "9bd2a4c89690",
    "titre": "Combien \"All I Want for Christmas Is You\" rapporte-t-il chaque année à Mariah Carey ?",
    "lien": "https://www.franceinfo.fr/culture/musique/combien-all-i-want-for-christmas-is-you-rapporte-t-il-chaque-annee-a-mariah-carey_8341967.html#xtor=RSS-3-[lestitres]",
@@ -1652,6 +1733,16 @@
    "zone": "france"
   },
   {
+   "id": "d2f2ec924e4f",
+   "titre": "Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »",
+   "lien": "https://www.lemonde.fr/planete/article/2026/12/24/episode-el-nino-on-va-vers-un-etat-de-fusion-permanent-entre-la-crise-climatique-et-toutes-les-autres-crises_6825041_3244.html",
+   "source": "Le Monde",
+   "date": "2026-12-24T05:00:04+00:00",
+   "extrait": "Dans un entretien au « Monde », Jean-Michel Valantin, chercheur en études stratégiques et sociologie de la défense, explique que l’épisode en cours de ce phénomène naturel est d’autant plus…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "be92885e3ac8",
    "titre": "Gaël Monfils, Julian Alaphilippe, Florent Manaudou... Ces sportifs qui ont pris leur retraite en 2026",
    "lien": "https://www.franceinfo.fr/sports/en-images-gael-monfils-julian-alaphilippe-florent-manaudou-ces-sportifs-qui-ont-pris-leur-retraite-en-2026_8321886.html#xtor=RSS-3-[lestitres]",
@@ -1662,18 +1753,6 @@
     "Sport"
    ],
    "zone": "france"
-  },
-  {
-   "id": "46d73c7ec340",
-   "titre": "US and China agree to extend trade truce by six months",
-   "lien": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-24T04:50:47+00:00",
-   "extrait": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
   },
   {
    "id": "b2f8b1f639e3",
@@ -3327,83 +3406,6 @@
    "source": "CBS News",
    "date": "2026-12-23T15:25:00+00:00",
    "extrait": "Legendary actor and Oscar-winning filmmaker Clint Eastwood has died at age 96. In this 60 Minutes archive, Steve Kroft revisits his conversations with Eastwood, beginning in 1997, about his…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "c97175074b28",
-   "titre": "La Finlande a abattu un engin volant dans le centre du pays",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/23/la-finlande-a-abattu-un-engin-volant-dans-le-centre-du-pays_6824889_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-23T15:24:40+00:00",
-   "extrait": "Au cours des dernières semaines, de multiples incidents se sont produits en mer Baltique non loin du pays nordique, qui se méfie de la menace russe.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "82c12042ffff",
-   "titre": "Les équipes des candidats à la présidentielle ont-elles misé sur le made in France pour leurs produits dérivés ?",
-   "lien": "https://www.franceinfo.fr/elections/presidentielle-2027-les-equipes-des-candidats-ont-elles-mise-sur-le-made-in-france-pour-leurs-produits-derives_8341625.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-23T15:17:57+00:00",
-   "extrait": "La présidentielle pourrait vous donner des idées de cadeaux : mugs, tee-shirts, peluches… Tous les candidats ont leurs produits fétiches. Toutefois, le made in France n'est pas toujours d'actualité.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "2c158ff704a8",
-   "titre": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-   "lien": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-   "source": "NPR",
-   "date": "2026-12-23T15:15:40+00:00",
-   "extrait": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
-   "tags": [
-    "Politique",
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "f67c58e8b281",
-   "titre": "Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril",
-   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html",
-   "source": "Le Monde",
-   "date": "2026-12-23T15:11:07+00:00",
-   "extrait": "Ces nouvelles dates chevauchent les vacances scolaires des trois zones, qui s’étalent du 3 avril au 2 mai. Mais une grande majorité des partis politiques avaient contesté le choix initial de…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "16c04abb39b3",
-   "titre": "High-yield savings accounts: Best rates and top picks of December 2026",
-   "lien": "https://www.cbsnews.com/moneywatch/banking/best-high-yield-savings-account/",
-   "source": "CBS News",
-   "date": "2026-12-23T15:10:40+00:00",
-   "extrait": "Today's high-yield savings accounts offer hefty returns on your deposits. Here's where your money belongs now.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "64751f1a7e20",
-   "titre": "Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée",
-   "lien": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-23T15:10:13+00:00",
-   "extrait": "A l'exception de Jean-Luc Mélenchon, les candidats à la présidentielle plaidaient pour un changement des dates afin d'éviter que le second tour n'intervienne au lendemain du 1er-Mai et des…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "ac0bcf101433",
-   "titre": "These are the most popular strategies Americans are using to pay off expensive debt",
-   "lien": "https://www.cbsnews.com/news/most-popular-strategies-americans-using-pay-off-expensive-debt/",
-   "source": "CBS News",
-   "date": "2026-12-23T15:09:11+00:00",
-   "extrait": "Borrowers are taking different approaches to tackling debt right now, but some strategies may have big trade-offs.",
    "tags": [],
    "zone": "usa"
   }
