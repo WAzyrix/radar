@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-24T12:05:53+00:00",
+ "maj": "2026-12-24T13:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,20 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "a6c398fd2238",
+   "titre": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-24T13:02:50+00:00",
+   "extrait": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "IA",
+    "Outil"
+   ]
+  },
   {
    "id": "d46863fba7ac",
    "titre": "Microsoft shares mitigations for unpatched Windows SMB flaw",
@@ -3316,22 +3330,6 @@
    "extrait": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains…",
    "tags": [
     "Ransomware"
-   ]
-  },
-  {
-   "id": "3992292084d6",
-   "titre": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-   "lien": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T15:37:39+00:00",
-   "extrait": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud…",
-   "tags": [
-    "Faille",
-    "Malware",
-    "IA",
-    "Outil",
-    "Windows",
-    "Mobile"
    ]
   }
  ]
