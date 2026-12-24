@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-24T14:27:53+00:00",
+ "maj": "2026-12-24T15:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -170,6 +170,17 @@
    "source": "CERT-FR",
    "date": "2026-12-24T00:00:00+00:00",
    "extrait": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "e0e3921e467f",
+   "titre": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+   "source": "CERT-FR",
+   "date": "2026-12-24T00:00:00+00:00",
+   "extrait": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE…",
    "tags": [
     "Faille"
    ]
@@ -3320,17 +3331,6 @@
    "date": "2026-12-14T17:18:54+00:00",
    "extrait": "Le Kodak SlideTag, fabriqué par Reto sous licence Kodak, est un porte-clés en forme de diapositive avec écran e-ink couleur de 1,54 pouce, pouvant stocker douze photos envoyées en Bluetooth. Il fait…",
    "tags": []
-  },
-  {
-   "id": "63f133da9986",
-   "titre": "Apple changerait les puces de ses serveurs d'IA en 2027",
-   "lien": "https://korben.info/apple-changerait-les-puces-de-ses-serveurs-dia-en-2027.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-14T17:02:04+00:00",
-   "extrait": "Apple commencerait à renouveler en 2027 les serveurs de Private Cloud Compute, selon Mark Gurman de Bloomberg. Des puces basées sur la M5 Ultra succéderaient aux M2 Ultra qui font tourner une partie…",
-   "tags": [
-    "IA"
-   ]
   }
  ]
 }
