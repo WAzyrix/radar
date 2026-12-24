@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-24T16:05:42+00:00",
+ "maj": "2026-12-24T17:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,40 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "3481967a6c40",
+   "titre": "MaQuestionMedicale : une fuite de données revendiquée",
+   "lien": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
+   "source": "Zataz",
+   "date": "2026-12-24T16:33:58+00:00",
+   "extrait": "MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies. Cet article MaQuestionMedicale : une fuite de données revendiquée est apparu en premier sur…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "17551d4ac747",
+   "titre": "Maty : près de deux millions de personnes ciblées par une fuite présumée",
+   "lien": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
+   "source": "Zataz",
+   "date": "2026-12-24T16:12:01+00:00",
+   "extrait": "Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty. Cet article Maty : près de deux millions de personnes ciblées par une fuite présumée est…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "c56c5ab286a0",
+   "titre": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "lien": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T16:02:30+00:00",
+   "extrait": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software…",
+   "tags": [
+    "IA",
+    "Outil"
+   ]
+  },
   {
    "id": "b46986b7034b",
    "titre": "Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ?",
@@ -3298,40 +3332,6 @@
    "tags": [
     "Fuite de données",
     "Malware"
-   ]
-  },
-  {
-   "id": "8b4c150c767e",
-   "titre": "Official Windows Mailbird installer compromised to push malware",
-   "lien": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "source": "BleepingComputer",
-   "date": "2026-12-14T20:59:49+00:00",
-   "extrait": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-   "tags": [
-    "Malware",
-    "Windows"
-   ]
-  },
-  {
-   "id": "0d092bdeb2f4",
-   "titre": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "lien": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "source": "BleepingComputer",
-   "date": "2026-12-14T19:32:22+00:00",
-   "extrait": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "aee50e62192e",
-   "titre": "Rançongiciel Akira, une opération vise ses hébergeurs",
-   "lien": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
-   "source": "Zataz",
-   "date": "2026-12-14T17:44:50+00:00",
-   "extrait": "L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en…",
-   "tags": [
-    "Ransomware"
    ]
   }
  ]
