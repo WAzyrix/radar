@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-24T06:47:02+00:00",
+ "maj": "2026-12-24T07:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "380b317eaf55",
+   "titre": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "lien": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T06:32:03+00:00",
+   "extrait": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker…",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
   {
    "id": "c3b19866b4e3",
    "titre": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
@@ -3323,17 +3335,6 @@
    "tags": [
     "Malware",
     "IA",
-    "Windows"
-   ]
-  },
-  {
-   "id": "2c60047e9068",
-   "titre": "Microsoft: Windows Server 2016 reaches end of support next month",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-   "source": "BleepingComputer",
-   "date": "2026-12-14T12:53:26+00:00",
-   "extrait": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
-   "tags": [
     "Windows"
    ]
   }
