@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-24T08:05:48+00:00",
+ "maj": "2026-12-24T09:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,26 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "2bf7bd327a24",
+   "titre": "Kassis 1.2 - Nouveau look et des modèles locaux plus légers",
+   "lien": "https://korben.info/kassis-1-2-dictee-vocale-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-24T08:50:30+00:00",
+   "extrait": "Kassis 1.2.0, mon app de dictée vocale locale pour Mac, refait son interface et accueille Cohere Transcribe 2, Whisper Turbo Q5, Hy-MT3 et Qwen 3.5.",
+   "tags": []
+  },
+  {
+   "id": "38a33ae10c6b",
+   "titre": "Tables - Un mini-tableur inspiré d'Apple Notes",
+   "lien": "https://korben.info/tables-tableur-natif-macos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-24T08:35:12+00:00",
+   "extrait": "Tables est un petit tableur Mac inspiré d'Apple Notes. Dans la version 0.1.3 compilée sous Linux, quatre montants à virgule donnent un total de 0.",
+   "tags": [
+    "Linux"
+   ]
+  },
   {
    "id": "380b317eaf55",
    "titre": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
@@ -3312,31 +3332,6 @@
    "date": "2026-12-14T13:18:49+00:00",
    "extrait": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur…",
    "tags": []
-  },
-  {
-   "id": "2e4e0e7733c5",
-   "titre": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-   "lien": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T13:16:33+00:00",
-   "extrait": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab…",
-   "tags": [
-    "Faille",
-    "Malware"
-   ]
-  },
-  {
-   "id": "44d4ce5377d1",
-   "titre": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-   "lien": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-   "source": "The Hacker News",
-   "date": "2026-12-14T13:16:08+00:00",
-   "extrait": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS…",
-   "tags": [
-    "Malware",
-    "IA",
-    "Windows"
-   ]
   }
  ]
 }
