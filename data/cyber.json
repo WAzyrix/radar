@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-24T10:05:43+00:00",
+ "maj": "2026-12-24T11:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "d46863fba7ac",
+   "titre": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "lien": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "source": "BleepingComputer",
+   "date": "2026-12-24T10:50:25+00:00",
+   "extrait": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials…",
+   "tags": [
+    "Faille",
+    "Windows"
+   ]
+  },
   {
    "id": "880d98c082a8",
    "titre": "MongoDB warns of critical flaw enabling admin password resets",
@@ -3320,17 +3332,6 @@
     "Outil",
     "Windows",
     "Mobile"
-   ]
-  },
-  {
-   "id": "147f053cda64",
-   "titre": "Backup is now a security control: Building the 2027 MSP stack",
-   "lien": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "source": "BleepingComputer",
-   "date": "2026-12-14T15:01:11+00:00",
-   "extrait": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how…",
-   "tags": [
-    "Ransomware"
    ]
   }
  ]
