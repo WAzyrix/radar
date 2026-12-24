@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-24T06:05:42+00:00",
+ "maj": "2026-12-24T06:47:02+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "c3b19866b4e3",
+   "titre": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T05:48:28+00:00",
+   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "78729c06b0f0",
    "titre": "Télé Noël - Entourez vos films au stylo comme avant l'an 2000",
@@ -3320,17 +3333,6 @@
    "source": "BleepingComputer",
    "date": "2026-12-14T12:53:26+00:00",
    "extrait": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "87afdf562fca",
-   "titre": "Arc lâche Mac et Windows le 22 décembre - Ce qu'il faut sauver",
-   "lien": "https://korben.info/arc-fin-22-decembre.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-14T12:49:44+00:00",
-   "extrait": "Arc pour macOS et Windows cesse de fonctionner le 22 décembre, et les demandes de copie des données de compte se ferment le 15. Dia récupère l'essentiel, mais ne tourne ni sur Mac Intel ni sous…",
    "tags": [
     "Windows"
    ]
