@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-24T09:05:43+00:00",
+ "maj": "2026-12-24T10:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,40 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "880d98c082a8",
+   "titre": "MongoDB warns of critical flaw enabling admin password resets",
+   "lien": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "source": "BleepingComputer",
+   "date": "2026-12-24T09:49:51+00:00",
+   "extrait": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "5d6d007f96a1",
+   "titre": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "lien": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T09:24:19+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "d888781c5acc",
+   "titre": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "lien": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "source": "The Hacker News",
+   "date": "2026-12-24T09:24:16+00:00",
+   "extrait": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
   {
    "id": "2bf7bd327a24",
    "titre": "Kassis 1.2 - Nouveau look et des modèles locaux plus légers",
@@ -3298,40 +3332,6 @@
    "tags": [
     "Ransomware"
    ]
-  },
-  {
-   "id": "866887b8bf38",
-   "titre": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "lien": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "source": "BleepingComputer",
-   "date": "2026-12-14T14:04:56+00:00",
-   "extrait": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "Malware",
-    "Windows"
-   ]
-  },
-  {
-   "id": "8af43497ff33",
-   "titre": "Main Square d’Arras, gare aux arnaques",
-   "lien": "https://www.zataz.com/main-square-darras-gare-aux-arnaques/",
-   "source": "Zataz",
-   "date": "2026-12-14T14:01:04+00:00",
-   "extrait": "Main Square d’Arras, gare aux arnaques. ZATAZ vous décortique la conversation entre un escroc et une maman qui souhaite des billets. Cet article Main Square d’Arras, gare aux arnaques est apparu en…",
-   "tags": [
-    "Malware"
-   ]
-  },
-  {
-   "id": "9464ae92b05f",
-   "titre": "Réseaux sociaux avant 15 ans : le projet français relancé",
-   "lien": "https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/",
-   "source": "Zataz",
-   "date": "2026-12-14T13:18:49+00:00",
-   "extrait": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur…",
-   "tags": []
   }
  ]
 }
