@@ -65,11 +65,12 @@ export function monterChapitres(jours, zone, filtre) {
     jours.append(bouton);
   }
   filtre.addEventListener('change', afficher);
-  window.addEventListener('radar:liste', afficher);
+  // Liste modifiée ailleurs sur la page : on met à jour sans repasser par le chargement (sinon la page saute)
+  window.addEventListener('radar:liste', () => afficher({ silencieux: true }));
 
-  async function afficher() {
+  async function afficher({ silencieux = false } = {}) {
     const onglet = actif;
-    zone.innerHTML = squelettesEpisodes();
+    if (!silencieux) zone.innerHTML = squelettesEpisodes();
     try {
       const donnees = await chargerChapitres();
       if (onglet !== actif) return;

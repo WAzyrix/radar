@@ -63,6 +63,14 @@ function aRattraper(suivi, media, sortiesMedia) {
   return { dernier, episodes: [...new Set(apres)].sort((a, b) => a - b) };
 }
 
+const TOUT_A_JOUR = '<div class="vide"><strong>Tu es à jour 🎉</strong>Les nouveaux épisodes de tes animés apparaîtront ici dès leur sortie.</div>';
+
+function resumerRattrapage() {
+  const total = lignesRattrapage.reduce((n, l) => n + l.episodes.length, 0);
+  const nb = lignesRattrapage.length;
+  $('resume-rattrapage').textContent = nb ? `${total.toLocaleString('fr-FR')} épisode${total > 1 ? 's' : ''} à rattraper sur ${nb} animé${nb > 1 ? 's' : ''}` : '';
+}
+
 async function afficherRattrapage() {
   // Masquée : la section se replie sur son titre et un bouton « Afficher le rattrapage »
   const masque = rattrapageMasque();
@@ -105,20 +113,18 @@ async function afficherRattrapage() {
     lignesRattrapage.sort((a, b) => b.episodes.length - a.episodes.length);
 
     if (!lignesRattrapage.length) {
-      zone.innerHTML = '<div class="vide"><strong>Tu es à jour 🎉</strong>Les nouveaux épisodes de tes animés apparaîtront ici dès leur sortie.</div>';
+      zone.innerHTML = TOUT_A_JOUR;
       return;
     }
-    const total = lignesRattrapage.reduce((n, l) => n + l.episodes.length, 0);
-    const nb = lignesRattrapage.length;
-    $('resume-rattrapage').textContent = `${total.toLocaleString('fr-FR')} épisode${total > 1 ? 's' : ''} à rattraper sur ${nb} animé${nb > 1 ? 's' : ''}`;
     $('tout-a-jour').hidden = false;
     zone.innerHTML = `<div class="rattrapage-liste">${lignesRattrapage.map(carteRattrapage).join('')}</div>`;
+    resumerRattrapage();
   } catch (erreur) {
     afficherErreur(zone, erreur, { reessayer: afficherRattrapage });
   }
 }
 
-function carteRattrapage({ m, dernier, episodes }, index) {
+function carteRattrapage({ m, dernier, episodes }) {
   const couleur = couleurValide(m.coverImage.color) || '#8b9cff';
   const premier = episodes[0];
   const plage = episodes.length > 1 ? `Épisodes ${premier} à ${episodes[episodes.length - 1]}` : `Épisode ${premier}`;
@@ -133,7 +139,7 @@ function carteRattrapage({ m, dernier, episodes }, index) {
         <span class="compteur">${episodes.length.toLocaleString('fr-FR')} nouveau${episodes.length > 1 ? 'x' : ''}</span>
         <small>${plage} · ${dernier} sorti${dernier > 1 ? 's' : ''}</small>
         ${suite}
-        <button type="button" class="bouton bouton-verre bouton-petit" data-a-jour="${index}">${ICONES.check}Je suis à jour</button>
+        <button type="button" class="bouton bouton-verre bouton-petit" data-a-jour="${Number(m.id)}">${ICONES.check}Je suis à jour</button>
       </div>
     </div>`;
 }
@@ -143,12 +149,24 @@ function marquerAJour(lignes) {
   const parSuivi = new Map();
   for (const { suivi, m, dernier } of lignes) parSuivi.set(suivi.id, { ...(parSuivi.get(suivi.id) || {}), [m.id]: dernier });
   for (const [idSuivi, vus] of parSuivi) enregistrerVus(idSuivi, vus);
-  afficherRattrapage();
+
+  // On retire juste les cartes concernées, sans tout recharger : la page ne bouge pas
+  const retires = new Set(lignes.map((l) => l.m.id));
+  lignesRattrapage = lignesRattrapage.filter((l) => !retires.has(l.m.id));
+  const zone = $('rattrapage-contenu');
+  if (!lignesRattrapage.length) {
+    zone.innerHTML = TOUT_A_JOUR;
+    $('tout-a-jour').hidden = true;
+  } else {
+    for (const id of retires) zone.querySelector(`[data-a-jour="${id}"]`)?.closest('.rattrapage-carte')?.remove();
+  }
+  resumerRattrapage();
 }
 
 $('rattrapage-contenu').addEventListener('click', (e) => {
   const bouton = e.target.closest('[data-a-jour]');
-  if (bouton) marquerAJour([lignesRattrapage[Number(bouton.dataset.aJour)]]);
+  const ligne = bouton && lignesRattrapage.find((l) => l.m.id === Number(bouton.dataset.aJour));
+  if (ligne) marquerAJour([ligne]);
 });
 $('tout-a-jour').addEventListener('click', () => marquerAJour(lignesRattrapage));
 $('masquer-rattrapage').addEventListener('click', () => masquerRattrapage(true));
