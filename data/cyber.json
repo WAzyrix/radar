@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-25T15:05:44+00:00",
+ "maj": "2026-12-25T16:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "4a3ad37d1c0f",
+   "titre": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "lien": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "source": "BleepingComputer",
+   "date": "2026-12-25T15:21:32+00:00",
+   "extrait": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root…",
+   "tags": [
+    "Malware",
+    "Linux"
+   ]
+  },
   {
    "id": "ae09608f5ff7",
    "titre": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -3321,21 +3333,6 @@
    "date": "2026-12-15T08:56:51+00:00",
    "extrait": "Un client gratuit et libre pour Jellyfin, Emby et Navidrome, du téléphone à la voiture, avec plusieurs thèmes et un relais distant actuellement gratuit (limité à 1 siège).",
    "tags": []
-  },
-  {
-   "id": "25c4a64832de",
-   "titre": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T08:55:30+00:00",
-   "extrait": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données",
-    "Malware",
-    "Windows"
-   ]
   }
  ]
 }
