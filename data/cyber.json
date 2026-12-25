@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-25T18:05:44+00:00",
+ "maj": "2026-12-25T19:03:14+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "e24ba72ff7ed",
+   "titre": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "lien": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T18:28:52+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target…",
+   "tags": []
+  },
   {
    "id": "89c144aa7398",
    "titre": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
@@ -3322,17 +3331,6 @@
    "extrait": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! Cet article Une vidéo pornographique publiée sur l’ENT d’un…",
    "tags": [
     "Outil"
-   ]
-  },
-  {
-   "id": "8a136bc71d88",
-   "titre": "Microsoft warns of freezes, performance issues on PCs without TPM",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T09:54:27+00:00",
-   "extrait": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-   "tags": [
-    "Windows"
    ]
   }
  ]
