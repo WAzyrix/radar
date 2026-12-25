@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-25T16:05:41+00:00",
+ "maj": "2026-12-25T17:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "e0673355fb32",
+   "titre": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "lien": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T15:53:47+00:00",
+   "extrait": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database…",
+   "tags": [
+    "Faille",
+    "Outil"
+   ]
+  },
   {
    "id": "4a3ad37d1c0f",
    "titre": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
@@ -3324,15 +3336,6 @@
     "Fuite de données",
     "Windows"
    ]
-  },
-  {
-   "id": "aad5fc453050",
-   "titre": "JellyBox - Votre musique auto-hébergée sur tous vos écrans",
-   "lien": "https://korben.info/jellyboxplayer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-15T08:56:51+00:00",
-   "extrait": "Un client gratuit et libre pour Jellyfin, Emby et Navidrome, du téléphone à la voiture, avec plusieurs thèmes et un relais distant actuellement gratuit (limité à 1 siège).",
-   "tags": []
   }
  ]
 }
