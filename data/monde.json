@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-25T03:05:53+00:00",
+ "maj": "2026-12-25T04:05:43+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,12 +22,24 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "e83c15990146",
+   "titre": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "lien": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-25T03:16:22+00:00",
+   "extrait": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "3a13ab449a22",
    "titre": "Cross-country storm disrupts holiday travel with snow, heavy rain",
    "lien": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
    "source": "CBS News",
    "date": "2026-12-25T02:22:00+00:00",
-   "extrait": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
+   "extrait": "Forecasters warned travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
    "tags": [
     "Climat"
    ],
@@ -57,7 +69,7 @@
   },
   {
    "id": "853ba80b35da",
-   "titre": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "titre": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "lien": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-25T01:21:15+00:00",
@@ -150,6 +162,16 @@
     "Climat"
    ],
    "zone": "france"
+  },
+  {
+   "id": "2bbc65165110",
+   "titre": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "lien": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-25T00:22:28+00:00",
+   "extrait": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+   "tags": [],
+   "zone": "monde"
   },
   {
    "id": "7cde4d9b86b6",
@@ -3387,28 +3409,6 @@
    "tags": [
     "Politique"
    ],
-   "zone": "monde"
-  },
-  {
-   "id": "5f59e716a705",
-   "titre": "MLB defends push for salary caps in letter to Congress",
-   "lien": "https://www.cbsnews.com/news/mlb-lockout-owners-congress-letter-salary-caps/",
-   "source": "CBS News",
-   "date": "2026-12-23T22:56:40+00:00",
-   "extrait": "Major League Baseball told Congress that it's been losing money since the onset of the pandemic and defended pushing for a salary cap in its labor fight with players.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "1cd44f4be2bc",
-   "titre": "The doctor taking on India's healthcare giants to save children",
-   "lien": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-23T22:54:43+00:00",
-   "extrait": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-   "tags": [],
    "zone": "monde"
   }
  ]
