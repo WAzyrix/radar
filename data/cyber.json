@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-25T17:05:41+00:00",
+ "maj": "2026-12-25T18:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "89c144aa7398",
+   "titre": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "source": "The Hacker News",
+   "date": "2026-12-25T17:19:21+00:00",
+   "extrait": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said…",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "e0673355fb32",
    "titre": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
@@ -3320,20 +3332,6 @@
    "date": "2026-12-15T09:54:27+00:00",
    "extrait": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
    "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "97523fa24044",
-   "titre": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "lien": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T09:27:30+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données",
     "Windows"
    ]
   }
