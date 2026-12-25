@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-25T10:05:44+00:00",
+ "maj": "2026-12-25T11:05:43+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,12 +22,244 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "2b166b168de0",
+   "titre": "Pour ses 100 ans, une résidente d'un Ehpad à Toulouse reçoit plus de 500 cartes de vœux",
+   "lien": "https://www.franceinfo.fr/societe/pour-ses-100-ans-une-residente-d-un-ehpad-a-toulouse-recoit-plus-de-500-cartes-de-v-ux_8344166.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-25T11:03:19+00:00",
+   "extrait": "Claude Girard a pu souffler ses bougies jeudi entourée de ses filles, petits-enfants, arrière-petits-enfants et de deux caisses pleines de courrier contenant 536 cartes.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "550945b02c33",
+   "titre": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "lien": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "source": "NPR",
+   "date": "2026-12-25T10:56:42+00:00",
+   "extrait": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "6bca504abbc9",
+   "titre": "Jusqu'à 23°C dans le Roussillon : pour Noël, une météo avec des températures au-dessus de la normale",
+   "lien": "https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-25T10:56:03+00:00",
+   "extrait": "Noël 2026 s'annonce bien doux, avec un indicateur thermique national qui devrait se situer environ 4 degrés au-dessus de la normale à l'échelle nationale, selon Météo-France.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "92c9eed384d2",
+   "titre": "La Russie accuse l'Ukraine d'avoir violé la trêve de Noël plus de 3 000 fois",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-25T10:46:25+00:00",
+   "extrait": "La pause dans les hostilités pour les festivités de fin d'année, qui a commencé mercredi soir, doit s'achever dans la soirée de vendredi.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "a0cdbe61388b",
+   "titre": "Un réseau de prostitution démantelé à Lyon, quatre personnes écrouées",
+   "lien": "https://www.franceinfo.fr/societe/prostitution/un-reseau-de-prostitution-demantele-a-lyon-quatre-personnes-ecrouees_8344181.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-25T10:46:25+00:00",
+   "extrait": "Parmi les cinq personnes interpellées, quatre ont été mises en examen et placées en détention provisoire, elles sont poursuivies pour \"proxénétisme aggravé\", \"blanchiment\", \"détention d'armes\" et…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "be64f41e8001",
+   "titre": "\"Harry Potter\", \"A l'est d'Eden\", \"Lucky Luke\" : pourquoi l'adaptation d'œuvres littéraires en séries a-t-elle autant la cote ?",
+   "lien": "https://www.franceinfo.fr/culture/series/harry-potter-a-l-est-d-eden-lucky-luke-pourquoi-l-adaptation-d-uvres-litteraires-en-series-a-autant-la-cote_8318034.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-25T10:36:59+00:00",
+   "extrait": "De \"Harry Potter\" à \"Campus Drivers\", les adaptations littéraires se multiplient sur le petit écran. Ce phénomène s'explique autant par des enjeux économiques que par les possibilités offertes par…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "c3e1ac3e8ba5",
+   "titre": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-25T10:35:44+00:00",
+   "extrait": "Elon Musk, le patron de l’entreprise, assume cette décision en accusant l’Ukraine d’avoir violé les conditions d’utilisation de son service. Aux Etats-Unis, des élus du Congrès et de la Chambre des…",
+   "tags": [
+    "Conflits",
+    "Justice",
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "ea882069d87e",
+   "titre": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+   "source": "France 24",
+   "date": "2026-12-25T10:33:58+00:00",
+   "extrait": "Les progrès de la recherche contre le cancer ouvrent-ils une nouvelle ère thérapeutique ? Peut-on raisonnablement envisager, à moyen terme, de guérir davantage de cancers, y compris les plus…",
+   "tags": [
+    "Politique",
+    "Économie",
+    "Santé"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "fab2c3bb20f1",
+   "titre": "Un traitement révolutionnaire contre le cancer du pancréas disponible \"dès janvier\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier",
+   "source": "France 24",
+   "date": "2026-12-25T10:32:13+00:00",
+   "extrait": "Atteinte d’un cancer du pancréas, Valérie Paecht lançait un appel lundi dans le 20h pour avoir accès à un traitement révolutionnaire, et vivre quelques mois supplémentaires. Elle a été entendue…",
+   "tags": [
+    "Politique",
+    "Santé"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "26274ed27ebd",
+   "titre": "\"Il n'y a pas de repos pour un soldat\" : à Kherson, les militaires ukrainiens chassent les drones malgré la trêve de Noël",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-il-n-y-a-pas-de-repos-pour-un-soldat-a-kherson-les-militaires-ukrainiens-chassent-les-drones-malgre-la-treve-de-noel_8344022.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-25T10:29:43+00:00",
+   "extrait": "Alors qu'un cessez-le-feu a été conclu pour Noël entre la Russie et l'Ukraine, les soldats ukrainiens restent toujours à l'affût des attaques russes. franceinfo a suivi une patrouille de l’armée…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "3de52f0143f5",
+   "titre": "Cancer du pancréas : l'association Espoir Pancréas \"très confiante\" pour avoir \"des avancées importantes dans le courant\" de l'année 2027",
+   "lien": "https://www.franceinfo.fr/sante/cancer/cancer-du-pancreas-l-association-espoir-pancreas-tres-confiante-pour-avoir-des-avancees-importantes-dans-le-courant-de-l-annee-2027_8344139.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-25T10:27:59+00:00",
+   "extrait": "Le président de la République a annoncé jeudi que la France avait obtenu du laboratoire qui commercialise un traitement contre le cancer du pancréas sous le nom de Rasonque un \"engagement pour un…",
+   "tags": [
+    "Politique",
+    "Santé"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "526c10468592",
+   "titre": "En République démocratique du Congo, au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+   "lien": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/en-republique-democratique-du-congo-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa_8344103.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-25T10:24:52+00:00",
+   "extrait": "Faute d'entretien et de réseaux adéquats, les voies d'évacuation des eaux de la capitale de la RDC, Kinshasa, sont généralement bouchées par des immondices.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "515da434a02e",
+   "titre": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
+   "source": "France 24",
+   "date": "2026-12-25T10:17:27+00:00",
+   "extrait": "Emmanuel Macron a demandé jeudi au président iranien Massoud Pezeshkian de faire \"cesser\" les \"actions hostiles\" contre la France, Paris ayant accusé notamment l'Iran d'être à l'origine de…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "01d4510277cc",
+   "titre": "Premier League : l'étrange Noël de Manchester United, entre crise et festivités",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261225-premier-league-%C3%A9trange-no%C3%ABl-manchester-united-entre-crise-et-festivit%C3%A9s-haaland-arsenal-ekitike",
+   "source": "France 24",
+   "date": "2026-12-25T10:14:54+00:00",
+   "extrait": "Noël contrasté pour Manchester United. Fidèles à la tradition, les Red Devils ont distribué des cadeaux aux enfants hospitalisés alors que le club, dernier de Premier League, traverse une crise…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "a5742ffd8840",
+   "titre": "\"La peur\" ne doit pas déterminer notre avenir : célébrations de Noël à Bethléem",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-la-peur-ne-doit-pas-d%C3%A9terminer-notre-avenir-c%C3%A9l%C3%A9brations-de-no%C3%ABl-%C3%A0-bethl%C3%A9em",
+   "source": "France 24",
+   "date": "2026-12-25T10:10:32+00:00",
+   "extrait": "\"Nous ne pouvons pas laisser la peur, l'épuisement et les blessures être les seuls éléments qui déterminent notre avenir\", a assuré le patriarche de Jérusalem dans son homélie. Il a célébré jeudi…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "71bf96c5155b",
+   "titre": "RD Congo : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+   "lien": "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique",
+   "source": "France 24",
+   "date": "2026-12-25T10:06:10+00:00",
+   "extrait": "Les pluies torrentielles qui se sont abattues sur Kinshasa depuis lundi ont fait au moins 115 morts et 12 disparus. Des inondations et effondrements meurtriers, aggravés par l'absence d'entretien…",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "a0993d601aae",
+   "titre": "Les Ukrainiens profitent des 48 heures de trêve pour célébrer Noël avec leurs proches",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches",
+   "source": "France 24",
+   "date": "2026-12-25T10:05:59+00:00",
+   "extrait": "En Ukraine, la fragile trêve de Noël tient. Malgré des violations rapportées par les deux camps, le cessez-le-feu décrété entre Moscou et Kiev est globalement respecté… Un répit bienvenu pour les…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "e295f46b8ece",
+   "titre": "La trêve fragile entre Kiev et Moscou tient malgré des violations évoquées de part et d'autre",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-la-tr%C3%AAve-fragile-entre-kiev-et-moscou-tient-malgr%C3%A9-des-violations-%C3%A9voqu%C3%A9es-de-part-et-d-autre",
+   "source": "France 24",
+   "date": "2026-12-25T10:04:46+00:00",
+   "extrait": "Elle est fragile, mais la trêve tient en Ukraine. Malgré des violations rapportées par les deux camps, le cessez-le-feu décrété entre Moscou et Kiev est globalement respecté. C'est la première des…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "984a23338a0f",
+   "titre": "Pourquoi met-on une étoile au sommet du sapin de Noël ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-pourquoi-%C3%A9toile-sommet-sapin-no%C3%ABl-histoire-culture-prime",
+   "source": "France 24",
+   "date": "2026-12-25T10:01:48+00:00",
+   "extrait": "C'est la touche finale quand on décore son sapin de Noël : placer une étoile à son sommet pour illuminer la pièce et lancer les fêtes de fin d'année. Mais d'où vient cette tradition ?",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
    "id": "3db9420d762b",
    "titre": "What's open and closed on Christmas Day?",
    "lien": "https://www.cbsnews.com/news/whats-open-closed-christmas-day-2026/",
    "source": "CBS News",
    "date": "2026-12-25T10:00:12+00:00",
    "extrait": "Many U.S. businesses are closed on Christmas Day, so it's best to plan ahead if you need to step out. Here's what to know.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "2a2c0ff08a10",
+   "titre": "How 'love thy neighbor' became a political rallying cry",
+   "lien": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+   "source": "NPR",
+   "date": "2026-12-25T10:00:00+00:00",
+   "extrait": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political…",
    "tags": [],
    "zone": "usa"
   },
@@ -42,18 +274,6 @@
     "Conflits"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "92c9eed384d2",
-   "titre": "La Russie accuse l'Ukraine d'avoir violé la trêve de Noël plus de 3 000 fois",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-25T09:48:04+00:00",
-   "extrait": "La pause dans les hostilités pour les festivités de fin d'année, qui a commencé mercredi soir, doit s'achever dans la soirée de vendredi.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
   },
   {
    "id": "8a85acbb2299",
@@ -75,6 +295,18 @@
    "date": "2026-12-25T09:38:42+00:00",
    "extrait": "Vers 18 heures, jeudi, à Sainte-Rose, l'homme, armé, est entré dans un petit supermarché pour braquer le commerçant. L'Inspection générale de la gendarmerie nationale a été avisée.",
    "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "089bf85c0acf",
+   "titre": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
+   "lien": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
+   "source": "Le Monde",
+   "date": "2026-12-25T09:35:17+00:00",
+   "extrait": "Des pluies diluviennes ont frappé la mégalopole d’environ 17 millions d’habitants au cours de la nuit de lundi à mardi, faisant 34 morts, puis pendant la nuit de mercredi à jeudi, faisant 81 morts…",
+   "tags": [
+    "Conflits"
+   ],
    "zone": "france"
   },
   {
@@ -157,18 +389,6 @@
    "zone": "france"
   },
   {
-   "id": "6bca504abbc9",
-   "titre": "Jusqu'à 23°C dans le Roussillon : pour Noël, une météo avec des températures au-dessus de la normale",
-   "lien": "https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-25T07:57:43+00:00",
-   "extrait": "Noël 2026 s'annonce bien doux, avec un indicateur thermique national qui devrait se situer environ 4 degrés au-dessus de la normale à l'échelle nationale, selon Météo-France.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
    "id": "0029458e61bb",
    "titre": "Réveillon de Noël : des maraudes et repas partagés pour rompre l’isolement",
    "lien": "https://www.franceinfo.fr/decouverte/noel/reveillon-de-noel-des-maraudes-et-repas-partages-pour-rompre-l-isolement_8344034.html#xtor=RSS-3-[lestitres]",
@@ -238,7 +458,7 @@
    "lien": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
    "source": "France 24",
    "date": "2026-12-25T06:17:11+00:00",
-   "extrait": "Alors qu'une trêve est en cours entre l'Ukraine et la Russie pour les fêtes de fin d'année, des frappes sont à déplorer. Quatre ⁠personnes ont ​été blessées lors d'attaques menées ​dans le sud-est…",
+   "extrait": "Alors qu'une trêve est en cours entre l'Ukraine et la Russie pour les fêtes de fin d'année, des frappes sont à déplorer. Quatre personnes ont ​été blessées lors d'attaques menées ​dans le sud-est de…",
    "tags": [
     "Conflits"
    ],
@@ -256,7 +476,7 @@
   },
   {
    "id": "20f642f19d0a",
-   "titre": "Revente de cadeaux de Noël sur Leboncoin : \"Plus d'un million de nouvelles annonces chaque année au moment des fêtes\", selon une étude",
+   "titre": "Revente de cadeaux de Noël : \"Plus d'un million de nouvelles annonces\" sur Leboncoin \"chaque année au moment des fêtes\", selon une étude",
    "lien": "https://www.franceinfo.fr/decouverte/noel/revente-de-cadeaux-de-noel-sur-leboncoin-plus-d-un-million-de-nouvelles-annonces-chaque-annee-au-moment-des-fetes-selon-une-etude_8343977.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-25T06:08:38+00:00",
@@ -321,16 +541,6 @@
     "Climat"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "be64f41e8001",
-   "titre": "\"Harry Potter\", \"A l'est d'Eden\", \"Lucky Luke\" : pourquoi l'adaptation d'œuvres littéraires en séries a autant la cote ?",
-   "lien": "https://www.franceinfo.fr/culture/series/harry-potter-a-l-est-d-eden-lucky-luke-pourquoi-l-adaptation-d-uvres-litteraires-en-series-a-autant-la-cote_8318034.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-25T05:56:52+00:00",
-   "extrait": "De \"Harry Potter\" à \"Campus Drivers\", les adaptations littéraires se multiplient sur le petit écran. Ce phénomène s'explique autant par des enjeux économiques que par les possibilités offertes par…",
-   "tags": [],
-   "zone": "france"
   },
   {
    "id": "8d6733c43a00",
@@ -441,6 +651,16 @@
    "zone": "france"
   },
   {
+   "id": "e719f6aaf851",
+   "titre": "Les lunettes devaient disparaître, pourtant il n’a jamais été aussi chic d’en porter",
+   "lien": "https://www.lemonde.fr/m-perso/article/2026/12/25/les-lunettes-devaient-disparaitre-pourtant-il-n-a-jamais-ete-aussi-chic-d-en-porter_6825232_4497916.html",
+   "source": "Le Monde",
+   "date": "2026-12-25T05:00:15+00:00",
+   "extrait": "« Futurs manqués » (1/5). A chaque innovation, les futurologues nous prédisent, parfois un peu vite, une révolution de nos usages. Lentilles et chirurgie réfractive devaient ainsi sonner le glas des…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "dd0b9843436a",
    "titre": "L’exposition « Bruxelles 1900 » au Petit Palais, à Paris, plonge dans le bouillonnement artistique d’une époque",
    "lien": "https://www.lemonde.fr/culture/article/2026/12/25/l-exposition-bruxelles-1900-au-petit-palais-a-paris-plonge-dans-le-bouillonnement-artistique-d-une-epoque_6825229_3246.html",
@@ -476,7 +696,7 @@
   },
   {
    "id": "23cfc3676f8a",
-   "titre": "Le pape Léon XIV prie pour \"la paix de Noël\" avant sa bénédiction",
+   "titre": "Le pape Léon XIV prie pour \"la paix de Noël\" avant son \"Urbi et Orbi\"",
    "lien": "https://www.france24.com/fr/europe/20261225-le-pape-prie-pour-la-paix-de-no%C3%ABl-avant-sa-b%C3%A9n%C3%A9diction",
    "source": "France 24",
    "date": "2026-12-25T03:03:55+00:00",
@@ -3200,212 +3420,6 @@
    "extrait": "Mercredi, les jumelles ont été jetées depuis le troisième étage d'un immeuble de Pantin par l'ex-compagnon de la mère.",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "a62ab776a459",
-   "titre": "\"On est choqués\", témoignent les habitants de l'immeuble à Pantin où deux bébés ont été défenestrés",
-   "lien": "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-saint-denis/on-est-choquees-deux-bebes-de-3-mois-jetes-du-3e-etage-d-un-immeuble-a-pantin-le-suspect-place-en-garde-a-vue-3470960.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-24T08:18:08+00:00",
-   "extrait": "Un homme a défenestré ce mercredi 23 décembre les jumelles de trois mois de son ex-compagne, entre la vie et la mort après avoir été jetées du troisième étage d'un immeuble de Pantin, près de Paris…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "38482603a8d5",
-   "titre": "Singapour : la société Megaspeed bientôt inculpée pour détournement de puces Nvidia vers la Chine",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/24/singapour-la-societe-megaspeed-bientot-inculpee-pour-detournement-de-puces-nvidia-vers-la-chine_6825054_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-24T08:15:40+00:00",
-   "extrait": "Une enquête porte sur de possibles détournements de puces liées à l’intelligence artificielle, en violation des contrôles américains à l’exportation de semi-conducteurs « avancés ».",
-   "tags": [
-    "Justice",
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "e18e6bb660a4",
-   "titre": "En Belgique, la décision de reporter l’achat de F-35 exaspère l’ambassadeur américain",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/24/en-belgique-la-decision-de-reporter-l-achat-de-f-35-exaspere-l-ambassadeur-americain_6825053_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-24T08:00:04+00:00",
-   "extrait": "Coutumier des polémiques, Bill White, l’ambassadeur des Etats-Unis en Belgique, a laissé éclater sa colère après qu’une commande d’avions de chasse américains a été retardée pour cause de démission…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "d8ec9078ee8a",
-   "titre": "Trois associations LGBT+ portent plainte contre Cyril Hanouna pour transphobie",
-   "lien": "https://www.franceinfo.fr/culture/tv/cyril-hanouna/trois-associations-lgbt-portent-plainte-contre-cyril-hanouna-pour-transphobie_8342522.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-24T07:56:03+00:00",
-   "extrait": "Mousse, Stop homophobie et Familles LGBT reprochent à l'animateur d'avoir qualifié de \"conneries\" les transitions de genre lors d'un débat en plateau à l'automne.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "b7e724d45adb",
-   "titre": "Les dérapages des modèles d’IA de pointe d’Anthropic de plus en plus difficiles à détecter",
-   "lien": "https://www.lemonde.fr/pixels/article/2026/12/24/les-derapages-des-modeles-d-ia-de-pointe-d-anthropic-de-plus-en-plus-difficiles-a-detecter_6825032_4408997.html",
-   "source": "Le Monde",
-   "date": "2026-12-24T07:54:17+00:00",
-   "extrait": "Un institut de recherche en évaluation de l’IA a pu, grâce aux accès donnés par le géant américain, créer des groupes d’agents pour observer leurs actions et identifier d’éventuelles sorties de route.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "becd6c959ab1",
-   "titre": "En Ukraine, malgré la nuit calme, les doutes persistent sur le respect de la trêve",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-malgre-la-nuit-calme-les-doutes-persistent-sur-le-respect-de-la-treve_8342516.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-24T07:50:08+00:00",
-   "extrait": "Aucune frappe n'a été signalée en Ukraine dans la nuit de mercredi à jeudi, marquant le début de la première trêve avec la Russie. Mais les habitants restent méfiants, et craignent une reprise…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "e0fad99863ff",
-   "titre": "Cristiano Ronaldo encore un peu plus près des 1 000 buts en carrière",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261224-cristiano-ronaldo-encore-un-peu-plus-pr%C3%A8s-des-1-000-buts-en-carri%C3%A8re",
-   "source": "France 24",
-   "date": "2026-12-24T07:47:18+00:00",
-   "extrait": "Buteur en finale de la Supercoupe d'Arabie saoudite avec son club d'Al-Nassr, Cristiano Ronaldo n'est plus qu'à 8 unités de la barre symbolique et historique des 1 000 buts en carrière.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "20a7067c1f1c",
-   "titre": "Le CNRS déconnecte \"une vingtaine d'applications de son système d'information\" face aux menaces de cyberattaque",
-   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cnrs-deconnecte-une-vingtaine-d-applications-de-son-systeme-d-information-face-aux-menaces-de-cyberattaque_8342525.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-24T07:45:40+00:00",
-   "extrait": "Le CNRS suspend une vingtaine d'applications à partir de jeudi pour se protéger au mieux des menaces de cyberattaques. L'organisme de recherche scientifique répond aux recommandations de l'Anssi, en…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "4f6ee0f90f7d",
-   "titre": "La société Megaspeed va être inculpée à Singapour pour détournement de puces Nvidia",
-   "lien": "https://www.franceinfo.fr/internet/nvidia/la-societe-megaspeed-va-etre-inculpee-a-singapour-pour-detournement-de-puces-nvidia_8342519.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-24T07:40:33+00:00",
-   "extrait": "L'entreprise fera face à deux chefs d'accusation au titre d'une loi portant sur la corruption et d'autres infractions graves.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "58294cb0c742",
-   "titre": "Les adhésions à la Ligue des droits de l'homme explosent depuis qu'elle a été critiquée par Marine Le Pen",
-   "lien": "https://www.franceinfo.fr/politique/marine-le-pen/les-adhesions-a-la-ligue-des-droits-de-l-homme-explosent-depuis-qu-elle-a-ete-critiquee-par-marine-le-pen_8342513.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-24T07:31:57+00:00",
-   "extrait": "Depuis l'annonce de Marine Le Pen de vouloir couper les subventions des \"associations politisées\", la Ligue des droits de l'homme a obtenu un peu plus de 1 500 nouvelles adhésions, apprend France…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "bb45af4dcaa4",
-   "titre": "\"Ce n'est pas un cadeau qu'on déballe\" : la SPA rappelle qu'on n'offre pas un animal à la légère",
-   "lien": "https://www.franceinfo.fr/environnement/biodiversite/animaux/reportage-ce-n-est-pas-un-cadeau-qu-on-deballe-la-spa-rappelle-qu-on-n-offre-pas-un-animal-a-la-legere_8340671.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-24T07:10:58+00:00",
-   "extrait": "Au refuge SPA d'Orgeval dans les Yvelines, le personnel fait preuve d'une grande prudence à l'approche des fêtes. Dans un sondage, sept Français sur dix ont affirmé ne pas vouloir d'un animal comme…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "5625ef28934d",
-   "titre": "Le bilan de la coulée de boue dans les Andes, au Pérou, s'alourdit à 61 morts",
-   "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/le-bilan-de-la-coulee-de-boue-dans-les-andes-au-perou-s-alourdit-a-61-morts_8342432.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-24T07:08:13+00:00",
-   "extrait": "Le désastre a frappé la localité de San Gabán, en raison d'intenses chutes de pluie que les autorités lient au phénomène météorologique El Niño.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "42b3e8e3ff9d",
-   "titre": "Feux d’artifice, bouchons de champagne, paillettes… Faites attention à vos yeux pendant les fêtes",
-   "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/feux-d-artifice-bouchons-de-champagne-paillettes-faites-attention-a-vos-yeux-pendant-les-fetes_8342015.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-24T07:00:20+00:00",
-   "extrait": "Chaque fin d'année, des accidents oculaires provoquent des hémorragies, avec des conséquences plus ou moins graves mais qui peuvent aller jusqu'à rendre aveugle.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "c212ad653612",
-   "titre": "\"Des gens qui pensaient pouvoir voter ne voteront pas\", déplore le député LFI Hadrien Clouet après le changement des dates de l'élection présidentielle",
-   "lien": "https://www.franceinfo.fr/elections/des-gens-qui-pensaient-pouvoir-voter-ne-voteront-pas-deplore-le-depute-lfi-hadrien-clouet-apres-le-changement-des-dates-de-l-election-presidentielle_8342489.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-24T06:56:50+00:00",
-   "extrait": "Le député LFI de Haute-Garonne affirme jeudi sur franceinfo que l'avancement du scrutin priverait de vote environ 15 000 jeunes électeurs.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "cee86b567e78",
-   "titre": "Les virements entre les banques seront bloqués entre le 25 et le 28 décembre puis entre le 1er et le 4 janvier",
-   "lien": "https://www.franceinfo.fr/economie/les-virements-entre-les-banques-seront-bloques-entre-le-25-et-le-28-decembre-puis-entre-le-1er-et-le-4-janvier_8341646.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-24T06:54:24+00:00",
-   "extrait": "Les flux d'argent entre les banques de la zone euro transitent via le système Target 2, ouvert tous les jours sauf les week-ends et lors de quelques moments dans l'année.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "2e971c922503",
-   "titre": "Aux États-Unis, le polyamour fait lentement son chemin",
-   "lien": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/aux-etats-unis-le-polyamour-fait-lentement-son-chemin_8314656.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-24T06:48:32+00:00",
-   "extrait": "Les relations polyamoureuses, qui unissent trois partenaires ou plus dans une famille, sont désormais reconnues par la mairie de West Hollywood, dans le comté de Los Angeles.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "68a60f87893f",
-   "titre": "En Polynésie, les habitants du nord des Tuamotu confinés face à la dépression Zita",
-   "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/en-polynesie-les-habitants-du-nord-des-tuamotu-confines-face-a-la-depression-zita_8342438.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-24T06:47:40+00:00",
-   "extrait": "Le maire de Mataiva craint une submersion de son atoll, qui culmine à 1,50 mètre au-dessus du niveau de l'océan.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "9bd2a4c89690",
-   "titre": "Combien \"All I Want for Christmas Is You\" rapporte-t-il chaque année à Mariah Carey ?",
-   "lien": "https://www.franceinfo.fr/culture/musique/combien-all-i-want-for-christmas-is-you-rapporte-t-il-chaque-annee-a-mariah-carey_8341967.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-24T06:43:47+00:00",
-   "extrait": "Trente-deux ans après sa sortie, \"All I Want for Christmas Is You\" reste un incontournable des fêtes et une véritable machine à cash. Le titre aurait rapporté environ 103 millions de dollars, selon…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "2d8a1ad1e9d5",
-   "titre": "Présidentielle : les candidats sortent le grand jeu pour convaincre à Noël",
-   "lien": "https://www.france24.com/fr/france/20261224-pr%C3%A9sidentielle-candidats-sortent-grand-jeu-pour-convaincre-no%C3%ABl-7-familles-ia-lfi",
-   "source": "France 24",
-   "date": "2026-12-24T06:38:42+00:00",
-   "extrait": "Jeux des 7 familles, intelligence artificielle ou bingo politique... À l'approche de Noël, les candidats à l'élection présidentielle multiplient les initiatives pour alimenter les discussions…",
-   "tags": [
-    "Politique",
-    "Tech"
-   ],
-   "zone": "monde"
   }
  ]
 }
