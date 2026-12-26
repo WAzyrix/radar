@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-26T08:05:43+00:00",
+ "maj": "2026-12-26T09:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,28 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "4ae26224d10d",
+   "titre": "5 minutes d'IA pour faire douter tonton Je-sais-tout",
+   "lien": "https://korben.info/ia-idees-fausses-cinq-minutes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-26T08:40:03+00:00",
+   "extrait": "Après cinq minutes avec GPT-4o, 29 % des participants d'une étude ont lâché une idée fausse ou bancale. Avec la consigne inverse, l'IA sait aussi nourrir les complots.",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "c3ceee1b21bb",
+   "titre": "Distrobox - Toutes les distros Linux dans votre terminal",
+   "lien": "https://korben.info/distrobox-linux-dans-terminal-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-26T08:25:18+00:00",
+   "extrait": "Distrobox 2.0, réécrit en Go, lance Fedora, Alpine, openSUSE ou Rocky Linux dans un conteneur Podman ou Docker, directement depuis votre terminal Linux.",
+   "tags": [
+    "Linux"
+   ]
+  },
   {
    "id": "33b59bfd2462",
    "titre": "Pour ne plus manquer les jeux gratuits d'Epic Games, Steam, GOG et itch.io",
@@ -3305,26 +3327,6 @@
    "tags": [
     "CVE",
     "Faille",
-    "IA"
-   ]
-  },
-  {
-   "id": "c6540ec126c0",
-   "titre": "Woolworths reports $180 million sales loss after cyberattacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T11:14:19+00:00",
-   "extrait": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-   "tags": []
-  },
-  {
-   "id": "62a49de440a9",
-   "titre": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-   "lien": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T11:00:00+00:00",
-   "extrait": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone…",
-   "tags": [
     "IA"
    ]
   }
