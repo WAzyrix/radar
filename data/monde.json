@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-26T13:05:42+00:00",
+ "maj": "2026-12-26T13:47:24+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -21,6 +21,31 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "68013dbcc790",
+   "titre": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-26T13:41:58+00:00",
+   "extrait": "A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire. Au moins 3 000 immeubles sont privés de…",
+   "tags": [
+    "Conflits",
+    "Santé"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "da36b7b3e7a6",
+   "titre": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+   "lien": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+   "source": "CBS News",
+   "date": "2026-12-26T13:24:09+00:00",
+   "extrait": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
   {
    "id": "c89fbb4aa13f",
    "titre": "Russia resumes strikes across Ukraine after ceasefire ends",
@@ -205,31 +230,6 @@
    "zone": "france"
   },
   {
-   "id": "da36b7b3e7a6",
-   "titre": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-   "lien": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-   "source": "CBS News",
-   "date": "2026-12-26T11:15:34+00:00",
-   "extrait": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "68013dbcc790",
-   "titre": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-26T11:10:01+00:00",
-   "extrait": "A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire.",
-   "tags": [
-    "Conflits",
-    "Santé"
-   ],
-   "zone": "france"
-  },
-  {
    "id": "ed345b9a5960",
    "titre": "Menace d'intervention militaire à Cuba : un navire de guerre américain repéré au large de l'île",
    "lien": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
@@ -269,6 +269,31 @@
    "date": "2026-12-26T11:00:10+00:00",
    "extrait": "Sous la menace de propriétaires agissant hors de toute procédure judiciaire, des ménages partent volontairement et se replient sur des hébergements provisoires qui peuvent durer, sans que les…",
    "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "fad01e6cdc74",
+   "titre": "Au Guatemala, l’organisation indigène des 48 Cantons, prête à reprendre la lutte pour la démocratie",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/26/au-guatemala-l-organisation-indigene-des-48-cantons-prete-a-reprendre-la-lutte-pour-la-democratie_6825494_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-26T11:00:09+00:00",
+   "extrait": "La structure, l’une des plus combatives du pays, avait notamment réussi en 2023 à empêcher le parquet d’annuler l’élection du président, Bernardo Arevalo. Elle se dit prête à se mobiliser de nouveau…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "010332d4c4ce",
+   "titre": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-26T10:56:45+00:00",
+   "extrait": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements, et ont fait au moins 115 morts. Le gouvernement…",
+   "tags": [
+    "Politique",
+    "Climat"
+   ],
    "zone": "france"
   },
   {
@@ -810,11 +835,11 @@
   },
   {
    "id": "efb0139099e9",
-   "titre": "Ukraine en direct : Kiev ciblée par des frappes russes peu après la fin de la trêve de Noël",
+   "titre": "Ukraine en direct : plus de 3 000 immeubles privés de chauffage à Kiev après les frappes russes",
    "lien": "https://www.france24.com/fr/europe/20261226-ukraine-en-direct-kiev-cibl%C3%A9e-frappes-russes-apr%C3%A8s-tr%C3%AAve-no%C3%ABl",
    "source": "France 24",
    "date": "2026-12-26T06:07:16+00:00",
-   "extrait": "La Russie a frappé la capitale ukrainienne Kiev avec des missiles balistiques dans la nuit de vendredi à samedi, une heure après la fin d'une trêve de Noël marqué par de multiples violations, selon…",
+   "extrait": "La Russie a frappé la capitale ukrainienne avec des missiles balistiques dans la nuit de vendredi à samedi, une heure après la fin d'une trêve de Noël marqué par de multiples violations, selon les…",
    "tags": [
     "Conflits"
    ],
@@ -839,6 +864,16 @@
    "source": "franceinfo",
    "date": "2026-12-26T06:00:36+00:00",
    "extrait": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "ed209992d742",
+   "titre": "Rénovation de théâtres et de cinémas de niche, financement de festivals… Les nouveaux terrains de jeu du luxe",
+   "lien": "https://www.lemonde.fr/m-styles/article/2026/12/26/renovation-de-theatres-et-de-cinemas-de-niche-financement-de-festivals-les-nouveaux-terrains-de-jeu-du-luxe_6825474_4497319.html",
+   "source": "Le Monde",
+   "date": "2026-12-26T06:00:02+00:00",
+   "extrait": "Les marques de luxe choisissent de plus en plus de soutenir des lieux confidentiels, rénovent des petits théâtres ou des salles de cinéma d’art et d’essai, aident à la création de spectacles vivants…",
    "tags": [],
    "zone": "france"
   },
@@ -919,6 +954,16 @@
    "zone": "france"
   },
   {
+   "id": "050e1fe37022",
+   "titre": "Ces restaurants où l’on sert de bons (et beaux) restes",
+   "lien": "https://www.lemonde.fr/m-styles/article/2026/12/26/ces-restaurants-ou-l-on-sert-de-bons-et-beaux-restes_6825471_4497319.html",
+   "source": "Le Monde",
+   "date": "2026-12-26T05:00:44+00:00",
+   "extrait": "Si les rayons spécialisés des librairies et les réseaux sociaux débordent de recettes permettant de cuisiner les rebuts, épluchures et autres carcasses, ce sont désormais les belles maisons qui…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "56557167bbd6",
    "titre": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : la lente élaboration du Nouveau Testament",
    "lien": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/26/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-la-lente-elaboration-du-nouveau-testament_6825470_6038514.html",
@@ -946,6 +991,19 @@
    "date": "2026-12-26T05:00:28+00:00",
    "extrait": "Spécialistes de la littérature de genre et du cinéma, les auteurs dressent une cartographie monumentale de l’œuvre littéraire de l’écrivain états-unien – et de ses adaptations – dans la collection «…",
    "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "f016ba7cc205",
+   "titre": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-26T05:00:22+00:00",
+   "extrait": "Avec des tarifs à la pompe qui se sont envolés depuis la guerre en Iran, la distance pour se rendre au travail vient rogner les fiches de paie et freine l’accès à l’emploi.",
+   "tags": [
+    "Économie",
+    "Conflits"
+   ],
    "zone": "france"
   },
   {
@@ -3369,66 +3427,6 @@
     "Tech"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "6cc525514830",
-   "titre": "DR Congo floods kill at least 115 in Kinshasa",
-   "lien": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-24T23:14:26+00:00",
-   "extrait": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "8bfefd5ddd6e",
-   "titre": "U.S. military to provide planes to support Trump's deportation efforts",
-   "lien": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
-   "source": "CBS News",
-   "date": "2026-12-24T23:13:00+00:00",
-   "extrait": "The Defense Department has approved 800 flight hours for the immigration enforcement efforts through September of 2027, a Pentagon memo said.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "5ca1dddab68e",
-   "titre": "NORAD tracks Santa on his trip around the globe",
-   "lien": "https://www.cbsnews.com/news/santa-tracker-2026/",
-   "source": "CBS News",
-   "date": "2026-12-24T23:00:40+00:00",
-   "extrait": "In a Christmas Eve tradition, NORAD's map is tracking Santa's journey from the North Pole to deliver gifts to children around the world.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "e77ea4d595e6",
-   "titre": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
-   "lien": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
-   "source": "CBS News",
-   "date": "2026-12-24T22:59:00+00:00",
-   "extrait": "Ernesto Soberón Guzmán, Cuba's ambassador to the U.N., says his country is ready to face a military operation, but is focused on dialogue.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "a0741be7b35f",
-   "titre": "Where's Santa? Trump answers kids' calls to Norad tracker",
-   "lien": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-24T22:55:49+00:00",
-   "extrait": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
   }
  ]
 }
