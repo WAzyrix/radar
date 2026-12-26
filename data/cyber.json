@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-26T06:44:34+00:00",
+ "maj": "2026-12-26T07:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,15 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "90da9cebf1c7",
+   "titre": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "lien": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "source": "The Hacker News",
+   "date": "2026-12-26T06:46:11+00:00",
+   "extrait": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to…",
+   "tags": []
+  },
   {
    "id": "c160a64b505c",
    "titre": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -3319,18 +3328,6 @@
    "extrait": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. Cet article NIS2 et fuites de données : ce que change le texte est apparu…",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "c1016507a3d4",
-   "titre": "WeftCut - Comment déléguer votre montage vidéo à l'IA",
-   "lien": "https://korben.info/weftcut-monteur-video-agent-mcp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-15T10:24:01+00:00",
-   "extrait": "Un logiciel de montage libre qui n'embarque aucun modèle d'IA mais laisse Claude Code ou Codex piloter sa timeline. Leurs modifications se relisent après coup et s'annulent en bloc, à quelques…",
-   "tags": [
-    "IA",
-    "Outil"
    ]
   }
  ]
