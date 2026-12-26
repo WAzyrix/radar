@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-26T14:05:41+00:00",
+ "maj": "2026-12-26T15:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "a4d4eb392296",
+   "titre": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "lien": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "source": "BleepingComputer",
+   "date": "2026-12-26T14:31:40+00:00",
+   "extrait": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support…",
+   "tags": [
+    "Fuite de données",
+    "Outil",
+    "Linux"
+   ]
+  },
   {
    "id": "b9394972bca7",
    "titre": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -3316,17 +3329,6 @@
    "date": "2026-12-15T13:46:26+00:00",
    "extrait": "Le déshumidificateur Duux Bora 30 L, qui retire jusqu'à 30 litres d'eau par jour, a fait passer un atelier au sous-sol de 60-64 % d'humidité à 46 % en quelques jours. Il pèse 16,5 kg, a un bac de 4…",
    "tags": []
-  },
-  {
-   "id": "d1fe99877d8e",
-   "titre": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-   "lien": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T12:40:00+00:00",
-   "extrait": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts…",
-   "tags": [
-    "Malware"
-   ]
   }
  ]
 }
