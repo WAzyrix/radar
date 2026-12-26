@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-26T16:05:42+00:00",
+ "maj": "2026-12-26T17:05:45+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "ada30f1d438a",
+   "titre": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "source": "BleepingComputer",
+   "date": "2026-12-26T16:49:38+00:00",
+   "extrait": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "17a9de14ad22",
    "titre": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -3316,20 +3327,6 @@
    "extrait": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année…",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "16cdedc1bf5d",
-   "titre": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-   "lien": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T14:27:17+00:00",
-   "extrait": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "IA",
-    "Mobile"
    ]
   }
  ]
