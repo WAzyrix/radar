@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-27T22:05:40+00:00",
+ "maj": "2026-12-27T22:40:26+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -21,6 +21,74 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "f904532cbb48",
+   "titre": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "lien": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-27T22:37:54+00:00",
+   "extrait": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "065a4b6b2519",
+   "titre": "Disparition de Joy, 15 ans : le canal de Bauzemont partiellement vidé pour retrouver l’adolescente",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-15-ans-le-canal-de-bauzemont-partiellement-vide-pour-retrouver-l-adolescente_8346296.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-27T22:33:35+00:00",
+   "extrait": "Qu’est-il arrivé à JoyValentin ? L’adolescente de 15 ans a disparu la veille de Noël en Meurthe-et-Moselle. Un important dispositif de recherche a été mis en place. Une opération de vidange du…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "0c34eca1520e",
+   "titre": "Trump says he won't sign chip export bill, but will allow it to move forward",
+   "lien": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+   "source": "CBS News",
+   "date": "2026-12-27T22:29:09+00:00",
+   "extrait": "The bill, known as the Export Controls Modernization Act, aims to stem the flow of advanced chips to China and other countries, while improving oversight of the chips.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "25e1faf54dd3",
+   "titre": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Mykolaïv, dans le sud du pays, s’alourdit à deux morts et quatre blessés",
+   "lien": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-russe-a-mykolaiv-dans-le-sud-du-pays-s-alourdit-a-deux-morts-et-quatre-blesses_6825724_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-27T22:19:41+00:00",
+   "extrait": "Une femme de 74 ans, blessée lors de l’attaque menée dimanche contre cette ville, est morte à l’hôpital, a annoncé l’administration militaire régionale.",
+   "tags": [
+    "Conflits",
+    "Santé"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "1e937b823207",
+   "titre": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant tué par une frappe israélienne",
+   "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_8346281.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-27T22:04:09+00:00",
+   "extrait": "Le mouvement pro iranien exerce également une pression sur le gouvernement libanais qui souhaite le désarmer.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "26a2d7e0a733",
+   "titre": "Une sélection de livres de poche : Nathalie Azoulai, Albert Camus, Laurent Joly, Sabri Louatah, Stephan Zweig…",
+   "lien": "https://www.lemonde.fr/critique-litteraire/article/2026/12/27/une-selection-de-livres-de-poche-nathalie-azoulai-albert-camus-laurent-joly-sabri-louatah-stephan-zweig_6825909_5473203.html",
+   "source": "Le Monde",
+   "date": "2026-12-27T22:00:07+00:00",
+   "extrait": "Les recommandations du « Monde des livres », parmi les récentes parutions en format poche.",
+   "tags": [],
+   "zone": "france"
+  },
   {
    "id": "4319a6dac83d",
    "titre": "Frappes israéliennes au Liban : le Hezbollah promet que la mort de son chef militaire aura de \"dangereuses conséquences\" pour la région",
@@ -128,7 +196,7 @@
    "lien": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
    "source": "France 24",
    "date": "2026-12-27T20:38:08+00:00",
-   "extrait": "Le candidat de la Liste étudiante, Radomir Saicic, a remporté dimanche l'élection présidentielle en Serbie, selon le mouvement arrivé au parlement en novembre. Malgré une faible participation (31,8…",
+   "extrait": "Le candidat de la Liste étudiante, Radomir Saicic, a remporté dimanche l'élection présidentielle en Serbie, selon le mouvement arrivé au Parlement en novembre. Malgré une faible participation (31,8…",
    "tags": [
     "Politique"
    ],
@@ -177,16 +245,6 @@
     "Conflits",
     "Justice"
    ],
-   "zone": "france"
-  },
-  {
-   "id": "065a4b6b2519",
-   "titre": "Disparition de Joy, 15 ans : le canal de Bauzemont partiellement vidé pour retrouver l’adolescente",
-   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-15-ans-le-canal-de-bauzemont-partiellement-vide-pour-retrouver-l-adolescente_8346296.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T19:48:06+00:00",
-   "extrait": "Qu’est-il arrivé à Joy ? L’adolescente de 15 ans a disparu la veille de Noël en Meurthe-et-Moselle. Un important dispositif de recherche a été mis en place. Une opération de vidange du canal, dans…",
-   "tags": [],
    "zone": "france"
   },
   {
@@ -307,16 +365,6 @@
    "extrait": "Au moins 21 personnes sont mortes samedi 26 décembre au cours d’un mouvement de foule qui s’est produit à l’entrée du stade de Yaoundé où devait se produire l’artiste. Après un autre concert à…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "f904532cbb48",
-   "titre": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "lien": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-27T18:18:37+00:00",
-   "extrait": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-   "tags": [],
-   "zone": "monde"
   },
   {
    "id": "c07d57e9620d",
@@ -3305,53 +3353,6 @@
    "extrait": "Très attendue par le public, la première série pakistanaise produite par la plateforme américaine a été interdite de diffusion en Inde dès sa sortie, début décembre. Dernière victime collatérale du…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "d1a2f2e8271e",
-   "titre": "12/26: CBS Saturday Morning",
-   "lien": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
-   "source": "CBS News",
-   "date": "2026-12-26T14:00:00+00:00",
-   "extrait": "The holiday truce between Russia and Ukraine is over. President Trump says he'll sign a bill restricting China's chip access. All this and more.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "2cd76d303ae5",
-   "titre": "Cuba : un navire militaire américain a été aperçu au large de l’île",
-   "lien": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html",
-   "source": "Le Monde",
-   "date": "2026-12-26T13:29:38+00:00",
-   "extrait": "Le jeudi 24 décembre, un navire de guerre américain a été aperçu au large de Cuba. Cette présence militaire intervient alors que la tension monte entre Washington et La Havane depuis quelques jours.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "c89fbb4aa13f",
-   "titre": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-   "lien": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-26T13:05:14+00:00",
-   "extrait": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "ab557cebefb4",
-   "titre": "Dad's holiday season disrupted after \"relatively uncommon\" diagnosis",
-   "lien": "https://www.cbsnews.com/news/texas-multiple-myeloma-cancer-diagnosis-treatment/",
-   "source": "CBS News",
-   "date": "2026-12-26T13:00:17+00:00",
-   "extrait": "Tyler Beck thought his physical was routine. Then his doctor said he had signs of multiple myeloma and needed more tests.",
-   "tags": [],
-   "zone": "usa"
   }
  ]
 }
