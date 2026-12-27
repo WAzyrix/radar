@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-27T18:05:41+00:00",
+ "maj": "2026-12-27T19:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,11 +22,75 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "80d2d2d66416",
+   "titre": "CBS News correspondents share the biggest stories of 2026 and what's ahead for 2027",
+   "lien": "https://www.cbsnews.com/video/cbs-news-correspondents-share-the-biggest-stories-of-2026-and-whats-ahead-for-2027/",
+   "source": "CBS News",
+   "date": "2026-12-27T18:24:01+00:00",
+   "extrait": "Nancy Cordes, Weijia Jiang, Caitlin Huey-Burns, Nikole Killion and Jan Crawford join \"Face the Nation with Margaret Brennan\" to discuss the biggest stories of 2026 and what's ahead in 2027. Editor's…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "a991aebedb48",
+   "titre": "CBS News national security experts on the current state of the AI threat",
+   "lien": "https://www.cbsnews.com/video/cbs-news-national-security-experts-on-the-current-state-of-the-ai-threat/",
+   "source": "CBS News",
+   "date": "2026-12-27T18:23:11+00:00",
+   "extrait": "CBS News national security contributors Chris Krebs and Samantha Vinograd join our top national security correspondents, Nicole Sganga and Olivia Gazis, to discuss tech and AI as we look ahead to…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "d5f63e444c7f",
+   "titre": "Le Cameroun sidéré après la bousculade meurtrière lors d’un concert du rappeur français Tiakola",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-27T18:20:44+00:00",
+   "extrait": "Au moins 21 personnes sont mortes samedi 26 décembre lors d’un mouvement de foule qui s’est produit à l’entrée du stade de Yaoundé où devait se produire l’artiste. Après un autre concert à…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "f904532cbb48",
+   "titre": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "lien": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-27T18:18:37+00:00",
+   "extrait": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "c07d57e9620d",
+   "titre": "Accident de manège à La Grande-Motte : une fillette de 6 ans est morte",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/27/une-fille-de-6-ans-est-morte-dans-un-accident-de-manege-dans-l-herault_6825901_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-27T18:09:08+00:00",
+   "extrait": "La fillette, qui était accompagnée de ses grands-parents et qui est originaire de Lunel, est tombée sur les rails du manège, alors que ce dernier était en fonctionnement, a précisé le maire de la…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "ba13cf1309be",
+   "titre": "Une enfant de 7 ans meurt dans un accident de manège au marché de Noël de La Grande-Motte",
+   "lien": "https://www.franceinfo.fr/faits-divers/une-enfant-de-6-ans-meurt-dans-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte_8346212.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-27T18:03:59+00:00",
+   "extrait": "La fillette serait tombée d'une nacelle. Transportée en urgence en hélicoptère par les pompiers à Montpellier, elle n'a pas survécu à ses blessures.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "014a09d0a9ce",
    "titre": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
    "lien": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
    "source": "Le Monde",
-   "date": "2026-12-27T18:00:08+00:00",
+   "date": "2026-12-27T18:00:05+00:00",
    "extrait": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite »…",
    "tags": [
     "Politique"
@@ -51,7 +115,7 @@
    "titre": "EN DIRECT, guerre en Ukraine : Kiev affirme avoir abattu 127 des 161 drones russes envoyés dimanche",
    "lien": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-kiev-affirme-avoir-abattu-127-des-161-drones-russes-envoyes-dimanche_6825724_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-27T17:51:42+00:00",
+   "date": "2026-12-27T17:51:39+00:00",
    "extrait": "« L’attaque se poursuit », selon l’armée de l’air ukrainienne. La Russie a pour sa part déclaré avoir intercepté 16 drones ukrainiens dimanche.",
    "tags": [
     "Conflits"
@@ -69,18 +133,6 @@
     "Conflits"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "ba13cf1309be",
-   "titre": "Une enfant de 7 ans meurt dans un accident de manège au marché de Noël de La Grande-Motte",
-   "lien": "https://www.franceinfo.fr/faits-divers/une-enfant-de-6-ans-meurt-dans-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte_8346212.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T17:28:53+00:00",
-   "extrait": "La fillette serait tombée d'une nacelle. Transportée en urgence en hélicoptère par les pompiers à Montpellier, elle n'a pas survécu à ses blessures.",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
   },
   {
    "id": "670a8c9d5905",
@@ -112,6 +164,18 @@
    "date": "2026-12-27T17:13:50+00:00",
    "extrait": "L'adolescente est décrite par son père, Cédric Valentin, comme \"bien dans sa tête\". Convaincu qu'il ne s'agit pas d'une fugue, il ne comprend pas ce qui a poussé sa fille \"à sortir à cette heure en…",
    "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "f58036920190",
+   "titre": "Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
+   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-27T17:10:16+00:00",
+   "extrait": "La cyberattaque a eu lieu au mois de novembre, annonce Mistral AI dimanche. Le groupe précise que les clients concernés ont tous été tenus au courant par mail.",
+   "tags": [
+    "Tech"
+   ],
    "zone": "france"
   },
   {
@@ -304,7 +368,7 @@
    "titre": "Open: This is \"Face the Nation with Margaret Brennan,\" Dec. 27, 2026",
    "lien": "https://www.cbsnews.com/video/open-this-is-face-the-nation-with-margaret-brennan-dec-27-2026/",
    "source": "CBS News",
-   "date": "2026-12-27T16:13:56+00:00",
+   "date": "2026-12-27T16:13:00+00:00",
    "extrait": "This week on \"Face the Nation with Margaret Brennan,\" it's the last broadcast of 2026, so our CBS News correspondents will discuss the major news stories of the year and give their predictions for…",
    "tags": [
     "Tech"
@@ -354,16 +418,6 @@
    "extrait": "\"Elle n'est jamais sortie dans la nuit, sauf le jour de sa disparition\", a affirmé le père de la jeune fille dimanche auprès de BFMTV, alors que, pour des raisons encore inconnues, elle avait quitté…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "f904532cbb48",
-   "titre": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "lien": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-27T16:00:48+00:00",
-   "extrait": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-   "tags": [],
-   "zone": "monde"
   },
   {
    "id": "edcabcef563d",
@@ -1073,7 +1127,7 @@
    "lien": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
    "source": "France 24",
    "date": "2026-12-27T11:17:54+00:00",
-   "extrait": "Le BHV, grand magasin parisien situé en face de la mairie et apprécié entre autres pour son rayon bricolage, fermera ses portes dimanche à 19 h après 170 ans d'existence. Une décision définitive qui…",
+   "extrait": "Le BHV, grand magasin parisien situé en face de la mairie et apprécié entre autres pour son rayon bricolage, a fermé ses portes dimanche à 19 h après 170 ans d'existence. Une décision définitive qui…",
    "tags": [],
    "zone": "monde"
   },
@@ -3302,60 +3356,6 @@
     "Conflits"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "b78c9b88a05d",
-   "titre": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
-   "lien": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-26T10:45:49+00:00",
-   "extrait": "L'une des jumelles, âgées d'à peine 3 mois, est morte. L'autre se trouve toujours en réanimation avec un pronostic vital engagé. Le suspect nie les faits \"en dépit des témoignages convergents le…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "3a8da2a3f39b",
-   "titre": "Les fêtes de Noël à la plage et sous le soleil dans le sud de la France",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-no%C3%ABl-%C3%A0-la-plage-sous-le-soleil-dans-le-sud-de-la-france",
-   "source": "France 24",
-   "date": "2026-12-26T10:36:46+00:00",
-   "extrait": "Hier, partout en France, de nombreux records de température ont été enregistrés.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "9083c0e02ee7",
-   "titre": "Quiz de fin d’année : saurez-vous identifier ce que représentent ces cartes et graphiques ?",
-   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/26/quiz-de-fin-d-annee-saurez-vous-identifier-ce-que-representent-ces-cartes-et-graphiques_6825489_4355770.html",
-   "source": "Le Monde",
-   "date": "2026-12-26T10:30:08+00:00",
-   "extrait": "Aux chiffres comme aux images, on peut faire dire ce qu’on veut, dixit la prétendue sagesse populaire. A vous de démêler le vrai du faux parmi nos propositions.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "02cf986f7f43",
-   "titre": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée samedi matin avec l'aide de centaines de bénévoles",
-   "lien": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-26T10:29:32+00:00",
-   "extrait": "Sa trottinette électrique et sa cigarette électronique ont été retrouvées dans un canal situé à proximité, a annoncé la sous-préfète, Hélène Geronimi, samedi matin lors d'un point-presse.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "da5235b77c46",
-   "titre": "Neige, vent et inondations continuent de perturber le Noël des Américains",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-neige-vent-et-inondations-continuent-de-perturber-le-no%C3%ABl-des-am%C3%A9ricains",
-   "source": "France 24",
-   "date": "2026-12-26T10:17:12+00:00",
-   "extrait": "Les Américains voyageant pour Noël devaient encore faire face à d'importantes perturbations vendredi, après des pluies intenses dans l'est et de fortes chutes de neige dans le nord-ouest et le…",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "monde"
   }
  ]
 }
