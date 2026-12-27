@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-27T16:05:50+00:00",
+ "maj": "2026-12-27T17:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,35 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "7159ae83f9f0",
+   "titre": "Vodafone data breach exposes banking details of some UK customers",
+   "lien": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-27T16:40:59+00:00",
+   "extrait": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "55f8aedf31b1",
+   "titre": "Caviar - Censurez vos PDF sans laisser le texte dessous",
+   "lien": "https://korben.info/caviar-caviardage-pdf-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-27T16:34:26+00:00",
+   "extrait": "Un rectangle noir dessiné sur un PDF peut laisser le texte copiable. Caviar refait chaque page en image sur Mac, mais la relecture vous revient.",
+   "tags": []
+  },
+  {
+   "id": "9eab429338fc",
+   "titre": "eMule Qt - Le Low ID n'est plus une fatalité",
+   "lien": "https://korben.info/emule-qt-nat-traversal.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-27T16:04:15+00:00",
+   "extrait": "Ce portage d'eMule relie deux clients Low ID compatibles sans ouvrir de port. Si vous y ajoutez un compte premium d'hébergeur, une case est à décocher.",
+   "tags": []
+  },
   {
    "id": "5b681e89c940",
    "titre": "Rogers warns of data breach impacting internet and TV customers",
@@ -3286,42 +3315,6 @@
    "date": "2026-12-15T22:02:19+00:00",
    "extrait": "Les États de l'UE ont voté pour la conduite assistée de Tesla. Pas d'autonomie pour autant : le conducteur reste responsable, il faut une Tesla HW4 ou plus récente et attendre la publication de la…",
    "tags": []
-  },
-  {
-   "id": "6ffc6b38cf17",
-   "titre": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T20:53:52+00:00",
-   "extrait": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "44d51d4265d8",
-   "titre": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15T20:00:03+00:00",
-   "extrait": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered…",
-   "tags": [
-    "Malware",
-    "IA"
-   ]
-  },
-  {
-   "id": "9381a719dcc6",
-   "titre": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "lien": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "source": "The Hacker News",
-   "date": "2026-12-15T16:22:43+00:00",
-   "extrait": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "Outil"
-   ]
   }
  ]
 }
