@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-27T02:05:42+00:00",
+ "maj": "2026-12-27T03:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,6 +22,73 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "d0ed668f2cb5",
+   "titre": "U.S. lawmakers warn Trump against military action in Cuba",
+   "lien": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+   "source": "CBS News",
+   "date": "2026-12-27T03:04:37+00:00",
+   "extrait": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "728765feb1c9",
+   "titre": "Pending closure of New York City's Plaza Hotel raises questions",
+   "lien": "https://www.cbsnews.com/news/new-york-city-plaza-hotel-pending-closure-repairs/",
+   "source": "CBS News",
+   "date": "2026-12-27T02:50:00+00:00",
+   "extrait": "Starting in January, New York City's famous Plaza Hotel will close its doors to guests for at least four years to conduct exterior repairs.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "fc66d70f347f",
+   "titre": "North America's largest cathedral revives a cherished tradition",
+   "lien": "https://www.cbsnews.com/video/north-americas-largest-cathedral-revives-a-cherished-tradition/",
+   "source": "CBS News",
+   "date": "2026-12-27T02:40:09+00:00",
+   "extrait": "The Cathedral of St. John the Divine in New York City, the largest cathedral in North America, is bringing back its giant Nativity puppets for the first time since a fire destroyed the original…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "1f6234bf21ec",
+   "titre": "New York City's iconic Plaza Hotel to close for at least 4 years for repairs",
+   "lien": "https://www.cbsnews.com/video/new-york-citys-iconic-plaza-hotel-to-close-for-at-least-4-years-for-repairs/",
+   "source": "CBS News",
+   "date": "2026-12-27T02:18:37+00:00",
+   "extrait": "Starting in January, New York City's famous Plaza Hotel will close its doors to guests for at least four years to conduct exterior repairs. Anna Schecter has more.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "90f5fa2cf8c1",
+   "titre": "Holiday sales up despite inflation worries",
+   "lien": "https://www.cbsnews.com/video/holiday-sales-up-despite-inflation-worries/",
+   "source": "CBS News",
+   "date": "2026-12-27T02:11:11+00:00",
+   "extrait": "As inflation pushes prices higher, Visa estimates holiday sales grew 5% compared to the same time last year. Akiko Fujita reports.",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "5c40dffa0d04",
+   "titre": "Health experts warn of \"tripledemic\" of flu, COVID-19 and RSV",
+   "lien": "https://www.cbsnews.com/video/health-experts-warn-of-tripledemic-of-flu-covid-19-and-rsv/",
+   "source": "CBS News",
+   "date": "2026-12-27T02:06:06+00:00",
+   "extrait": "The flu, a new variant of COVID-19 and the respiratory syncytial virus are all circulating simultaneously across the U.S. Katrina Kaufman has details.",
+   "tags": [
+    "Santé"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "da36b7b3e7a6",
    "titre": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
    "lien": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
@@ -41,19 +108,6 @@
    "date": "2026-12-27T02:00:57+00:00",
    "extrait": "At least one person was killed and more than a dozen wounded as Russia renewed its attacks on Ukraine following the expiration of a two-day Christmas ceasefire. Kamal Afzali has more.",
    "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "d0ed668f2cb5",
-   "titre": "U.S. lawmakers warn Trump against military action in Cuba",
-   "lien": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
-   "source": "CBS News",
-   "date": "2026-12-27T01:59:00+00:00",
-   "extrait": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be…",
-   "tags": [
-    "Politique",
     "Conflits"
    ],
    "zone": "usa"
@@ -127,6 +181,20 @@
    "date": "2026-12-26T23:30:51+00:00",
    "extrait": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
    "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "e93e55581b10",
+   "titre": "12/26: CBS Weekend News",
+   "lien": "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
+   "source": "CBS News",
+   "date": "2026-12-26T23:30:00+00:00",
+   "extrait": "President Trump weighs the possibility of military action against Cuba; An intensifying system off the East Coast threatens millions with another round of dangerous weather.",
+   "tags": [
+    "Politique",
+    "Conflits",
     "Climat"
    ],
    "zone": "usa"
@@ -336,7 +404,7 @@
   },
   {
    "id": "77229d06cdc3",
-   "titre": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+   "titre": "En Serbie, une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
    "lien": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
    "source": "Le Monde",
    "date": "2026-12-26T19:31:07+00:00",
@@ -3349,76 +3417,6 @@
    "date": "2026-12-25T13:00:04+00:00",
    "extrait": "Agés de 13 à 17 ans, douze jeunes ont échappé à la surveillance de leurs enseignants, le 15 décembre. Six d’entre eux ont été retrouvés, dont quatre s’étaient rendus dans un centre d’immigration…",
    "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "e1accdabb10c",
-   "titre": "Agnès Maatoug, la juriste du parquet de Tulle qui fait progresser le traitement des maltraitances animales",
-   "lien": "https://www.lemonde.fr/planete/article/2026/12/25/agnes-maatoug-la-juriste-du-parquet-de-tulle-qui-fait-progresser-le-traitement-des-maltraitances-animales_6825265_3244.html",
-   "source": "Le Monde",
-   "date": "2026-12-25T13:00:03+00:00",
-   "extrait": "Cette attachée de justice en Corrèze a été récompensée, le 10 décembre, du prix de droit Louis-Schweitzer, remis par la Fondation Droit animal, éthique et sciences, pour avoir œuvré à améliorer la…",
-   "tags": [
-    "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "6fdb46082901",
-   "titre": "Détroit d’Ormuz : l’Iran dit avoir autorisé le passage de navires chinois, malgré le blocus américain",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/25/l-iran-dit-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_6825262_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-25T12:58:10+00:00",
-   "extrait": "« Nous avons pris des mesures spéciales pour faciliter leur passage et leur permettre de franchir le détroit en toute sécurité », a expliqué vendredi le président du Parlement iranien, Mohammad…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "4d9999e23922",
-   "titre": "Sophie Adenot, Deb Haaland, Demi Vollering... Les dix femmes qui ont marqué l'année 2026",
-   "lien": "https://www.france24.com/fr/culture/20261225-sophie-adenot-deb-haaland-demi-vollering-dix-femmes-marqu%C3%A9-ann%C3%A9e-2026",
-   "source": "France 24",
-   "date": "2026-12-25T12:49:10+00:00",
-   "extrait": "L'année 2026 a été riche en événements de toutes sortes au cours desquels de nombreuses femmes ont brillé. France 24 a choisi de vous présenter celles qui se sont démarquées dans les domaines du…",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "58f8e64e8d86",
-   "titre": "Emportés par une avalanche, deux jeunes sauvent la vie de skieurs",
-   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/emportes-par-une-avalanche-deux-jeunes-sauvent-la-vie-de-skieurs_8344310.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-25T12:49:04+00:00",
-   "extrait": "Deux skieurs emportés par une avalanche en Savoie ont été sauvés grâce à l’intervention de deux jeunes Lyonnais, jeudi 24 décembre. Équipés d’un détecteur de victimes d’avalanche, ils ont pu les…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "4802a2fc5fb0",
-   "titre": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-   "lien": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-   "source": "NPR",
-   "date": "2026-12-25T12:21:37+00:00",
-   "extrait": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "3ced6369a93b",
-   "titre": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
-   "lien": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-25T12:14:03+00:00",
-   "extrait": "Sur la place Saint-Pierre au Vatican, le pape a adressé un message de paix et eu une pensée pour les victimes de plusieurs conflits dans le monde.",
-   "tags": [
-    "Conflits"
-   ],
    "zone": "france"
   }
  ]
