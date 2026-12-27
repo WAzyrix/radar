@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-27T15:05:42+00:00",
+ "maj": "2026-12-27T16:05:50+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,8 +19,169 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "franceinfo",
+  "France 24"
+ ],
  "articles": [
+  {
+   "id": "f904532cbb48",
+   "titre": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "lien": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-27T16:00:48+00:00",
+   "extrait": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "85ac97ccaf81",
+   "titre": "\"Hail and Farewell\": A tribute to those we lost in 2026",
+   "lien": "https://www.cbsnews.com/news/hail-and-farewell-a-tribute-to-those-we-lost-in-2026/",
+   "source": "CBS News",
+   "date": "2026-12-27T15:46:15+00:00",
+   "extrait": "\"Sunday Morning\" looks back at some of the newsworthy men and women who passed away this year — storytellers, musicians, activists and innovators who inspired us with their creativity and humanity.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "8b458d7486a0",
+   "titre": "Russian attacks kill 10 in Ukraine",
+   "lien": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+   "source": "CBS News",
+   "date": "2026-12-27T15:43:21+00:00",
+   "extrait": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "77a411f00231",
+   "titre": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "lien": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-27T15:37:15+00:00",
+   "extrait": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "db68cdc77b05",
+   "titre": "This week on \"Sunday Morning\" (Dec. 27)",
+   "lien": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
+   "source": "CBS News",
+   "date": "2026-12-27T15:32:57+00:00",
+   "extrait": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "23aa27b5a677",
+   "titre": "Nature: Sunrise on the Texas Gulf Coast",
+   "lien": "https://www.cbsnews.com/video/nature-sunrise-on-the-texas-gulf-coast/",
+   "source": "CBS News",
+   "date": "2026-12-27T15:30:28+00:00",
+   "extrait": "We leave you this last Sunday morning of 2026 with sunrise at Aransas Bay on the Texas Gulf Coast. Videographer: Scot Miller.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "067c2c1a758d",
+   "titre": "CBS News annual correspondents panel",
+   "lien": "https://www.cbsnews.com/video/cbs-news-annual-correspondents-panel-122126/",
+   "source": "CBS News",
+   "date": "2026-12-27T15:30:24+00:00",
+   "extrait": "As is annual tradition, Margaret Brennan sat down with CBS News Washington Correspondents to look ahead at what we can expect at the White House, on the hill, and in the courts. Joining Margaret are…",
+   "tags": [
+    "Politique",
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "edbd1430682b",
+   "titre": "National security experts look ahead to 2027",
+   "lien": "https://www.cbsnews.com/video/national-security-experts-look-ahead-to-2027/",
+   "source": "CBS News",
+   "date": "2026-12-27T15:30:18+00:00",
+   "extrait": "Tech and AI are two issues that have grabbed headlines as we near the end of year. For a look ahead to 2027, Margaret Brennan spoke with CBS News Cybersecurity Analyst Chris Krebs, CBS News National…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "eccc9c003ded",
+   "titre": "Look Back at 2026: Photos of the year",
+   "lien": "https://www.cbsnews.com/video/look-back-at-2026-photos-of-the-year/",
+   "source": "CBS News",
+   "date": "2026-12-27T15:26:00+00:00",
+   "extrait": "\"Sunday Morning\" looks back at some of the most memorable news images of the past year.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "20e83e8c7762",
+   "titre": "America's priorities: 2027",
+   "lien": "https://www.cbsnews.com/video/americas-priorities-2027/",
+   "source": "CBS News",
+   "date": "2026-12-27T15:22:18+00:00",
+   "extrait": "What's on the mind of Americans as they enter the new year?",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "76ded252c288",
+   "titre": "2026: The year in slang",
+   "lien": "https://www.cbsnews.com/news/2026-the-year-in-slang/",
+   "source": "CBS News",
+   "date": "2026-12-27T15:20:48+00:00",
+   "extrait": "Will fetch finally happen? Faith Salie is mogging as she catches all the uncs up on the latest entries in teenage slang, terms that – who knows? – may still be around in 2027.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "f3e0864e6114",
+   "titre": "2026: The year in slang",
+   "lien": "https://www.cbsnews.com/video/2026-the-year-in-slang/",
+   "source": "CBS News",
+   "date": "2026-12-27T15:19:14+00:00",
+   "extrait": "Will fetch finally happen? Correspondent Faith Salie is mogging as she catches all the uncs up on the latest entries in teenage slang, terms that – who knows? – may still be around in 2027.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "386ec51a99c3",
+   "titre": "Look Back at 2026: The year's top TV",
+   "lien": "https://www.cbsnews.com/video/look-back-at-2026-the-years-top-tv/",
+   "source": "CBS News",
+   "date": "2026-12-27T15:15:19+00:00",
+   "extrait": "\"Sunday Morning\" checks out the biggest hits on the tube from the past year.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "909d6f19ffbe",
+   "titre": "\"Hail and Farewell\": A tribute to those we lost in 2026",
+   "lien": "https://www.cbsnews.com/video/hail-and-farewell-a-tribute-to-those-we-lost-in-2026/",
+   "source": "CBS News",
+   "date": "2026-12-27T15:11:17+00:00",
+   "extrait": "Correspondent Lee Cowan looks back at some of the newsworthy men and women who passed away this year – storytellers, musicians, activists and innovators who'd touched us with their creativity and…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "c32848895ae3",
+   "titre": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins 21 personnes",
+   "lien": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-21-personnes_6825862_3213.html",
+   "source": "Le Monde",
+   "date": "2026-12-27T15:09:03+00:00",
+   "extrait": "Le concert du rappeur français a de nouveau fait l’objet d’un mouvement de foule, samedi à Yaoundé, une semaine après l’interruption de son précédent spectacle à Abidjan.",
+   "tags": [],
+   "zone": "france"
+  },
   {
    "id": "d6410aa1d977",
    "titre": "3 children, 1 adult killed in Florida stabbing",
@@ -43,16 +204,6 @@
    "tags": [
     "Conflits"
    ],
-   "zone": "usa"
-  },
-  {
-   "id": "db68cdc77b05",
-   "titre": "This week on \"Sunday Morning\" (Dec. 27)",
-   "lien": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
-   "source": "CBS News",
-   "date": "2026-12-27T14:47:50+00:00",
-   "extrait": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "tags": [],
    "zone": "usa"
   },
   {
@@ -132,7 +283,7 @@
    "titre": "How more public lands are being unlocked for development",
    "lien": "https://www.cbsnews.com/news/how-more-public-lands-are-being-unlocked-for-development/",
    "source": "CBS News",
-   "date": "2026-12-27T14:33:19+00:00",
+   "date": "2026-12-27T14:33:00+00:00",
    "extrait": "The Trump administration is changing the ground rules for the use of public lands, while also limiting public input - from proposed data centers on federal land, to efforts at repealing the…",
    "tags": [
     "Politique"
@@ -254,8 +405,8 @@
    "titre": "En Turquie, à Izmir, le combat des familles d’ouvriers tués dans l’explosion de l’usine Habas",
    "lien": "https://www.lemonde.fr/international/article/2026/12/27/en-turquie-a-izmir-le-combat-des-familles-d-ouvriers-tues-dans-l-explosion-de-l-usine-habas_6825883_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-27T14:02:34+00:00",
-   "extrait": "Dix-neuf personnes sont mortes et une dizaine ont été blessées dans l’explosion d’une aciérie de la zone industrielle d’Aliaga, au nord d’Izmir, le 9 novembre. Les familles dénoncent un « massacre »…",
+   "date": "2026-12-27T14:02:31+00:00",
+   "extrait": "Dix-neuf personnes sont mortes et une dizaine ont été blessées à la suite de l’accident dans une aciérie de la zone industrielle d’Aliaga, au nord d’Izmir, le 9 novembre. Les familles dénoncent un «…",
    "tags": [],
    "zone": "france"
   },
@@ -333,6 +484,18 @@
    "tags": [
     "Politique",
     "Économie"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "2baf710ebb46",
+   "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce les « attaques cyniques » et « massives » de la Russie cette semaine",
+   "lien": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-volodymyr-zelensky-denonce-les-attaques-cyniques-et-massives-de-la-russie-cette-semaine_6825724_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-27T13:05:32+00:00",
+   "extrait": "Au cours des dernières vingt-quatre heures, quatre personnes ont été tuées dans différentes attaques aériennes russes sur l’oblast de Kharkiv, selon le gouverneur militaire régional, et une attaque…",
+   "tags": [
+    "Conflits"
    ],
    "zone": "france"
   },
@@ -1073,16 +1236,6 @@
    "zone": "usa"
   },
   {
-   "id": "77a411f00231",
-   "titre": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-   "lien": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-27T07:26:19+00:00",
-   "extrait": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
    "id": "49a3f27f0681",
    "titre": "\"Je veux une France qui n'oublie aucun de ses territoires\" : en Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
    "lien": "https://www.franceinfo.fr/sports/judo/teddy-riner/je-veux-une-france-qui-n-oublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8345795.html#xtor=RSS-3-[lestitres]",
@@ -1259,6 +1412,18 @@
    "zone": "france"
   },
   {
+   "id": "4b7efcb90c45",
+   "titre": "Pierre Rigaux, un naturaliste en mission contre les chasses à courre",
+   "lien": "https://www.lemonde.fr/planete/article/2026/12/27/pierre-rigaux-un-naturaliste-en-mission-contre-les-chasses-a-courre_6825692_3244.html",
+   "source": "Le Monde",
+   "date": "2026-12-27T05:30:08+00:00",
+   "extrait": "Depuis plus de deux ans, le militant écologiste filme les pratiques du rallye de Fontainebleau lors de face-à-face tendus, avant de poster les vidéos sur les réseaux sociaux. Sa pétition appelant à…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "c2abe69328d3",
    "titre": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
@@ -1289,6 +1454,16 @@
    "source": "Le Monde",
    "date": "2026-12-27T05:00:23+00:00",
    "extrait": "« Nous aussi », « L’Inconnue du quai de Javel », « Les Lieux souterrains »… Voici les romans qui vous ont le plus marqués au cours de l’année.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "de48cf67c199",
+   "titre": "Vincent Bounes, directeur du SAMU 31 : « Ce qu’on nous demande est impossible, et nous le faisons quand même, tous les jours »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/27/vincent-bounes-directeur-du-samu-31-ce-qu-on-nous-demande-est-impossible-et-nous-le-faisons-quand-meme-tous-les-jours_6825662_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-27T05:00:14+00:00",
+   "extrait": "Dans une tribune au « Monde », le médecin urgentiste au CHU de Toulouse estime que le 15 est devenu l’endroit où l’on dépose toutes les responsabilités que plus personne ne veut prendre. Il appelle…",
    "tags": [],
    "zone": "france"
   },
@@ -3203,176 +3378,6 @@
     "Conflits"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "89ab3b1b3640",
-   "titre": "Trois recettes pour recycler les restes de Noël",
-   "lien": "https://www.lemonde.fr/m-styles/article/2026/12/26/trois-recettes-pour-recycler-les-restes-de-noel_6825475_4497319.html",
-   "source": "Le Monde",
-   "date": "2026-12-26T07:00:06+00:00",
-   "extrait": "Que faire des morceaux de dinde ou de saumon que vos convives n’auront pas dégustés ? Deux chefs s’emparent de la question et nous livrent leurs solutions, aussi bonnes que réjouissantes.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "0b11563f4f81",
-   "titre": "Au moins 17 morts en Equateur dans des glissements de terrain liés au phénomène El Niño",
-   "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-17-morts-en-equateur-dans-des-glissements-de-terrain-lies-au-phenomene-el-nino_8344994.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-26T06:56:42+00:00",
-   "extrait": "Les glissements de terrain ont détruit des maisons et enseveli leurs habitants dans le nord-ouest du pays, où de fortes pluies s'abattent depuis jeudi.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "6df8ac2d754c",
-   "titre": "Alpine lance un rappel des modèles A390 à cause d'un risque incendie",
-   "lien": "https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-26T06:52:51+00:00",
-   "extrait": "Les voitures électriques A390 de la marque Alpine sont à l'arrêt forcé. Un an après le début de sa commercialisation, le luxueux modèle fait l'objet d'une campagne de rappel en raison d'un risque…",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "8620593002af",
-   "titre": "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-26T06:01:23+00:00",
-   "extrait": "Volodymyr Zelensky a affirmé mardi que son armée avait réussi son premier tir opérationnel de ce missile conçu et fabriqué sur son territoire. Kiev entend ainsi renforcer son autonomie militaire et…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "c001ea5bd913",
-   "titre": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
-   "lien": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-26T06:00:36+00:00",
-   "extrait": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "ed209992d742",
-   "titre": "Rénovation de théâtres et de cinémas de niche, financement de festivals… Les nouveaux terrains de jeu du luxe",
-   "lien": "https://www.lemonde.fr/m-styles/article/2026/12/26/renovation-de-theatres-et-de-cinemas-de-niche-financement-de-festivals-les-nouveaux-terrains-de-jeu-du-luxe_6825474_4497319.html",
-   "source": "Le Monde",
-   "date": "2026-12-26T06:00:02+00:00",
-   "extrait": "Les marques de luxe choisissent de plus en plus de soutenir des lieux confidentiels, rénovent des petits théâtres ou des salles de cinéma d’art et d’essai, aident à la création de spectacles vivants…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "99595871616b",
-   "titre": "EN DIRECT, guerre en Ukraine : la Russie poursuit ses attaques sur l’Ukraine après l’expiration de la première des trois trêves négociées",
-   "lien": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-26T05:25:57+00:00",
-   "extrait": "L’administration militaire de Kiev a fait état d’un premier bilan de 11 blessés, et le maire de la capitale ukrainienne, Vitali Klitschko, a rapporté qu’une « infrastructure » avait été touchée…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b55bc702bd77",
-   "titre": "Ukrainian mother determined to keep holiday spirit despite war",
-   "lien": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
-   "source": "CBS News",
-   "date": "2026-12-26T05:15:20+00:00",
-   "extrait": "\"There is no light here,\" Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "22a9bda61c38",
-   "titre": "Japan's defence minister admits failures over soldier's death",
-   "lien": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-26T05:10:00+00:00",
-   "extrait": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "669e2e4f261c",
-   "titre": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
-   "lien": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
-   "source": "CBS News",
-   "date": "2026-12-26T05:07:19+00:00",
-   "extrait": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "7d5ad93782e5",
-   "titre": "Chanson française : six jeunes talents à suivre ou à découvrir en 2027",
-   "lien": "https://www.franceinfo.fr/culture/musique/chanson-francaise/chanson-francaise-six-jeunes-talents-a-suivre-ou-a-decouvrir-en-2027_8319783.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-26T05:05:02+00:00",
-   "extrait": "Des chansons exigeantes d'Alma Rechtman ou TeddyBear à la pop-rock de Sam Sauvage, du voyage musical de Luiza aux chroniques amoureuses d'Alexis Muratti et Noor, notre sélection des nouvelles voix…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "24c36422b84b",
-   "titre": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
-   "lien": "https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html",
-   "source": "Le Monde",
-   "date": "2026-12-26T05:01:00+00:00",
-   "extrait": "Grâce aux ETF synthétiques, les épargnants peuvent investir dans les grandes valeurs américaines ou mondiales tout en profitant de la fiscalité du PEA. Leurs frais et performances sont proches de…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "5d763ee57fb5",
-   "titre": "Que faire, que voir, où aller ? L’agenda culturel et lifestyle à partir du 26 décembre",
-   "lien": "https://www.lemonde.fr/m-styles/article/2026/12/26/que-faire-que-voir-ou-aller-l-agenda-culturel-et-lifestyle-a-partir-du-26-decembre_6825472_4497319.html",
-   "source": "Le Monde",
-   "date": "2026-12-26T05:00:49+00:00",
-   "extrait": "Chaque samedi, « Le Goût du Monde » vous propose sa sélection de rendez-vous et d’adresses, à Paris et partout en France. Cette semaine, les photographies de Stephan Vanfleteren exposées à la…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "050e1fe37022",
-   "titre": "Ces restaurants où l’on sert de bons (et beaux) restes",
-   "lien": "https://www.lemonde.fr/m-styles/article/2026/12/26/ces-restaurants-ou-l-on-sert-de-bons-et-beaux-restes_6825471_4497319.html",
-   "source": "Le Monde",
-   "date": "2026-12-26T05:00:44+00:00",
-   "extrait": "Si les rayons spécialisés des librairies et les réseaux sociaux débordent de recettes permettant de cuisiner les rebuts, épluchures et autres carcasses, ce sont désormais les belles maisons qui…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "56557167bbd6",
-   "titre": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : la lente élaboration du Nouveau Testament",
-   "lien": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/26/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-la-lente-elaboration-du-nouveau-testament_6825470_6038514.html",
-   "source": "Le Monde",
-   "date": "2026-12-26T05:00:39+00:00",
-   "extrait": "« Les débuts du christianisme » (2/3). Les adeptes du Christ ajoutent à la Bible hébraïque un ensemble d’écrits qui les caractérisent. Selon un processus complexe exposé par le grand historien…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "abd3c23522c1",
-   "titre": "Valentina Tanni, historienne de l’art : « Cet aller-retour constant entre l’espace physique et le numérique est devenu notre façon ordinaire d’être au monde »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/26/valentina-tanni-historienne-de-l-art-cet-aller-retour-constant-entre-l-espace-physique-et-le-numerique-est-devenu-notre-facon-ordinaire-d-etre-au-monde_6825469_3232.html",
-   "source": "Le Monde",
-   "date": "2026-12-26T05:00:35+00:00",
-   "extrait": "Internet prend désormais une telle place dans nos vies que même les personnes qui ont choisi de rester hors ligne finissent par dépendre du numérique, souligne l’universitaire italienne dans un…",
-   "tags": [],
-   "zone": "france"
   }
  ]
 }
