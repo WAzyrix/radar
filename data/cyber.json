@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-28T06:05:48+00:00",
+ "maj": "2026-12-28T07:05:40+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "ebbd21dbb85f",
+   "titre": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "lien": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T05:46:55+00:00",
+   "extrait": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to…",
+   "tags": [
+    "Faille",
+    "Outil"
+   ]
+  },
   {
    "id": "b8ecf05da1d9",
    "titre": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
@@ -3306,18 +3318,6 @@
    "date": "2026-12-16T06:26:32+00:00",
    "extrait": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw…",
    "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "7241a00f6fb4",
-   "titre": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "lien": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T05:46:48+00:00",
-   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities…",
-   "tags": [
-    "CVE",
     "Faille"
    ]
   }
