@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-28T02:05:42+00:00",
+ "maj": "2026-12-28T03:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -21,6 +21,51 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "67cf66550726",
+   "titre": "Potential nor'easter could cause another holiday travel headache",
+   "lien": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+   "source": "CBS News",
+   "date": "2026-12-28T03:01:26+00:00",
+   "extrait": "The West Coast is also looking at more rain and snow at the beginning of the week.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "176ea3f75694",
+   "titre": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "lien": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-28T02:47:31+00:00",
+   "extrait": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "fec7771e308d",
+   "titre": "Aux États-Unis, des élus mettent en garde contre une offensive militaire à Cuba",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261228-aux-%C3%A9tats-unis-des-%C3%A9lus-mettent-en-garde-contre-une-offensive-militaire-%C3%A0-cuba",
+   "source": "France 24",
+   "date": "2026-12-28T01:55:55+00:00",
+   "extrait": "De nombreux élus américains s'opposent à une intervention militaire à Cuba, alors que le renforcement des troupes en Floride et les déclarations de Donald Trump, dimanche, sur une \"chance de…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "0acab085b340",
+   "titre": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+   "lien": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-28T01:13:42+00:00",
+   "extrait": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
   {
    "id": "f3166c87aa07",
    "titre": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
@@ -204,16 +249,6 @@
    "zone": "usa"
   },
   {
-   "id": "67cf66550726",
-   "titre": "Potential nor'easter could cause another holiday travel headache",
-   "lien": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
-   "source": "CBS News",
-   "date": "2026-12-28T00:14:03+00:00",
-   "extrait": "The West Coast is also looking at more rain and snow at the beginning of the week.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "a2ed12f87f6e",
    "titre": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
    "lien": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
@@ -289,15 +324,40 @@
   },
   {
    "id": "f3550ae5cd72",
-   "titre": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba, tandis que Donald Trump entretient le doute sur une possible opération",
+   "titre": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba ; Donald Trump entretient le doute sur une possible opération",
    "lien": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-27T23:15:04+00:00",
+   "date": "2026-12-27T23:15:02+00:00",
    "extrait": "« Nous ne pouvons pas laisser ce président plonger notre nation dans un énième conflit militaire anticonstitutionnel et irréfléchi », a écrit le sénateur démocrate Cory Booker, membre de la…",
    "tags": [
     "Politique"
    ],
    "zone": "france"
+  },
+  {
+   "id": "4228a7be445e",
+   "titre": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "lien": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-27T23:05:52+00:00",
+   "extrait": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "5fb0a309ed8f",
+   "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "lien": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-27T22:57:46+00:00",
+   "extrait": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "monde"
   },
   {
    "id": "0c34eca1520e",
@@ -404,7 +464,7 @@
    "titre": "En Serbie, Radomir Saicic, le candidat des étudiants, élu président, selon des résultats préliminaires",
    "lien": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-27T21:19:04+00:00",
+   "date": "2026-12-27T21:19:00+00:00",
    "extrait": "Novice en politique, le professeur de chimie a remporté 86,6 % des voix selon des résultats préliminaires, annoncés par la Liste étudiante. La participation, estimée aux alentours de 33 % à la…",
    "tags": [
     "Politique"
@@ -3287,65 +3347,6 @@
    "date": "2026-12-26T15:54:50+00:00",
    "extrait": "Mamadou Djimtebaye, notre correspondant au Tchad, décrypte la situation.",
    "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "33ed270911ea",
-   "titre": "\"La voix du diable\" : le roman graphique qui raconte la genèse et la fabrication de \"L'Exorciste\", un film qui a \"terrorisé le monde\"",
-   "lien": "https://www.franceinfo.fr/culture/bd/la-voix-du-diable-le-roman-graphique-qui-raconte-la-genese-et-la-fabrication-de-l-exorciste-un-film-qui-a-terrorise-le-monde_8342090.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-26T15:52:42+00:00",
-   "extrait": "Céline Graf, Yann Graf et Yuri Alessandro Di Curzio illustrent la manière dont la dynamique d'un duo d'artistes a réussi à produire \"un phénomène culturel\".",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "88d45a22723c",
-   "titre": "Tchad : Déby promet de poursuivre les opérations contre Boko Haram",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram",
-   "source": "France 24",
-   "date": "2026-12-26T15:50:08+00:00",
-   "extrait": "Cinquante-six militaires tchadiens ont été tués et 145 blessés lors d'une attaque jeudi du groupe jihadiste Boko Haram contre une patrouille, dans la région du lac Tchad, et des combats qui ont…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "2892c51d13f8",
-   "titre": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
-   "lien": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
-   "source": "CBS News",
-   "date": "2026-12-26T15:50:00+00:00",
-   "extrait": "President Trump says he plans to sign a bill that would further restrict China's access to advanced computer chips. This comes as the Trump administration considers possible military action in Cuba…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "d01128b43b93",
-   "titre": "Russia resumes strikes on Ukraine as holiday truce ends",
-   "lien": "https://www.cbsnews.com/video/russia-resumes-strikes-on-ukraine-as-holiday-truce-ends/",
-   "source": "CBS News",
-   "date": "2026-12-26T15:43:00+00:00",
-   "extrait": "Russia attacked Kyiv soon after a brief 48-hour holiday ceasefire came to an end, Ukrainian authorities said.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "04302426a062",
-   "titre": "Serbie : une présidentielle sous le choc des explosions meurtrières",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
-   "source": "France 24",
-   "date": "2026-12-26T15:42:40+00:00",
-   "extrait": "Les Serbes élisent dimanche leur président lors d'un scrutin qui doit confirmer la Liste étudiante, majoritaire au Parlement depuis octobre, malgré les explosions encore inexpliquées du 12 décembre…",
-   "tags": [
-    "Politique"
-   ],
    "zone": "monde"
   }
  ]
