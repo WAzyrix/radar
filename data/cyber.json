@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-28T07:28:12+00:00",
+ "maj": "2026-12-28T08:05:56+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "2259b000597d",
+   "titre": "Dope OS - Doom dans un GIF, et comment y mettre votre jeu",
+   "lien": "https://korben.info/dope-os-linux-doom-gif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-28T07:44:27+00:00",
+   "extrait": "Renommez le GIF de Dope OS en .html et un Linux avec Doom démarre dans votre navigateur. Voici comment mettre votre programme dans un GIF, mini-jeu Korben à l'appui.",
+   "tags": [
+    "Linux"
+   ]
+  },
   {
    "id": "ebbd21dbb85f",
    "titre": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
@@ -3309,17 +3320,6 @@
    "date": "2026-12-16T07:14:09+00:00",
    "extrait": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper…",
    "tags": []
-  },
-  {
-   "id": "14465fb702c6",
-   "titre": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "lien": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T06:26:32+00:00",
-   "extrait": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw…",
-   "tags": [
-    "Faille"
-   ]
   }
  ]
 }
