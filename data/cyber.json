@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-28T22:05:44+00:00",
+ "maj": "2026-12-28T23:01:15+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "d98d15f21a0a",
+   "titre": "Japan suspends some online services after My Number Portal breach",
+   "lien": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28T22:51:08+00:00",
+   "extrait": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "4d67993bdc1e",
    "titre": "Blackboard confirms security breach behind global LMS outage",
@@ -3317,15 +3328,6 @@
    "source": "Korben",
    "date": "2026-12-16T16:27:52+00:00",
    "extrait": "Deux options suffisent pour compresser le cache de llama.cpp et faire tenir presque deux fois plus de contexte dans la même mémoire, sur la carte graphique de XDA comme sur notre Mac M1 d'essai. La…",
-   "tags": []
-  },
-  {
-   "id": "ca41cb6b9ac4",
-   "titre": "Donkey Kong Bananza recompilé pour PC",
-   "lien": "https://korben.info/donkey-kong-bananza-portage-pc.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-16T16:09:01+00:00",
-   "extrait": "Encore expérimental, DKB Recomp 0.7.0 fait tourner Donkey Kong Bananza en natif sur PC, avec XeSS, Reflex et DLSS. Mais le jeu, il faut l'extraire soi-même d'une Switch 2 exploitée.",
    "tags": []
   }
  ]
