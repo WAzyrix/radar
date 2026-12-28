@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-28T15:05:43+00:00",
+ "maj": "2026-12-28T16:06:02+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,48 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "2ff4b01b1f6b",
+   "titre": "Coinbase piraté, 45 millions de données à vendre",
+   "lien": "https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/",
+   "source": "Zataz",
+   "date": "2026-12-28T15:58:04+00:00",
+   "extrait": "Coinbase piraté à Noël. ZATAZ découvre la vente de 109 millions de données revendiquées de Coinbase et Binance. Cet article Coinbase piraté, 45 millions de données à vendre est apparu en premier sur…",
+   "tags": []
+  },
+  {
+   "id": "9f189192657b",
+   "titre": "Mistral AI discloses breach, asks users to rotate credentials",
+   "lien": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28T15:45:22+00:00",
+   "extrait": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "tags": [
+    "Fuite de données",
+    "IA"
+   ]
+  },
+  {
+   "id": "27ebff208722",
+   "titre": "Cyberattaque : les aéroports de la Côte d’Azur touchés",
+   "lien": "https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/",
+   "source": "Zataz",
+   "date": "2026-12-28T15:28:00+00:00",
+   "extrait": "Cyberattaque contre Isoskèle : Aéroports de la Côte d’Azur confirme une violation de données personnelles de clients. Cet article Cyberattaque : les aéroports de la Côte d’Azur touchés est apparu en…",
+   "tags": []
+  },
+  {
+   "id": "90f9ffd6b604",
+   "titre": "Anthropic removes Claude app system scanner after privacy backlash",
+   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28T15:23:54+00:00",
+   "extrait": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+   "tags": [
+    "IA",
+    "Windows"
+   ]
+  },
   {
    "id": "f6608a40dea3",
    "titre": "Microsoft to disable Exchange Online basic auth by default in January",
@@ -163,6 +205,39 @@
    "extrait": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The…",
    "tags": [
     "CVE",
+    "Faille"
+   ]
+  },
+  {
+   "id": "927b4cfd262a",
+   "titre": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+   "source": "CERT-FR",
+   "date": "2026-12-28T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "3f407ee79372",
+   "titre": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+   "source": "CERT-FR",
+   "date": "2026-12-28T00:00:00+00:00",
+   "extrait": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "1b1bfd8b2cda",
+   "titre": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+   "source": "CERT-FR",
+   "date": "2026-12-28T00:00:00+00:00",
+   "extrait": "De multiples vulnérabilités ont été découvertes dans easypanel. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de…",
+   "tags": [
     "Faille"
    ]
   },
@@ -3240,84 +3315,6 @@
    "tags": [
     "Outil",
     "Linux"
-   ]
-  },
-  {
-   "id": "23b8ce7265e2",
-   "titre": "GTA 6 - Jason joue à la PS2 mais vous pas encore",
-   "lien": "https://korben.info/gta-6-ps2-tele.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-16T12:49:17+00:00",
-   "extrait": "Selon son auteur, un émulateur PS2 fait tourner Vice City Stories sur la console du jeu, sur une PS5 Pro jailbreakée. Le mod est annoncé, mais pas encore disponible.",
-   "tags": []
-  },
-  {
-   "id": "ee2968cbb67f",
-   "titre": "Votre TV est-elle réglée pour réussir ses tests ?",
-   "lien": "https://korben.info/rtings-firmware-tv-triche.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-16T12:07:34+00:00",
-   "extrait": "Rtings a trouvé son nom dans le firmware de TV LG, Samsung, TCL et Hisense. Ses contre-tests séparent le vrai correctif des réglages qui ne tiennent que dans les conditions du test.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "0c4016648d80",
-   "titre": "Rebuild the planet",
-   "lien": "https://thehackernews.com/2026/12/rebuild-planet.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T11:46:04+00:00",
-   "extrait": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now…",
-   "tags": []
-  },
-  {
-   "id": "bcce8936e7bf",
-   "titre": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-   "lien": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T11:24:34+00:00",
-   "extrait": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "ef799d1e97e3",
-   "titre": "Ransomwares et VMware Tools - Verrouillez d'abord l'ESXi",
-   "lien": "https://korben.info/vmware-faille-ransomware-cisa.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-16T11:09:34+00:00",
-   "extrait": "La CISA range une faille VMware Tools de 2023 parmi celles utilisées par des ransomwares. Elle exige déjà un compte d'administration de l'ESXi, donc c'est l'hyperviseur qu'il faut verrouiller en…",
-   "tags": [
-    "Faille",
-    "Ransomware",
-    "Outil"
-   ]
-  },
-  {
-   "id": "caa85775738d",
-   "titre": "Microsoft fixes Windows Hello issues caused by December updates",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T10:54:04+00:00",
-   "extrait": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "33b1db43646d",
-   "titre": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-   "lien": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T10:24:02+00:00",
-   "extrait": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données"
    ]
   }
  ]
