@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-27T23:05:51+00:00",
+ "maj": "2026-12-28T00:05:44+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -21,6 +21,42 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "cf42de74ddf4",
+   "titre": "Spacewalkers free jammed coolant line, proceed with pump swap out",
+   "lien": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
+   "source": "CBS News",
+   "date": "2026-12-27T23:25:25+00:00",
+   "extrait": "Spacewalkers successfully disconnected a jammed coolant line to clear the way for replacement of a failed pump.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "58a4199db888",
+   "titre": "Restriction à l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur",
+   "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
+   "source": "France 24",
+   "date": "2026-12-27T23:16:02+00:00",
+   "extrait": "Donald Trump a annoncé dimanche qu'il ne signerait pas le projet de loi, voté à la quasi-unanimité par le Congrès, qui durcit les restrictions sur les exportations de puces destinées à…",
+   "tags": [
+    "Politique",
+    "Justice",
+    "Tech"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "f3550ae5cd72",
+   "titre": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba, tandis que Donald Trump entretient le doute sur une possible opération",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-27T23:15:04+00:00",
+   "extrait": "« Nous ne pouvons pas laisser ce président plonger notre nation dans un énième conflit militaire anticonstitutionnel et irréfléchi », a écrit le sénateur démocrate Cory Booker, membre de la…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
   {
    "id": "67cf66550726",
    "titre": "Potential nor'easter could cause another holiday travel headache",
@@ -525,16 +561,6 @@
    "zone": "france"
   },
   {
-   "id": "cf42de74ddf4",
-   "titre": "Spacewalkers free jammed coolant line, proceed with pump swap out",
-   "lien": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
-   "source": "CBS News",
-   "date": "2026-12-27T16:41:50+00:00",
-   "extrait": "Spacewalkers successfully disconnected a jammed coolant line to clear the way for replacement of a failed pump.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "9027f02aff57",
    "titre": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
    "lien": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
@@ -689,22 +715,22 @@
    "zone": "france"
   },
   {
-   "id": "5d91ab9d21bf",
-   "titre": "Comment les chercheurs parviennent à dater l’histoire du vivant avec l’ADN",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/12/27/comment-les-chercheurs-parviennent-a-dater-l-histoire-du-vivant-avec-l-adn_6825890_1650684.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T16:00:16+00:00",
-   "extrait": "Les études utilisant le concept d’horloge moléculaire pour dater l’apparition de grandes lignées du vivant, des chauves-souris aux crocodiles, se multiplient, car les fossiles ne peuvent pas tout…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
    "id": "edcabcef563d",
    "titre": "D’une poésie lucide et hantée, « Warszawa » permet à Sophie Marceau de reprendre figure à travers l’écriture",
    "lien": "https://www.lemonde.fr/livres/article/2026/12/27/d-une-poesie-lucide-et-hantee-warszawa-permet-a-sophie-marceau-de-reprendre-figure-a-travers-l-ecriture_6825888_3260.html",
    "source": "Le Monde",
    "date": "2026-12-27T16:00:09+00:00",
    "extrait": "L’actrice, réalisatrice et écrivaine revient sur sa vie avec le cinéaste Andrzej Zulawski, et livre sa version du scénario.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "5d91ab9d21bf",
+   "titre": "Comment les chercheurs parviennent à dater l’histoire du vivant avec l’ADN",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/27/comment-les-chercheurs-parviennent-a-dater-l-histoire-du-vivant-avec-l-adn_6825890_1650684.html",
+   "source": "Le Monde",
+   "date": "2026-12-27T16:00:07+00:00",
+   "extrait": "Les études utilisant le concept d’horloge moléculaire pour dater l’apparition de grandes lignées du vivant, des chauves-souris aux crocodiles, se multiplient, car les fossiles ne peuvent pas tout…",
    "tags": [],
    "zone": "france"
   },
@@ -3331,26 +3357,6 @@
    "source": "Le Monde",
    "date": "2026-12-26T14:05:56+00:00",
    "extrait": "Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson est toujours en soins…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "57fc1f42b0d2",
-   "titre": "Deux astronautes vont à nouveau sortir dans l'espace, dimanche, pour réparer une panne sur la Station spatiale internationale",
-   "lien": "https://www.franceinfo.fr/sciences/astronomie/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-dimanche-pour-effectuer-une-reparation_8345072.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-26T14:00:24+00:00",
-   "extrait": "Le Canadien Joshua Kutryk et Anil Menon, de la Nasa, doivent remplacer un circuit de refroidissement externe, tombé en panne lundi.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "6f4fb3781e1c",
-   "titre": "« Tout l’amour que portent nos cœurs », une série Netflix prise en otage des tensions entre l’Inde et le Pakistan",
-   "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/tout-l-amour-que-portent-nos-c-urs-une-serie-netflix-prise-en-otage-des-tensions-entre-l-inde-et-le-pakistan_6825502_4500055.html",
-   "source": "Le Monde",
-   "date": "2026-12-26T14:00:10+00:00",
-   "extrait": "Très attendue par le public, la première série pakistanaise produite par la plateforme américaine a été interdite de diffusion en Inde dès sa sortie, début décembre. Dernière victime collatérale du…",
    "tags": [],
    "zone": "france"
   }
