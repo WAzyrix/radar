@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-28T17:05:42+00:00",
+ "maj": "2026-12-28T18:05:45+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -31,6 +31,21 @@
    "date": "2026-12-28T17:02:42+00:00",
    "extrait": "Avantages Jeunes : un pirate revendique 1,8 million de fiches contenant notamment des données de mineurs. Cet article Avantages Jeunes : 1,8 million de fiches revendiquées est apparu en premier sur…",
    "tags": []
+  },
+  {
+   "id": "7eaa7eb58abd",
+   "titre": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "lien": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T17:00:39+00:00",
+   "extrait": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the…",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "IA",
+    "Outil",
+    "Mobile"
+   ]
   },
   {
    "id": "e1dd47e58fe9",
@@ -3309,17 +3324,6 @@
    "date": "2026-12-16T15:18:58+00:00",
    "extrait": "Sur les MacBook Air M3 à M5, un programme lancé depuis le compte administrateur connecté peut deviner vos frappes via le capteur de mouvement, sans invite. Sur un Air M5, l'accès restait ouvert sous…",
    "tags": []
-  },
-  {
-   "id": "e6870311d610",
-   "titre": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-   "lien": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T15:16:11+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been…",
-   "tags": [
-    "Malware"
-   ]
   }
  ]
 }
