@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-28T08:05:56+00:00",
+ "maj": "2026-12-28T09:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "c449e0904fd9",
+   "titre": "Odysseus - Retrouvez les colonnes du Finder sous Linux",
+   "lien": "https://korben.info/odysseus-gestionnaire-fichiers-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-28T08:08:30+00:00",
+   "extrait": "Odysseus combine l'allure de Nautilus, la vue en colonnes du Finder et un double panneau. Le projet est tout jeune : commencez par des copies.",
+   "tags": [
+    "Linux"
+   ]
+  },
   {
    "id": "2259b000597d",
    "titre": "Dope OS - Doom dans un GIF, et comment y mettre votre jeu",
@@ -3311,15 +3322,6 @@
    "tags": [
     "Fuite de données"
    ]
-  },
-  {
-   "id": "c8ae27052736",
-   "titre": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-   "lien": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T07:14:09+00:00",
-   "extrait": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper…",
-   "tags": []
   }
  ]
 }
