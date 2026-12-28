@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-28T12:05:42+00:00",
+ "maj": "2026-12-28T13:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,24 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "f8b84992319f",
+   "titre": "Shellvetica - La police qui répond à vos commandes Unix",
+   "lien": "https://korben.info/shellvetica-unix-police-truetype.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-28T12:50:21+00:00",
+   "extrait": "Tapez une commande et la police dessine la réponse. Shellvetica simule un petit Unix, et la démo s'essaie depuis une page web, sans rien installer.",
+   "tags": []
+  },
+  {
+   "id": "c16969f7c5b6",
+   "titre": "Academic publishing giant Springer Nature hit by cyberattack",
+   "lien": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28T12:23:41+00:00",
+   "extrait": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+   "tags": []
+  },
   {
    "id": "809fd6d1763a",
    "titre": "Windows 3.1 - Le code source a fuité",
@@ -3298,30 +3316,6 @@
    "extrait": "Le script signé de Mozilla installe Firefox sur Linux en une commande. Sur Ubuntu 24.04, le paquet de transition qui pose le Snap l'a fait échouer pendant l'essai : voici la parade.",
    "tags": [
     "Linux"
-   ]
-  },
-  {
-   "id": "cebddd228adc",
-   "titre": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "lien": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T08:29:14+00:00",
-   "extrait": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-   "tags": [
-    "Faille",
-    "Ransomware",
-    "Outil"
-   ]
-  },
-  {
-   "id": "35d941bfcc84",
-   "titre": "VirtualBox - Bientôt la fin ?",
-   "lien": "https://korben.info/virtualbox-oracle-fin.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-16T07:30:00+00:00",
-   "extrait": "VirtualBox 7.2.24 n'annonce que des correctifs de sécurité, alors que son architecte serait parti et qu'un seul nom signe les commits du dépôt depuis la mi-octobre.",
-   "tags": [
-    "Faille"
    ]
   }
  ]
