@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-28T18:05:45+00:00",
+ "maj": "2026-12-28T19:05:43+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,20 +19,162 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "France 24"
+ ],
  "articles": [
   {
    "id": "4792e2416327",
    "titre": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
    "lien": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
    "source": "CBS News",
-   "date": "2026-12-28T17:59:11+00:00",
+   "date": "2026-12-28T18:59:55+00:00",
    "extrait": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
    "tags": [
     "Politique",
     "Conflits"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "fec7221bf47e",
+   "titre": "Family driving wrongfully accused son home from jail killed in crash",
+   "lien": "https://www.cbsnews.com/news/new-york-family-killed-crash-wrongfully-accused-son-home/",
+   "source": "CBS News",
+   "date": "2026-12-28T18:56:40+00:00",
+   "extrait": "Jordy Lopez and his father, mother and older brother were killed when their Honda Accord was rear-ended by a box truck.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "a72439f001ab",
+   "titre": "Frappes américaines sur Cuba : Donald Trump répond aux critiques d'Emmanuel Macron, qui \"ferait mieux de se concentrer sur la révolution française\" en cours",
+   "lien": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T18:56:04+00:00",
+   "extrait": "Donald Trump a salué un \"succès total\", après une série de frappes sur la capitale cubaine, lundi matin. Le président américain promet par ailleurs \"une attaque beaucoup plus puissante et grave\" en…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "3df312db864f",
+   "titre": "Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
+   "lien": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T18:47:38+00:00",
+   "extrait": "Le chef de la diplomatie cubaine Bruno Rodriguez a réclamé lundi une convocation en urgence de l'Assemblée générale de l'ONU et de son Conseil de sécurité. Une demande soutenue par la France.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "4035c2c5407f",
+   "titre": "Moon rocket moved to launch pad for fueling test",
+   "lien": "https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/",
+   "source": "CBS News",
+   "date": "2026-12-28T18:43:04+00:00",
+   "extrait": "NASA will test redesigned seals in propellant feed lines that leaked during two earlier Artemis launches.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "865b16984269",
+   "titre": "What to know about the U.S. strikes against Cuba and what comes next",
+   "lien": "https://www.cbsnews.com/video/what-to-know-about-the-us-strikes-against-cuba-and-what-comes-next/",
+   "source": "CBS News",
+   "date": "2026-12-28T18:38:16+00:00",
+   "extrait": "The U.S. on Monday launched pre-dawn military airstrikes against Cuba. CBS News' Olivia Rinaldi and James LaPorta report, then, former Trump national security adviser H.R. McMaster joins with his…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "3036f01b6628",
+   "titre": "En Ukraine, une frappe russe fait quatre morts dans la région de Kharkiv",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-une-frappe-russe-fait-quatre-morts-dans-la-region-de-kharkiv_8347544.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T18:34:59+00:00",
+   "extrait": "L'attaque a touché deux véhicules civils en circulation, qui ont pris feu. Selon les autorités ukrainiennes, la Russie a fait usage de \"drones à réaction\", plus difficiles à intercepter.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "3b4b8f676056",
+   "titre": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+   "lien": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+   "source": "CBS News",
+   "date": "2026-12-28T18:27:26+00:00",
+   "extrait": "The FAA banned U.S. airlines from Cuban airspace until Monday afternoon due to risks posed by the military operation.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "76ed4c4ebcdd",
+   "titre": "Minnesota DHS employee sues, says she was investigated over fraud concerns",
+   "lien": "https://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/",
+   "source": "CBS News",
+   "date": "2026-12-28T18:20:06+00:00",
+   "extrait": "Faye Bernstein says she began raising concerns about fraud at the Minnesota Department of Human Services in 2019 and was retaliated against. Her lawsuit became public over the weekend.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "740dc15ec626",
+   "titre": "Le chef de l'ONU demande la \"cessation immédiate\" des \"attaques transfrontalières\" au Soudan",
+   "lien": "https://www.franceinfo.fr/monde/afrique/soudan/le-chef-de-l-onu-demande-la-cessation-immediate-des-attaques-transfrontalieres-au-soudan_8347526.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T18:19:24+00:00",
+   "extrait": "Le Soudan accuse son voisin éthiopien d'avoir permis à des paramilitaires de franchir la frontière entre les deux pays.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "100767070aa0",
+   "titre": "How Cuba operation could affect 2028 presidential race, incoming Congress",
+   "lien": "https://www.cbsnews.com/video/how-cuba-operation-could-affect-2028-presidential-race-incoming-congress/",
+   "source": "CBS News",
+   "date": "2026-12-28T18:14:08+00:00",
+   "extrait": "Political strategists Richard Goodstein and Samir Kapadia discuss how the U.S. strikes against Cuba could affect the 2028 presidential race and the incoming Congress.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "4558b593a50d",
+   "titre": "A l'approche du réveillon 2027, Airbnb relance son dispositif anti-fêtes pour ses locations en France",
+   "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/a-l-approche-du-reveillon-2027-airbnb-relance-son-dispositif-anti-fetes-pour-ses-locations-en-france_8347478.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T18:07:54+00:00",
+   "extrait": "Analyse des réservations suspectes, blocage automatique, recommandations aux propriétaires... La plateforme américaine de locations touristiques a annoncé lundi le renforcement de sa technologie…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "075d479afa99",
+   "titre": "L’enseignement supérieur a accueilli 32 000 étudiants supplémentaires en 2025-2026",
+   "lien": "https://www.lemonde.fr/campus/article/2026/12/28/l-enseignement-superieur-a-accueilli-32-000-etudiants-supplementaires-en-2025-2026_6826085_4401467.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T18:00:03+00:00",
+   "extrait": "Le secteur privé enregistre un recul inédit depuis dix ans, en lien avec les restrictions de prise en charge financière de l’apprentissage, selon une note statistique publiée par le ministère de…",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "5b685b9bfb2a",
@@ -114,6 +256,18 @@
    "source": "Le Monde",
    "date": "2026-12-28T17:30:05+00:00",
    "extrait": "Au moins 52 personnes sont mortes dans des mouvements de foules, alors que beaucoup espéraient recevoir des dons alimentaires de responsables politiques. A trois semaines des élections…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "e25f3472e1e3",
+   "titre": "Parité : le président du conseil départemental de l’Eure, mis à l’amende pour avoir nommé trop de femmes, dénonce une décision contraire à « l’esprit de la loi »",
+   "lien": "https://www.lemonde.fr/politique/article/2026/12/28/parite-le-president-du-conseil-departemental-de-l-eure-mis-a-l-amende-pour-avoir-nomme-trop-de-femmes-denonce-une-decision-contraire-a-l-esprit-de-la-loi_6826076_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T17:27:29+00:00",
+   "extrait": "Une loi de 2012, remaniée en 2019, pose des conditions de parité entre hommes et femmes dans les nominations aux postes d’encadrement et de direction. Alexandre Rassaërt espère obtenir l’exonération…",
    "tags": [
     "Politique"
    ],
@@ -293,31 +447,6 @@
     "Conflits"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "3b4b8f676056",
-   "titre": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-   "lien": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
-   "source": "CBS News",
-   "date": "2026-12-28T16:52:47+00:00",
-   "extrait": "The FAA banned U.S. airlines from Cuban airspace until Monday afternoon due to risks posed by the military operation.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "a72439f001ab",
-   "titre": "Frappes américaines sur Cuba : Donald Trump salue un \"succès total\" et assure que les Etats-Unis \"pourraient aller jusqu'au bout\"",
-   "lien": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T16:50:23+00:00",
-   "extrait": "Les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, et promettent \"une attaque beaucoup plus puissante et grave\" en cas de réplique.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
   },
   {
    "id": "ac98426f5091",
@@ -508,16 +637,6 @@
    "zone": "monde"
   },
   {
-   "id": "76ed4c4ebcdd",
-   "titre": "Minnesota DHS employee sues, says she was investigated over fraud concerns",
-   "lien": "https://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/",
-   "source": "CBS News",
-   "date": "2026-12-28T16:08:41+00:00",
-   "extrait": "Faye Bernstein says she began raising concerns about fraud at the Minnesota Department of Human Services in 2019 and was retaliated against. Her lawsuit became public over the weekend.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "2351ded37e7c",
    "titre": "Trump, Rubio and others speak after U.S. strikes on Cuba | Special Report",
    "lien": "https://www.cbsnews.com/video/trump-rubio-and-other-speak-after-us-strikes-on-cuba-special-report/",
@@ -613,6 +732,16 @@
    "tags": [
     "Économie"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "f0ec03dca154",
+   "titre": "« Où serons-nous en sécurité ? » : le regard de deux familles françaises, l’une de confession juive, l’autre musulmane, sur l’antisémitisme et le racisme",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/28/ou-serons-nous-en-securite-le-regard-de-deux-familles-francaises-l-une-de-confession-juive-l-autre-musulmane-sur-l-antisemitisme-et-le-racisme_6826067_3224.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T15:30:01+00:00",
+   "extrait": "Trois générations racontent leurs craintes pour l’avenir de leurs proches dans une France où les actes contre les juifs et les musulmans se maintiennent à un niveau historiquement haut.",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -3395,125 +3524,6 @@
    "source": "franceinfo",
    "date": "2026-12-27T17:15:04+00:00",
    "extrait": "Le chanteur, \"profondément bouleversé\" a annoncé l'annulation du reste de sa tournée en Afrique.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "f58036920190",
-   "titre": "Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
-   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T17:10:16+00:00",
-   "extrait": "La cyberattaque a eu lieu au mois de novembre, annonce Mistral AI dimanche. Le groupe précise que les clients concernés ont tous été tenus au courant par mail.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "fe33306691bb",
-   "titre": "Ce qu’il faut retenir de l’actualité du week-end des 26 et 27 décembre",
-   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-26-et-27-decembre_6825897_4355770.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T17:00:17+00:00",
-   "extrait": "Vous n’avez pas suivi l’actualité ces derniers jours ? Voici ce qu’il s’est passé pendant ces dernières quarante-huit heures.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "d80ed1a8da74",
-   "titre": "« Au téléphone, l’assistante sociale me demande : “Etes-vous toujours prêt à devenir papa ?” » : le jour où Jean-Michel a pleuré de joie",
-   "lien": "https://www.lemonde.fr/intimites/article/2026/12/27/au-telephone-l-assistante-sociale-me-demande-etes-vous-toujours-pret-a-devenir-papa-le-jour-ou-jean-michel-a-pleure-de-joie_6825896_6190330.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T17:00:01+00:00",
-   "extrait": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Jean-Michel, 52 ans, infirmier à Saint-Clément-des-Levées…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "b5647be496ad",
-   "titre": "Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations de l'espace aérien finlandais",
-   "lien": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T16:59:02+00:00",
-   "extrait": "\"Ceux qui font aujourd'hui mine de ne pas voir les attaques russes contre nos nations ne sont pas aptes à diriger un pays comme le nôtre\", ajoute le candidat de Place publique.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "be515bd6bc2f",
-   "titre": "Valérie Lemercier prépare une nouvelle série pour Netflix",
-   "lien": "https://www.franceinfo.fr/culture/series/valerie-lemercier-prepare-une-nouvelle-serie-pour-netflix_8346143.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T16:56:17+00:00",
-   "extrait": "Scénariste de ce nouveau projet, l'artiste a indiqué dimanche qu'elle en incarnerait également l'un des deux rôles principaux.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "d662aaa3a970",
-   "titre": "Un homme meurt dans l'incendie de sa cellule à la maison d'arrêt de Nice",
-   "lien": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/un-homme-meurt-dans-l-incendie-de-sa-cellule-a-la-maison-d-arret-de-nice-3472127.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T16:42:19+00:00",
-   "extrait": "L'incendie s'est déclaré ce dimanche 27 décembre 2026 à la mi-journée. Malgré l'intervention des secours, l'homme n'a pas survécu à ses blessures. Selon les premiers éléments de l'enquête, il aurait…",
-   "tags": [
-    "Climat",
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9027f02aff57",
-   "titre": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-   "lien": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-27T16:40:24+00:00",
-   "extrait": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "9194e766c2f5",
-   "titre": "Tiakola, \"profondément bouleversé\" par la bousculade meurtrière avant son concert au Cameroun, annonce l'annulation de sa tournée en Afrique",
-   "lien": "https://www.franceinfo.fr/faits-divers/tiakola-profondement-bouleverse-par-la-bousculade-meurtriere-avant-son-concert-au-cameroun-annonce-l-annulation-de-sa-tournee-en-afrique_8346185.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T16:32:04+00:00",
-   "extrait": "Le rappeur Tiakola et son label annoncent dimanche l'annulation du reste de la tournée en Africaine de l'artiste. Cette décision fait suite à la bousculade survenue lors du concert à Yaoundé au…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "db68cdc77b05",
-   "titre": "This week on \"Sunday Morning\" (Dec. 27)",
-   "lien": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
-   "source": "CBS News",
-   "date": "2026-12-27T16:31:22+00:00",
-   "extrait": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "0fb13f027c37",
-   "titre": "« Marcello Mastroianni, irrésistiblement libre », sur France.tv : les mille facettes d’un géant du septième art",
-   "lien": "https://www.lemonde.fr/televisions-radio/article/2026/12/27/marcello-mastroianni-irresistiblement-libre-sur-france-tv-les-mille-facettes-d-un-geant-du-septieme-art_6825892_1655027.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T16:30:19+00:00",
-   "extrait": "Jean-Frédéric Thibault consacre à l’acteur italien aux 140 films un documentaire qui donne toute sa place à sa complexité.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "5165e5baa469",
-   "titre": "Dans le diocèse de Fréjus-Toulon, les efforts de l’évêque François Touvet pour remettre les affaires en ordre",
-   "lien": "https://www.lemonde.fr/societe/article/2026/12/27/dans-le-diocese-de-frejus-toulon-les-efforts-de-l-eveque-francois-touvet-pour-remettre-les-affaires-en-ordre_6825891_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T16:30:09+00:00",
-   "extrait": "Nommé coadjuteur du diocèse en 2023, puis évêque en 2025, Monseigneur François Touvet hérite d’années de mauvaise gestion par son prédécesseur. Près de 20 % du clergé du diocèse est « en difficulté…",
    "tags": [],
    "zone": "france"
   }
