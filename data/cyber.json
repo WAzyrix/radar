@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-28T21:05:43+00:00",
+ "maj": "2026-12-28T22:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "4d67993bdc1e",
+   "titre": "Blackboard confirms security breach behind global LMS outage",
+   "lien": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28T21:37:41+00:00",
+   "extrait": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "769f87ec4ab5",
    "titre": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
@@ -3316,17 +3327,6 @@
    "date": "2026-12-16T16:09:01+00:00",
    "extrait": "Encore expérimental, DKB Recomp 0.7.0 fait tourner Donkey Kong Bananza en natif sur PC, avec XeSS, Reflex et DLSS. Mais le jeu, il faut l'extraire soi-même d'une Switch 2 exploitée.",
    "tags": []
-  },
-  {
-   "id": "bded8154ecec",
-   "titre": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T15:28:51+00:00",
-   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain…",
-   "tags": [
-    "Faille"
-   ]
   }
  ]
 }
