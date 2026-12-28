@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-28T11:05:42+00:00",
+ "maj": "2026-12-28T12:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,8 +19,155 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "France 24"
+ ],
  "articles": [
+  {
+   "id": "3de2caaaa463",
+   "titre": "U.S. launches strikes against Cuba, Trump announces",
+   "lien": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+   "source": "CBS News",
+   "date": "2026-12-28T12:05:29+00:00",
+   "extrait": "U.S. officials told CBS News the military operation hit four warehouse units and targeted Cuban drones.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "a72439f001ab",
+   "titre": "Frappes américaines sur La Havane : le président cubain dénonce une attaque \"lâche\" et avertit que ses forces armées sont \"prêtes à repousser toute agression\"",
+   "lien": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T12:03:02+00:00",
+   "extrait": "Les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, et promettent \"une attaque beaucoup plus puissante et grave\" en cas de réplique.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "4b30aeceb40a",
+   "titre": "\"Jamais l’ingérence militaire ne produit le changement\" : Emmanuel Macron déplore une \"violation du droit international\" après les frappes américaines à Cuba",
+   "lien": "https://www.franceinfo.fr/monde/cuba/jamais-l-ingerence-militaire-ne-produit-le-changement-emmanuel-macron-deplore-une-violation-du-droit-international-apres-les-frappes-americaines-a-cuba_8347058.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T11:54:40+00:00",
+   "extrait": "Emmanuel Macron a pointé \"les aspirations du peuple cubain à la liberté et à la prospérité\" et a demandé \"au régime en place à La Havane d’y faire droit\".",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "1237829bea93",
+   "titre": "Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
+   "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T11:44:58+00:00",
+   "extrait": "Le président cubain, Miguel Diaz-Canel, a dénoncé, lundi, quelques heures après les frappes, une attaque \"lâche\" et a averti que ses forces armées sont \"prêtes à repousser toute agression\".",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "3b1100f5b352",
+   "titre": "Disparition de Joy Valentin : un corps a été retrouvé lors de fouilles dans le canal de la Marne au Rhin",
+   "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-un-corps-a-ete-retrouve-lors-de-fouilles-dans-le-canal-de-la-marne_8347073.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T11:43:35+00:00",
+   "extrait": "Pour des raisons encore inconnues, l'adolescente de 15 ans avait quitté la maison familiale à Bauzemont (Meurthe-et-Moselle), près de Nancy, dans la nuit du 23 au 24 décembre.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "0d39200ad73a",
+   "titre": "\"C'est toute notre vie\" : au dernier jour du BHV, clients et salariés ne cachent pas leur \"tristesse énorme\" au moment de quitter les lieux",
+   "lien": "https://www.franceinfo.fr/economie/entreprises/reportage-c-est-toute-notre-vie-au-dernier-jour-du-bhv-clients-et-salaries-ne-cachent-pas-leur-tristesse-enorme-au-moment-de-quitter-les-lieux_8346731.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T11:43:08+00:00",
+   "extrait": "Après 170 ans d'histoire, c'en est désormais fini du Bazar de l'Hôtel de Ville. Le BHV a définitivement fermé ses portes dimanche soir, placé en liquidation judiciaire, faute de repreneur. Quelque…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "4a29f4e016f5",
+   "titre": "Why has the US struck Cuba and what do we know so far?",
+   "lien": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-28T11:41:32+00:00",
+   "extrait": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "eac37f4a112c",
+   "titre": "EN DIRECT, Cuba : le président, Miguel Diaz-Canel, affirme que l’attaque américaine a fait un blessé et que l’armée est « en état d’alerte maximale »",
+   "lien": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-le-president-miguel-diaz-canel-affirme-que-l-attaque-americaine-a-fait-un-blesse-et-que-l-armee-est-en-etat-d-alerte-maximale_6826037_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T11:35:17+00:00",
+   "extrait": "L’armée américaine a détruit une installation militaire et un chantier naval dans le port de La Havane, selon Donald Trump, lequel menace Cuba d’une « attaque beaucoup plus puissante » en cas de…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "72c0f329c131",
+   "titre": "Over 1 ton of cocaine found floating in the Pacific Ocean",
+   "lien": "https://www.cbsnews.com/news/cocaine-found-floating-pacific-ocean-mexico-navy-says/",
+   "source": "CBS News",
+   "date": "2026-12-28T11:27:10+00:00",
+   "extrait": "The drugs were packed in around 40 bundles that were tied together and floating in water about 340 nautical miles from a port in Chiapas, officials said.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "444434295429",
+   "titre": "Des déplacements privés de Vladimir Poutine peuvent être localisés grâce aux données sportives de ses gardes du corps sur l'application Strava, selon \"Le Monde\"",
+   "lien": "https://www.franceinfo.fr/monde/russie/vladimir-poutine/des-deplacements-prives-de-vladimir-poutine-peuvent-etre-localises-grace-aux-donnees-sportives-de-ses-gardes-du-corps-sur-l-application-strava-selon-le-monde_8346869.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T11:27:04+00:00",
+   "extrait": "Ces informations renforcent les soupçons autour de la nature de villas de luxes qui appartiendraient au président russe. Elles interrogent aussi sur des failles dans sa sécurité lors de ses…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "2ddb9a9beea0",
+   "titre": "J.D. Vance sent Iran fresh talks proposal, reports say",
+   "lien": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/",
+   "source": "CBS News",
+   "date": "2026-12-28T11:15:17+00:00",
+   "extrait": "The Vice President and Treasury Secretary wrote a letter to Iran proposing talks \"to avoid escalation\" in early December, but have not heard back.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f6d4f50d0660",
+   "titre": "\"Faire tomber ce gouvernement de gauchistes maudits\" : en Israël, des scènes de chaos à Tel-Aviv lors de nouvelles manifestations de partisans de Benyamin Nétanyahou",
+   "lien": "https://www.franceinfo.fr/monde/israel/manifestations-de-partisans-de-benyamin-netanyahou-de-nouvelles-scenes-de-chaos-a-tel-aviv_8346365.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T11:11:22+00:00",
+   "extrait": "En Israël, de nouvelles manifestations ont tourné à l'émeute, samedi 26 décembre. Les partisans les plus radicaux de Benyamin Nétanyahou s'en sont pris aux policiers, mais aussi à des journalistes…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
   {
    "id": "5faf741851b1",
    "titre": "Remembering the actors, writers and artists we lost in 2026",
@@ -32,14 +179,47 @@
    "zone": "usa"
   },
   {
-   "id": "1237829bea93",
-   "titre": "Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
-   "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]",
+   "id": "137becc9a2a5",
+   "titre": "\"Les Cœurs affamés\" : Nanni Moretti de retour avec une comédie romantique enflammée portée par Louis Garrel",
+   "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/les-c-urs-affames-nanni-moretti-de-retour-avec-une-comedie-romantique-enflammee-portee-par-louis-garrel_8312853.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
-   "date": "2026-12-28T10:47:13+00:00",
-   "extrait": "Le programme de drones de Cuba représente \"une menace pour la sécurité nationale\" des Etats-Unis, a justifié lundi le chef la diplomatie américaine, Marco Rubio, quelques instants après l'annonce de…",
+   "date": "2026-12-28T10:59:17+00:00",
+   "extrait": "Le réalisateur italien revient à la fiction pure pour nous raconter une histoire d'amour faite de rendez-vous manqués.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "3c442ee91374",
+   "titre": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+   "lien": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-28T10:58:53+00:00",
+   "extrait": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "99fee1f85b8d",
+   "titre": "Un nouveau foyer de grippe aviaire détecté dans les Deux-Sèvres, la France perd son \"statut indemne\"",
+   "lien": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd-son-statut-indemne_8347010.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T10:56:55+00:00",
+   "extrait": "Le nouveau foyer a été confirmé par des analyses, alors que la ministre de l'Agriculture venait d'annoncer que la France ne comptait \"plus aucun foyer de grippe aviaire dans ses élevages de…",
    "tags": [
-    "Conflits"
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "ed76a5b4618e",
+   "titre": "Le Tribunal arbitral du sport, une instance aussi essentielle que peu consensuelle",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/28/le-tribunal-arbitral-du-sport-une-instance-aussi-essentielle-que-peu-consensuelle_6826050_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T10:45:11+00:00",
+   "extrait": "La réintégration contestée de sélections russes dans certaines disciplines met en lumière le rôle de cette structure, créée en 1984 pour résoudre les contentieux du secteur. Le TAS essuie…",
+   "tags": [
+    "Justice",
+    "Sport"
    ],
    "zone": "france"
   },
@@ -88,32 +268,6 @@
     "Justice"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "4a29f4e016f5",
-   "titre": "Why has the US struck Cuba and what do we know so far?",
-   "lien": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-28T10:28:26+00:00",
-   "extrait": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "a72439f001ab",
-   "titre": "Frappes américaines sur La Havane : l'attaque \"viole le droit international\", dénonce le gouvernement cubain",
-   "lien": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T10:25:51+00:00",
-   "extrait": "Les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, et promettent \"une attaque beaucoup plus puissante et grave\" en cas de réplique.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
   },
   {
    "id": "9331f2578f91",
@@ -317,6 +471,28 @@
    "zone": "monde"
   },
   {
+   "id": "7732285cfbbc",
+   "titre": "Dire que \"la France pourrait continuer à maintenir ses aides financières à destination de l'Ukraine, c'est tout simplement mentir\" affirme Gaëtan Dussausaye, porte-parole de la campagne du RN",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T09:31:45+00:00",
+   "extrait": "Si Marine Le Pen est élue présidente, la France soutiendra Kiev \"par d'autres voies qui existent : les voies diplomatiques, les voies de formation militaire, les voies de logistique\", assure le…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "8dff23f4929f",
+   "titre": "Batteries électriques : au Québec, le rêve industriel tourne au fiasco",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/28/batteries-electriques-au-quebec-le-reve-industriel-tourne-au-fiasco_6826046_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T09:30:03+00:00",
+   "extrait": "La province canadienne se rêvait en grande puissance nord-américaine de l’industrie des batteries, mais des investissements ratés et le ralentissement de la demande mondiale pour les voitures…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "2c1a0f7cb0bd",
    "titre": "Cuba frappée par les États-Unis",
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-frapp%C3%A9e-par-les-%C3%A9tats-unis",
@@ -393,18 +569,6 @@
     "Conflits"
    ],
    "zone": "france"
-  },
-  {
-   "id": "2ddb9a9beea0",
-   "titre": "J.D. Vance sent Iran fresh talks proposal, reports say",
-   "lien": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/",
-   "source": "CBS News",
-   "date": "2026-12-28T09:16:54+00:00",
-   "extrait": "The Vice President and Treasury Secretary wrote a letter to Iran proposing talks \"to avoid escalation\" in early December, but have not heard back.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
   },
   {
    "id": "db3736556ac5",
@@ -518,11 +682,11 @@
   },
   {
    "id": "61a4b96793c8",
-   "titre": "Trump says U.S. launched 'precision strike' against Cuba",
+   "titre": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
    "lien": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
    "source": "NPR",
    "date": "2026-12-28T08:20:42+00:00",
-   "extrait": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
+   "extrait": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's President says it seeks to avoid military escalation, but vowed to defend it.",
    "tags": [
     "Politique",
     "Conflits"
@@ -612,19 +776,6 @@
     "Conflits"
    ],
    "zone": "france"
-  },
-  {
-   "id": "3de2caaaa463",
-   "titre": "U.S. launches strikes against Cuba, Trump announces",
-   "lien": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
-   "source": "CBS News",
-   "date": "2026-12-28T07:17:00+00:00",
-   "extrait": "U.S. officials told CBS News the military operation hit four warehouse units and targeted Cuban drones.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
   },
   {
    "id": "8e593c14dce6",
@@ -957,6 +1108,28 @@
    "zone": "france"
   },
   {
+   "id": "9e0c9e068519",
+   "titre": "Matéo, 22 ans, paludier, 1 500 euros par mois : « Je n’ai pas l’impression de travailler, j’ai le sentiment d’être plus libre en plein air »",
+   "lien": "https://www.lemonde.fr/campus/article/2026/12/28/mateo-22-ans-paludier-1-500-euros-par-mois-je-n-ai-pas-l-impression-de-travailler-j-ai-le-sentiment-d-etre-plus-libre-en-plein-air_6826025_4401467.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T05:00:10+00:00",
+   "extrait": "« La bonne paye ». Chaque semaine, « Le Monde » parle d’argent avec les jeunes. Que signifie « bien gagner sa vie » ? Comment se projettent-ils dans l’avenir ? Cette semaine, Matéo Tougeron raconte…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "0a8de5b7e612",
+   "titre": "Dix ans après l’onde de choc des vidéos tournées en abattoirs par L214 : « On avait une mobilisation exceptionnelle, mais, une fois l’émotion publique retombée, ça n’a plus suivi »",
+   "lien": "https://www.lemonde.fr/planete/article/2026/12/28/dix-ans-apres-l-onde-de-choc-des-videos-tournees-en-abattoirs-par-l214-on-avait-une-mobilisation-exceptionnelle-mais-une-fois-l-emotion-publique-retombee-ca-n-a-plus-suivi_6826026_3244.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T05:00:09+00:00",
+   "extrait": "En 2015 et 2016, une série d’enquêtes de l’association a conduit à une rare mobilisation politique sur les conditions d’abattage des animaux. Si la vidéosurveillance se déploie davantage, la volonté…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "a74eac0aab99",
    "titre": "Jean-Luc Mélenchon dénonce la préparation d'une \"invasion violente et destructrice\" de Cuba par les Etats-Unis",
    "lien": "https://www.franceinfo.fr/elections/jean-luc-melenchon-denonce-la-preparation-d-une-invasion-violente-et-destructrice-de-cuba-par-les-etats-unis_8346146.html#xtor=RSS-3-[lestitres]",
@@ -1023,6 +1196,16 @@
    "source": "Le Monde",
    "date": "2026-12-28T04:00:03+00:00",
    "extrait": "Des nationalistes chinois s’en sont pris sur Internet à l’histoire des Qing, d’origine mandchoue. Cette critique vient troubler la vision de grande nation multiethnique défendue par le pouvoir…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "5c7a2050e583",
+   "titre": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
+   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T04:00:03+00:00",
+   "extrait": "Le projet porté par le Rassemblement national pour compléter le régime par répartition inquiète les professionnels du logement et de la formation professionnelle, dont les fonds seront mis à…",
    "tags": [],
    "zone": "france"
   },
@@ -1407,6 +1590,18 @@
    "extrait": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
    "tags": [],
    "zone": "monde"
+  },
+  {
+   "id": "0d564f3b580b",
+   "titre": "Pologne, Moldavie, Allemagne ou Norvège : les incursions russes se multiplient au-dessus des pays européens",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/pologne-moldavie-allemagne-ou-norvege-les-incursions-russes-se-multiplient-au-dessus-des-pays-europeens_8346302.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-27T22:37:01+00:00",
+   "extrait": "Un missile chargé d’explosifs a survolé la Finlande, mercredi 23 décembre. Trois jours plus tard, un drone s’est écrasé en Pologne, et un autre, dimanche 27 décembre, en Moldavie. Les incursions…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
   },
   {
    "id": "065a4b6b2519",
@@ -3211,194 +3406,6 @@
    "tags": [
     "Politique"
    ],
-   "zone": "france"
-  },
-  {
-   "id": "706be9c11187",
-   "titre": "Serbia votes in presidential election in the wake of deadly factory blasts",
-   "lien": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-   "source": "NPR",
-   "date": "2026-12-27T07:31:29+00:00",
-   "extrait": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "49a3f27f0681",
-   "titre": "\"Je veux une France qui n'oublie aucun de ses territoires\" : en Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
-   "lien": "https://www.franceinfo.fr/sports/judo/teddy-riner/je-veux-une-france-qui-n-oublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8345795.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T07:11:09+00:00",
-   "extrait": "Le champion olympique de judo s'est exprimé samedi devant plus de 400 personnes à Bouliqui, aux Abymes.",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "e4c792dd4b0f",
-   "titre": "\"48 Hours\" show schedule",
-   "lien": "https://www.cbsnews.com/48-hours/episode-schedule/",
-   "source": "CBS News",
-   "date": "2026-12-27T07:05:15+00:00",
-   "extrait": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "dbb963a23eef",
-   "titre": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
-   "lien": "https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/",
-   "source": "CBS News",
-   "date": "2026-12-27T07:05:14+00:00",
-   "extrait": "With her posts and pleas on TikTok, Molly Bish's sister hopes she will generate new tips that will finally solve her sister's Massachusetts murder case and put an end to a painful decades-old mystery.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "577ec3bf3652",
-   "titre": "Le Racing 92 va dire au revoir à \"une enceinte fabuleuse\" pour son dernier match de Top 14 à la Plénitude Arena",
-   "lien": "https://www.franceinfo.fr/sports/rugby/racing-92/le-racing-92-va-dire-au-revoir-a-une-enceinte-fabuleuse-pour-son-dernier-match-de-top-14-a-la-plenitude-arena_8345438.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T07:02:38+00:00",
-   "extrait": "Après neuf ans de rencontres dans la salle couverte de Nanterre, le Racing 92 dispute dimanche son ultime match à la Plénitude Arena, contre le Stade Français.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "f9d25ede87a7",
-   "titre": "Notable deaths in 2026",
-   "lien": "https://www.cbsnews.com/pictures/notable-deaths-in-2026/",
-   "source": "CBS News",
-   "date": "2026-12-27T07:02:00+00:00",
-   "extrait": "A look back at the esteemed personalities who've left us this year, who'd touched us with their innovation, creativity and humanity.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "5aedb6303df6",
-   "titre": "« Nous, associations d’anciens combattants issues de la Résistance et de la déportation, n’acceptons plus la présence de personnes dont nos parents ou grands-parents ont combattu les idées »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/27/nous-associations-d-anciens-combattants-issues-de-la-resistance-et-de-la-deportation-n-acceptons-plus-la-presence-de-personnes-dont-nos-parents-ou-grands-parents-ont-combattu-les-idees_6825856_3232.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T07:00:07+00:00",
-   "extrait": "Dans une tribune au « Monde », Jacques David et Jean-Pierre Raynaud, responsables d’associations défendant la mémoire des morts de la Résistance, s’indignent de la présence du RN lors de l’hommage…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "468bad5cbd63",
-   "titre": "Help Find Molly Bish's Killer",
-   "lien": "https://www.cbsnews.com/video/122626-48-hours-help-find-molly-bishs-killer/",
-   "source": "CBS News",
-   "date": "2026-12-27T07:00:00+00:00",
-   "extrait": "With her sister's murder long unsolved, a woman turns to TikTok pleading for leads. Can you help? \"48 Hours\" correspondent Erin Moriarty reports.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "5323ac4f8d30",
-   "titre": "Une nouvelle étude montre que les dérapages des intelligences artificielles sont de plus en plus difficiles à détecter",
-   "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/une-nouvelle-etude-montre-que-les-derapages-des-intelligences-artificielles-sont-de-plus-en-plus-difficiles-a-detecter_8345222.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T06:49:02+00:00",
-   "extrait": "Un institut de recherche américain a eu accès à des modèles de pointe d'Anthropic. Les chercheurs s'inquiètent des difficultés, de plus en plus grandes, à surveiller ce que font les intelligences…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "85b2bf26c763",
-   "titre": "Les Etats-Unis déploient des avions près de Cuba, le président cubain avertit que le pays ne se rendra pas en cas d'agression américaine",
-   "lien": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-deploient-des-avions-pres-de-cuba-le-president-cubain-avertit-que-le-pays-ne-se-rendra-pas-en-cas-d-agression-americaine_8345774.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T06:41:52+00:00",
-   "extrait": "Ces mouvements surviennent alors que plusieurs médias assurent que l'armée américaine a élaboré des plans pour intervenir sur l'île communiste.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "e6aa4d394a41",
-   "titre": "Dans la Creuse, les métiers du bâtiment font rayonner la petite ville de Felletin : « Ce qui se construit ici, c’est un récit alternatif à celui des grandes métropoles »",
-   "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/27/dans-la-creuse-les-metiers-du-batiment-font-rayonner-la-petite-ville-de-felletin-ce-qui-se-construit-ici-c-est-un-recit-alternatif-a-celui-des-grandes-metropoles_6825823_4500055.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T06:30:04+00:00",
-   "extrait": "Dans le sud d’un département emblématique de l’exode rural et du vieillissement, la commune attire plusieurs centaines d’élèves dans son lycée des métiers du bâtiment. Un succès qui dynamise la vie…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "c71dcff329f4",
-   "titre": "Le Hezbollah lève le blocage de l'aéroport de Beyrouth après la mort de son chef militaire",
-   "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-leve-le-blocage-de-l-aeroport-de-beyrouth-apres-la-mort-de-son-chef-militaire_8345771.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T06:23:07+00:00",
-   "extrait": "Les funérailles de Bilal Abou Issa, tué dans un bombardement israélien, sont prévues dimanche au sud de Beyrouth. Afin de permettre à ses partisans d'y assister, le Hezbollah a annoncé suspendre dès…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "59dd133c1020",
-   "titre": "Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne au sud de Beyrouth",
-   "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth_8345765.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T06:14:53+00:00",
-   "extrait": "Le mouvement islamiste pro-iranien a précisé que Bilal Abou Issa, 55 ans, avait rejoint ses rangs au milieu des années 1980 et en avait pris le commandement militaire en 2025. Ses funérailles auront…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "494d91998014",
-   "titre": "En direct : le Liban fait état d'une \"série de frappes\" israéliennes dans l'est",
-   "lien": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth",
-   "source": "France 24",
-   "date": "2026-12-27T06:10:12+00:00",
-   "extrait": "Israël a mené dimanche matin une \"série de frappes\" dans l'est de Liban, selon l'agence d'information libanaise. La veille, le chef militaire du Hezbollah Mohammed Ali Charaf a été tué par une…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "121a3633b1e2",
-   "titre": "Comment la Finlande, en première ligne face à la menace russe, renforce sa défense",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-la-finlande-en-premiere-ligne-face-a-la-menace-russe-renforce-sa-defense_8345213.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T06:05:58+00:00",
-   "extrait": "Le pays, qui a rejoint l'Otan en 2023 et a connu ces derniers jours plusieurs violations de son espace aérien, multiplie les efforts pour assurer sa sécurité. La part du budget national consacré à…",
-   "tags": [
-    "Économie",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "60885223acf1",
-   "titre": "\"Nous continuerons d'avancer sans jamais oublier\" : un an après l'incendie de Crans-Montana, la mémoire à vif d'une station encore meurtrie",
-   "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-nous-continuerons-d-avancer-sans-jamais-oublier-un-an-apres-l-incendie-de-crans-montana-la-memoire-a-vif-d-une-station-encore-meurtrie_8333997.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T06:05:25+00:00",
-   "extrait": "Le souvenir de l'incendie du bar Le Constellation, qui a coûté la vie à 41 personnes dans la nuit du Nouvel An 2026, reste omniprésent dans la station de ski suisse. Franceinfo a rencontré ses…",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "a0c0e428a0a7",
-   "titre": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
-   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T05:55:29+00:00",
-   "extrait": "Le candidat à l’Elysée a tenu son premier meeting de campagne dans son archipel natal, samedi soir, où il espère récolter de nombreux parrainages.",
-   "tags": [],
    "zone": "france"
   }
  ]
