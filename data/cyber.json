@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-28T04:05:42+00:00",
+ "maj": "2026-12-28T05:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,40 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "b8ecf05da1d9",
+   "titre": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "lien": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T04:34:56+00:00",
+   "extrait": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud…",
+   "tags": [
+    "IA",
+    "Outil"
+   ]
+  },
+  {
+   "id": "28c1c0e3862a",
+   "titre": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "lien": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T04:16:20+00:00",
+   "extrait": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "e0e651f89c24",
+   "titre": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "lien": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T03:49:24+00:00",
+   "extrait": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it…",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "1535b36aa7ac",
    "titre": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
@@ -3285,38 +3319,6 @@
    "tags": [
     "CVE",
     "Faille"
-   ]
-  },
-  {
-   "id": "cf18618854ed",
-   "titre": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
-   "source": "CERT-FR",
-   "date": "2026-12-16T00:00:00+00:00",
-   "extrait": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "33555147599c",
-   "titre": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
-   "source": "CERT-FR",
-   "date": "2026-12-16T00:00:00+00:00",
-   "extrait": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON…",
-   "tags": []
-  },
-  {
-   "id": "9b36f34f87e9",
-   "titre": "s&box devient gratuit et revient aux sources de Garry's Mod",
-   "lien": "https://korben.info/sbox-gratuit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-15T22:09:41+00:00",
-   "extrait": "Facepunch rend s&box gratuit sur Steam, sous Windows et Linux, et le recentre sur le mode Sandbox et le Workshop. L'export de jeux autonomes, lui, passe toujours par Valve.",
-   "tags": [
-    "Linux",
-    "Windows"
    ]
   }
  ]
