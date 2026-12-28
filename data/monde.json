@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-28T16:06:02+00:00",
+ "maj": "2026-12-28T17:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,14 +19,68 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "France 24"
+ ],
  "articles": [
+  {
+   "id": "f32c2dc5c6a6",
+   "titre": "A Gaza, 75 000 Palestiniens ont été tués depuis le début de la guerre, des \"milliers d'autres toujours portés disparus\"",
+   "lien": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-milliers-de-personnes-toujours-portees-disparues-le-nombre-de-palestiniens-tues-a-gaza-atteint-75-000-selon-le-decompte-du-ministere-de-la-sante-de-l-enclave_8347403.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T17:03:28+00:00",
+   "extrait": "Les autorités de l'enclave ont fourni un nouveau bilan lundi, lequel inclut uniquement les morts \"liées aux opérations militaires menées par Israël durant la guerre\" et non ceux consécutifs \"au…",
+   "tags": [
+    "Conflits",
+    "Justice",
+    "Santé"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "73b358ad0aa2",
+   "titre": "Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande et défend la thèse d'une \"défaillance technique\"",
+   "lien": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T17:00:38+00:00",
+   "extrait": "L'incident, inédit depuis la Seconde Guerre mondiale, avait été largement condamné par l'Otan et les pays de l'Union européenne. Le président finlandais a de nouveau souligné lundi la \"gravité\" de…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "7d9a665d39eb",
+   "titre": "\"Il ne s'agit pas d'un danger théorique\" : après les frappes américaines, Donald Trump évoque des négociations tout en menaçant l'île d'une nouvelle attaque \"dévastatrice\"",
+   "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-donald-trump-defend-les-attaques-sur-cuba_8347289.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T16:59:50+00:00",
+   "extrait": "Quelques heures après l'attaque contre des installations militaires et navales à La Havane lundi, le président des Etats-Unis a défendu son attaque sur Cuba.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "4f22f9a98245",
+   "titre": "Invoquant l'occupation illégale de certains de ses territoires, la Syrie n'envisage pas une normalisation de ses relations avec Israël",
+   "lien": "https://www.franceinfo.fr/monde/revolte-en-syrie/invoquant-l-occupation-illegame-de-certains-de-ses-territoires-la-syrie-se-dit-pas-pres-d-envisager-une-normalisation-avec-israel_8347388.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T16:59:28+00:00",
+   "extrait": "L'Etat hébreu occupe illégalement le plateau de Golan syrien depuis 1967, ainsi que d'autres zones du sud du pays depuis la chute de Bachar al-Assad en décembre 2024.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
   {
    "id": "4792e2416327",
    "titre": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
    "lien": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
    "source": "CBS News",
-   "date": "2026-12-28T16:02:27+00:00",
+   "date": "2026-12-28T16:53:43+00:00",
    "extrait": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
    "tags": [
     "Politique",
@@ -35,12 +89,37 @@
    "zone": "usa"
   },
   {
-   "id": "27b10da35fe9",
-   "titre": "Trump says \"Cuba will be free\" and U.S. \"may go all the way\" after limited strike on island",
-   "lien": "https://www.cbsnews.com/video/trump-says-cuba-will-be-free-and-us-may-go-all-the-way-after-limited-strike-on-island/",
+   "id": "3b4b8f676056",
+   "titre": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+   "lien": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
    "source": "CBS News",
-   "date": "2026-12-28T15:45:43+00:00",
-   "extrait": "When asked by CBS News' Ed O'Keefe why the U.S. took a limited approach in striking Cuba on Monday, President Trump said, \"We may go all the way,\" adding, \"we don't have to, but we are prepared to…",
+   "date": "2026-12-28T16:52:47+00:00",
+   "extrait": "The FAA banned U.S. airlines from Cuban airspace until Monday afternoon due to risks posed by the military operation.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "a72439f001ab",
+   "titre": "Frappes américaines sur Cuba : Donald Trump salue un \"succès total\" et assure que les Etats-Unis \"pourraient aller jusqu'au bout\"",
+   "lien": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T16:50:23+00:00",
+   "extrait": "Les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, et promettent \"une attaque beaucoup plus puissante et grave\" en cas de réplique.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "ac98426f5091",
+   "titre": "Photos show scenes in Havana after U.S. strikes on Cuba",
+   "lien": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
+   "source": "CBS News",
+   "date": "2026-12-28T16:48:05+00:00",
+   "extrait": "The U.S. attacked a Cuban naval shipyard​, President Trump announced Monday, saying the airstrikes targeted the island's drone and missile program.",
    "tags": [
     "Politique",
     "Conflits"
@@ -48,12 +127,171 @@
    "zone": "usa"
   },
   {
-   "id": "ac98426f5091",
-   "titre": "Photos show scenes in Havana after U.S. strikes on Cuba",
-   "lien": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
+   "id": "a93c57d0f0b1",
+   "titre": "Stock market sinks after U.S. airstrikes against Cuba",
+   "lien": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
    "source": "CBS News",
-   "date": "2026-12-28T15:44:28+00:00",
-   "extrait": "The U.S. attacked a Cuban naval shipyard​, President Trump announced Monday, saying the airstrikes targeted the island's drone and missile program.",
+   "date": "2026-12-28T16:47:34+00:00",
+   "extrait": "Market reaction is muted compared with the start of the Iran war, with one analyst citing the \"absence of energy supply risk.\"",
+   "tags": [
+    "Économie",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "7ea1b046639f",
+   "titre": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
+   "lien": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
+   "source": "CBS News",
+   "date": "2026-12-28T16:46:05+00:00",
+   "extrait": "Cuba's prime minister said Monday the country \"will respond forcefully\" to any further strikes after U.S. attack",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "6124e22bbddd",
+   "titre": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+   "lien": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+   "source": "NPR",
+   "date": "2026-12-28T16:42:44+00:00",
+   "extrait": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard in the port of Havana.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "160a5d99a629",
+   "titre": "La cicatrice d’Eliane, 54 ans : « Je me sens “déventrée”. C’est affreux »",
+   "lien": "https://www.lemonde.fr/intimites/article/2026/12/28/la-cicatrice-d-eliane-54-ans-je-me-sens-deventree-c-est-affreux_6826071_6190330.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T16:40:19+00:00",
+   "extrait": "« Dans la peau ». On a tous des cicatrices. Stigmates d’une chute, d’un accident, d’une maladie. Même refermées, ces blessures font désormais partie de notre identité. Eliane, enseignante originaire…",
+   "tags": [
+    "Santé"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "4a29f4e016f5",
+   "titre": "Why has the US struck Cuba and what do we know so far?",
+   "lien": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-28T16:36:02+00:00",
+   "extrait": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "b760cec0ff32",
+   "titre": "Après les frappes américaines à Cuba, les habitants de La Havane découvrent les dégâts et ceux de Miami célèbrent Donald Trump",
+   "lien": "https://www.franceinfo.fr/monde/cuba/en-images-apres-les-frappes-americaines-a-cuba-les-habitants-de-la-havane-decouvrent-les-degats-et-ceux-de-miami-celebrent-donald-trump_8347157.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T16:27:27+00:00",
+   "extrait": "Donald Trump a annoncé lundi que les Etats-Unis avaient mené une attaque contre Cuba, détruisant des installations dans la capitale.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "fed1c510500b",
+   "titre": "Raisons de sécurité ou volonté de renverser le régime... Pourquoi les Etats-Unis ont-ils attaqué Cuba ?",
+   "lien": "https://www.franceinfo.fr/monde/cuba/raisons-de-securite-ou-volonte-de-renverser-le-regime-pourquoi-les-etats-unis-ont-ils-attaque-cuba_8347007.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T16:24:46+00:00",
+   "extrait": "Après des semaines de menaces et d'intimidations, Washington a mené une première frappe \"de précision\" contre son voisin, ennemi de longue date. Une installation militaire a notamment été détruite.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "bb7d5daf6eff",
+   "titre": "Ballerina Farm recalls two food products over botulism risk",
+   "lien": "https://www.cbsnews.com/news/ballerina-farm-recall-botulism-hannah-neeleman/",
+   "source": "CBS News",
+   "date": "2026-12-28T16:24:31+00:00",
+   "extrait": "Two food products sold by the social media influencer's brand could be contaminated with the life-threatening bacterium, according to the FDA.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "1237829bea93",
+   "titre": "Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
+   "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T16:21:22+00:00",
+   "extrait": "Le président cubain, Miguel Diaz-Canel, a dénoncé, lundi, quelques heures après les frappes, une attaque \"lâche\" et a averti que ses forces armées se tenaient \"prêtes à repousser toute agression\".",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "a07424771d2e",
+   "titre": "Un homme de 22 ans, soupçonné d'avoir mené une cyberattaque contre le Grand Orient de France, sera jugé le 8 janvier",
+   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/un-homme-de-22-ans-soupconne-d-avoir-mene-une-cyberattaque-contre-le-grand-orient-de-france-sera-juge-le-8-janvier_8347370.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T16:21:01+00:00",
+   "extrait": "Le mis en cause se présentait comme le chef d'un \"groupe d'hacktivistes pro-palestinien et pro-iranien\", selon le parquet de Paris. L'obédience maçonnique assure que les données volées ne sont pas…",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "33200ba9739f",
+   "titre": "Qui est Miguel Diaz-Canel, le discret président cubain désormais en première ligne face à Donald Trump ?",
+   "lien": "https://www.franceinfo.fr/monde/cuba/qui-est-miguel-diaz-canel-le-discret-president-cubain-desormais-en-premiere-ligne-face-a-donald-trump_8346854.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T16:16:29+00:00",
+   "extrait": "Les Etats-Unis ont mené des frappes contre Cuba dans la nuit de dimanche à lundi pour \"éliminer son programme offensif de missiles et de drones\", selon le président américain.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "2351ded37e7c",
+   "titre": "Trump, Rubio and others speak after U.S. strikes on Cuba | Special Report",
+   "lien": "https://www.cbsnews.com/video/trump-rubio-and-other-speak-after-us-strikes-on-cuba-special-report/",
+   "source": "CBS News",
+   "date": "2026-12-28T16:08:00+00:00",
+   "extrait": "President Trump, Secretary of State Marco Rubio, Defense Secretary Pete Hegseth, Gen. Dan Caine, chairman of the Joint Chiefs of Staff, and other Cabinet officials spoke at a news conference after…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "c9b215e5578f",
+   "titre": "\"L'homme qui s'envola\" : Charlotte Gainsbourg, Yvan Attal et Pierre Deladonchamps dans un thriller à tiroirs autour d'une disparition énigmatique",
+   "lien": "https://www.franceinfo.fr/culture/cinema/l-homme-qui-s-envola-charlotte-gainsbourg-yvan-attal-et-pierre-deladonchamps-dans-un-thriller-a-tiroirs-autour-d-une-disparition-enigmatique_8322087.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T16:03:09+00:00",
+   "extrait": "Entre suspense et drame familial, le troisième film d'Olivier Ducray est librement adapté du roman d'Antoine Bello. Une réflexion sur le deuil, le manque et l'incertitude.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "27b10da35fe9",
+   "titre": "Trump says \"Cuba will be free\" and U.S. \"may go all the way\" after limited strike on island",
+   "lien": "https://www.cbsnews.com/video/trump-says-cuba-will-be-free-and-us-may-go-all-the-way-after-limited-strike-on-island/",
+   "source": "CBS News",
+   "date": "2026-12-28T15:45:43+00:00",
+   "extrait": "When asked by CBS News' Ed O'Keefe why the U.S. took a limited approach in striking Cuba on Monday, President Trump said, \"We may go all the way,\" adding, \"we don't have to, but we are prepared to…",
    "tags": [
     "Politique",
     "Conflits"
@@ -99,19 +337,6 @@
    "zone": "usa"
   },
   {
-   "id": "a72439f001ab",
-   "titre": "Frappes américaines sur Cuba : Donald Trump salue un \"succès total\" et menace d'infliger au pays \"des dégâts terribles\"",
-   "lien": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T15:32:44+00:00",
-   "extrait": "Les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, et promettent \"une attaque beaucoup plus puissante et grave\" en cas de réplique.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
    "id": "5bd777637912",
    "titre": "Gen. Dan Caine gives timeline of U.S. military's operation to strike Cuba",
    "lien": "https://www.cbsnews.com/video/gen-dan-caine-gives-timeline-of-us-militarys-operation-to-strike-cuba/",
@@ -132,19 +357,6 @@
    "extrait": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on…",
    "tags": [],
    "zone": "usa"
-  },
-  {
-   "id": "1237829bea93",
-   "titre": "Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
-   "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T15:24:04+00:00",
-   "extrait": "Le président cubain, Miguel Diaz-Canel, a dénoncé, lundi, quelques heures après les frappes, une attaque \"lâche\" et a averti que ses forces armées se tenaient \"prêtes à repousser toute agression\".",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
   },
   {
    "id": "474168ba39cc",
@@ -172,20 +384,8 @@
    "zone": "usa"
   },
   {
-   "id": "3b4b8f676056",
-   "titre": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-   "lien": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
-   "source": "CBS News",
-   "date": "2026-12-28T15:20:34+00:00",
-   "extrait": "The FAA banned U.S. airlines from Cuban airspace until Monday afternoon due to risks posed by the military operation.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "3185d3b41994",
-   "titre": "EN DIRECT, Cuba : Donald Trump menace Cuba d’une nouvelle attaque « dévastatrice » en cas de riposte aux bombardements américains à La Havane",
+   "titre": "EN DIRECT, Cuba : Donald Trump justifie les bombardements américains à La Havane et envisage de « ne pas en rester là »",
    "lien": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-affirme-donald-trump-apres-les-bombardements-americains-a-la-havane_6826037_3210.html",
    "source": "Le Monde",
    "date": "2026-12-28T15:14:18+00:00",
@@ -396,19 +596,6 @@
    "zone": "usa"
   },
   {
-   "id": "a93c57d0f0b1",
-   "titre": "Stock market sinks after U.S. airstrikes against Cuba",
-   "lien": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
-   "source": "CBS News",
-   "date": "2026-12-28T14:33:32+00:00",
-   "extrait": "Market reaction is muted compared with the start of the Iran war, with one analyst citing the \"absence of energy supply risk.\"",
-   "tags": [
-    "Économie",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "de7ea90d75a8",
    "titre": "Cuba : l'ambassadrice de Cuba en France dénonce une agression militaire",
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-l-ambassadrice-de-cuba-en-france-d%C3%A9nonce-une-agression-militaire",
@@ -443,6 +630,16 @@
    "zone": "france"
   },
   {
+   "id": "d05ea5a22860",
+   "titre": "« L’Europe ne se réindustrialisera pas en retardant sa transformation environnementale »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/28/l-europe-ne-se-reindustrialisera-pas-en-retardant-sa-transformation-environnementale_6826063_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T14:30:10+00:00",
+   "extrait": "Derrière l’échec des négociations sur la préférence européenne et l’avenir du moteur thermique dans l’automobile se pose une question cruciale pour l’UE : quelle industrie les Européens veulent-ils…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "c899911f5402",
    "titre": "Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature",
    "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
@@ -451,19 +648,6 @@
    "extrait": "« Je suis, d’une certaine manière, en réserve de la République », a encore affirmé l’ancien chef de l’Etat dans un podcast de « Paris Match », disant toutefois qu’il ne savait pas « encore quelle…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "4a29f4e016f5",
-   "titre": "Why has the US struck Cuba and what do we know so far?",
-   "lien": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-28T14:23:43+00:00",
-   "extrait": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
   },
   {
    "id": "87fe20564699",
@@ -621,7 +805,7 @@
    "lien": "https://www.lemonde.fr/international/article/2026/12/28/au-bangladesh-la-tentative-de-retour-avortee-de-sheikh-hasina-ancienne-premiere-ministre_6826059_3210.html",
    "source": "Le Monde",
    "date": "2026-12-28T13:45:01+00:00",
-   "extrait": "L’ex-première ministre bangladaise a déclaré, lundi 28 décembre, que les autorités de Dacca lui avaient refusé l’entrée dans son pays, où elle entendait retourner malgré sa condamnation à mort et la…",
+   "extrait": "L’ex-dirigeante bangladaise a déclaré, lundi 28 décembre, que les autorités de Dacca lui avaient refusé l’entrée dans son pays, où elle entendait retourner malgré sa condamnation à mort et la menace…",
    "tags": [
     "Politique",
     "Justice"
@@ -650,18 +834,6 @@
    "extrait": "The U.S. military launched airstrikes on Cuba early Monday morning after weeks of anticipated action by the Trump administration. President Trump said on social media that a military facility and…",
    "tags": [
     "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "7ea1b046639f",
-   "titre": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
-   "lien": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
-   "source": "CBS News",
-   "date": "2026-12-28T13:31:38+00:00",
-   "extrait": "Cuba's prime minister said Monday the country \"will respond forcefully\" to any further strikes after U.S. attack",
-   "tags": [
     "Conflits"
    ],
    "zone": "usa"
@@ -741,14 +913,12 @@
   },
   {
    "id": "668e18bcaa7f",
-   "titre": "Chute d'une nacelle, enquête ouverte pour homicide involontaire… Ce que l'on sait de la mort d'une fillette dans un accident de manège à La Grande-Motte",
+   "titre": "Ce que l'on sait de la mort d'une fillette dans un accident de manège à La Grande-Motte",
    "lien": "https://www.franceinfo.fr/faits-divers/chute-d-une-nacelle-enquete-ouverte-pour-homicide-involontaire-ce-que-l-on-sait-de-la-mort-d-une-fillette-dans-un-accident-de-manege-a-la-grande-motte_8346866.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-28T12:49:48+00:00",
    "extrait": "Agée de sept ans, la victime a été prise en charge en urgence par le CHU de Montpellier, où elle a succombé à ses blessures. Des gardes à vue sont en cours, a fait savoir le parquet.",
-   "tags": [
-    "Justice"
-   ],
+   "tags": [],
    "zone": "france"
   },
   {
@@ -870,7 +1040,7 @@
   },
   {
    "id": "669bf3fc9381",
-   "titre": "En quoi l’arsenal de drones cubains, détruit par Washington, pouvait être une menace pour les Etats-Unis ?",
+   "titre": "En quoi l’arsenal de drones cubains, détruit par Washington, pouvait-il être une menace pour les Etats-Unis ?",
    "lien": "https://www.franceinfo.fr/monde/cuba/en-quoi-l-arsenal-de-drones-cubains-detruit-par-washington-pouvait-etre-une-menace-pour-les-etats-unis_8347022.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-28T11:58:51+00:00",
@@ -1010,6 +1180,18 @@
     "Politique"
    ],
    "zone": "monde"
+  },
+  {
+   "id": "dac8b19e9ddd",
+   "titre": "Un rocher préhistorique classé monument historique partiellement détruit en Dordogne, une enquête ouverte",
+   "lien": "https://www.franceinfo.fr/culture/patrimoine/un-rocher-prehistorique-classe-monument-historique-partiellement-detruit-en-dordogne-une-enquete-ouverte_8347040.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T11:18:20+00:00",
+   "extrait": "Un promeneur a découvert les dégâts vendredi sur la Peyre Dermale, un monolithe datant de la Préhistoire et inscrit au titre des monuments historiques depuis 1960.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "france"
   },
   {
    "id": "fa6ba4ae9ccc",
@@ -1820,6 +2002,16 @@
    "zone": "france"
   },
   {
+   "id": "76d2c397af7e",
+   "titre": "Rainer Maria Rilke, cent ans après la mort du poète, une fascination intacte",
+   "lien": "https://www.lemonde.fr/livres/article/2026/12/28/rainer-maria-rilke-cent-ans-apres-sa-mort-une-fascination-intacte_6826035_3260.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T07:00:09+00:00",
+   "extrait": "De nombreuses parutions permettent de repenser l’œuvre majeure du grand poète autrichien, disparu il y a tout juste un siècle.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "37cf6126b65e",
    "titre": "Arsenal concède un nouveau match nul et voit son avance en Premier League fondre",
    "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261228-arsenal-conc%C3%A8de-un-nouveau-match-nul-et-voit-son-avance-en-premier-league-fondre",
@@ -1846,7 +2038,7 @@
    "titre": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
    "lien": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/",
    "source": "CBS News",
-   "date": "2026-12-28T06:47:46+00:00",
+   "date": "2026-12-28T06:47:00+00:00",
    "extrait": "Singapore has become the first country to charge Megaspeed, the company at the center of a U.S. investigation into the alleged transfer of AI chips.",
    "tags": [
     "Tech"
@@ -2163,6 +2355,18 @@
    "zone": "france"
   },
   {
+   "id": "6085e9e79de1",
+   "titre": "« Trump, le début de la fin » (5/7) : Donald Trump, main basse sur la culture",
+   "lien": "https://www.lemonde.fr/podcasts/article/2026/12/28/trump-le-debut-de-la-fin-5-7-donald-trump-main-basse-sur-la-culture_6825989_5463015.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T04:00:04+00:00",
+   "extrait": "Huit journalistes du « Monde » décryptent l’ère Trump en podcast. Dans ce cinquième épisode, Michel Guerrin, rédacteur en chef au « Monde », s’intéresse à la politique culturelle de Donald Trump.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "f44ea0369687",
    "titre": "Controverse autour de l’héritage des Qing, dernière dynastie chinoise",
    "lien": "https://www.lemonde.fr/international/article/2026/12/28/controverse-autour-de-l-heritage-des-qing-derniere-dynastie-chinoise_6825990_3210.html",
@@ -2394,7 +2598,7 @@
    "titre": "Spacewalkers free jammed coolant line, proceed with pump swap out",
    "lien": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
    "source": "CBS News",
-   "date": "2026-12-28T00:17:28+00:00",
+   "date": "2026-12-28T00:17:00+00:00",
    "extrait": "Spacewalkers successfully disconnected a jammed coolant line to clear the way for replacement of a failed pump.",
    "tags": [],
    "zone": "usa"
@@ -2696,7 +2900,7 @@
    "titre": "At least 21 dead in stampede ahead of French rapper's concert",
    "lien": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
    "source": "CBS News",
-   "date": "2026-12-27T20:43:18+00:00",
+   "date": "2026-12-27T20:43:00+00:00",
    "extrait": "A stampede in Cameroon's capital late Saturday ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday.",
    "tags": [],
    "zone": "usa"
@@ -3181,7 +3385,7 @@
    "titre": "Russian attacks kill 10 in Ukraine",
    "lien": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
    "source": "CBS News",
-   "date": "2026-12-27T15:43:21+00:00",
+   "date": "2026-12-27T15:43:00+00:00",
    "extrait": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week.",
    "tags": [
     "Politique",
@@ -3286,190 +3490,6 @@
    "date": "2026-12-27T15:20:48+00:00",
    "extrait": "Will fetch finally happen? Faith Salie is mogging as she catches all the uncs up on the latest entries in teenage slang, terms that – who knows? – may still be around in 2027.",
    "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "f3e0864e6114",
-   "titre": "2026: The year in slang",
-   "lien": "https://www.cbsnews.com/video/2026-the-year-in-slang/",
-   "source": "CBS News",
-   "date": "2026-12-27T15:19:14+00:00",
-   "extrait": "Will fetch finally happen? Correspondent Faith Salie is mogging as she catches all the uncs up on the latest entries in teenage slang, terms that – who knows? – may still be around in 2027.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "386ec51a99c3",
-   "titre": "Look Back at 2026: The year's top TV",
-   "lien": "https://www.cbsnews.com/video/look-back-at-2026-the-years-top-tv/",
-   "source": "CBS News",
-   "date": "2026-12-27T15:15:19+00:00",
-   "extrait": "\"Sunday Morning\" checks out the biggest hits on the tube from the past year.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "2ac848cd8372",
-   "titre": "Moyen-Orient : l'Iran condamne la frappe israélienne menée près de Beyrouth",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-moyen-orient-l-iran-condamne-la-frappe-isra%C3%A9lienne-men%C3%A9e-pr%C3%A8s-de-beyrouth",
-   "source": "France 24",
-   "date": "2026-12-27T15:12:10+00:00",
-   "extrait": "Siavosh Ghazi, notre correspondant à Téhéran, décrypte la situation.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "909d6f19ffbe",
-   "titre": "\"Hail and Farewell\": A tribute to those we lost in 2026",
-   "lien": "https://www.cbsnews.com/video/hail-and-farewell-a-tribute-to-those-we-lost-in-2026/",
-   "source": "CBS News",
-   "date": "2026-12-27T15:11:17+00:00",
-   "extrait": "Correspondent Lee Cowan looks back at some of the newsworthy men and women who passed away this year – storytellers, musicians, activists and innovators who'd touched us with their creativity and…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "c32848895ae3",
-   "titre": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins 21 personnes",
-   "lien": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-21-personnes_6825862_3213.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T15:09:03+00:00",
-   "extrait": "Le concert du rappeur français a de nouveau fait l’objet d’un mouvement de foule, samedi à Yaoundé, une semaine après l’interruption de son précédent spectacle à Abidjan.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "fcdee60e6da6",
-   "titre": "\"De la neige s'apparentant à des giboulées\" : quelles régions pourront être concernées par des chutes de neige autour du Nouvel An ?",
-   "lien": "https://www.franceinfo.fr/environnement/meteo/de-la-neige-s-apparentant-a-des-giboulees-quelles-regions-pourront-etre-concernees-par-des-chutes-de-neige-autour-du-nouvel-an_8345984.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T15:01:51+00:00",
-   "extrait": "Une vague de températures froides s'imposera en cette fin d'année 2026, avec de la neige \"possible\" à l'aube du jour de l'An, sur les hauteurs et les côtes de la Manche.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "d6410aa1d977",
-   "titre": "3 children, 1 adult killed in Florida stabbing",
-   "lien": "https://www.cbsnews.com/news/florida-stabbing-children-adult-killed/",
-   "source": "CBS News",
-   "date": "2026-12-27T14:59:31+00:00",
-   "extrait": "The suspect allegedly stabbed and killed a woman and three children and then tried to kill himself, police said. Two other children were wounded.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "8e38cba3fd59",
-   "titre": "Israel kills Hezbollah military chief in major attack in Lebanon",
-   "lien": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-   "source": "NPR",
-   "date": "2026-12-27T14:56:47+00:00",
-   "extrait": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "9f31f3939d42",
-   "titre": "The year in review: 2026's most popular movies, music, and more",
-   "lien": "https://www.cbsnews.com/news/the-year-in-review-2026-most-popular-movies-music-and-more/",
-   "source": "CBS News",
-   "date": "2026-12-27T14:46:26+00:00",
-   "extrait": "\"Sunday Morning\" looks back at the tops in pop culture from the past year.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "452dacfe40d8",
-   "titre": "Look Back at 2026: The year's top movies",
-   "lien": "https://www.cbsnews.com/video/look-back-at-2026-the-years-top-movies/",
-   "source": "CBS News",
-   "date": "2026-12-27T14:45:00+00:00",
-   "extrait": "\"Sunday Morning\" checks out the highest-grossing films of the past year.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "4fa5dbab075e",
-   "titre": "Look Back at 2026: The year's top books",
-   "lien": "https://www.cbsnews.com/video/look-back-at-2026-the-years-top-books/",
-   "source": "CBS News",
-   "date": "2026-12-27T14:44:15+00:00",
-   "extrait": "\"Sunday Morning\" checks out the bestselling fiction and non-fiction titles of the past year.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "9f3603eeeb9b",
-   "titre": "Josh Seftel's Mom lets her hair down",
-   "lien": "https://www.cbsnews.com/video/josh-seftels-mom-lets-her-hair-down/",
-   "source": "CBS News",
-   "date": "2026-12-27T14:42:13+00:00",
-   "extrait": "Pat Seftel tells her son, Josh, that she saw a lot of changes this past year, including to her hair.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "19a81fbbc5ef",
-   "titre": "Look Back at 2026: The year's top music",
-   "lien": "https://www.cbsnews.com/video/look-back-at-2026-the-years-top-music/",
-   "source": "CBS News",
-   "date": "2026-12-27T14:36:01+00:00",
-   "extrait": "\"Sunday Morning\" checks out the top hits of the past year.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "03ef032906a3",
-   "titre": "Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T14:35:01+00:00",
-   "extrait": "Kiev est à la recherche d'alternatives aux missiles occidentaux et à son système Flamingo facilement abattable.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "7c84caef141e",
-   "titre": "How more public lands are being unlocked for development",
-   "lien": "https://www.cbsnews.com/news/how-more-public-lands-are-being-unlocked-for-development/",
-   "source": "CBS News",
-   "date": "2026-12-27T14:33:00+00:00",
-   "extrait": "The Trump administration is changing the ground rules for the use of public lands, while also limiting public input - from proposed data centers on federal land, to efforts at repealing the…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "186ee43c74b3",
-   "titre": "How more public lands are being unlocked for development",
-   "lien": "https://www.cbsnews.com/video/how-more-public-lands-are-being-unlocked-for-development/",
-   "source": "CBS News",
-   "date": "2026-12-27T14:32:14+00:00",
-   "extrait": "\"This land is your land,\" as the song goes. But the Trump administration is changing the ground rules for the use of public lands while also limiting public input, from proposed data centers on…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "e3ae425c0962",
-   "titre": "Top news headlines of 2026 month-by-month",
-   "lien": "https://www.cbsnews.com/news/top-news-headlines-of-2026-month-by-month/",
-   "source": "CBS News",
-   "date": "2026-12-27T14:24:43+00:00",
-   "extrait": "From the global repercussions of war, to the largest blue wave in half a century, \"Sunday Morning\" host Jane Pauley looks back at key events of the past year.",
-   "tags": [
-    "Conflits"
-   ],
    "zone": "usa"
   }
  ]

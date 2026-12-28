@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-28T16:06:02+00:00",
+ "maj": "2026-12-28T17:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,6 +24,60 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "3ed441e31391",
+   "titre": "Avantages Jeunes : 1,8 million de fiches revendiquées",
+   "lien": "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/",
+   "source": "Zataz",
+   "date": "2026-12-28T17:02:42+00:00",
+   "extrait": "Avantages Jeunes : un pirate revendique 1,8 million de fiches contenant notamment des données de mineurs. Cet article Avantages Jeunes : 1,8 million de fiches revendiquées est apparu en premier sur…",
+   "tags": []
+  },
+  {
+   "id": "e1dd47e58fe9",
+   "titre": "Wasp : un nouveau groupe de rançonneurs entre en scène",
+   "lien": "https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/",
+   "source": "Zataz",
+   "date": "2026-12-28T16:45:14+00:00",
+   "extrait": "Wasp, nouveau groupe de rançonneurs, revendique 17 victimes, dont Lausanne, Waterloo et la société XEFI. Cet article Wasp : un nouveau groupe de rançonneurs entre en scène est apparu en premier sur…",
+   "tags": []
+  },
+  {
+   "id": "9a1e48027e23",
+   "titre": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "lien": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T16:27:40+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "9b7b9b9f1b1d",
+   "titre": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "lien": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T16:09:24+00:00",
+   "extrait": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The…",
+   "tags": [
+    "Fuite de données",
+    "Malware",
+    "IA"
+   ]
+  },
+  {
+   "id": "79314947bbb5",
+   "titre": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "lien": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T16:04:50+00:00",
+   "extrait": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan…",
+   "tags": [
+    "Malware",
+    "Windows"
+   ]
+  },
+  {
    "id": "2ff4b01b1f6b",
    "titre": "Coinbase piraté, 45 millions de données à vendre",
    "lien": "https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/",
@@ -31,6 +85,17 @@
    "date": "2026-12-28T15:58:04+00:00",
    "extrait": "Coinbase piraté à Noël. ZATAZ découvre la vente de 109 millions de données revendiquées de Coinbase et Binance. Cet article Coinbase piraté, 45 millions de données à vendre est apparu en premier sur…",
    "tags": []
+  },
+  {
+   "id": "ef7a1a5b4d10",
+   "titre": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "lien": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T15:47:05+00:00",
+   "extrait": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes…",
+   "tags": [
+    "IA"
+   ]
   },
   {
    "id": "9f189192657b",
@@ -3254,67 +3319,6 @@
    "extrait": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been…",
    "tags": [
     "Malware"
-   ]
-  },
-  {
-   "id": "e7c977987245",
-   "titre": "The G-Lab Keyz Elite - trois claviers mécaniques hot-swap de 80 à 110 euros",
-   "lien": "https://korben.info/the-g-lab-keyz-elite-trois-claviers-mecaniques-hot-swap-de-80-a-110-euros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-16T15:00:53+00:00",
-   "extrait": "The G-Lab propose trois claviers mécaniques hot-swap sans fil Keyz Elite : le 200 BW (65 %, 69 touches, 79,99 €), le 300 GRW (75 %, 83 touches, 89,99 €) et le 450 WB (96 %, 98 touches, écran LCD…",
-   "tags": []
-  },
-  {
-   "id": "d258602b7fee",
-   "titre": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "lien": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T15:00:10+00:00",
-   "extrait": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "39d70c309a38",
-   "titre": "App Xbox PC réécrite en Rust avec -2 sec de démarrage et +70 % de mémoire en moins",
-   "lien": "https://korben.info/xbox-pc-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-16T14:17:27+00:00",
-   "extrait": "Les Insiders peuvent essayer une app Xbox PC réécrite en Rust qui s'affiche en 1,7 seconde selon Microsoft. Ses chiffres sont internes, et un essai extérieur signale des fermetures.",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "8c37dfe06094",
-   "titre": "Geardox - L'émulateur DOS qui reconnaît les jeux pour utiliser la bonne config",
-   "lien": "https://korben.info/geardox-emulateur-dos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-16T13:14:59+00:00",
-   "extrait": "Geardox émule un PC du 386 au Pentium et règle seul la machine des jeux de sa base. Essayé sur Quake shareware, il démarre direct sur un Pentium 133. Setup, ROM MIDI et préversion restent à gérer.",
-   "tags": []
-  },
-  {
-   "id": "795c2344da19",
-   "titre": "Webinar: How browser-based attacks bypass traditional security defenses",
-   "lien": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T13:01:09+00:00",
-   "extrait": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users…",
-   "tags": []
-  },
-  {
-   "id": "d0b6930b6246",
-   "titre": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "lien": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T12:54:08+00:00",
-   "extrait": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on…",
-   "tags": [
-    "Outil",
-    "Linux"
    ]
   }
  ]
