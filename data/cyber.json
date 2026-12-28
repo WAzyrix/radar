@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-28T03:05:42+00:00",
+ "maj": "2026-12-28T04:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "1535b36aa7ac",
+   "titre": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "lien": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "source": "The Hacker News",
+   "date": "2026-12-28T03:04:29+00:00",
+   "extrait": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
   {
    "id": "7159ae83f9f0",
    "titre": "Vodafone data breach exposes banking details of some UK customers",
@@ -3306,15 +3318,6 @@
     "Linux",
     "Windows"
    ]
-  },
-  {
-   "id": "cd1be9cd30b3",
-   "titre": "Tesla - La conduite autonome a son feu vert mais faudra encore attendre un peu",
-   "lien": "https://korben.info/tesla-conduite-assistee-ue.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-15T22:02:19+00:00",
-   "extrait": "Les États de l'UE ont voté pour la conduite assistée de Tesla. Pas d'autonomie pour autant : le conducteur reste responsable, il faut une Tesla HW4 ou plus récente et attendre la publication de la…",
-   "tags": []
   }
  ]
 }

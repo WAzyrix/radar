@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-28T03:05:42+00:00",
+ "maj": "2026-12-28T04:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,6 +22,38 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "a241e1d79a1b",
+   "titre": "En direct : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+   "lien": "https://www.france24.com/fr/moyen-orient/20261228-en-direct-moyen-orient-liban-explosions-beyrouth-hezbollah-israel",
+   "source": "France 24",
+   "date": "2026-12-28T03:39:22+00:00",
+   "extrait": "Trois puissantes explosions ont secoué tôt lundi matin la banlieue sud de Beyrouth, fief du mouvement pro-iranien Hezbollah, qui a invoqué un accident industriel après avoir de nouveau bloqué…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "176ea3f75694",
+   "titre": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "lien": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-28T03:37:58+00:00",
+   "extrait": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "1829b34c4596",
+   "titre": "Serbia's student-led movement declares victory in presidential election",
+   "lien": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-28T03:10:33+00:00",
+   "extrait": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "67cf66550726",
    "titre": "Potential nor'easter could cause another holiday travel headache",
    "lien": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
@@ -30,16 +62,6 @@
    "extrait": "The West Coast is also looking at more rain and snow at the beginning of the week.",
    "tags": [],
    "zone": "usa"
-  },
-  {
-   "id": "176ea3f75694",
-   "titre": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "lien": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-28T02:47:31+00:00",
-   "extrait": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "tags": [],
-   "zone": "monde"
   },
   {
    "id": "fec7771e308d",
@@ -71,7 +93,7 @@
    "titre": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
    "lien": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
    "source": "Le Monde",
-   "date": "2026-12-28T01:08:12+00:00",
+   "date": "2026-12-28T01:08:10+00:00",
    "extrait": "Le président américain redoute notamment que ce texte, qu’il ne signera pas mais qu’il laissera « suivre son cours », sans mettre son veto, ne porte « gravement atteinte » aux relations entre…",
    "tags": [
     "Politique",
@@ -309,6 +331,16 @@
    "zone": "usa"
   },
   {
+   "id": "54557992db07",
+   "titre": "12/27/2026: Electric Shock; Human Towers",
+   "lien": "https://www.cbsnews.com/video/60minutes-2026-12-27/",
+   "source": "CBS News",
+   "date": "2026-12-28T00:00:00+00:00",
+   "extrait": "First, inside BYD: The Chinese EV company making cars you can't buy in America. Then, a look at the Catalan tradition of building human towers.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
    "id": "58a4199db888",
    "titre": "Restriction à l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur",
    "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
@@ -497,18 +529,6 @@
    "zone": "usa"
   },
   {
-   "id": "1829b34c4596",
-   "titre": "Serbia's student-led movement declares victory in presidential election",
-   "lien": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-27T21:08:48+00:00",
-   "extrait": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
-  },
-  {
    "id": "0c9ee58552e0",
    "titre": "At least 21 dead in stampede ahead of French rapper's concert",
    "lien": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
@@ -530,11 +550,11 @@
   },
   {
    "id": "9888a74485b6",
-   "titre": "Serbie : la Liste étudiante revendique la victoire, son candidat Radomir Saicic élu président",
+   "titre": "Serbie : Radomir Saicic, candidat de la Liste étudiante, élu président",
    "lien": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
    "source": "France 24",
    "date": "2026-12-27T20:38:08+00:00",
-   "extrait": "Le candidat de la Liste étudiante, Radomir Saicic, a remporté dimanche l'élection présidentielle en Serbie, selon le mouvement arrivé au Parlement en novembre. Malgré une faible participation (31,8…",
+   "extrait": "Le candidat de la Liste étudiante, Radomir Saicic, a remporté dimanche l'élection présidentielle en Serbie avec plus de 84 % des voix, selon des résultats portant sur près de 98 % des bureaux de…",
    "tags": [
     "Politique"
    ],
@@ -3326,28 +3346,6 @@
     "Conflits"
    ],
    "zone": "france"
-  },
-  {
-   "id": "75dc8efbc7c8",
-   "titre": "Le rappeur Maes interpellé au Maroc, la justice française le soupçonne d'avoir commandité des assassinats",
-   "lien": "https://www.franceinfo.fr/societe/justice/le-rappeur-maes-interpelle-au-maroc-la-justice-francaise-le-soupconne-d-avoir-commandite-des-assassinats_8345303.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-26T15:57:17+00:00",
-   "extrait": "L'artiste franco-marocain a été arrêté jeudi. La justice française le soupçonne d'avoir commandité des assassinats qui ont fait deux morts.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "a4f7adeee0c6",
-   "titre": "Tchad : 56 militaires tués et 145 blessés dans des combats avec Boko Haram",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram",
-   "source": "France 24",
-   "date": "2026-12-26T15:54:50+00:00",
-   "extrait": "Mamadou Djimtebaye, notre correspondant au Tchad, décrypte la situation.",
-   "tags": [],
-   "zone": "monde"
   }
  ]
 }
