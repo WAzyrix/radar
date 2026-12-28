@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-28T14:05:41+00:00",
+ "maj": "2026-12-28T15:05:43+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,16 +19,263 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [
-  "France 24"
- ],
+ "erreurs": [],
  "articles": [
+  {
+   "id": "4792e2416327",
+   "titre": "Watch Live: Trump speaks about U.S. military strikes on Cuba",
+   "lien": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+   "source": "CBS News",
+   "date": "2026-12-28T15:04:43+00:00",
+   "extrait": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "a72439f001ab",
+   "titre": "Frappes américaines sur La Havane : Donald Trump salue un \"succès total\" et menace d'infliger au pays \"des dégâts terribles\"",
+   "lien": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T15:01:27+00:00",
+   "extrait": "Les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, et promettent \"une attaque beaucoup plus puissante et grave\" en cas de réplique.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "313639daf59d",
+   "titre": "Ebola en RDC : un centre de santé vandalisé à Beni",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-ebola-en-rdc-un-centre-de-sant%C3%A9-vandalis%C3%A9-%C3%A0-beni",
+   "source": "France 24",
+   "date": "2026-12-28T15:00:58+00:00",
+   "extrait": "🇨🇩 À Beni, dans l’Est de la RDC, des jeunes ont vandalisé samedi un centre de traitement Ebola. Une attaque qui illustre la défiance qui entrave la lutte contre Ebola dans le pays. L'épidémie a déjà…",
+   "tags": [
+    "Conflits",
+    "Santé"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "14f474f5c3e8",
+   "titre": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+   "lien": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+   "source": "NPR",
+   "date": "2026-12-28T15:00:24+00:00",
+   "extrait": "From US ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "fa8d6db9a4bb",
+   "titre": "Markets react to U.S. strikes against Cuba",
+   "lien": "https://www.cbsnews.com/video/us-markets-react-to-us-strikes-against-cuba/",
+   "source": "CBS News",
+   "date": "2026-12-28T14:58:42+00:00",
+   "extrait": "CBS News business contributor Javier David discusses how the stock market is reacting to the U.S. military's overnight strikes against Cuba.",
+   "tags": [
+    "Économie",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "3b4b8f676056",
+   "titre": "American Airlines cancels Cuba flights after U.S. strikes",
+   "lien": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+   "source": "CBS News",
+   "date": "2026-12-28T14:58:18+00:00",
+   "extrait": "The FAA banned U.S. airlines from Cuban airspace until Monday afternoon due to risks posed by the military operation.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "c37b96171b25",
+   "titre": "Easy ways to add strength training to your fitness routine",
+   "lien": "https://www.cbsnews.com/video/easy-ways-to-add-strength-training-to-your-fitness-routine/",
+   "source": "CBS News",
+   "date": "2026-12-28T14:54:47+00:00",
+   "extrait": "Certified fitness trainer and founder of the popular health and wellness Substack \"Best Case Scenario,\" Liz Baker Plosser, joins \"CBS Mornings\" to share easy ways to add strength training to your…",
+   "tags": [
+    "Santé"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "648432f5363a",
+   "titre": "EN DIRECT, guerre en Ukraine : la prochaine salve russe de grande ampleur attendue dans les quarante-huit heures, selon l’armée ukrainienne",
+   "lien": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-la-prochaine-salve-russe-de-grande-ampleur-attendue-dans-les-quarante-huit-heures-selon-l-armee-ukrainienne_6825724_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T14:54:18+00:00",
+   "extrait": "L’état-major général des forces ukrainiennes confirme une prochaine attaque russe, évoquée lundi par Volodymyr Zelensky. « Le Kremlin a délibérément choisi ce moment (…) lorsque l’Europe et le monde…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "08a92c42b372",
+   "titre": "Le président cubain dénonce une attaque \"lâche\" des Etats-Unis et avertit que ses forces armées sont \"prêtes à repousser toute agression\"",
+   "lien": "https://www.franceinfo.fr/monde/cuba/le-president-cubain-denonce-une-attaque-lache-des-etats-unis-et-avertit-que-ses-forces-armees-sont-pretes-a-repousser-toute-agression_8347118.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T14:51:47+00:00",
+   "extrait": "Lundi matin, les Etats-Unis ont lancé une série de frappes sur la capitale cubaine et promettent \"une attaque beaucoup plus puissante et grave\" en cas de réplique. Une personne a été blessée.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "c254aa3bc95c",
+   "titre": "Avec les frappes à Cuba, Donald Trump cherche une victoire à tout prix ?",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-avec-les-frappes-%C3%A0-cuba-donald-trump-cherche-une-victoire-%C3%A0-tout-prix",
+   "source": "France 24",
+   "date": "2026-12-28T14:50:41+00:00",
+   "extrait": "Les frappes contre Cuba s'inscrivent dans la stratégie de Donald Trump visant à affirmer la puissance américaine sur le continent. Pour Jean-Paul Palomeros, ancien chef d’état-major de l’armée de…",
+   "tags": [
+    "Politique",
+    "Économie",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "74ca0c4e4783",
+   "titre": "$100,000 CD vs. $100,000 high-yield savings account: Which will earn more in 2027?",
+   "lien": "https://www.cbsnews.com/news/100000-cd-vs-high-yield-savings-account-2027/",
+   "source": "CBS News",
+   "date": "2026-12-28T14:50:04+00:00",
+   "extrait": "A $100,000 deposit could earn you thousands of dollars in 2027, but where you put your money makes a difference.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "571ad0d72313",
+   "titre": "Cuba severs diplomatic relations with U.S. in wake of military strikes",
+   "lien": "https://www.cbsnews.com/video/cuba-severs-diplomatic-relations-with-us-after/",
+   "source": "CBS News",
+   "date": "2026-12-28T14:48:32+00:00",
+   "extrait": "Cuban Foreign Minister Bruno Rodríguez Parrilla said the country is severing ties with the U.S. government and set a deadline for American diplomats to leave in the wake of U.S. strikes on the…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "99a5ef835d02",
+   "titre": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+   "lien": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-28T14:47:15+00:00",
+   "extrait": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "b457314f6ab8",
+   "titre": "Disparition de Joy Valentin : le corps repêché est \"très probablement\" celui de l'adolescente, selon le parquet de Nancy, l'autopsie réalisée mardi",
+   "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/direct-disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-l-adolescente-selon-le-procureur-adjoint-de-nancy-l-autopsie-realisee-mardi_8347175.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T14:45:14+00:00",
+   "extrait": "L'adolescente avait quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin. \"La thèse de l’accident reste l’hypothèse…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "cb9d9d299ae0",
+   "titre": "Matériel militaire vétuste, population exsangue... Que peut Cuba face à la puissance américaine ?",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261228-mat%C3%A9riel-militaire-v%C3%A9tuste-population-exsangue-que-peut-cuba-face-puissance-am%C3%A9ricaine",
+   "source": "France 24",
+   "date": "2026-12-28T14:37:45+00:00",
+   "extrait": "Depuis plusieurs mois, Cuba s'efforce de mettre en scène sa préparation militaire pour dissuader les États-Unis d'intervenir. Les experts interrogés par France 24 doutent cependant des capacités…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "dcd9ed0ecc81",
+   "titre": "Reactions from lawmakers, Cuban Americans after U.S. strikes on Cuba",
+   "lien": "https://www.cbsnews.com/video/reactions-from-lawmakers-cuban-americans-after-us-strikes-on-cuba/",
+   "source": "CBS News",
+   "date": "2026-12-28T14:35:57+00:00",
+   "extrait": "President Trump announced Monday the U.S. military launched airstrikes against Cuba, destroying a military facility and a navy shipyard. Here's the latest on reactions from lawmakers and Cuban…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "a93c57d0f0b1",
+   "titre": "Stock market sinks after U.S. airstrikes against Cuba",
+   "lien": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
+   "source": "CBS News",
+   "date": "2026-12-28T14:33:32+00:00",
+   "extrait": "Market reaction is muted compared with the start of the Iran war, with one analyst citing the \"absence of energy supply risk.\"",
+   "tags": [
+    "Économie",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "de7ea90d75a8",
+   "titre": "Cuba : l'ambassadrice de Cuba en France dénonce une agression militaire",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-l-ambassadrice-de-cuba-en-france-d%C3%A9nonce-une-agression-militaire",
+   "source": "France 24",
+   "date": "2026-12-28T14:33:01+00:00",
+   "extrait": "L'ambassadrice de Cuba en France, Yurielkys Sarduy-Martinez, a qualifié les récentes frappes américaines d'\"agression militaire\" illégale contre un État souverain et a appelé la communauté…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "0d7cf9171739",
+   "titre": "\"Il est urgent que la France et ses alliés européens se désolidarisent\" : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle",
+   "lien": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T14:31:06+00:00",
+   "extrait": "Les prétendants à l'Elysée qui se sont exprimés lundi dénoncent les frappes américaines sur l'île caribéenne et appellent la France à condamner également cette attaque.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "3b1100f5b352",
+   "titre": "Disparition de Joy Valentin : un corps, \"très probablement\" celui de l'adolescente, a été retrouvé lors de fouilles dans le canal de la Marne",
+   "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-un-corps-a-ete-retrouve-lors-de-fouilles-dans-le-canal-de-la-marne_8347073.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T14:30:39+00:00",
+   "extrait": "Pour des raisons encore inconnues, l'adolescente de 15 ans avait quitté la maison familiale à Bauzemont (Meurthe-et-Moselle), près de Nancy, dans la nuit du 23 au 24 décembre. Un corps a été repêché…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "c899911f5402",
+   "titre": "Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature",
+   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T14:27:14+00:00",
+   "extrait": "« Je suis, d’une certaine manière, en réserve de la République », a encore affirmé l’ancien chef de l’Etat dans un podcast de « Paris Match », disant toutefois qu’il ne savait pas « encore quelle…",
+   "tags": [],
+   "zone": "france"
+  },
   {
    "id": "4a29f4e016f5",
    "titre": "Why has the US struck Cuba and what do we know so far?",
    "lien": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
-   "date": "2026-12-28T14:00:17+00:00",
+   "date": "2026-12-28T14:23:43+00:00",
    "extrait": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
    "tags": [
     "Politique",
@@ -37,17 +284,130 @@
    "zone": "monde"
   },
   {
-   "id": "4792e2416327",
-   "titre": "U.S. launches military strikes on Cuba after months of threats",
-   "lien": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-   "source": "CBS News",
-   "date": "2026-12-28T13:58:32+00:00",
-   "extrait": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+   "id": "8f7a4f56cdeb",
+   "titre": "\"J'en tremble encore\" : ces habitants de La Havane racontent les frappes américaines à Cuba",
+   "lien": "https://www.franceinfo.fr/monde/cuba/temoignages-j-en-tremble-encore-ces-habitants-de-la-havane-racontent-les-frappes-americaines_8347124.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T14:20:04+00:00",
+   "extrait": "Les Etats-Unis ont annoncé lundi avoir frappé ciblé une installation militaire dans la capitale cubaine. Sur place, le calme est rapidement revenu après des signes de panique.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "87fe20564699",
+   "titre": "Why has the US launched an attack on Cuba?",
+   "lien": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-28T14:19:07+00:00",
+   "extrait": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "1237829bea93",
+   "titre": "Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
+   "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T14:16:54+00:00",
+   "extrait": "Le président cubain, Miguel Diaz-Canel, a dénoncé, lundi, quelques heures après les frappes, une attaque \"lâche\" et a averti que ses forces armées se tenaient \"prêtes à repousser toute agression\".",
    "tags": [
     "Politique",
     "Conflits"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "2ddb9a9beea0",
+   "titre": "Vance sent Iran fresh proposal for talks \"within days,\" reports say",
+   "lien": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/",
+   "source": "CBS News",
+   "date": "2026-12-28T14:14:08+00:00",
+   "extrait": "The Vice President and Treasury Secretary wrote a letter to Iran proposing talks \"to avoid escalation\" in early December, but have not heard back.",
+   "tags": [
+    "Politique"
+   ],
    "zone": "usa"
+  },
+  {
+   "id": "f50ef3016122",
+   "titre": "Cuba : Donald Trump poursuit sa stratégie de pression militaire et politique",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-donald-trump-poursuit-sa-strat%C3%A9gie-de-pression-militaire-et-politique",
+   "source": "France 24",
+   "date": "2026-12-28T14:13:48+00:00",
+   "extrait": "Après plusieurs mois de pression sur La Havane, les États-Unis sont passés à l'offensive contre Cuba. Pour Maud Quessard, directrice du domaine Euratlantique à l'IRSEM, le calendrier de ces frappes…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "68dacc7cc0d3",
+   "titre": "5 ways to lower your credit card interest rate",
+   "lien": "https://www.cbsnews.com/news/ways-to-lower-credit-card-interest-rate/",
+   "source": "CBS News",
+   "date": "2026-12-28T14:12:05+00:00",
+   "extrait": "Knowing how to lower your credit card interest rate could save you hundreds or even thousands of dollars.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "67cf66550726",
+   "titre": "Maps show where Nor'easter could cause holiday travel headache",
+   "lien": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+   "source": "CBS News",
+   "date": "2026-12-28T14:11:07+00:00",
+   "extrait": "The West Coast is also looking at more rain and snow at the beginning of the week.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "7692c6ffeae6",
+   "titre": "Police investigate shooting at Sikh temple in California",
+   "lien": "https://www.cbsnews.com/video/police-investigate-shooting-at-sikh-temple-in-california/",
+   "source": "CBS News",
+   "date": "2026-12-28T14:06:46+00:00",
+   "extrait": "Police are investigating an overnight shooting at a Sikh temple in San Joaquin County, California, that injured at least 6 people. Carter Evans reports.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f99b7669cd06",
+   "titre": "Powerful Nor'easter causes travel snags on East Coast as West Coast sees major floods",
+   "lien": "https://www.cbsnews.com/video/powerful-noreaster-causes-travel-snags-on-east-coast-as-west-coast-sees-major-floods/",
+   "source": "CBS News",
+   "date": "2026-12-28T14:05:58+00:00",
+   "extrait": "A powerful Nor'easter is causing travel cancellations and delays on the East Coast, while king tides caused major floods on the West Coast. Rob Marciano reports.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "28cd4efce923",
+   "titre": "How King Charles helped one of Hollywood's favorites become an actor",
+   "lien": "https://www.cbsnews.com/video/how-king-charles-helped-one-of-hollywoods-favorites-become-an-actor/",
+   "source": "CBS News",
+   "date": "2026-12-28T14:05:23+00:00",
+   "extrait": "A new documentary is showing the emotional impact of the charity King Charles set up in 1976. Leigh Kiniry reports.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "aca627a18ac4",
+   "titre": "Disparition de Joy Valentin : le corps retrouvé dans un canal est « très probablement » celui de l’adolescente, annonce le parquet de Nancy, qui privilégie la thèse de l’accident",
+   "lien": "https://www.lemonde.fr/societe/article/2026/12/28/disparition-de-joy-valentin-le-corps-retrouve-dans-un-canal-est-tres-probablement-celui-de-l-adolescente-annonce-le-parquet-de-nancy-qui-privilegie-la-these-de-l-accident_6826048_3225.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T14:03:04+00:00",
+   "extrait": "L’adolescente avait disparu dans la nuit du 23 au 24 décembre de son domicile de Bauzemont, un village proche de Nancy.",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "76c0fcda453d",
@@ -60,29 +420,30 @@
    "zone": "usa"
   },
   {
-   "id": "8f7a4f56cdeb",
-   "titre": "\"J'en tremble encore\" : ces habitants de La Havane racontent les frappes américaines à Cuba",
-   "lien": "https://www.franceinfo.fr/monde/cuba/temoignages-j-en-tremble-encore-ces-habitants-de-la-havane-racontent-les-frappes-americaines_8347124.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T13:51:07+00:00",
-   "extrait": "Les Etats-Unis ont annoncé lundi avoir frappé ciblé une installation militaire dans la capitale cubaine. Sur place, le calme est rapidement revenu après des signes de panique.",
+   "id": "69475b21a7f1",
+   "titre": "Cuba : \"le droit international vole en éclats\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-le-droit-international-vole-en-%C3%A9clats",
+   "source": "France 24",
+   "date": "2026-12-28T13:56:36+00:00",
+   "extrait": "Les frappes américaines menées ce 28 décembre dans le port de La Havane ont fait un blessé, selon le président cubain. Pour Patrice Paoli, ancien ambassadeur de France à Cuba, cette attaque…",
    "tags": [
+    "Politique",
     "Conflits"
    ],
-   "zone": "france"
+   "zone": "monde"
   },
   {
-   "id": "a93c57d0f0b1",
-   "titre": "Stock futures sink after U.S. airstrikes against Cuba",
-   "lien": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
-   "source": "CBS News",
-   "date": "2026-12-28T13:50:03+00:00",
-   "extrait": "Market reaction is muted compared with the start of the Iran war, with one analyst citing the \"absence of energy supply risk.\"",
+   "id": "c8a76da0d2d0",
+   "titre": "Cuba : les États-Unis frappent des cibles militaires sur l'île communiste",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-sur-l-%C3%AEle-communiste",
+   "source": "France 24",
+   "date": "2026-12-28T13:55:04+00:00",
+   "extrait": "Les États-Unis ont mené des frappes dans le port de La Havane ce 28 décembre, visant des entrepôts où seraient stockés des drones. L'attaque a fait au moins un blessé selon le président cubain et…",
    "tags": [
-    "Économie",
+    "Politique",
     "Conflits"
    ],
-   "zone": "usa"
+   "zone": "monde"
   },
   {
    "id": "a8977079eb48",
@@ -98,16 +459,30 @@
    "zone": "usa"
   },
   {
-   "id": "a72439f001ab",
-   "titre": "Frappes américaines sur La Havane : l'ambassade américaine à Cuba demande à tous ses ressortissants de se \"mettre à l'abri\"",
-   "lien": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T13:42:15+00:00",
-   "extrait": "Alors que les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, et promettent \"une attaque beaucoup plus puissante et grave\" en cas de réplique, les autorités cubaines…",
+   "id": "effd243e3b93",
+   "titre": "Au Bangladesh, la tentative de retour avortée de Sheikh Hasina, ancienne première ministre",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/28/au-bangladesh-la-tentative-de-retour-avortee-de-sheikh-hasina-ancienne-premiere-ministre_6826059_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-28T13:45:01+00:00",
+   "extrait": "L’ex-première ministre bangladaise a déclaré, lundi 28 décembre, que les autorités de Dacca lui avaient refusé l’entrée dans son pays, où elle entendait retourner malgré sa condamnation à mort et la…",
    "tags": [
-    "Conflits"
+    "Politique",
+    "Justice"
    ],
    "zone": "france"
+  },
+  {
+   "id": "0f91c9f94718",
+   "titre": "Cuba : un blessé dans les frappes \"de précision\" menées par les États-Unis dans le port de La Havane",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-un-bless%C3%A9-dans-les-frappes-de-pr%C3%A9cision-men%C3%A9es-par-les-%C3%A9tats-unis-dans-le-port-de-la-havane",
+   "source": "France 24",
+   "date": "2026-12-28T13:41:09+00:00",
+   "extrait": "Les frappes américaines menées ce 28 décembre dans le port de La Havane ont fait un blessé, selon le président cubain. Des avions F-35 auraient visé des entrepôts où seraient stockés des drones, que…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
   },
   {
    "id": "68fdf8b99d20",
@@ -160,14 +535,28 @@
    "zone": "usa"
   },
   {
-   "id": "67cf66550726",
-   "titre": "Maps show where Nor'easter could cause holiday travel headache",
-   "lien": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
-   "source": "CBS News",
-   "date": "2026-12-28T13:14:34+00:00",
-   "extrait": "The West Coast is also looking at more rain and snow at the beginning of the week.",
+   "id": "29f553c1d3d9",
+   "titre": "Cameroun : 21 morts et plusieurs blessés dans une bousculade lors d'un concert",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-21-morts-et-plusieurs-bless%C3%A9s-dans-une-bousculade-lors-d-un-concert",
+   "source": "France 24",
+   "date": "2026-12-28T13:16:18+00:00",
+   "extrait": "🇨🇲 À Yaoundé, une bousculade avant le concert de Tiakola a fait 21 morts et 31 blessés samedi soir. Des défaillances d’organisation sont dénoncées après le drame. Sous le choc, le rappeur annule le…",
    "tags": [],
-   "zone": "usa"
+   "zone": "monde"
+  },
+  {
+   "id": "ed5eccf372c7",
+   "titre": "L'armée libanaise ouvre une enquête après de puissantes explosions à Beyrouth",
+   "lien": "https://www.france24.com/fr/moyen-orient/20261228-armee-libanaise-enquete-explosions-beyrouth-hezbollah",
+   "source": "France 24",
+   "date": "2026-12-28T13:16:04+00:00",
+   "extrait": "Les puissantes explosions qui ont secoué, tôt lundi matin, la banlieue sud de Beyrouth, fief du mouvement pro-iranien Hezbollah, ont été provoquées par un incendie, selon l'armée libanaise. Une…",
+   "tags": [
+    "Conflits",
+    "Climat",
+    "Justice"
+   ],
+   "zone": "monde"
   },
   {
    "id": "12428ff8d2d5",
@@ -180,19 +569,6 @@
     "Conflits",
     "Climat",
     "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "1237829bea93",
-   "titre": "Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
-   "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T13:04:20+00:00",
-   "extrait": "Le président cubain, Miguel Diaz-Canel, a dénoncé, lundi, quelques heures après les frappes, une attaque \"lâche\" et a averti que ses forces armées se tenaient \"prêtes à repousser toute agression\".",
-   "tags": [
-    "Politique",
-    "Conflits"
    ],
    "zone": "france"
   },
@@ -259,11 +635,11 @@
   },
   {
    "id": "797050451b52",
-   "titre": "U.S. strikes Cuba's military facility, naval shipyard | Special Report",
+   "titre": "U.S. strikes Cuba's military facility, naval shipyard, Trump says | Special Report",
    "lien": "https://www.cbsnews.com/video/us-strikes-cubas-military-facility-naval-shipyard-special-report/",
    "source": "CBS News",
-   "date": "2026-12-28T12:43:09+00:00",
-   "extrait": "The U.S. early Monday morning struck a military facility and naval shipyard in Havana, Cuba. President Trump announced the \"precision strike\" on social media. Major Garrett anchors this CBS News…",
+   "date": "2026-12-28T12:43:00+00:00",
+   "extrait": "The U.S. struck a military facility and naval shipyard in Havana, Cuba, early Monday morning. President Trump announced the \"precision strike\" on social media. Major Garrett anchors this CBS News…",
    "tags": [
     "Politique",
     "Conflits"
@@ -281,16 +657,6 @@
    "zone": "france"
   },
   {
-   "id": "3b1100f5b352",
-   "titre": "Disparition de Joy Valentin : le corps repêché \"très probablement\" celui de l'adolescente, la \"thèse de l'accident\" reste la plus \"vraisemblable\", avance le procureur",
-   "lien": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-un-corps-a-ete-retrouve-lors-de-fouilles-dans-le-canal-de-la-marne_8347073.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T12:36:40+00:00",
-   "extrait": "Pour des raisons encore inconnues, l'adolescente de 15 ans avait quitté la maison familiale à Bauzemont (Meurthe-et-Moselle), près de Nancy, dans la nuit du 23 au 24 décembre. Un corps a été repêché…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
    "id": "08ad0e649bdd",
    "titre": "BD : nouveau festival à Angoulême, succès, nouveautés... Que faut-il retenir de 2026 ?",
    "lien": "https://www.franceinfo.fr/culture/bd/bd-nouveau-festival-a-angouleme-succes-nouveautes-que-faut-il-retenir-de-2026_8346908.html#xtor=RSS-3-[lestitres]",
@@ -302,7 +668,7 @@
   },
   {
    "id": "5b24e4729190",
-   "titre": "Paracétamol fabriqué en France : \"Des retombées économiques et sociales, avec de l'emploi\", attendues par le maire de la ville d'Isère où est produit le médicament",
+   "titre": "Paracétamol fabriqué en France : \"Des retombées économiques et sociales, avec de l'emploi\", espère le maire de la ville d'Isère où est produit le médicament",
    "lien": "https://www.franceinfo.fr/sante/medicament/paracetamol-fabrique-en-france-des-retombees-economiques-et-sociales-avec-de-l-emploi-attendues-par-le-maire-de-la-ville-d-isere-ou-est-produit-le-medicament_8347115.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-28T12:33:41+00:00",
@@ -317,8 +683,8 @@
    "titre": "« Les binationaux sont tissés dans l’histoire nationale, de Charles Aznavour à Gisèle Halimi, de Leïla Slimani à Zinedine Zidane »",
    "lien": "https://www.lemonde.fr/idees/article/2026/12/28/les-binationaux-sont-tisses-dans-l-histoire-nationale-de-charles-aznavour-a-gisele-halimi-de-leila-slimani-a-zinedine-zidane_6826055_3232.html",
    "source": "Le Monde",
-   "date": "2026-12-28T12:30:02+00:00",
-   "extrait": "Avec la campagne présidentielle ressurgit le thème de la déchéance de nationalité pour les binationaux qui ne se montreraient pas « loyaux » à la République, ce qui reviendrait à instituer deux…",
+   "date": "2026-12-28T12:30:01+00:00",
+   "extrait": "Avec la campagne présidentielle resurgit le thème de la déchéance de nationalité pour les binationaux qui ne se montreraient pas « loyaux » à la République, ce qui reviendrait à instituer deux…",
    "tags": [],
    "zone": "france"
   },
@@ -349,15 +715,13 @@
    "zone": "monde"
   },
   {
-   "id": "0d7cf9171739",
-   "titre": "\"Il est urgent que la France et ses alliés européens se désolidarisent\" : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle",
-   "lien": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html#xtor=RSS-3-[lestitres]",
+   "id": "8142afb58686",
+   "titre": "Usine en Isère, accord avec les laboratoires... Ce qu'il faut savoir sur le paracétamol \"Made in France\" commercialisé dès juillet 2027",
+   "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/usine-en-isere-accord-avec-les-laboratoires-ce-qu-il-faut-savoir-sur-le-paracetamol-made-in-france-commercialise-des-juillet-2027-3472400.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
-   "date": "2026-12-28T12:00:12+00:00",
-   "extrait": "Les prétendants à l'Elysée qui se sont exprimés lundi dénoncent les frappes américaines sur l'île caribéenne et appellent la France à condamner également cette attaque.",
-   "tags": [
-    "Conflits"
-   ],
+   "date": "2026-12-28T12:03:45+00:00",
+   "extrait": "Lundi 28 décembre, le ministère de l’Industrie a annoncé que les premières boîtes de paracétamol \"Made in France\" arriveront dans les pharmacies en juillet 2027. Le principe actif proviendra de la…",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -420,11 +784,11 @@
   },
   {
    "id": "eac37f4a112c",
-   "titre": "EN DIRECT, Cuba : le Congrès américain n’a pas été consulté avant l’attaque ; Donald Trump doit s’exprimer cet après-midi",
+   "titre": "EN DIRECT, Cuba : suivez la conférence de presse de Donald Trump, qui s’exprime pour la première fois depuis les bombardements américains à La Havane",
    "lien": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-le-president-miguel-diaz-canel-affirme-que-l-attaque-americaine-a-fait-un-blesse-et-que-l-armee-est-en-etat-d-alerte-maximale_6826037_3210.html",
    "source": "Le Monde",
    "date": "2026-12-28T11:35:17+00:00",
-   "extrait": "L’armée américaine a détruit, lundi, une installation militaire et un chantier naval dans le port de La Havane, selon Donald Trump. Le président américain menace Cuba d’une « attaque beaucoup plus…",
+   "extrait": "L’armée américaine a détruit, tôt lundi, une installation militaire et un chantier naval dans le port de La Havane. « Le prétexte utilisé par le gouvernement des Etats-Unis est totalement infondé et…",
    "tags": [
     "Politique",
     "Conflits"
@@ -490,18 +854,6 @@
     "Conflits"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "2ddb9a9beea0",
-   "titre": "J.D. Vance sent Iran fresh talks proposal, reports say",
-   "lien": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/",
-   "source": "CBS News",
-   "date": "2026-12-28T11:15:17+00:00",
-   "extrait": "The Vice President and Treasury Secretary wrote a letter to Iran proposing talks \"to avoid escalation\" in early December, but have not heard back.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
   },
   {
    "id": "fa6ba4ae9ccc",
@@ -651,6 +1003,18 @@
    "extrait": "Au total, 15 personnes habitent ce bâtiment de Leverkusen, mais trois d'entre elles étaient absentes, d'après les médias allemands.",
    "tags": [],
    "zone": "france"
+  },
+  {
+   "id": "8e593c14dce6",
+   "titre": "🔴 En direct : Cuba \"ne représente aucune menace pour les États-Unis\", affirme le gouvernement cubain",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261228-en-direct-trump-annonce-avoir-lanc%C3%A9-frappe-pr%C3%A9cision-la-havane-cuba",
+   "source": "France 24",
+   "date": "2026-12-28T10:34:37+00:00",
+   "extrait": "",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
   },
   {
    "id": "8f8e7d5b842a",
@@ -803,6 +1167,16 @@
    "tags": [
     "Économie"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "97e8a009777f",
+   "titre": "Une nouvelle épidémie de Covid est-elle en train de se propager en Chine ?",
+   "lien": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-une-nouvelle-epidemie-de-covid-est-elle-en-train-de-se-propager-en-chine_8314761.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T09:59:11+00:00",
+   "extrait": "Alors que trois cas de Mers-Cov ont été détectés en Chine en ce mois de décembre, des comptes X spécialisés dans la désinformation sèment la confusion en parlant d'une nouvelle flambée du Covid.",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -960,7 +1334,7 @@
   },
   {
    "id": "08508a9b55e3",
-   "titre": "A Leverkusen, en Allemagne, un mort et des dizaines de personnes portées disparues après l’effondrement d’un immeuble",
+   "titre": "A Leverkusen, en Allemagne, deux morts et plusieurs personnes portées disparues après l’effondrement d’un immeuble",
    "lien": "https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html",
    "source": "Le Monde",
    "date": "2026-12-28T09:21:54+00:00",
@@ -1050,6 +1424,18 @@
    "tags": [
     "Politique",
     "Santé"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "8dee43d6fdee",
+   "titre": "\"L'IA est plus performante que moi\" : quand l'intelligence artificielle bouscule les plus grands mathématiciens",
+   "lien": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/l-ia-est-plus-performante-que-moi-quand-l-intelligence-artificielle-bouscule-les-plus-grands-mathematiciens_8314800.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-28T08:40:46+00:00",
+   "extrait": "En l'espace de quelques mois, l'intelligence artificielle a proposé des démonstrations de deux des problèmes les plus complexes des mathématiques. Des avancées spectaculaires qui interrogent…",
+   "tags": [
+    "Tech"
    ],
    "zone": "france"
   },
@@ -1197,19 +1583,6 @@
     "Conflits"
    ],
    "zone": "france"
-  },
-  {
-   "id": "8e593c14dce6",
-   "titre": "Cuba en direct : le président Díaz-Canel affirme que La Havane fera tout pour éviter une escalade militaire",
-   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261228-en-direct-trump-annonce-avoir-lanc%C3%A9-frappe-pr%C3%A9cision-la-havane-cuba",
-   "source": "France 24",
-   "date": "2026-12-28T07:16:06+00:00",
-   "extrait": "Le président américain Donald Trump a déclaré lundi que les États-Unis avaient mené une frappe \"de précision\" contre Cuba, détruisant une installation militaire dans la capitale, La Havane. Il a…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
   },
   {
    "id": "9383efc3b846",
@@ -3081,359 +3454,6 @@
    "tags": [
     "Conflits"
    ],
-   "zone": "france"
-  },
-  {
-   "id": "e0ae5b414a3b",
-   "titre": "EN IMAGES - Israël élimine un chef militaire du Hezbollah et bombarde l’est du Liban ; Gadi Eisenkot salue « la neutralisation de menaces immédiates »",
-   "lien": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-israel-elimine-un-chef-militaire-du-hezbollah-et-bombarde-l-est-du-liban-gadi-eisenkot-salue-la-neutralisation-de-menaces-immediates_6825881_6717263.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T13:05:16+00:00",
-   "extrait": "Le premier ministre israélien a félicité l’armée pour la mort du chef militaire du Hezbollah, Bilal Abou Issa, dans un bombardement israélien au sud de Beyrouth, le samedi 26 décembre.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b3d869fb5c2f",
-   "titre": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T13:00:08+00:00",
-   "extrait": "Depuis le 17 décembre, la compagnie nationale sud-coréenne a absorbé sa compatriote Asiana et est entrée dans le top 20 des compagnies, hors low cost, en nombre de sièges. Elle peut compter sur son…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "d521340646ef",
-   "titre": "\"Il faut plusieurs semaines pour éloigner le nuage d'oiseaux\" : à Rome, l'arrivée de centaines de milliers d'étourneaux pour l'hiver exaspère les habitants",
-   "lien": "https://www.franceinfo.fr/environnement/reportage-il-faut-plusieurs-semaines-pour-eloigner-le-nuage-d-oiseaux-a-rome-l-arrivee-de-centaines-de-milliers-d-etourneaux-pour-l-hiver-exaspere-les-habitants_8345840.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T12:59:11+00:00",
-   "extrait": "En hiver, les étourneaux choisissent la capitale italienne pour se reposer. Si leurs ballets dans le ciel ravissent les touristes, les habitants, eux, sont confrontés à d'importantes nuisances.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "a0c7aae7dc8e",
-   "titre": "Clap de fin pour le BHV de Paris après 170 ans d’existence",
-   "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T12:41:58+00:00",
-   "extrait": "Après 170 ans d’existence, le BHV, magasin emblématique de la capitale, ferme définitivement ses portes ce dimanche 27 décembre, faute de repreneur. Déserté par les clients et placé en redressement…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "9bc9d14b699b",
-   "titre": "« Les Red Devils sont dans un déni total » : le déclassement historique de Manchester United vu d’Angleterre",
-   "lien": "https://www.lemonde.fr/sport/article/2026/12/27/les-red-devils-sont-dans-un-deni-total-le-declassement-historique-de-manchester-united-vu-d-angleterre_6825878_3242.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T12:30:04+00:00",
-   "extrait": "Lanterne rouge du championnat à Noël pour la première fois depuis la saison 1936-1937, le club de football, qui compte parmi les plus emblématiques du Royaume-Uni, voit la menace d’une relégation se…",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "874c1a45fb82",
-   "titre": "Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T12:06:00+00:00",
-   "extrait": "Le troisième samedi consécutif de manifestations, appelées par l’ex-premier ministre Benyamin Nétanyahou, a réuni des milliers de personnes à Tel-Aviv, où des émeutes se sont encore produites.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "3dc4d847a434",
-   "titre": "La maison du général de Gaulle à Colombey-les-Deux-Eglises, classée monument historique",
-   "lien": "https://www.lemonde.fr/culture/article/2026/12/27/la-maison-du-general-de-gaulle-a-colombey-les-deux-eglises-classee-monument-historique_6825876_3246.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T12:05:20+00:00",
-   "extrait": "Après plusieurs années de discussions avec les héritiers de Charles de Gaulle, le ministère de la culture a obtenu le classement du domaine de la Boisserie, qui restera la propriété des trois…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "0c997f987037",
-   "titre": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
-   "lien": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T12:04:40+00:00",
-   "extrait": "Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "109ee98725bf",
-   "titre": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "lien": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-27T12:01:12+00:00",
-   "extrait": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "ff80d7f9f845",
-   "titre": "La part de mystère de Nathan Fielder, coréalisateur de « You Can See Everything », le documentaire dont tout le monde parle",
-   "lien": "https://www.lemonde.fr/culture/article/2026/12/27/la-part-de-mystere-de-nathan-fielder-corealisateur-de-you-can-see-everything-le-documentaire-dont-tout-le-monde-parle_6825873_3246.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T12:00:04+00:00",
-   "extrait": "Nommé aux Oscars pour son film, le réalisateur, acteur et humoriste canadien âgé de 43 ans est passé maître dans l’art de brouiller les frontières entre le réel et la simulation.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "229195b05035",
-   "titre": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-   "lien": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
-   "source": "NPR",
-   "date": "2026-12-27T12:00:00+00:00",
-   "extrait": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "d928c23cd750",
-   "titre": "Un nouveau foyer de grippe aviaire détecté dans un élevage des Deux-Sèvres",
-   "lien": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-un-elevage-des-deux-sevres_8345996.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T11:56:31+00:00",
-   "extrait": "Ce nouveau foyer a été identifié dans un élevage du département alors qu'aucun cas n'avait été détecté en France depuis le 20 novembre. Cela a conduit à l'abattage préventif de 20 000 volailles.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "423eb63bbc8a",
-   "titre": "L'ancienne maison du général de Gaulle classée monument historique",
-   "lien": "https://www.franceinfo.fr/culture/patrimoine/l-ancienne-maison-du-general-de-gaulle-classee-monument-historique_8345969.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T11:56:25+00:00",
-   "extrait": "Le classement concerne également le parc, la prairie et les murs du domaine situé à Colombey-les-Deux-Églises, a indiqué dimanche la ministre de la Culture.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "a7ec2d314e65",
-   "titre": "Le coureur de la Groupama-FDJ United Kevin Geniets agressé par un automobiliste lors d’une sortie sur route",
-   "lien": "https://www.franceinfo.fr/sports/cyclisme/le-coureur-de-la-groupama-fdj-united-kevin-geniets-violemment-agresse-par-un-automobiliste-lors-d-une-sortie-sur-route_8345987.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T11:54:45+00:00",
-   "extrait": "Le Luxembourgeois de 29 ans a partagé une photo après l'altercation sur son compte Instagram, samedi, appelant à la vigilance et au respect des cyclistes.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "fa2693237e23",
-   "titre": "Sheikh Hasina, ex-Première ministre du Bangladesh, menacée d'arrestation à son retour",
-   "lien": "https://www.france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour",
-   "source": "France 24",
-   "date": "2026-12-27T11:53:53+00:00",
-   "extrait": "L'ex-Première ministre bangladaise en fuite, Sheikh Hasina, sera immédiatement arrêtée si elle rentre au pays, a déclaré dimanche le procureur général du Bangladesh. Elle vit depuis deux ans en exil…",
-   "tags": [
-    "Politique",
-    "Justice"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "4fde1808c31e",
-   "titre": "En Chine, un monumental village de glace érigé pour le festival de Harbin",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-d%C3%A9couvrez-le-festival-de-sculptures-sur-glace-et-de-neige-de-harbin",
-   "source": "France 24",
-   "date": "2026-12-27T11:38:56+00:00",
-   "extrait": "En Chine, le festival de sculptures sur glace et de neige de Harbin vient d'ouvrir ses portes.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "52d7e391fa03",
-   "titre": "Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T11:36:14+00:00",
-   "extrait": "Selon les autorités, certains fragments retrouvés dimanche \"ressemblent\" à ceux d'un drone de type Geran, un drone d'attaque russe dérivé du Shahed iranien.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9d3d1997e2a2",
-   "titre": "Cameroun : au moins neuf morts dans une bousculade avant un concert",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert",
-   "source": "France 24",
-   "date": "2026-12-27T11:32:26+00:00",
-   "extrait": "Marcel Amoko, notre correspondant au Cameroun, est notre invité.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "873ae6abf892",
-   "titre": "\"C'est une page qui se tourne\" : le BHV, emblématique grand magasin parisien, ferme pour de bon",
-   "lien": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
-   "source": "France 24",
-   "date": "2026-12-27T11:17:54+00:00",
-   "extrait": "Le BHV, grand magasin parisien situé en face de la mairie et apprécié entre autres pour son rayon bricolage, a fermé ses portes dimanche à 19 h après 170 ans d'existence. Une décision définitive qui…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "ea109e43a89a",
-   "titre": "\"Ces animaux qui ont changé le monde\" : comment le poulet est parti à la conquête de la planète",
-   "lien": "https://www.franceinfo.fr/sciences/l-epopee-du-poulet_8343029.html#xtor=CS2-765-[copy]-#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T11:12:18+00:00",
-   "extrait": "Plus de 30 milliards de poulets vivent actuellement sur notre planète, soit quatre fois plus que le nombre d'êtres humains. Mais comment cet animal est-il passé d'un oiseau rare caché dans la jungle…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "3ecb1363a9a7",
-   "titre": "Pas toujours exemplaire dans les buts, critiqué par la presse anglaise... Gianluigi Donnarumma dans la tourmente avec Manchester City",
-   "lien": "https://www.franceinfo.fr/sports/foot/premier-league/pas-toujours-exemplaire-dans-les-buts-critique-par-la-presse-anglaise-gianluigi-donnarumma-dans-la-tourmente-avec-manchester-city_8345909.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-27T11:07:07+00:00",
-   "extrait": "Le portier italien des Skyblues, auteur d'une nouvelle bévue, samedi, contre Newcastle, traverse une passe compliquée.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "db82f3dcc08a",
-   "titre": "La maison de De Gaulle à Colombey classée monument historique avec l'accord des héritiers",
-   "lien": "https://www.france24.com/fr/france/20261227-la-maison-de-de-gaulle-%C3%A0-colombey-class%C3%A9e-monument-historique-avec-l-accord-des-h%C3%A9ritiers",
-   "source": "France 24",
-   "date": "2026-12-27T11:03:50+00:00",
-   "extrait": "Le domaine de la Boisserie, l'ancienne demeure du général de Gaulle à Colombey-les-Deux-Églises en Haute-Marne, a été classé monument historique avec l'accord de sa famille et doit rester dans son…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "e335a7652fa6",
-   "titre": "Mobilisation antigouvernementale à Tel-Aviv : 31 policiers blessés",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-mobilisation-antigouvernementale-%C3%A0-tel-aviv-31-policiers-bless%C3%A9s",
-   "source": "France 24",
-   "date": "2026-12-27T11:02:11+00:00",
-   "extrait": "Les précisions de notre correspondant Stéphane Amar.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "88a6ecc0d65b",
-   "titre": "Ma vie d’ado : « Mon père ne nous a pas appris l’arabe, peut-être pour qu’on s’intègre mieux en France ? »",
-   "lien": "https://www.lemonde.fr/intimites/article/2026/12/27/ma-vie-d-ado-mon-pere-ne-nous-a-pas-appris-l-arabe-peut-etre-pour-qu-on-s-integre-mieux-en-france_6825871_6190330.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T11:00:24+00:00",
-   "extrait": "« Le Monde » donne la parole à des jeunes gens qui évoquent leurs états d’âme, leurs envies, leurs difficultés. Française par sa mère, Tunisienne par son père, Sarah, 17 ans, explique les…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "f1a27b4c712e",
-   "titre": "Au Gabon, trois ans après le coup d’Etat, les espoirs déçus d’un changement de système",
-   "lien": "https://www.lemonde.fr/afrique/article/2026/12/27/au-gabon-trois-ans-apres-le-coup-d-etat-les-espoirs-decus-d-un-changement-de-systeme_6825872_3212.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T11:00:20+00:00",
-   "extrait": "Le président gabonais, Brice Oligui Nguema, a mis fin à cinquante-six ans de règne de la famille Bongo par un putsch, en 2023. Depuis, il réprime la modeste opposition qui lui résiste encore et…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "51ca8c2fb83d",
-   "titre": "« Le consommateur croit acquérir un pain de meilleure qualité, alors qu’en réalité il est trompé »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/27/le-consommateur-croit-acquerir-un-pain-de-meilleure-qualite-alors-qu-en-realite-il-est-trompe_6825870_3232.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T11:00:17+00:00",
-   "extrait": "Dans une tribune au « Monde », un collectif d’artisans et de chercheurs défend la fabrication du pain à base de levain 100 % naturel. Ils regrettent que le décret de 1993 autorise à désigner…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "bda3dfdff5ea",
-   "titre": "« StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T11:00:08+00:00",
-   "extrait": "Malgré la guerre en Ukraine et les précédentes révélations du « Monde » sur les failles de l’application sportive Strava, des gardes du corps du président russe continuent d’alimenter leur profil…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "a2f168f1e958",
-   "titre": "« StravaLeaks » : comment « Le Monde » a enquêté sur les déplacements indiscrets d’agents de sécurité de Vladimir Poutine",
-   "lien": "https://www.lemonde.fr/videos/video/2026/12/27/stravaleaks-comment-le-monde-a-enquete-sur-les-deplacements-indiscrets-d-agents-de-securite-de-vladimir-poutine_6825868_1669088.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T11:00:08+00:00",
-   "extrait": "Des données disponibles publiquement sur l’application sportive ont permis de constater, lors d’absences du président russe en août 2025, que l’un de ses gardes du corps courait près de luxueuses…",
-   "tags": [
-    "Politique",
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "4cad8b8cbe18",
-   "titre": "Cuba : un navire de guerre américain repéré au large de l'île",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-cuba-un-navire-de-guerre-am%C3%A9ricain-rep%C3%A9r%C3%A9-au-large-de-l-%C3%AEle",
-   "source": "France 24",
-   "date": "2026-12-27T10:53:44+00:00",
-   "extrait": "Les passagers d'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d'une plage située à dix heures de route de La Havane…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "6f65a668bab7",
-   "titre": "À Mossoul, Français et Irakiens s'entraident pour faire revivre le patrimoine",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-%C3%A0-mossoul-fran%C3%A7ais-et-irakiens-s-entraident-pour-faire-revivre-le-patrimoine",
-   "source": "France 24",
-   "date": "2026-12-27T10:46:03+00:00",
-   "extrait": "En 2015, les djihadistes de Daesh saccageaient le musée de Mossoul, en Irak, détruisant de précieux vestiges mésopotamiens. Près de douze ans plus tard, le musée s'apprête à rouvrir grâce…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "774c8f2aa297",
-   "titre": "Premier League : pour le retour du Boxing Day, City met la pression sur Arsenal",
-   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261227-premier-league-pour-le-retour-du-boxing-day-city-met-la-pression-sur-arsenal",
-   "source": "France 24",
-   "date": "2026-12-27T10:44:42+00:00",
-   "extrait": "Pour le grand retour de la mythique journée anglaise du 26 décembre, le spectacle était au rendez-vous en Premier League et Manchester City a mis la pression sur le leader Arsenal en dominant…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "5b44d2332425",
-   "titre": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T10:42:57+00:00",
-   "extrait": "Le nouveau motif de déblocage anticipé du PER, introduit par une loi votée en juin, entrera en vigueur dès lundi.",
-   "tags": [],
    "zone": "france"
   }
  ]
