@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-28T19:05:43+00:00",
+ "maj": "2026-12-28T20:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "769f87ec4ab5",
+   "titre": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28T19:59:35+00:00",
+   "extrait": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "3ed441e31391",
    "titre": "Avantages Jeunes : 1,8 million de fiches revendiquées",
@@ -3315,15 +3327,6 @@
    "tags": [
     "Faille"
    ]
-  },
-  {
-   "id": "9f9d0d9ecc33",
-   "titre": "Quand votre MacBook Air trahit vos frappes sur le clavier",
-   "lien": "https://korben.info/keytremor-macbook-accelerometre-clavier.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-16T15:18:58+00:00",
-   "extrait": "Sur les MacBook Air M3 à M5, un programme lancé depuis le compte administrateur connecté peut deviner vos frappes via le capteur de mouvement, sans invite. Sur un Air M5, l'accès restait ouvert sous…",
-   "tags": []
   }
  ]
 }
