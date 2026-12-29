@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-29T14:05:43+00:00",
+ "maj": "2026-12-29T15:05:56+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,29 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "3cefd144deb0",
+   "titre": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "lien": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T15:00:16+00:00",
+   "extrait": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+   "tags": [
+    "Fuite de données",
+    "IA"
+   ]
+  },
+  {
+   "id": "aa26a47e86b0",
+   "titre": "Hidden Claude Code data collector used on less than 10% of users",
+   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T14:43:10+00:00",
+   "extrait": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "fe60db0e3442",
    "titre": "J'ai testé Stem Fission, l'IA qui vire la voix des chansons",
@@ -1184,11 +1207,11 @@
   },
   {
    "id": "e0e3921e467f",
-   "titre": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+   "titre": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
    "source": "CERT-FR",
    "date": "2026-12-24T00:00:00+00:00",
-   "extrait": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE…",
+   "extrait": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les…",
    "tags": [
     "Faille"
    ]
@@ -3308,30 +3331,6 @@
    "extrait": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "7829509fb294",
-   "titre": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T08:36:28+00:00",
-   "extrait": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said…",
-   "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "f999c1ba40bf",
-   "titre": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-   "lien": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T08:30:11+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab…",
-   "tags": [
-    "Fuite de données",
-    "Malware"
    ]
   }
  ]
