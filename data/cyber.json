@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-29T17:05:41+00:00",
+ "maj": "2026-12-29T18:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "5af09f9e66b9",
+   "titre": "Akatsuki Cyber Team : dans les coulisses d’un pirate",
+   "lien": "https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/",
+   "source": "Zataz",
+   "date": "2026-12-29T17:15:18+00:00",
+   "extrait": "Akatsuki Cyber Team : enquête sur Ryuga et les menaces contre la France aprés le vol de données à la GOdF. Cet article Akatsuki Cyber Team : dans les coulisses d’un pirate est apparu en premier sur…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "739dd3f2351d",
    "titre": "Wyoming declares state of emergency after flood of cyberattacks",
@@ -3317,17 +3328,6 @@
    "extrait": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
    "tags": [
     "Windows"
-   ]
-  },
-  {
-   "id": "3491929bf56a",
-   "titre": "Drupal - Si votre JSON:API n'est pas à jour, il faut patcher",
-   "lien": "https://korben.info/drupal-jsonapi-faille-exploitee.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-17T11:58:11+00:00",
-   "extrait": "Sur les versions non corrigées, une faille de JSON:API déjà exploitée laisse un visiteur anonyme lire des données non publiques. Voici quoi faire selon votre branche Drupal.",
-   "tags": [
-    "Faille"
    ]
   }
  ]
