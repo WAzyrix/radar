@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-29T13:05:44+00:00",
+ "maj": "2026-12-29T14:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,39 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "fe60db0e3442",
+   "titre": "J'ai testé Stem Fission, l'IA qui vire la voix des chansons",
+   "lien": "https://korben.info/stem-fission.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-29T13:39:41+00:00",
+   "extrait": "Stem Fission, le nouveau modèle de Meta, sépare la voix, la batterie, la basse et le reste d'un morceau. Dans mon petit test, v1-Small bat Demucs sur la voix, mais sans carte graphique, il est très…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "7c660b64e491",
+   "titre": "Tailscale - Limitez votre agent IA à une seule machine",
+   "lien": "https://korben.info/tailscale-agents-ia-acces-reseau.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-29T13:25:21+00:00",
+   "extrait": "Connecté avec votre compte, un agent IA passe pour vous sur votre réseau Tailscale. Voici comment n'y laisser qu'une machine et un port TCP à sa portée, règles essayées en labo sous Headscale.",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "d30208a2cc4f",
+   "titre": "Linux man-pages - Le mainteneur s'arrête, faute de sous",
+   "lien": "https://korben.info/linux-man-pages-financement.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-29T13:00:27+00:00",
+   "extrait": "Alejandro Colomar suspend son travail sur Linux man-pages, sans date de retour. Vos pages de manuel restent en place, mais l'argent des sponsors ne suffit plus.",
+   "tags": [
+    "Linux"
+   ]
+  },
   {
    "id": "bed8313f9c32",
    "titre": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
@@ -3299,41 +3332,6 @@
    "tags": [
     "Fuite de données",
     "Malware"
-   ]
-  },
-  {
-   "id": "13cb8a387c28",
-   "titre": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "lien": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T08:01:26+00:00",
-   "extrait": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the…",
-   "tags": [
-    "Fuite de données",
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "6da7241a8110",
-   "titre": "Le cyberdeck Polly Pocket",
-   "lien": "https://korben.info/cyberdeck-polly-pocket.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-17T07:33:25+00:00",
-   "extrait": "Chaos Theory a glissé un Raspberry Pi 4, un clavier mécanique et une trackball dans un sac Polly Pocket. Fichiers et tutoriel sont gratuits, mais il faudra imprimante 3D, fer à souder et patience.",
-   "tags": [
-    "Outil"
-   ]
-  },
-  {
-   "id": "511a52e92f8e",
-   "titre": "Windows 11 - La connexion VPN arrive dans la recherche",
-   "lien": "https://korben.info/windows-11-vpn-recherche.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-17T07:25:28+00:00",
-   "extrait": "Microsoft teste dans le canal Insider Experimental une action qui connecte un VPN depuis la recherche de Windows 11. Reste à savoir quels VPN elle reconnaîtra.",
-   "tags": [
-    "Windows"
    ]
   }
  ]
