@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-29T12:05:44+00:00",
+ "maj": "2026-12-29T13:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,66 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "bed8313f9c32",
+   "titre": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "lien": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T12:46:39+00:00",
+   "extrait": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "eae6832c990f",
+   "titre": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "lien": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T12:31:15+00:00",
+   "extrait": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does…",
+   "tags": [
+    "Faille",
+    "Outil"
+   ]
+  },
+  {
+   "id": "d7c09a614568",
+   "titre": "Red Hat takes Ansible Galaxy offline following security breach",
+   "lien": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T12:28:42+00:00",
+   "extrait": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "4370c708615b",
+   "titre": "A Defensive Framework to Mitigate Agentic Attacks",
+   "lien": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T12:15:11+00:00",
+   "extrait": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents…",
+   "tags": [
+    "Fuite de données",
+    "IA",
+    "Outil"
+   ]
+  },
+  {
+   "id": "5c20871dabb9",
+   "titre": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+   "lien": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T12:03:05+00:00",
+   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series…",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "2c55d4c58d7a",
    "titre": "Cyberattaques bancaires : ZATAZ lance son observatoire",
@@ -3274,60 +3334,6 @@
    "extrait": "Microsoft teste dans le canal Insider Experimental une action qui connecte un VPN depuis la recherche de Windows 11. Reste à savoir quels VPN elle reconnaîtra.",
    "tags": [
     "Windows"
-   ]
-  },
-  {
-   "id": "d8320cc8fcca",
-   "titre": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "lien": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T07:14:15+00:00",
-   "extrait": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "fe7f9ddfde32",
-   "titre": "En 2027, votre sécurité sur Internet ne doit plus être une option #sponso",
-   "lien": "https://korben.info/votre-securite-ne-doit-plus-etre-une-option.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-17T07:04:53+00:00",
-   "extrait": "Les fuites de données ne s'arrêteront pas en 2027. Ménage numérique, double authentification, mises à jour et VPN : de quoi limiter la casse, avec les nouveautés Surfshark.",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "88bae75712c9",
-   "titre": "Anna's Archive, coupé de ses serveurs, annonce sa probable fin",
-   "lien": "https://korben.info/annas-archive-fermeture.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-17T07:04:27+00:00",
-   "extrait": "Coupée de ses serveurs, la bibliothèque fantôme annonce sa fin probable. Les dons ne seront pas remboursés, et une clé PGP doit authentifier toute annonce officielle.",
-   "tags": []
-  },
-  {
-   "id": "9cae86f41831",
-   "titre": "Prélèvement apple.com/bill Cork - Qu'avez-vous payé ?",
-   "lien": "https://korben.info/apple-com-bill-cork-prelevement-inconnu-iphone.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-17T06:30:00+00:00",
-   "extrait": "Prélèvement apple.com/bill ou Apple Cork sur votre relevé ? Comment identifier l'achat exact, résilier un abonnement ou demander un remboursement.",
-   "tags": []
-  },
-  {
-   "id": "bd106659f970",
-   "titre": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T05:16:22+00:00",
-   "extrait": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Fuite de données",
-    "Malware"
    ]
   }
  ]
