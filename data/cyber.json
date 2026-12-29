@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-29T18:05:42+00:00",
+ "maj": "2026-12-29T19:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,28 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "5128db13d347",
+   "titre": "Gemini : du code de Google dérobé lors d’une cyberattaque",
+   "lien": "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/",
+   "source": "Zataz",
+   "date": "2026-12-29T18:39:22+00:00",
+   "extrait": "Google révèle une cyberattaque ayant permis le vol de code de 2 modèles Gemini depuis un environnement tests. Cet article Gemini : du code de Google dérobé lors d’une cyberattaque est apparu en…",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "f07f4e6338cd",
+   "titre": "France Alumni victime d’un vol de données personnelles",
+   "lien": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+   "source": "Zataz",
+   "date": "2026-12-29T18:29:52+00:00",
+   "extrait": "France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis. Cet article France Alumni victime d’un vol de données personnelles est apparu en premier…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "5af09f9e66b9",
    "titre": "Akatsuki Cyber Team : dans les coulisses d’un pirate",
@@ -3306,29 +3328,6 @@
    "date": "2026-12-17T12:49:15+00:00",
    "extrait": "Plus petit qu'une pièce de 2 euros, l'AstroNav Nano enregistre le vol des petites fusées de modélisme et tient le parachute en laisse. Depuis la France, en avoir un reste compliqué.",
    "tags": []
-  },
-  {
-   "id": "09daa46bdf04",
-   "titre": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "lien": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T12:40:00+00:00",
-   "extrait": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern…",
-   "tags": [
-    "Faille",
-    "IA"
-   ]
-  },
-  {
-   "id": "d38ef773975d",
-   "titre": "Microsoft: Users may need to reinstall Windows to fix update failures",
-   "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T12:21:42+00:00",
-   "extrait": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-   "tags": [
-    "Windows"
-   ]
   }
  ]
 }
