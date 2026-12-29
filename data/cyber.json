@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-29T07:42:50+00:00",
+ "maj": "2026-12-29T08:05:59+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,26 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "e9fd8c341f47",
+   "titre": "Unreal Tournament 99 revient dans un onglet Chrome",
+   "lien": "https://korben.info/remake-unreal-tournament-99.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-29T07:43:16+00:00",
+   "extrait": "Project Tournament refait UT99 gratuitement, jouable sur ordinateur dans Chrome ou Edge avec WebGPU. Dans les fichiers de la version navigateur, 31 cartes d'époque, mais ni Phobos ni Coret.",
+   "tags": []
+  },
+  {
+   "id": "9d82cb2e6ba9",
+   "titre": "Qu'est-ce que je fais en ce moment ?",
+   "lien": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-29T07:38:27+00:00",
+   "extrait": "Dernière mise à jour : 29 décembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. Salut tout le monde, Alors faut pas oublier que le vrai titre de cette page c'est quand…",
+   "tags": [
+    "Outil"
+   ]
+  },
   {
    "id": "680bacfc0700",
    "titre": "Un petit outil IA pour rechercher la bonne photo en un clin d'œil",
@@ -1990,15 +2010,6 @@
    ]
   },
   {
-   "id": "9d82cb2e6ba9",
-   "titre": "Qu'est-ce que je fais en ce moment ?",
-   "lien": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-20T19:25:22+00:00",
-   "extrait": "Dernière mise à jour : 20 décembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. NOËL APPROCHE ! (non pas lui) Et ici on a dû annuler tous nos plans pour cause de…",
-   "tags": []
-  },
-  {
    "id": "139ff70b7244",
    "titre": "Un patch pour détecter la nourriture avariée mieux que ne le ferait votre nez",
    "lien": "https://korben.info/capteur-aliments-avaries.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -3321,19 +3332,6 @@
     "Faille",
     "Fuite de données",
     "Malware"
-   ]
-  },
-  {
-   "id": "69f115acb15e",
-   "titre": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "lien": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T19:26:51+00:00",
-   "extrait": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "Linux"
    ]
   }
  ]
