@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-29T20:29:49+00:00",
+ "maj": "2026-12-29T21:05:48+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "d93ab8ba10c8",
+   "titre": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T20:36:45+00:00",
+   "extrait": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "26f6f61eeabc",
    "titre": "Hackers exploit critical RCE flaw in ByteDance AI agent",
@@ -3321,18 +3332,6 @@
    "date": "2026-12-17T13:24:48+00:00",
    "extrait": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects…",
    "tags": []
-  },
-  {
-   "id": "f0b359787748",
-   "titre": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "lien": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T12:57:41+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the…",
-   "tags": [
-    "Fuite de données",
-    "Malware"
-   ]
   }
  ]
 }
