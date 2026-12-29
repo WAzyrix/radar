@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-29T20:05:56+00:00",
+ "maj": "2026-12-29T20:29:49+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -21,6 +21,64 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "e8e4893b3704",
+   "titre": "Sébastien Lecornu souhaite que la question du logement soit au cœur de la campagne présidentielle",
+   "lien": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-29T20:23:30+00:00",
+   "extrait": "Après avoir échoué à avoir trouvé un compromis sur un texte pour lutter contre la crise du logement, le Premier ministre souhaite que la loi soit votée \"avant la fin de l'hiver\".",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "9f48bbe4fafa",
+   "titre": "J&J moves forward with $5.5 billion talc settlement",
+   "lien": "https://www.cbsnews.com/news/johnson-johnson-talc-settlement-ovarian-cancer-claims/",
+   "source": "CBS News",
+   "date": "2026-12-29T20:16:12+00:00",
+   "extrait": "Johnson & Johnson said it will make an initial $3 billion payment early next year under a prior settlement over claims that its talc products can cause cancer.",
+   "tags": [
+    "Santé"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "8ffdb1570736",
+   "titre": "Elizabeth Holmes' lawyers seek to have fraud conviction tossed",
+   "lien": "https://www.cbsnews.com/video/elizabeth-holmes-lawyers-seek-to-have-fraud-conviction-tossed/",
+   "source": "CBS News",
+   "date": "2026-12-29T20:15:53+00:00",
+   "extrait": "Attorneys for imprisoned Theranos founder Elizabeth Holmes argued Tuesday to have her fraud conviction dismissed. CBS News' Jessica Levinson has more on the case.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "8d55d1eaad70",
+   "titre": "Après les frappes américaines sur La Havane, Cuba appelle l'ONU à \"empêcher toute nouvelle agression\" des Etats-Unis",
+   "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-29T20:08:20+00:00",
+   "extrait": "Le Conseil de sécurité de l'ONU s'est réuni en urgence, au lendemain des frappes américaines contre l'île de Cuba.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "94c9a75aeedf",
+   "titre": "8,000-year-old cave art under threat from mining boom in Turkey",
+   "lien": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+   "source": "NPR",
+   "date": "2026-12-29T20:01:21+00:00",
+   "extrait": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
+   "tags": [
+    "Santé"
+   ],
+   "zone": "usa"
+  },
   {
    "id": "2bcb5daf5509",
    "titre": "Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion",
@@ -67,6 +125,18 @@
     "Conflits"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "7928b3009395",
+   "titre": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "lien": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-29T19:53:33+00:00",
+   "extrait": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
   },
   {
    "id": "d98852b38110",
@@ -172,22 +242,22 @@
    "zone": "france"
   },
   {
-   "id": "c710530db1af",
-   "titre": "Astronauts conduct third spacewalk to fix space station pump",
-   "lien": "https://www.cbsnews.com/news/spacewalkers-restore-normal-cooling-space-station-pump-replacement/",
-   "source": "CBS News",
-   "date": "2026-12-29T19:11:57+00:00",
-   "extrait": "Spacewalkers connect ammonia lines to replacement pump, restoring a needed space station cooling system to normal operation.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
    "id": "1c2679405d2c",
    "titre": "The U.S. targeted Cuban drones. How sophisticated were the weapons?",
    "lien": "https://www.cbsnews.com/news/cuba-drone-strike-weapons-destroyed-abilities/",
    "source": "CBS News",
    "date": "2026-12-29T19:11:23+00:00",
    "extrait": "Here's what we know about the drones destroyed in U.S. airstrikes on Cuba.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "c710530db1af",
+   "titre": "Astronauts conduct 3rd spacewalk to fix space station pump",
+   "lien": "https://www.cbsnews.com/news/spacewalkers-restore-normal-cooling-space-station-pump-replacement/",
+   "source": "CBS News",
+   "date": "2026-12-29T19:11:00+00:00",
+   "extrait": "Spacewalkers connect ammonia lines to replacement pump, restoring a needed space station cooling system to normal operation.",
    "tags": [],
    "zone": "usa"
   },
@@ -285,18 +355,6 @@
     "Conflits"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "8d55d1eaad70",
-   "titre": "Après les frappes américaines sur La Havane, Cuba appelle l'ONU à \"empêcher toute nouvelle agression\" des Etats-Unis",
-   "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-29T18:15:07+00:00",
-   "extrait": "Le Conseil de sécurité de l'ONU s'est réuni en urgence, au lendemain des frappes américaines contre l'île de Cuba.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
   },
   {
    "id": "9b09a2c72ca1",
@@ -698,18 +756,6 @@
    "zone": "france"
   },
   {
-   "id": "213f92e85d6f",
-   "titre": "Hacker stole code from two of Google's Gemini AI models",
-   "lien": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
-   "source": "CBS News",
-   "date": "2026-12-29T16:15:51+00:00",
-   "extrait": "A hacker used a Google employee's credentials to breach a company platform used to test its latest AI tools, according to parent company Alphabet.",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "a7d0363bfb94",
    "titre": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html",
@@ -720,6 +766,18 @@
     "Tech"
    ],
    "zone": "france"
+  },
+  {
+   "id": "213f92e85d6f",
+   "titre": "Hacker stole code from 2 of Google's Gemini AI models",
+   "lien": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
+   "source": "CBS News",
+   "date": "2026-12-29T16:15:00+00:00",
+   "extrait": "A hacker used a Google employee's credentials to breach a company platform used to test its latest AI tools, according to parent company Alphabet.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
   },
   {
    "id": "2c170a278498",
@@ -1805,11 +1863,11 @@
   },
   {
    "id": "604172a0e09d",
-   "titre": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+   "titre": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
    "lien": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
    "source": "NPR",
    "date": "2026-12-29T11:20:54+00:00",
-   "extrait": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+   "extrait": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
    "tags": [
     "Politique",
     "Conflits"
@@ -3444,65 +3502,6 @@
    "extrait": "El Niño, provoqué par le réchauffement de l'océan Pacifique, \"contribue\" à cette situation de chaleur extrême. La température devrait atteindre 32°C jeudi pour cette course traditionnelle, selon les…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "8154799e3234",
-   "titre": "\"Ce n'est pas vraiment une surprise\" : témoignage et images de Cuba, après les frappes américaines",
-   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261228-pas-vraiment-surprise-t%C3%A9moignage-images-cuba-apr%C3%A8s-frappes-am%C3%A9ricaines",
-   "source": "France 24",
-   "date": "2026-12-28T21:46:30+00:00",
-   "extrait": "Dans la nuit du 27 au 28 décembre, des frappes américaines ont touché une installation militaire à La Havane, à Cuba. La rédaction des Observateurs s'est entretenue avec un habitant de la capitale…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "10c98b00ec65",
-   "titre": "Family of exiles detained in Cuba worried they have been \"disappeared\"",
-   "lien": "https://www.cbsnews.com/news/cuban-exiles-detained-disappeared-us-military-strikes-trump/",
-   "source": "CBS News",
-   "date": "2026-12-28T21:27:42+00:00",
-   "extrait": "Amijail Sanchez Gonzalez and five other men have been detained in Cuban custody since February. Cuban authorities have accused them of conducting \"an infiltration for terrorist purposes.\"",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "3429111e2523",
-   "titre": "Cuba ne dialoguera pas avec les Etats-Unis sous la \"pression, la contrainte ou des actes d'intimidation\", affirme le président Diaz-Canel",
-   "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-ne-dialoguera-pas-avec-les-etats-unis-sous-la-pression-la-contrainte-ou-des-actes-d-intimidation-affirme-le-president-diaz-canel_8347646.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T21:15:13+00:00",
-   "extrait": "Cuba n'a \"jamais été une menace\" pour les Américains, a par ailleurs répété le président Miguel Diaz-Canel lors d'un rassemblement à La Havane.",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "fc97cb7342d0",
-   "titre": "Après les frappes états-uniennes à Cuba, la guerre des fausses images en ligne",
-   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261228-apr%C3%A8s-frappes-%C3%A9tats-uniennes-cuba-guerre-fausses-images-ligne",
-   "source": "France 24",
-   "date": "2026-12-28T21:05:02+00:00",
-   "extrait": "Dans la foulée des frappes conduites par les États-Unis à La Havane, la capitale cubaine, dans la nuit du 27 au 28 décembre, de fausses images ont commencé à circuler sur les réseaux sociaux…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "34b481030dc3",
-   "titre": "À Gaza, la guerre a fait plus de 75 000 morts, selon le ministère de la Santé",
-   "lien": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
-   "source": "France 24",
-   "date": "2026-12-28T20:49:51+00:00",
-   "extrait": "Le ministère de la Santé de Gaza, placé sous l'autorité du Hamas, a annoncé, lundi, que 75 000 personnes avaient été tuées dans le territoire palestinien depuis le début de la guerre déclenchée par…",
-   "tags": [
-    "Conflits",
-    "Santé"
-   ],
-   "zone": "monde"
   }
  ]
 }
