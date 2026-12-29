@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-29T16:05:47+00:00",
+ "maj": "2026-12-29T17:05:41+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,11 +22,31 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "5bdd4a76093f",
+   "titre": "Is $20,000 in credit card debt enough to consider bankruptcy?",
+   "lien": "https://www.cbsnews.com/news/is-20000-credit-card-debt-enough-to-consider-bankruptcy/",
+   "source": "CBS News",
+   "date": "2026-12-29T17:01:57+00:00",
+   "extrait": "Bankruptcy could offer a way out of $20,000 in credit card debt, but there are trade-offs to weigh before filing.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "2554b05be185",
+   "titre": "How travel insurance and credit card coverage compares",
+   "lien": "https://www.cbsnews.com/news/travel-insurance-vs-credit-card-coverage/",
+   "source": "CBS News",
+   "date": "2026-12-29T17:00:13+00:00",
+   "extrait": "Credit cards may not cover all of your potential travel costs. Here's how travel insurance can help fill the gap.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
    "id": "d98852b38110",
    "titre": "U.N. Security Council holds emergency meeting today after Cuba strikes",
    "lien": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
    "source": "CBS News",
-   "date": "2026-12-29T15:57:42+00:00",
+   "date": "2026-12-29T16:56:09+00:00",
    "extrait": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
    "tags": [
     "Politique",
@@ -36,12 +56,238 @@
   },
   {
    "id": "8d55d1eaad70",
-   "titre": "Frappes américaines à Cuba : devant l'ONU, la Russie accuse Washington d'imposer \"ses diktats néo-coloniaux à des États souverains\"",
+   "titre": "\"Protéger le territoire américain contre une menace militaire offensive croissante\" : à l'ONU, les Etats-Unis justifient leurs frappes à Cuba",
    "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
-   "date": "2026-12-29T15:55:54+00:00",
-   "extrait": "Le Conseil de sécurité de l'ONU est réuni en urgence au lendemain des frappes américaines contre l'île de Cuba.",
+   "date": "2026-12-29T16:54:36+00:00",
+   "extrait": "Le Conseil de sécurité de l'ONU est réuni en urgence, au lendemain des frappes américaines contre l'île de Cuba.",
    "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "1075e2efcc8e",
+   "titre": "Netanyahu refusing to leave prime minister's residence citing security",
+   "lien": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
+   "source": "CBS News",
+   "date": "2026-12-29T16:51:45+00:00",
+   "extrait": "Israeli Prime Minister Gadi Eisenkot is staying in a Jerusalem hotel as Benjamin Netanyahu remains in the prime minister's residence.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "2a081269bacb",
+   "titre": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+   "lien": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-29T16:44:33+00:00",
+   "extrait": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "cc86a31c16f9",
+   "titre": "Ro Khanna calls for Democrats to impeach Trump over U.S. strikes on Cuba",
+   "lien": "https://www.cbsnews.com/video/ro-khanna-calls-for-democrats-to-impeach-trump-over-u-s-strikes-on-cuba/",
+   "source": "CBS News",
+   "date": "2026-12-29T16:41:00+00:00",
+   "extrait": "President Trump is facing bipartisan backlash after he ordered the U.S. to strike a weapons site in Cuba. Republican strategist Jeanette Hoffman and Democratic strategist Laurie Watkins weigh in on…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "e0c97636773b",
+   "titre": "AI CEOs to testify before Congress in February",
+   "lien": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/",
+   "source": "CBS News",
+   "date": "2026-12-29T16:40:19+00:00",
+   "extrait": "Five CEOs of leading artificial intelligence firms will testify before Congress in February, the House Energy and Commerce Committee announced on Tuesday.",
+   "tags": [
+    "Politique",
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f91a7a6ff630",
+   "titre": "34 men beheaded after attack on church, aid group says",
+   "lien": "https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique/",
+   "source": "CBS News",
+   "date": "2026-12-29T16:34:08+00:00",
+   "extrait": "Fifty men were kidnapped from the church in Mozambique on Dec. 20 and the 16 others remain unaccounted for, according to the charity.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "6c5387869f37",
+   "titre": "Bunker, réservoirs d'eau, groupes électrogènes... Les travaux dans la villa de Sam Altman alimentent les fantasmes sur une apocalypse liée à l'IA",
+   "lien": "https://www.franceinfo.fr/internet/bunker-reservoirs-d-eau-groupes-electrogenes-les-travaux-dans-la-villa-de-sam-altman-alimentent-les-fantasmes-sur-une-apocalypse-liee-a-l-ia_8348612.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-29T16:30:24+00:00",
+   "extrait": "Selon la presse américaine, le dirigeant d'OpenAI fait installer dans sa résidence californienne des équipements permettant l'autonomie énergétique. Une nouvelle qui alimente les spéculations sur…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "f2b15efd7438",
+   "titre": "En Espagne, le chef de la droite, Alberto Nuñez Feijoo, chargé de former un gouvernement",
+   "lien": "https://www.franceinfo.fr/monde/espagne/en-espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_8348765.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-29T16:28:21+00:00",
+   "extrait": "Le débat au Parlement espagnol sur son investiture comme nouveau Premier ministre a été fixé aux 12 et 13 janvier.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "529e09742ba8",
+   "titre": "Les douanes saisissent près de 300 000 produits dangereux au port de Marseille",
+   "lien": "https://www.franceinfo.fr/economie/commerce/les-douanes-saisissent-pres-de-300-000-produits-dangereux-au-port-de-marseille_8348810.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-29T16:27:14+00:00",
+   "extrait": "Parmi les objets considérés comme dangereux, la douane explique mardi avoir saisi des jouets pour enfant ou encore des sèche-cheveux \"non conformes\".",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "e41323bf4b23",
+   "titre": "Cuba : le chef de l'ONU appelle à la retenue",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-le-chef-de-l-onu-appelle-%C3%A0-la-retenue",
+   "source": "France 24",
+   "date": "2026-12-29T16:26:59+00:00",
+   "extrait": "Le secrétaire général de l'ONU Antonio Guterres condamne de nouveau les frappes américaines sur Cuba et appelle les deux pays à \"renoncer à toute action militaire, faire preuve de la plus grande…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "fbf83d5e89ea",
+   "titre": "\"Mon message était mauvais, mais je n'ai jamais voulu manquer de respect au club\" : pourquoi Wesley Fofana est pris en grippe par les supporters de Chelsea",
+   "lien": "https://www.franceinfo.fr/sports/foot/premier-league/mon-message-etait-mauvais-mais-je-n-ai-jamais-voulu-manquer-de-respect-au-club-pourquoi-wesley-fofana-est-pris-en-grippe-par-les-supporters-de-chelsea_8348720.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-29T16:22:00+00:00",
+   "extrait": "Le défenseur français, critiqué pour avoir tenu des propos inappropriés lors d'une interview fin novembre, s'est excusé publiquement, mardi.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "213f92e85d6f",
+   "titre": "Hacker stole code from two of Google's Gemini AI models",
+   "lien": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
+   "source": "CBS News",
+   "date": "2026-12-29T16:15:51+00:00",
+   "extrait": "A hacker used a Google employee's credentials to breach a company platform used to test its latest AI tools, according to parent company Alphabet.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "a7d0363bfb94",
+   "titre": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-29T16:15:10+00:00",
+   "extrait": "Menacé de voir ses équipements télécoms bannis de l’Union européenne, ce fleuron de la tech chinoise, qui ambitionnait de fabriquer des antennes 4G et 5G dans ce vaste complexe de 52 000 mètres…",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "2c170a278498",
+   "titre": "La Côte d’Ivoire envoie des militaires pour la lutte contre les gangs en Haïti",
+   "lien": "https://www.lemonde.fr/afrique/article/2026/12/29/la-cote-d-ivoire-envoie-a-son-tour-des-militaires-pour-la-lutte-contre-les-gangs-en-haiti_6826279_3212.html",
+   "source": "Le Monde",
+   "date": "2026-12-29T16:10:39+00:00",
+   "extrait": "Le pays va participer à la mission internationale de Force de répression des gangs en envoyant un contingent de militaires en Haïti. Les premiers hommes, qui doivent arriver mardi 29 décembre…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "0adc010b33dd",
+   "titre": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé aux Emmy Awards",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-afrique-du-sud-le-documentaire-wirecar-grand-prix-prim%C3%A9-au-emmy-awards",
+   "source": "France 24",
+   "date": "2026-12-29T16:09:50+00:00",
+   "extrait": "🇿🇦 « WireCar Grand Prix » remporte l’Emmy du meilleur documentaire sportif. À Philipstown, le film suit des enfants qui fabriquent des voitures en fil de fer pour une course annuelle. Leur projet…",
+   "tags": [
+    "Économie"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "20c7761fa7f1",
+   "titre": "Markets eye Trump's comments on Cuba, possible increase on Canada auto tariffs",
+   "lien": "https://www.cbsnews.com/video/markets-eye-trumps-comments-on-cuba-possible-increase-on-canada-auto-tariffs/",
+   "source": "CBS News",
+   "date": "2026-12-29T16:04:49+00:00",
+   "extrait": "Wall Street is feeling cautious after U.S. strikes on Cuba, Axios markets correspondent Matt Phillips says.",
+   "tags": [
+    "Politique",
+    "Économie",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "a8409b6aff60",
+   "titre": "Nor'easter causes flooding, power outages and major damage",
+   "lien": "https://www.cbsnews.com/video/noreaster-causes-flooding-power-outages-and-major-damage/",
+   "source": "CBS News",
+   "date": "2026-12-29T16:03:52+00:00",
+   "extrait": "Monday's powerful nor'easter caused major damage and power outages along the East Coast. Rob Marciano reports.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "83f7d5c94a8f",
+   "titre": "Teen narrowly survives after nor’easter sent tree crashing onto his bed",
+   "lien": "https://www.cbsnews.com/video/teen-narrowly-survives-after-noreaster-sent-tree-crashing-onto-his-bed/",
+   "source": "CBS News",
+   "date": "2026-12-29T15:59:48+00:00",
+   "extrait": "A teen was mere inches from death when heavy wind sent a tree crashing down through his bedroom ceiling, pinning him to his bed in the D.C. suburbs. He escaped without any major injuries. CBS News’…",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f987875aa7d8",
+   "titre": "Timeline of recent U.S.-Cuba relationship leading up to strikes",
+   "lien": "https://www.cbsnews.com/video/timeline-of-recent-us-cuba-relationship-leading-up-to-strikes/",
+   "source": "CBS News",
+   "date": "2026-12-29T15:56:30+00:00",
+   "extrait": "The U.S. strikes on Cuba's military assets early Monday morning were a defining moment in the fraught relationship between the two countries. Ed O'Keefe and Mark Strassmann report.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "f40493fdaedb",
+   "titre": "En Israël, Benyamin Nétanyahou refuse de quitter la résidence officielle du Premier ministre, invoquant des travaux de sécurisation de sa maison privée",
+   "lien": "https://www.franceinfo.fr/monde/israel/en-israel-benyamin-netanyahou-refuse-de-quitter-la-residence-officielle-du-premier-ministre-invoquant-des-travaux-de-securisation-de-sa-maison-privee_8348333.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2026-12-29T15:55:26+00:00",
+   "extrait": "Désormais retourné dans les rangs de l'opposition, le leader du Likoud devait normalement quitter les lieux le 10 janvier pour permettre à son successeur, Gadi Eisenkot, de s'y installer.",
+   "tags": [
+    "Politique",
     "Conflits"
    ],
    "zone": "france"
@@ -77,7 +323,7 @@
    "lien": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-a-la-reunion-d-urgence-de-l-onu-apres-le-bombardement-americain-le-secretaire-general-demande-aux-deux-pays-de-renoncer-a-toute-action-militaire_6826037_3210.html",
    "source": "Le Monde",
    "date": "2026-12-29T15:41:36+00:00",
-   "extrait": "« A l’heure où les divisions s’accentuent et où les confrontations deviennent dangereuses, nous devons réaffirmer une vérité fondamentale : la force du droit doit prévaloir sur la loi du plus fort…",
+   "extrait": "Devant le Conseil de sécurité, la Russie a accusé les Etats-Unis d’imposer leurs « diktats néocoloniaux à des pays souverains » et la Chine leur a demandé de « cesser immédiatement » leurs…",
    "tags": [],
    "zone": "france"
   },
@@ -154,7 +400,7 @@
    "titre": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
    "source": "Le Monde",
-   "date": "2026-12-29T15:15:07+00:00",
+   "date": "2026-12-29T15:15:05+00:00",
    "extrait": "Plus de la moitié des dossiers de surendettement sont déposés par des femmes. Ce déséquilibre est le reflet de situations familiales et professionnelles plus précaires.",
    "tags": [],
    "zone": "france"
@@ -206,12 +452,24 @@
    "zone": "usa"
   },
   {
+   "id": "fbc6b139c510",
+   "titre": "How the rivalry between the US and Cuba began",
+   "lien": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-29T15:02:48+00:00",
+   "extrait": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "63689ec6c584",
    "titre": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d’une erreur de procédure, est visé par un mandat d’arrêt",
    "lien": "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html",
    "source": "Le Monde",
    "date": "2026-12-29T14:59:18+00:00",
-   "extrait": "Neuf jours après sa libération sous bracelet électronique à la suite d’une erreur de procédure, ce quadragénaire originaire de la Seine-Saint-Denis, soupçonné d’être l’un des plus importants…",
+   "extrait": "Neuf jours après sa libération sous bracelet électronique, à la suite d’une erreur de procédure, ce quadragénaire originaire de la Seine-Saint-Denis, soupçonné d’être l’un des plus importants…",
    "tags": [],
    "zone": "france"
   },
@@ -309,7 +567,7 @@
    "lien": "https://www.lemonde.fr/international/article/2026/12/29/espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_6826265_3210.html",
    "source": "Le Monde",
    "date": "2026-12-29T14:27:16+00:00",
-   "extrait": "La date de la session d’investiture du dirigeant de droite, garantie grâce au parti d’extrême droite Vox, qui a déjà annoncé qu’il le soutiendrait, n’est pas encore connue.",
+   "extrait": "Le débat sur l’investiture de M. Nuñez Feijoo, garantie grâce au parti d’extrême droite Vox, qui a déjà annoncé qu’il le soutiendrait, interviendra les 12 et 13 janvier.",
    "tags": [
     "Politique"
    ],
@@ -382,16 +640,6 @@
     "Politique"
    ],
    "zone": "france"
-  },
-  {
-   "id": "5bdd4a76093f",
-   "titre": "Is $20,000 in credit card debt enough to consider bankruptcy?",
-   "lien": "https://www.cbsnews.com/news/is-20000-credit-card-debt-enough-to-consider-bankruptcy/",
-   "source": "CBS News",
-   "date": "2026-12-29T14:01:46+00:00",
-   "extrait": "Bankruptcy could offer a way out of $20,000 in credit card debt, but there are trade-offs to weigh before filing.",
-   "tags": [],
-   "zone": "usa"
   },
   {
    "id": "0e6d51fa45c1",
@@ -484,16 +732,6 @@
    "source": "CBS News",
    "date": "2026-12-29T13:55:20+00:00",
    "extrait": "The Vatican published images of a new puppy gifted to Pope Leo XIV roaming the city state's picturesque gardens.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "2554b05be185",
-   "titre": "How travel insurance and credit card coverage compares",
-   "lien": "https://www.cbsnews.com/news/travel-insurance-vs-credit-card-coverage/",
-   "source": "CBS News",
-   "date": "2026-12-29T13:55:15+00:00",
-   "extrait": "Credit cards may not cover all of your potential travel costs. Here's how travel insurance can help fill the gap.",
    "tags": [],
    "zone": "usa"
   },
@@ -636,6 +874,18 @@
     "Conflits"
    ],
    "zone": "france"
+  },
+  {
+   "id": "756cde0521af",
+   "titre": "US strike on Havana in maps and images",
+   "lien": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-29T13:34:52+00:00",
+   "extrait": "Satellite images showed at least one building had been almost entirely destroyed.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
   },
   {
    "id": "68ae294c1431",
@@ -1274,7 +1524,7 @@
    "lien": "https://www.france24.com/fr/france/20261229-animaux-sauvages-coraux-ivoire-des-trafics-en-expansion-selon-les-douanes-fran%C3%A7aises",
    "source": "France 24",
    "date": "2026-12-29T10:20:16+00:00",
-   "extrait": "Animaux sauvages, plantes, ivoire, coraux sont au coeur de trafics en expansion, indiquent mardi les douanes françaises, qui ont \"intensifié les contrôles\" pour \"démanteler\" les réseaux.",
+   "extrait": "Animaux sauvages, plantes, ivoire et coraux sont au cœur de trafics en expansion, indiquent mardi les douanes françaises qui ont \"intensifié les contrôles\" pour \"démanteler\" les réseaux.",
    "tags": [],
    "zone": "monde"
   },
@@ -2565,7 +2815,7 @@
    "titre": "Stock market sinks after U.S. airstrikes against Cuba",
    "lien": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
    "source": "CBS News",
-   "date": "2026-12-28T22:22:30+00:00",
+   "date": "2026-12-28T22:22:00+00:00",
    "extrait": "Market reaction is muted compared with the start of the Iran war, with one analyst citing the \"absence of energy supply risk.\"",
    "tags": [
     "Économie",
@@ -3273,264 +3523,6 @@
     "Conflits"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "a07424771d2e",
-   "titre": "Un homme de 22 ans, soupçonné d'avoir mené une cyberattaque contre le Grand Orient de France, sera jugé le 8 janvier",
-   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/un-homme-de-22-ans-soupconne-d-avoir-mene-une-cyberattaque-contre-le-grand-orient-de-france-sera-juge-le-8-janvier_8347370.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T17:09:14+00:00",
-   "extrait": "Le mis en cause se présentait comme le chef d'un \"groupe d'hacktivistes pro-palestinien et pro-iranien\", selon le parquet de Paris. L'obédience maçonnique assure que les données volées ne sont pas…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "7d9a665d39eb",
-   "titre": "\"Il ne s'agit pas d'un danger théorique\" : après les frappes américaines, Donald Trump évoque des négociations tout en menaçant l'île d'une nouvelle attaque \"dévastatrice\"",
-   "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/les-etats-unis-veilleront-a-ce-que-l-amerique-ne-soit-jamais-menacee-dans-son-propre-hemisphere-donald-trump-defend-les-attaques-sur-cuba_8347289.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T17:06:10+00:00",
-   "extrait": "Quelques heures après l'attaque contre des installations militaires et navales à La Havane lundi, le président des Etats-Unis a défendu son attaque sur Cuba.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "cc88e9ad5287",
-   "titre": "Après l'attaque américaine,\"les Cubains sont indignés, outragés, catastrophés\", selon le président de l'association Cuba Coopération France",
-   "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-l-attaque-americaine-les-cubains-sont-indignes-outrages-catastrophes-selon-le-president-de-l-association-cuba-cooperation-france_8347451.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T17:05:08+00:00",
-   "extrait": "Manuel Pascual \"une agression totale\" et une \"forme de lâcheté\" de la part des États-Unis, qu'il décrit comme \"un État voyou\", après l'attaque états-unienne menée au port de La Havane lundi.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "2157afe5ef24",
-   "titre": "L'entreprise Megaspeed inculpée d'infractions financières à Singapour",
-   "lien": "https://www.france24.com/fr/info-en-continu/20261228-l-entreprise-megaspeed-inculp%C3%A9e-d-infractions-financi%C3%A8res-%C3%A0-singapour",
-   "source": "France 24",
-   "date": "2026-12-28T17:03:53+00:00",
-   "extrait": "Le parquet de Singapour a inculpé lundi d'infractions financières Megaspeed International, entreprise soupçonnée d'avoir aidé des entreprises chinoises à contourner les restrictions américaines à…",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "9d22ff1492ae",
-   "titre": "Trafic de puces Nvidia : l'entreprise Megaspeed inculpée d'infractions financières à Singapour",
-   "lien": "https://www.france24.com/fr/asie-pacifique/20261228-trafic-de-puces-nvidia-l-entreprise-megaspeed-inculp%C3%A9e-d-infractions-financi%C3%A8res-%C3%A0-singapour",
-   "source": "France 24",
-   "date": "2026-12-28T17:03:53+00:00",
-   "extrait": "L'entreprise Megaspeed International a été inculpée lundi à Singapour pour infractions financières, soupçonnée d'avoir aidé des entreprises chinoises à contourner les restrictions américaines à…",
-   "tags": [
-    "Tech"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "73b358ad0aa2",
-   "titre": "Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande et défend la thèse d'une \"défaillance technique\"",
-   "lien": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T17:00:38+00:00",
-   "extrait": "L'incident, inédit depuis la Seconde Guerre mondiale, avait été largement condamné par l'Otan et les pays de l'Union européenne. Le président finlandais a de nouveau souligné lundi la \"gravité\" de…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "4c061ffef059",
-   "titre": "« Après deux semaines de quarantaine à Tianjin, voir le ciel me procure un sentiment d’euphorie » : le jour où Gaëlle a pleuré de joie",
-   "lien": "https://www.lemonde.fr/intimites/article/2026/12/28/apres-deux-semaines-de-quarantaine-a-tianjin-voir-le-ciel-me-procure-un-sentiment-d-euphorie-le-jour-ou-gaelle-a-pleure-de-joie_6826074_6190330.html",
-   "source": "Le Monde",
-   "date": "2026-12-28T17:00:12+00:00",
-   "extrait": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Gaëlle, 49 ans, psychologue à Paris, revient sur son confinement à…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "12374733bfdb",
-   "titre": "L’actualité scientifique 2026 vue par « Le Monde » : retrouvez les 24 faits marquants et cinq personnalités de l’année",
-   "lien": "https://www.lemonde.fr/sciences/article/2026/12/28/l-actualite-scientifique-2026-vue-par-le-monde-retrouvez-les-24-faits-marquants-et-cinq-personnalites-de-l-annee_6826075_1650684.html",
-   "source": "Le Monde",
-   "date": "2026-12-28T17:00:07+00:00",
-   "extrait": "L’espoir d’un vaccin contre le cancer, le survol de la Lune par Artemis-2, des fossiles préhumains au Maroc… (Re) découvrez les temps forts de l’actualité scientifique et médicale, ainsi que les…",
-   "tags": [
-    "Santé"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "a296017a482d",
-   "titre": "Cuba : le régime communiste peut-il survivre à cette nouvelle crise ?",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-le-r%C3%A9gime-communiste-peut-il-survivre-%C3%A0-cette-nouvelle-crise",
-   "source": "France 24",
-   "date": "2026-12-28T17:00:03+00:00",
-   "extrait": "Invité de France 24, Vincent Ortiz, docteur en économie et rédacteur en chef de la revue L’Intégrale, analyse les conséquences des frappes américaines sur Cuba. Il revient sur l'impact des sanctions…",
-   "tags": [
-    "Politique",
-    "Économie",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "4f22f9a98245",
-   "titre": "Invoquant l'occupation illégale de certains de ses territoires, la Syrie n'envisage pas une normalisation de ses relations avec Israël",
-   "lien": "https://www.franceinfo.fr/monde/revolte-en-syrie/invoquant-l-occupation-illegame-de-certains-de-ses-territoires-la-syrie-se-dit-pas-pres-d-envisager-une-normalisation-avec-israel_8347388.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T16:59:28+00:00",
-   "extrait": "L'Etat hébreu occupe illégalement le plateau de Golan syrien depuis 1967, ainsi que d'autres zones du sud du pays depuis la chute de Bachar al-Assad en décembre 2024.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "afaa22badcd3",
-   "titre": "Le Mexique condamne fermement les frappes américaines à Cuba",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-le-mexique-condamne-fermement-les-frappes-am%C3%A9ricaines-%C3%A0-cuba",
-   "source": "France 24",
-   "date": "2026-12-28T16:58:21+00:00",
-   "extrait": "La présidente mexicaine Claudia Sheinbaum a condamné les frappes américaines sur ses réseaux sociaux, dans la continuité de la tradition mexicaine de non-ingérence dans les affaires étrangères. Une…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "6124e22bbddd",
-   "titre": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-   "lien": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-   "source": "NPR",
-   "date": "2026-12-28T16:42:44+00:00",
-   "extrait": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "160a5d99a629",
-   "titre": "La cicatrice d’Eliane, 54 ans : « Je me sens “déventrée”. C’est affreux »",
-   "lien": "https://www.lemonde.fr/intimites/article/2026/12/28/la-cicatrice-d-eliane-54-ans-je-me-sens-deventree-c-est-affreux_6826071_6190330.html",
-   "source": "Le Monde",
-   "date": "2026-12-28T16:40:19+00:00",
-   "extrait": "« Dans la peau ». On a tous des cicatrices. Stigmates d’une chute, d’un accident, d’une maladie. Même refermées, ces blessures font désormais partie de notre identité. Eliane, enseignante originaire…",
-   "tags": [
-    "Santé"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "0fb8507fb2ca",
-   "titre": "Les drones cubains, l'étrange justification de Washington pour bombarder La Havane",
-   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261228-myst%C3%A9rieux-drones-cubains-%C3%A9voqu%C3%A9s-washington-bombarder-la-havane",
-   "source": "France 24",
-   "date": "2026-12-28T16:39:49+00:00",
-   "extrait": "La frappe américaine \"de précision\" menée la nuit dernière sur Cuba visait, officiellement, à détruire l'arsenal de drones acquis par La Havane. Une justification qui fait suite à des mois de…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "49c93f86c87b",
-   "titre": "Cuba : \"toutes les options restent sur la table\" dit Donald Trump après les frappes",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-toutes-les-options-restent-sur-la-table-dit-donald-trump-apr%C3%A8s-les-frappes",
-   "source": "France 24",
-   "date": "2026-12-28T16:33:36+00:00",
-   "extrait": "Donald Trump a pris la parole lors d'une conférence de presse après les frappes américaines contre Cuba. Que cherche réellement Washington avec cette offensive et jusqu'où le président américain…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "b760cec0ff32",
-   "titre": "Après les frappes américaines à Cuba, les habitants de La Havane découvrent les dégâts et ceux de Miami célèbrent Donald Trump",
-   "lien": "https://www.franceinfo.fr/monde/cuba/en-images-apres-les-frappes-americaines-a-cuba-les-habitants-de-la-havane-decouvrent-les-degats-et-ceux-de-miami-celebrent-donald-trump_8347157.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T16:27:27+00:00",
-   "extrait": "Donald Trump a annoncé lundi que les Etats-Unis avaient mené une attaque contre Cuba, détruisant des installations dans la capitale.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "bb7d5daf6eff",
-   "titre": "Ballerina Farm recalls 2 food products over botulism risk",
-   "lien": "https://www.cbsnews.com/news/ballerina-farm-recall-botulism-hannah-neeleman/",
-   "source": "CBS News",
-   "date": "2026-12-28T16:24:00+00:00",
-   "extrait": "Two food products sold by the social media influencer's brand could be contaminated with the life-threatening bacterium, according to the FDA.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "1237829bea93",
-   "titre": "Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
-   "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-28T16:21:22+00:00",
-   "extrait": "Le président cubain, Miguel Diaz-Canel, a dénoncé, lundi, quelques heures après les frappes, une attaque \"lâche\" et a averti que ses forces armées se tenaient \"prêtes à repousser toute agression\".",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "5f28dbc293c2",
-   "titre": "Poutine admet une \"défaillance technique\" pour le missile russe abattu en Finlande",
-   "lien": "https://www.france24.com/fr/europe/20261228-finlande-poutine-admet-d%C3%A9faillance-technique-apr%C3%A8s-missile-russe-abattu-russie-guerre",
-   "source": "France 24",
-   "date": "2026-12-28T16:21:01+00:00",
-   "extrait": "Le président russe, Vladimir Poutine, a échangé lundi par téléphone avec son homologue finlandais, Alexander Stubb. Il a reconnu une \"défaillance technique\" après qu'un missile de croisière russe a…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "975100af8e05",
-   "titre": "Un an après son arrivée à la mairie de New York, Zohran Mamdani a tenu ses promesses",
-   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261228-%C3%A0-new-york-zohran-mamdani-a-tenu-ses-premi%C3%A8res-promesses-apr%C3%A8s-un-an-%C3%A0-la-mairie",
-   "source": "France 24",
-   "date": "2026-12-28T16:19:54+00:00",
-   "extrait": "Zohran Mamdani a placé le coût de la vie au cœur de sa première année à la mairie de New York, concrétisant plusieurs de ses promesses de campagne et s'imposant comme une figure de proue de la…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "9951b8f93252",
-   "titre": "REPLAY - Conférence de presse à Mar-A-Lago après les frappes américaines sur l'île de Cuba",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-replay-conf%C3%A9rence-de-presse-%C3%A0-mar-a-lago-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-l-%C3%AEle-de-cuba",
-   "source": "France 24",
-   "date": "2026-12-28T16:14:19+00:00",
-   "extrait": "Différents membres de l'administration américaine ont pris la parole depuis Mar-A-Lago, en Floride, ce lundi 28 décembre, au sujet des frappes américaines sur Cuba. Revivez ces prises de parole, et…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
   }
  ]
 }
