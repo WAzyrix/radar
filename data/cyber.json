@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-29T03:05:43+00:00",
+ "maj": "2026-12-29T04:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "02f577df0603",
+   "titre": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "lien": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T03:01:25+00:00",
+   "extrait": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of…",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "d98d15f21a0a",
    "titre": "Japan suspends some online services after My Number Portal breach",
@@ -3319,15 +3330,6 @@
    "source": "Korben",
    "date": "2026-12-16T16:36:56+00:00",
    "extrait": "Apple repousse la sortie publique de Siri Recap et Live Rewind, deux fonctions de l'Apple Watch qui transcrivent en texte les conversations entendues, attendues le 14 décembre avec watchOS 27.3. Un…",
-   "tags": []
-  },
-  {
-   "id": "6a1f91e9e4c8",
-   "titre": "llama.cpp - Deux options pour faire tenir plus de contexte",
-   "lien": "https://korben.info/llama-cpp-contexte-double-gpu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-16T16:27:52+00:00",
-   "extrait": "Deux options suffisent pour compresser le cache de llama.cpp et faire tenir presque deux fois plus de contexte dans la même mémoire, sur la carte graphique de XDA comme sur notre Mac M1 d'essai. La…",
    "tags": []
   }
  ]
