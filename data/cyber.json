@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-29T08:05:59+00:00",
+ "maj": "2026-12-29T09:05:52+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -24,8 +24,68 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "24aaa3b8e0a1",
+   "titre": "Une antenne Starlink piratée en direct au 40C3",
+   "lien": "https://korben.info/starlink-terminal-40c3.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-29T08:40:14+00:00",
+   "extrait": "Deux étudiants ont piraté une antenne Starlink sans la toucher, via un accès réseau direct. La faille est corrigée depuis mars, mais vérifiez un kit resté longtemps éteint.",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "81fb93368dba",
+   "titre": "Votre iPhone se remplit tout seul ? Jetez un œil à vos AirPods Pro 3",
+   "lien": "https://korben.info/airpods-pro-3-bug-stockage-iphone.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-29T08:23:05+00:00",
+   "extrait": "Des iPhone entassent des copies du firmware des AirPods Pro 3 dans leurs « Données système ». Voici comment voir si le vôtre est touché, et ce que coûte la parade.",
+   "tags": [
+    "Mobile"
+   ]
+  },
+  {
+   "id": "524da6f3b0aa",
+   "titre": "Citrix discloses breach, urges customers to rotate credentials",
+   "lien": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T08:14:58+00:00",
+   "extrait": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "1414584f990a",
+   "titre": "J'ai testé Tinydroid, le Wine des applis Android",
+   "lien": "https://korben.info/tinydroid-applis-android-50-mo.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-29T08:04:52+00:00",
+   "extrait": "Tinydroid lance des applis Android 11 sous Windows et Linux sans émuler un téléphone. Sur six applis libres essayées, quatre ont pris moins de 40 Mo de RAM, hors navigateur.",
+   "tags": [
+    "Linux",
+    "Windows",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "10b019e7896d",
+   "titre": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "lien": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T07:50:25+00:00",
+   "extrait": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données",
+    "IA"
+   ]
+  },
+  {
    "id": "e9fd8c341f47",
-   "titre": "Unreal Tournament 99 revient dans un onglet Chrome",
+   "titre": "Unreal Tournament 99 revient dans le navigateur",
    "lien": "https://korben.info/remake-unreal-tournament-99.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "source": "Korben",
    "date": "2026-12-29T07:43:16+00:00",
@@ -182,7 +242,7 @@
   },
   {
    "id": "7eaa7eb58abd",
-   "titre": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "titre": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "lien": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
    "source": "The Hacker News",
    "date": "2026-12-28T17:00:39+00:00",
@@ -210,7 +270,7 @@
    "lien": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
    "source": "The Hacker News",
    "date": "2026-12-28T16:27:40+00:00",
-   "extrait": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with…",
+   "extrait": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the…",
    "tags": [
     "IA"
    ]
@@ -3275,63 +3335,6 @@
    "extrait": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "f7e9c117b917",
-   "titre": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
-   "source": "CERT-FR",
-   "date": "2026-12-17T00:00:00+00:00",
-   "extrait": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et…",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "fe64bcefc279",
-   "titre": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "lien": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T22:32:21+00:00",
-   "extrait": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-   "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "0e570f4b2e8a",
-   "titre": "Hostelworld data breach exposes guest bookings, contact details",
-   "lien": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T21:37:40+00:00",
-   "extrait": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-   "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "15568c30b142",
-   "titre": "Resy dining reservation service taken offline after security incident",
-   "lien": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T20:46:03+00:00",
-   "extrait": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-   "tags": []
-  },
-  {
-   "id": "05223b703a89",
-   "titre": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T20:42:34+00:00",
-   "extrait": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "Malware"
    ]
   }
  ]
