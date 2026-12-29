@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-29T04:05:44+00:00",
+ "maj": "2026-12-29T05:05:44+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,77 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "e81137fbc70d",
+   "titre": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "lien": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T04:18:04+00:00",
+   "extrait": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the…",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "c9f91b395dcc",
+   "titre": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "lien": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T04:07:44+00:00",
+   "extrait": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday…",
+   "tags": [
+    "Fuite de données",
+    "Linux",
+    "Mobile"
+   ]
+  },
+  {
+   "id": "94b0dd7a8d64",
+   "titre": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "lien": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T03:48:40+00:00",
+   "extrait": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "fe77d07c53a1",
+   "titre": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "lien": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T03:36:54+00:00",
+   "extrait": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company…",
+   "tags": [
+    "Faille"
+   ]
+  },
+  {
+   "id": "fc5254121ab1",
+   "titre": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "lien": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T03:18:00+00:00",
+   "extrait": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes…",
+   "tags": [
+    "Faille",
+    "IA"
+   ]
+  },
+  {
+   "id": "b6e534469736",
+   "titre": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "lien": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T03:17:05+00:00",
+   "extrait": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security…",
+   "tags": [
+    "Fuite de données",
+    "Outil"
+   ]
+  },
   {
    "id": "02f577df0603",
    "titre": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
@@ -3264,73 +3335,6 @@
     "Faille",
     "Fuite de données"
    ]
-  },
-  {
-   "id": "85e7263061ac",
-   "titre": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "lien": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T18:49:03+00:00",
-   "extrait": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "d48dfdfb3e97",
-   "titre": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "lien": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T18:15:05+00:00",
-   "extrait": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system…",
-   "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "9aeecdebea99",
-   "titre": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "lien": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T17:00:55+00:00",
-   "extrait": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware…",
-   "tags": [
-    "Malware",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "6d181fbae688",
-   "titre": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "lien": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "source": "The Hacker News",
-   "date": "2026-12-16T16:56:17+00:00",
-   "extrait": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "b11e4ef71bd8",
-   "titre": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-   "lien": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T16:46:07+00:00",
-   "extrait": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a…",
-   "tags": [
-    "Windows"
-   ]
-  },
-  {
-   "id": "c6b7dfd1c61b",
-   "titre": "Apple reporte les fonctions de sa Watch qui écoutent aussi les voisins",
-   "lien": "https://korben.info/apple-reporte-les-fonctions-de-sa-watch-qui-ecoutent-aussi-les-voisins.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-16T16:36:56+00:00",
-   "extrait": "Apple repousse la sortie publique de Siri Recap et Live Rewind, deux fonctions de l'Apple Watch qui transcrivent en texte les conversations entendues, attendues le 14 décembre avec watchOS 27.3. Un…",
-   "tags": []
   }
  ]
 }
