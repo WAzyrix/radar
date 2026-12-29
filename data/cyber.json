@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-29T19:05:42+00:00",
+ "maj": "2026-12-29T20:05:56+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,20 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "26f6f61eeabc",
+   "titre": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T19:17:32+00:00",
+   "extrait": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données",
+    "IA"
+   ]
+  },
   {
    "id": "5128db13d347",
    "titre": "Gemini : du code de Google dérobé lors d’une cyberattaque",
@@ -3319,15 +3333,6 @@
     "Fuite de données",
     "Malware"
    ]
-  },
-  {
-   "id": "bbffb9068ad1",
-   "titre": "AstroNav Nano - Le cerveau de fusée qui tient sur le bout du doigt",
-   "lien": "https://korben.info/astronav-nano.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-17T12:49:15+00:00",
-   "extrait": "Plus petit qu'une pièce de 2 euros, l'AstroNav Nano enregistre le vol des petites fusées de modélisme et tient le parachute en laisse. Depuis la France, en avoir un reste compliqué.",
-   "tags": []
   }
  ]
 }
