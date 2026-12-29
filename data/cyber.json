@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-29T07:05:44+00:00",
+ "maj": "2026-12-29T07:42:50+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "680bacfc0700",
+   "titre": "Un petit outil IA pour rechercher la bonne photo en un clin d'œil",
+   "lien": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-29T07:26:22+00:00",
+   "extrait": "Rclip retrouve vos photos d'après ce qu'on voit dessus, en local et depuis le terminal. La version 5 est bien plus rapide et voit bien mieux les bords de vos photos. Installation, commandes, et mon…",
+   "tags": [
+    "IA",
+    "Outil"
+   ]
+  },
   {
    "id": "e81137fbc70d",
    "titre": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
@@ -3322,18 +3334,6 @@
     "CVE",
     "Faille",
     "Linux"
-   ]
-  },
-  {
-   "id": "b8d645fae336",
-   "titre": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16T19:04:36+00:00",
-   "extrait": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete…",
-   "tags": [
-    "Faille",
-    "Fuite de données"
    ]
   }
  ]
