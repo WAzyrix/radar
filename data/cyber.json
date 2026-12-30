@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-30T09:05:46+00:00",
+ "maj": "2026-12-30T10:05:58+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "b31abb41083e",
+   "titre": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "lien": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T09:16:32+00:00",
+   "extrait": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "7755fde13458",
    "titre": "WinDroid - Remettez Windows 10 Mobile au fond de votre poche",
@@ -3312,17 +3323,6 @@
    "extrait": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "2dd4c3192c33",
-   "titre": "Redis suffers security breach exposing customer database backups",
-   "lien": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T19:24:00+00:00",
-   "extrait": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
