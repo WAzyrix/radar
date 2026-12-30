@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-30T22:05:42+00:00",
+ "maj": "2026-12-30T23:06:01+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "22494c23da08",
+   "titre": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "lien": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T22:47:28+00:00",
+   "extrait": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "78977cfc8bbd",
    "titre": "Princess Cruises phishing emails use real customer booking data",
@@ -3313,17 +3324,6 @@
    "date": "2026-12-18T07:01:26+00:00",
    "extrait": "NTFS-3G 2026.12.17 répare deux régressions qui touchent les fichiers NTFS compressés. Qui est exposé, comment le vérifier, et pourquoi la mise à jour ne répare pas les fichiers déjà abîmés.",
    "tags": []
-  },
-  {
-   "id": "1cd8a463c6b1",
-   "titre": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "lien": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T06:04:58+00:00",
-   "extrait": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the…",
-   "tags": [
-    "Fuite de données"
-   ]
   }
  ]
 }
