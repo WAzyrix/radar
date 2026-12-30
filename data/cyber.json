@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-30T15:05:42+00:00",
+ "maj": "2026-12-30T16:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,43 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "4002a00eb67f",
+   "titre": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "lien": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T15:26:18+00:00",
+   "extrait": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "tags": [
+    "Fuite de données",
+    "Malware"
+   ]
+  },
+  {
+   "id": "88041659ff8a",
+   "titre": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "lien": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T15:18:58+00:00",
+   "extrait": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "d134f9abde12",
+   "titre": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "lien": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T15:07:26+00:00",
+   "extrait": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
   {
    "id": "ddcbb2a2a83b",
    "titre": "Faille Touchpad ASUS - Faut-il jeter votre ordinateur portable ? (non)",
@@ -3288,43 +3325,6 @@
     "Faille",
     "Fuite de données",
     "Linux"
-   ]
-  },
-  {
-   "id": "e20f692d93d6",
-   "titre": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "lien": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T05:21:43+00:00",
-   "extrait": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked…",
-   "tags": [
-    "CVE",
-    "Faille",
-    "IA"
-   ]
-  },
-  {
-   "id": "7ad7d1ad5b67",
-   "titre": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "lien": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T05:21:26+00:00",
-   "extrait": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "559a1aa04ff3",
-   "titre": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "lien": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T05:18:19+00:00",
-   "extrait": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that…",
-   "tags": [
-    "CVE",
-    "Faille"
    ]
   }
  ]
