@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-30T01:05:48+00:00",
+ "maj": "2026-12-30T02:05:45+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,17 +22,98 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "72a212210e30",
+   "titre": "Congo-Brazzaville : deux figures de l'opposition, Mokoko et Okombi Salissa, libérées",
+   "lien": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison",
+   "source": "France 24",
+   "date": "2026-12-30T01:42:41+00:00",
+   "extrait": "L'ex-chef d'État-major Jean-Marie Michel Mokoko et l'ancien ministre André Okombi Salissa, condamnés en 2018 et 2019 à vingt ans de prison, ont été libérés mardi au Congo-Brazzaville, rapporte…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
    "id": "d98852b38110",
    "titre": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
    "lien": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
    "source": "CBS News",
-   "date": "2026-12-30T01:04:41+00:00",
+   "date": "2026-12-30T01:33:14+00:00",
    "extrait": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
    "tags": [
     "Politique",
     "Conflits"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "f96bf6afa4e4",
+   "titre": "Cuba backlash puts distance between US and European allies",
+   "lien": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-30T01:33:11+00:00",
+   "extrait": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "e5a14a95e804",
+   "titre": "Des canaux de discussions entre les États-Unis et Cuba",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-des-canaux-de-discussions-entre-les-%C3%A9tats-unis-et-cuba",
+   "source": "France 24",
+   "date": "2026-12-30T01:30:17+00:00",
+   "extrait": "Des canaux de discussions persistent entre les États-Unis et Cuba. Sans annonce officielle, Donald Trump a évoqué mardi à Mar-a-Lago des \"discussions au plus haut niveau de l'État cubain\". Côté…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "7928b3009395",
+   "titre": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "lien": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-30T01:21:28+00:00",
+   "extrait": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "7b91e58084be",
+   "titre": "Google says cutting-edge AI code stolen in Christmas hack",
+   "lien": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-30T01:21:01+00:00",
+   "extrait": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "tags": [
+    "Conflits",
+    "Tech"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "2942c9d6d568",
+   "titre": "Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition graciées par le président Denis Sassou Nguesso",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html",
+   "source": "Le Monde",
+   "date": "2026-12-30T01:14:45+00:00",
+   "extrait": "Les deux hommes, ex-chef d’Etat-major et ancien ministre, tous deux candidats à l’élection présidentielle de 2016, avaient été condamnés en 2018 et 2019 à vingt ans de prison.",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "53c412c644d9",
+   "titre": "The end of the world? Why some experts are worried - and others aren't",
+   "lien": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-30T01:03:49+00:00",
+   "extrait": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+   "tags": [],
+   "zone": "monde"
   },
   {
    "id": "48a52cc355b5",
@@ -47,6 +128,16 @@
     "Justice"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "e26d74fc19aa",
+   "titre": "Adoption rights campaigner Philomena Lee dies aged 93",
+   "lien": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-30T00:47:02+00:00",
+   "extrait": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+   "tags": [],
+   "zone": "monde"
   },
   {
    "id": "bb4fdecb36c9",
@@ -589,18 +680,6 @@
    "extrait": "Pour justifier les frappes du 28 décembre sur Cuba, Donald Trump a partagé des images décontextualisées de drones cubains. Selon le secrétaire d'État américain Marco Rubio, le programme de drones du…",
    "tags": [
     "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "7928b3009395",
-   "titre": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "lien": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-29T20:40:58+00:00",
-   "extrait": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-   "tags": [
     "Conflits"
    ],
    "zone": "monde"
@@ -3398,87 +3477,6 @@
    "tags": [
     "Politique",
     "Économie"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "88d6e148094d",
-   "titre": "La station de La Clusaz porte plainte après la diffusion d'une fausse vidéo annonçant un accident mortel sur une attraction du domaine skiable",
-   "lien": "https://www.franceinfo.fr/faits-divers/la-station-de-la-clusaz-porte-plainte-apres-la-diffusion-d-une-fausse-video-annoncant-un-accident-mortel-sur-une-attraction-du-domaine-skiable_8347637.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-29T05:15:18+00:00",
-   "extrait": "La vidéo, contenant une fausse information, a été diffusée le jour de Noël sur les réseaux sociaux par un compte se présentant comme un média social, Swatter TV Info.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "67708e47d02e",
-   "titre": "Les catastrophes climatiques ont coûté plus de 125 milliards d'euros dans le monde en 2026, dont plus de 25 milliards en Europe",
-   "lien": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/les-catastrophes-climatiques-ont-coute-plus-de-125-milliards-d-euros-de-degats-partout-dans-le-monde-en-2026_8347271.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-29T05:14:35+00:00",
-   "extrait": "Rien qu'en Europe, la facture des inondations et des tempêtes a atteint plus de 25 milliards d'euros en 2026.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "a76fa65ca59f",
-   "titre": "A La Havane, les Cubains partagés entre crainte de l’escalade et espoir de changement",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/29/a-la-havane-les-cubains-partages-entre-crainte-d-une-escalade-et-espoir-de-changement_6826201_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-29T05:00:50+00:00",
-   "extrait": "Quelques heures après l’attaque américaine, intervenue dans la nuit de dimanche à lundi, plusieurs milliers de personnes ont répondu à l’appel du président Miguel Diaz-Canel à manifester contre les…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9107efa24039",
-   "titre": "Le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026, davantage que le « super El Niño »",
-   "lien": "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
-   "source": "Le Monde",
-   "date": "2026-12-29T05:00:38+00:00",
-   "extrait": "Vagues de chaleur, inondations, tempêtes, sécheresses… Dans son rapport annuel, le réseau World Weather Attribution, qui rassemble des scientifiques de diverses institutions, rappelle l’urgence à…",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "1807be6bef8b",
-   "titre": "Présidentielle 2027 : « La violence politique est un poison pour la démocratie »",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/29/presidentielle-2027-la-violence-politique-est-un-poison-pour-la-democratie_6826198_3232.html",
-   "source": "Le Monde",
-   "date": "2026-12-29T05:00:38+00:00",
-   "extrait": "A quelques mois du scrutin présidentiel de 2027, dont les dates ont été modifiées le 23 décembre, Françoise Fressoz, éditorialiste au « Monde », analyse, dans sa chronique, l’atmosphère explosive…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "435a1070e3b9",
-   "titre": "Des momies retirées de musées britanniques faute de « consentement » des défunts",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/29/des-momies-retirees-de-musees-britanniques-faute-de-consentement-des-defunts_6826200_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-29T05:00:38+00:00",
-   "extrait": "Plusieurs établissements culturels du Royaume-Uni ont récemment revu leurs règles éthiques pour mieux « préserver la dignité inhérente aux restes humains ».",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "87f6726b97ee",
-   "titre": "2026, l’année où le « modèle allemand », bousculé par la concurrence chinoise, a basculé",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-29T05:00:27+00:00",
-   "extrait": "Attaqué par la Chine dans ses bastions industriels, l’ex-champion européen des exportations revoit ses certitudes sur le libre-échange, l’endettement public et le rôle de l’Etat. Quatre ruptures…",
-   "tags": [
-    "Conflits"
    ],
    "zone": "france"
   }
