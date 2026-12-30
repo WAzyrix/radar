@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-30T05:05:42+00:00",
+ "maj": "2026-12-30T06:05:57+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "0def7276f830",
+   "titre": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "lien": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T05:18:45+00:00",
+   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "00f96adf4335",
    "titre": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
@@ -3313,17 +3326,6 @@
    "tags": [
     "IA",
     "Outil"
-   ]
-  },
-  {
-   "id": "a82e564db209",
-   "titre": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-   "lien": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T14:55:00+00:00",
-   "extrait": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and…",
-   "tags": [
-    "Faille"
    ]
   }
  ]
