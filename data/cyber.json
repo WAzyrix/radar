@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-29T23:05:43+00:00",
+ "maj": "2026-12-30T00:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,28 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "d5afffe72185",
+   "titre": "GTA 6 : un kit d’arnaque informatique vendu 200 dollars",
+   "lien": "https://www.zataz.com/gta-6-un-kit-darnaque-informatique-vendu-200-dollars/",
+   "source": "Zataz",
+   "date": "2026-12-29T23:45:18+00:00",
+   "extrait": "GTA 6 attire les cybercriminels. Un pirate commercialise un kit de vol de comptes et de cryptos sur le dark web. Cet article GTA 6 : un kit d’arnaque informatique vendu 200 dollars est apparu en…",
+   "tags": [
+    "Malware"
+   ]
+  },
+  {
+   "id": "0e29e5eb8eb2",
+   "titre": "Voided : un pirate pirate des pirates et vol 14 435 comptes",
+   "lien": "https://www.zataz.com/voided/",
+   "source": "Zataz",
+   "date": "2026-12-29T23:35:51+00:00",
+   "extrait": "Voided : un pirate pirate des pirates et revendique la fuite de 14 435 comptes et 14 079 messages privés volé au site... pirate ! Cet article Voided : un pirate pirate des pirates et vol 14 435…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "d93ab8ba10c8",
    "titre": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -3312,26 +3334,6 @@
     "Malware",
     "Mobile"
    ]
-  },
-  {
-   "id": "9c7e44635632",
-   "titre": "Vestiaire Collective : fuite de données d’anciens clients",
-   "lien": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
-   "source": "Zataz",
-   "date": "2026-12-17T13:34:28+00:00",
-   "extrait": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d’anciens clients est apparu en premier…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "6183de788c54",
-   "titre": "TikTok fined $2 bilion in Europe over addictive design",
-   "lien": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T13:24:48+00:00",
-   "extrait": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects…",
-   "tags": []
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-29T23:05:43+00:00",
+ "maj": "2026-12-30T00:05:43+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,11 +22,60 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "d98852b38110",
+   "titre": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
+   "lien": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+   "source": "CBS News",
+   "date": "2026-12-30T00:00:12+00:00",
+   "extrait": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "4bd7ddb8203d",
+   "titre": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+   "lien": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-29T23:46:29+00:00",
+   "extrait": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "6cd0947435fe",
+   "titre": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
+   "lien": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
+   "source": "CBS News",
+   "date": "2026-12-29T23:43:04+00:00",
+   "extrait": "A district judge did not make any rulings during a Tuesday status conference on Theranos founder Elizabeth Holmes' attempt to vacate her conviction.",
+   "tags": [
+    "Justice"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "980ce120906a",
+   "titre": "Many Cuban Americans celebrate, others express fear for loved ones following U.S. strikes",
+   "lien": "https://www.cbsnews.com/video/some-cuban-americans-celebrate-others-express-fear-for-loved-ones-following-us-strikes/",
+   "source": "CBS News",
+   "date": "2026-12-29T23:33:42+00:00",
+   "extrait": "CBS News' Cristian Benavides reports on the reactions among Cuban Americans to the U.S. strikes against the island nation.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "48a52cc355b5",
    "titre": "Paid early access to Trump posts likely unconstitutional, judge says",
    "lien": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
    "source": "CBS News",
-   "date": "2026-12-29T23:03:15+00:00",
+   "date": "2026-12-29T23:32:00+00:00",
    "extrait": "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the…",
    "tags": [
     "Politique",
@@ -83,19 +132,6 @@
    "zone": "france"
   },
   {
-   "id": "d98852b38110",
-   "titre": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
-   "lien": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-   "source": "CBS News",
-   "date": "2026-12-29T22:40:40+00:00",
-   "extrait": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "9e3864e1b40f",
    "titre": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
    "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-[lestitres]",
@@ -119,6 +155,18 @@
     "Santé"
    ],
    "zone": "france"
+  },
+  {
+   "id": "ec5e66c4de8e",
+   "titre": "Sénégal : Idrissa Seck, de retour en politique, veut former une coalition d'opposition",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-s%C3%A9n%C3%A9gal-idrissa-seck-de-retour-en-politique-veut-former-une-coalition-d-opposition",
+   "source": "France 24",
+   "date": "2026-12-29T22:17:25+00:00",
+   "extrait": "Au Sénégal Idrissa Seck marque son retour sur la scène politique. Il a animé ce mardi une conférence de presse. L'ancien premier ministre et quatre fois candidat à la présidentielle veut mettre sur…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
   },
   {
    "id": "26c2f492657f",
@@ -165,18 +213,6 @@
    "extrait": "Les 450 passagers d'un TGV Paris-Toulon ont mis 12 heures pour arriver à destination au lieu des quatre heures normalement prévues. Ils se sont retrouvés bloqués toute la nuit à cause d'une panne…",
    "tags": [],
    "zone": "france"
-  },
-  {
-   "id": "4bd7ddb8203d",
-   "titre": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-   "lien": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-29T22:06:58+00:00",
-   "extrait": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "monde"
   },
   {
    "id": "ec0905b7cf6d",
@@ -790,6 +826,18 @@
    "extrait": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
    "tags": [],
    "zone": "usa"
+  },
+  {
+   "id": "27b2441f376c",
+   "titre": "Cuba : les États-Unis se retrouvent isolés devant le Conseil de sécurité de l'ONU",
+   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261229-cuba-les-%C3%A9tats-unis-se-retrouvent-isol%C3%A9s-devant-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu",
+   "source": "France 24",
+   "date": "2026-12-29T17:36:16+00:00",
+   "extrait": "Devant le Conseil de sécurité de l'ONU réuni en urgence à New York mardi, l'intervention militaire américaine à Cuba a été quasi unanimement condamnée. La Russie, alliée de La Havane, a elle accusé…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "monde"
   },
   {
    "id": "a9a73c12efac",
@@ -3439,56 +3487,6 @@
     "Conflits"
    ],
    "zone": "france"
-  },
-  {
-   "id": "42c1aaa06dcb",
-   "titre": "Democrats call Cuba strikes \"reckless\" as most Republicans approve",
-   "lien": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/",
-   "source": "CBS News",
-   "date": "2026-12-29T03:40:00+00:00",
-   "extrait": "President Trump's decision to order predawn airstrikes on Cuba early Monday drew outrage from Democrats and pushback from a handful of Republicans — though GOP leaders backed the operation.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "70b324d3d93c",
-   "titre": "Cuba en direct : la Chine estime que les frappes américaines risquent de \"saper\" la paix régionale",
-   "lien": "https://www.france24.com/fr/am%C3%A9riques/20261229-cuba-en-direct-sous-la-menace-nouvelles-frappes-americaines-etats-unis-europe-donald-trump-condamnation-onu",
-   "source": "France 24",
-   "date": "2026-12-29T03:21:21+00:00",
-   "extrait": "La Chine appelle Washington à mettre fin à ses opérations militaires contre Cuba, avertissant que la situation pourrait devenir \"encore plus dangereuse\" et mettre en péril la paix en Amérique latine…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "3b4b8f676056",
-   "titre": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-   "lien": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
-   "source": "CBS News",
-   "date": "2026-12-29T02:50:05+00:00",
-   "extrait": "The FAA banned U.S. airlines from Cuban airspace until Tuesday morning due to risks posed by the military operation.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "7817a304305e",
-   "titre": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-   "lien": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-29T02:49:28+00:00",
-   "extrait": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
   }
  ]
 }
