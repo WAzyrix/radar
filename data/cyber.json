@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-30T12:05:42+00:00",
+ "maj": "2026-12-30T13:05:46+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "c054d645650f",
+   "titre": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "lien": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T12:51:52+00:00",
+   "extrait": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "Linux"
+   ]
+  },
   {
    "id": "1f9dbd873b93",
    "titre": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -3317,15 +3330,6 @@
    "tags": [
     "Fuite de données"
    ]
-  },
-  {
-   "id": "18d9378281a1",
-   "titre": "Spotify va vous permettre de streamer en privé vos propres fichiers audio",
-   "lien": "https://korben.info/spotify-fichiers-audio-perso.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-17T20:18:06+00:00",
-   "extrait": "Spotify teste un import qui fait suivre vos fichiers audio sur tous vos appareils, avec partage de la musique éligible à dix personnes. Mais la bêta plafonne à 10 h en gratuit et 100 h en Premium…",
-   "tags": []
   }
  ]
 }
