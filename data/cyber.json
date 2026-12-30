@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-30T14:05:56+00:00",
+ "maj": "2026-12-30T15:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "ddcbb2a2a83b",
+   "titre": "Faille Touchpad ASUS - Faut-il jeter votre ordinateur portable ? (non)",
+   "lien": "https://korben.info/asus-faille-touchpad-pilotes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-30T14:09:05+00:00",
+   "extrait": "ASUS liste 239 modèles de vieux portables concernés par une faille du pilote de touchpad, selon la version installée. Voici comment vérifier le vôtre.",
+   "tags": [
+    "Faille"
+   ]
+  },
   {
    "id": "27f49003ddfe",
    "titre": "Apache Software Foundation discloses breach, resets credentials",
@@ -3311,18 +3322,6 @@
    "source": "The Hacker News",
    "date": "2026-12-18T05:18:19+00:00",
    "extrait": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "9573f03c5725",
-   "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
-   "source": "CERT-FR",
-   "date": "2026-12-18T00:00:00+00:00",
-   "extrait": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme…",
    "tags": [
     "CVE",
     "Faille"
