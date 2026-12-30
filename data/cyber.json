@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-30T07:21:43+00:00",
+ "maj": "2026-12-30T08:05:49+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "f8bb28245844",
+   "titre": "Cyberattaque : le site de l’Assemblée nationale défiguré",
+   "lien": "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/",
+   "source": "Zataz",
+   "date": "2026-12-30T07:33:44+00:00",
+   "extrait": "Cyberattaque contre l’Assemblée nationale : un défaçage interroge sur un possible lien avec le piratage du cadastre. Cet article Cyberattaque : le site de l’Assemblée nationale défiguré est apparu…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
   {
    "id": "cfe78707f1d0",
    "titre": "Squarefoot - Le Tamagotchi GPS qui survivra à votre canapé",
@@ -3312,17 +3323,6 @@
    "extrait": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
    "tags": [
     "IA"
-   ]
-  },
-  {
-   "id": "0a2deefea720",
-   "titre": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "lien": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T15:01:11+00:00",
-   "extrait": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can…",
-   "tags": [
-    "Ransomware"
    ]
   }
  ]
