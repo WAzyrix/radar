@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-30T16:05:43+00:00",
+ "maj": "2026-12-30T17:05:43+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "78977cfc8bbd",
+   "titre": "Princess Cruises phishing emails use real customer booking data",
+   "lien": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T16:31:42+00:00",
+   "extrait": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information…",
+   "tags": [
+    "Malware"
+   ]
+  },
   {
    "id": "4002a00eb67f",
    "titre": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
@@ -3312,19 +3323,6 @@
    "extrait": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the…",
    "tags": [
     "Fuite de données"
-   ]
-  },
-  {
-   "id": "2621a255233d",
-   "titre": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T06:00:54+00:00",
-   "extrait": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are…",
-   "tags": [
-    "Faille",
-    "Fuite de données",
-    "Linux"
    ]
   }
  ]
