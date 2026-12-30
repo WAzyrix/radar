@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-30T00:05:43+00:00",
+ "maj": "2026-12-30T01:05:48+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,46 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "1651a59ce9a5",
+   "titre": "Guerre des forums pirates : DarkForums pris pour cible",
+   "lien": "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/",
+   "source": "Zataz",
+   "date": "2026-12-30T01:04:29+00:00",
+   "extrait": "Guerre des forums pirates : DarkForums piraté, 165 723 comptes volés, rivalités et menaces numériques. Cet article Guerre des forums pirates : DarkForums pris pour cible est apparu en premier sur…",
+   "tags": []
+  },
+  {
+   "id": "cb9d44a5fc00",
+   "titre": "LEAKED.CX ferme après le vol de sa base de données",
+   "lien": "https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/",
+   "source": "Zataz",
+   "date": "2026-12-30T00:27:21+00:00",
+   "extrait": "LEAKED.CX ferme après une cyberattaque. Son administrateur hl3 confirme le vol intégral de la base de données. Cet article LEAKED.CX ferme après le vol de sa base de données est apparu en premier…",
+   "tags": []
+  },
+  {
+   "id": "d4e4fee1c163",
+   "titre": "TikTok Hunter, l’étrange chasse aux dollars",
+   "lien": "https://www.zataz.com/tiktok-hunter-letrange-chasse-aux-dollars/",
+   "source": "Zataz",
+   "date": "2026-12-30T00:19:01+00:00",
+   "extrait": "TikTok Hunter promet des revenus grâce à l’IA et à l’automatisation. ZATAZ décrypte cette offre à 25€. Cet article TikTok Hunter, l’étrange chasse aux dollars est apparu en premier sur ZATAZ.COM .",
+   "tags": [
+    "IA"
+   ]
+  },
+  {
+   "id": "a3e318fe821c",
+   "titre": "Crypto.com, 2,9 millions d’adresses électroniques à vendre",
+   "lien": "https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/",
+   "source": "Zataz",
+   "date": "2026-12-30T00:06:24+00:00",
+   "extrait": "Une pirate propose 2,9 millions d’e-mails associés à Crypto.com pour alimenter des campagnes de phishing. Cet article Crypto.com, 2,9 millions d’adresses électroniques à vendre est apparu en premier…",
+   "tags": [
+    "Malware"
+   ]
+  },
   {
    "id": "d5afffe72185",
    "titre": "GTA 6 : un kit d’arnaque informatique vendu 200 dollars",
@@ -3286,53 +3326,6 @@
    "extrait": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their…",
    "tags": [
     "IA"
-   ]
-  },
-  {
-   "id": "4c83a0ad4a3d",
-   "titre": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17T14:27:54+00:00",
-   "extrait": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-   "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "f585c5791cb6",
-   "titre": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "lien": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T14:24:20+00:00",
-   "extrait": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an…",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "830ccbebec0b",
-   "titre": "openpilot 1.0 - L'IA de comma passe la vitesse supérieure",
-   "lien": "https://korben.info/openpilot-1-0.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-17T14:12:07+00:00",
-   "extrait": "Sur les voitures où openpilot tient l'accélérateur et le frein, la 1.0 confie par défaut la vitesse au modèle. Au tag v1.0, cela ne concerne que 66 lignes sur 335 du tableau des voitures compatibles.",
-   "tags": [
-    "IA"
-   ]
-  },
-  {
-   "id": "7df030751b5e",
-   "titre": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "lien": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T13:51:19+00:00",
-   "extrait": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the…",
-   "tags": [
-    "Faille",
-    "Malware",
-    "Mobile"
    ]
   }
  ]
