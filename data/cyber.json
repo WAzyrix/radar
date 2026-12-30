@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-30T11:05:44+00:00",
+ "maj": "2026-12-30T12:05:42+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,19 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "1f9dbd873b93",
+   "titre": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "lien": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T11:42:48+00:00",
+   "extrait": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs…",
+   "tags": [
+    "Malware",
+    "IA",
+    "Outil"
+   ]
+  },
   {
    "id": "b31abb41083e",
    "titre": "Coinbase says Christmas Day hack didn't affect customer funds",
@@ -3313,17 +3326,6 @@
    "date": "2026-12-17T20:18:06+00:00",
    "extrait": "Spotify teste un import qui fait suivre vos fichiers audio sur tous vos appareils, avec partage de la musique éligible à dix personnes. Mais la bêta plafonne à 10 h en gratuit et 100 h en Premium…",
    "tags": []
-  },
-  {
-   "id": "abc6c2fe5d52",
-   "titre": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "lien": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "source": "The Hacker News",
-   "date": "2026-12-17T19:48:21+00:00",
-   "extrait": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by…",
-   "tags": [
-    "Faille"
-   ]
   }
  ]
 }
