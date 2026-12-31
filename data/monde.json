@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-31T07:05:43+00:00",
+ "maj": "2026-12-31T07:26:37+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,8 +22,43 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "4cde75a1bd59",
+   "titre": "Trump signs legislation to ban Chinese cars from US market",
+   "lien": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2026-12-31T07:20:23+00:00",
+   "extrait": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "b1f35b8fa656",
+   "titre": "Un an après l'incendie meurtrier dans un bar, Crans-Montana rend hommage aux victimes",
+   "lien": "https://www.france24.com/fr/europe/20261231-suisse-un-an-apr%C3%A8s-incendie-meurtrier-bar-crans-montana-rend-hommage-victimes-constellation",
+   "source": "France 24",
+   "date": "2026-12-31T07:16:05+00:00",
+   "extrait": "Marquée par le souvenir du drame, la station suisse de Crans-Montana s'apprête à vivre une Saint-Sylvestre particulière. Un an après l'incendie du bar Le Constellation, qui a fait 41 morts et 115…",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "0c77c7873a9d",
+   "titre": "Premier League : Arsenal reprend le large après sa victoire à Fulham",
+   "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261231-premier-league-arsenal-reprend-le-large-apr%C3%A8s-sa-victoire-%C3%A0-fulham",
+   "source": "France 24",
+   "date": "2026-12-31T07:05:22+00:00",
+   "extrait": "Arsenal s'est imposé sur la pelouse de Fulham (2-1) et a conforté sa place de leader en Premier League. Menés, les Gunners ont renversé la rencontre en première période grâce à des buts d'Hincapié…",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
    "id": "201de138a446",
-   "titre": "New year ceasefire between Russia and Ukraine appears to hold",
+   "titre": "New year ceasefire between Russia and Ukraine appears to be holding",
    "lien": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-31T06:49:42+00:00",
@@ -84,10 +119,10 @@
   },
   {
    "id": "c170a7dd3772",
-   "titre": "Le budget 2027 publié au Journal officiel, une première à cette date depuis deux ans",
+   "titre": "Le budget publié au « Journal officiel » au 31 décembre, ce n’était plus le cas depuis deux ans",
    "lien": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
    "source": "Le Monde",
-   "date": "2026-12-31T06:31:05+00:00",
+   "date": "2026-12-31T06:31:01+00:00",
    "extrait": "En 2024 et 2025, faute de budget voté à temps, le Parlement avait dû adopter en fin d’année une loi spéciale, et les lois de finances n’avaient été promulguées qu’en février 2025 et 2026.",
    "tags": [
     "Politique",
@@ -157,7 +192,7 @@
   },
   {
    "id": "5e4c530bd6ac",
-   "titre": "\"On mérite de la reconnaissance\" : les données personnelles des journalistes publiées sur internet par un groupe qui veut se faire connaître",
+   "titre": "\"On mérite de la reconnaissance\" : les données personnelles des journalistes publiées sur internet par un groupe d'ados qui veut se faire connaître",
    "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/on-merite-de-la-reconnaissance-les-donnees-personnelles-des-journalistes-publiees-sur-internet-par-un-groupe-qui-veut-se-faire-connaitre_8110703.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-31T06:21:15+00:00",
@@ -183,7 +218,7 @@
    "lien": "https://www.franceinfo.fr/sante/budget-de-la-secu-on-va-continuer-a-avoir-quelques-patients-qui-n-ont-aucun-sens-civique-estime-le-medecin-jerome-marty-apres-la-censure-de-la-taxe-lapin_8350898.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2026-12-31T06:07:41+00:00",
-   "extrait": "le Conseil constitutionnel a censuré mercredi la \"taxe lapin\", une pénalité financière pour les patients qui n'honorent pas leurs rendez-vous.",
+   "extrait": "Le Conseil constitutionnel a censuré mercredi la \"taxe lapin\", une pénalité financière pour les patients qui n'honorent pas leurs rendez-vous.",
    "tags": [
     "Économie"
    ],
@@ -319,19 +354,6 @@
    "zone": "france"
   },
   {
-   "id": "4cde75a1bd59",
-   "titre": "Trump signs legislation to ban Chinese cars from US market",
-   "lien": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2026-12-31T05:26:06+00:00",
-   "extrait": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "monde"
-  },
-  {
    "id": "77872f74ec42",
    "titre": "\"Qu'il parte vite\" : le Rassemblement national souhaite réduire le délai entre le second tour de la présidentielle et la passation de pouvoir",
    "lien": "https://www.franceinfo.fr/elections/qu-il-parte-vite-le-rassemblement-national-souhaite-reduire-le-delai-entre-le-second-tour-de-la-presidentielle-et-la-passation-de-pouvoir_8350523.html#xtor=RSS-3-[lestitres]",
@@ -390,6 +412,18 @@
     "Conflits"
    ],
    "zone": "usa"
+  },
+  {
+   "id": "2fb0afd90a82",
+   "titre": "« L’attaque américaine contre Cuba est une parfaite illustration de l’effondrement de l’ordre international et de l’hypocrisie de ses acteurs »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/31/l-attaque-americaine-contre-cuba-est-une-parfaite-illustration-de-l-effondrement-de-l-ordre-international-et-de-l-hypocrisie-de-ses-acteurs_6826785_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-31T04:30:21+00:00",
+   "extrait": "Au lendemain des bombardements de La Havane, la crise s’est déplacée à l’ONU, où la Russie, la Chine et les Etats-Unis se sont livrés à un festival de duplicité. C’était la force contre le droit et…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
   },
   {
    "id": "90ba2153ec3f",
@@ -533,6 +567,18 @@
    "extrait": "Un hôtel de Gedaref, dans l'est du Soudan près de la frontière éthiopienne, a été touché par des frappes de drones jeudi. La chaîne Al Jazeera rapporte qu'un de ses caméramans, Al-Tayeb Hassan, a…",
    "tags": [
     "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "d69784e270a5",
+   "titre": "Pour ses derniers vœux du Nouvel An, Macron attendu sur les \"grands défis\" à venir",
+   "lien": "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir",
+   "source": "France 24",
+   "date": "2026-12-31T01:20:17+00:00",
+   "extrait": "Emmanuel Macron prononcera, jeudi soir, ses derniers vœux du Nouvel An avant la fin de son mandat. Selon un proche du président français, il devrait évoquer les \"grands défis\" des années à venir, à…",
+   "tags": [
+    "Politique"
    ],
    "zone": "monde"
   },
@@ -3422,50 +3468,6 @@
    "source": "franceinfo",
    "date": "2026-12-30T09:18:05+00:00",
    "extrait": "Le site était inaccessible depuis le 24 décembre, après une suspicion de cyberattaque. Un \"délai de tolérance\" avait été mis en place pour le paiement en ligne des amendes.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "7e18d9b42bb7",
-   "titre": "Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, des centaines de mineurs bloqués sous terre",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-30T09:10:58+00:00",
-   "extrait": "La compagnie régionale d'électricité n'a pas précisé quand le courant serait rétabli. La population ukrainienne doit éviter les déplacements non indispensables.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "16508a32fef6",
-   "titre": "\"Ils m'ont aspergée d'essence\" : en RD Congo, les agressions de soignants d'Ebola en hausse",
-   "lien": "https://www.france24.com/fr/afrique/20261230-aspergee-essence-rdc-agressions-soignants-ebola-hausse",
-   "source": "France 24",
-   "date": "2026-12-30T09:10:48+00:00",
-   "extrait": "La République démocratique du Congo n'arrive toujours pas à maîtriser l'épidémie d'Ebola. Le manque de confiance envers les autorités sanitaires constitue un des principaux obstacles. Pendant les…",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "8960ad3222ee",
-   "titre": "Allemagne : le bilan de l’effondrement d’un immeuble à Leverkusen s’alourdit à huit morts, une enquête a été ouverte contre un habitant",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/30/allemagne-le-bilan-de-l-effondrement-d-un-immeuble-a-leverkusen-s-alourdit-a-huit-morts-une-enquete-ouverte-contre-un-habitant_6826569_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-30T09:02:12+00:00",
-   "extrait": "L’homme de 56 ans est soupçonné d’avoir provoqué une explosion. Mais « la cause exacte de l’effondrement de l’immeuble tout comme les circonstances et les mobiles éventuels restent encore à…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b1e4e42743bb",
-   "titre": "« Translocation patrimoniale », ou comment chercher à mieux nommer les spoliations d’œuvres d’art",
-   "lien": "https://www.lemonde.fr/idees/article/2026/12/30/translocation-patrimoniale-ou-comment-chercher-a-mieux-nommer-les-spoliations-d-uvres-d-art_6826567_3232.html",
-   "source": "Le Monde",
-   "date": "2026-12-30T09:00:06+00:00",
-   "extrait": "Soucieuse de mettre la question de l’appropriation forcée des œuvres au cœur de l’espace public, l’historienne de l’art Bénédicte Savoy propose de substituer cette locution aux termes « vol » ou «…",
    "tags": [],
    "zone": "france"
   }
