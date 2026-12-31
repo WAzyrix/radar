@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-31T01:05:41+00:00",
+ "maj": "2026-12-31T02:05:53+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "928245ecb2eb",
+   "titre": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "lien": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T01:14:13+00:00",
+   "extrait": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa…",
+   "tags": [
+    "Fuite de données",
+    "IA"
+   ]
+  },
   {
    "id": "22494c23da08",
    "titre": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -3314,15 +3326,6 @@
    "source": "Korben",
    "date": "2026-12-18T07:55:10+00:00",
    "extrait": "Geomys lance Magnolia, une autorité de certification post-quantique gratuite opérée depuis l'Europe. Aucun navigateur ne reconnaît encore ses certificats par défaut : ce que changent ces certificats…",
-   "tags": []
-  },
-  {
-   "id": "27f05a82c523",
-   "titre": "NTFS-3G enfin corrigé - Un vrai bordel qui vous oblige à vérifier vos fichiers compressés",
-   "lien": "https://korben.info/ntfs-3g-2026-12-corruption.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-18T07:01:26+00:00",
-   "extrait": "NTFS-3G 2026.12.17 répare deux régressions qui touchent les fichiers NTFS compressés. Qui est exposé, comment le vérifier, et pourquoi la mise à jour ne répare pas les fichiers déjà abîmés.",
    "tags": []
   }
  ]
