@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-31T08:05:42+00:00",
+ "maj": "2026-12-31T09:05:46+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,65 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "e18599940cbb",
+   "titre": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "lien": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T08:51:31+00:00",
+   "extrait": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully…",
+   "tags": [
+    "Fuite de données",
+    "IA"
+   ]
+  },
+  {
+   "id": "1ac00fd23408",
+   "titre": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "lien": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T08:48:35+00:00",
+   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
+  {
+   "id": "b0f0f1532c1e",
+   "titre": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "lien": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T08:34:19+00:00",
+   "extrait": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's…",
+   "tags": [
+    "Mobile"
+   ]
+  },
+  {
+   "id": "eec837a818cc",
+   "titre": "Vim flaw lets a crafted text file run commands when opened",
+   "lien": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T08:15:23+00:00",
+   "extrait": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text…",
+   "tags": [
+    "Faille",
+    "Linux"
+   ]
+  },
+  {
+   "id": "64c23ecdbd16",
+   "titre": "FrostWire - Une IA aux commandes du client BitTorrent",
+   "lien": "https://korben.info/frostwire-bittorrent-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-31T08:00:00+00:00",
+   "extrait": "FrostWire sort un client BitTorrent en ligne de commande, avec un guide pour agents IA. Des idées d'usage, un essai avec Debian et la consigne à ne pas oublier.",
+   "tags": [
+    "IA",
+    "Linux"
+   ]
+  },
   {
    "id": "d5dcffe004b1",
    "titre": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -3271,63 +3330,6 @@
    "extrait": "Le service securityd remettait la clé maître du trousseau Système à n'importe quel programme local, sans mot de passe. Apple a corrigé la faille dans macOS 27.3 — et non, ce ne sont pas vos mots de…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "25e0d8a38b91",
-   "titre": "Comment faire taire un créateur de contenu en 6 étapes",
-   "lien": "https://korben.info/faire-taire-createur-contenu-tuto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-18T09:22:34+00:00",
-   "extrait": "Un faux tuto pour apprenti dictateur : attendre la story de trop, sortir le bélier à 7 h, garder au chaud, puis couper le micro avant tout jugement. Parfaitement théorique, évidemment.",
-   "tags": [
-    "Outil"
-   ]
-  },
-  {
-   "id": "3a41d3cb0e15",
-   "titre": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T09:16:32+00:00",
-   "extrait": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "73d77e45cf9b",
-   "titre": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "lien": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T08:56:08+00:00",
-   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known…",
-   "tags": [
-    "CVE",
-    "Faille"
-   ]
-  },
-  {
-   "id": "1ed0966b0f5b",
-   "titre": "UnhobbleX - Le PhysX CPU passe au multicœur",
-   "lien": "https://korben.info/physx-cpu-multicoeur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-18T08:34:23+00:00",
-   "extrait": "Un outil open source répartit sur plusieurs cœurs le PhysX CPU de sept jeux comme Borderlands 2 ou Metro (hors Redux). Les gains affichés sont ceux de l'auteur, et c'est surtout sur Radeon ou Arc…",
-   "tags": [
-    "Outil"
-   ]
-  },
-  {
-   "id": "d188e5713eff",
-   "titre": "1Password links November security breach to fake job interview",
-   "lien": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T08:13:51+00:00",
-   "extrait": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-   "tags": [
-    "Fuite de données",
-    "Malware"
    ]
   }
  ]
