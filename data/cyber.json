@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-31T15:05:38+00:00",
+ "maj": "2026-12-31T16:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,29 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "278b500f7ddd",
+   "titre": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "lien": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T15:49:47+00:00",
+   "extrait": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "96396d344e9c",
+   "titre": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "lien": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T15:17:26+00:00",
+   "extrait": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual…",
+   "tags": [
+    "Faille",
+    "Fuite de données"
+   ]
+  },
   {
    "id": "59d1c9ef5fba",
    "titre": "Zoho confirms data breach after hackers compromise employee accounts",
@@ -3317,26 +3340,6 @@
    "extrait": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most…",
    "tags": [
     "Faille"
-   ]
-  },
-  {
-   "id": "f06129ea5c9c",
-   "titre": "Mes pages vues explosaient. Mais qui lisait vraiment le site ?",
-   "lien": "https://korben.info/meta-webindexer-stats-gonflees.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-18T10:47:01+00:00",
-   "extrait": "Mon trafic grimpait, mes visiteurs uniques non. Une fois les robots vérifiés mis de côté, Meta-WebIndexer pesait à lui seul un tiers des pages servies. Voici comment faire le tri chez vous.",
-   "tags": []
-  },
-  {
-   "id": "f23de44869f1",
-   "titre": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "lien": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T10:20:40+00:00",
-   "extrait": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-   "tags": [
-    "Fuite de données"
    ]
   }
  ]
