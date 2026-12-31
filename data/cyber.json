@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-31T12:05:41+00:00",
+ "maj": "2026-12-31T13:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "c925fe82a2ab",
+   "titre": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "lien": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T11:54:01+00:00",
+   "extrait": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became…",
+   "tags": [
+    "Faille",
+    "Outil"
+   ]
+  },
   {
    "id": "e18599940cbb",
    "titre": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -3320,17 +3332,6 @@
    "date": "2026-12-18T10:06:09+00:00",
    "extrait": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en…",
    "tags": []
-  },
-  {
-   "id": "b71b5f3623eb",
-   "titre": "macOS livrait son trousseau Système à tout programme local qui en faisait la demande",
-   "lien": "https://korben.info/macos-securityd-cle-trousseau-systeme.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-18T09:54:11+00:00",
-   "extrait": "Le service securityd remettait la clé maître du trousseau Système à n'importe quel programme local, sans mot de passe. Apple a corrigé la faille dans macOS 27.3 — et non, ce ne sont pas vos mots de…",
-   "tags": [
-    "Faille"
-   ]
   }
  ]
 }
