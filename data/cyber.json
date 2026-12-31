@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-31T16:05:38+00:00",
+ "maj": "2026-12-31T17:05:37+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "8270ffa0d3ea",
+   "titre": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "lien": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T16:14:11+00:00",
+   "extrait": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+   "tags": [
+    "Fuite de données",
+    "IA"
+   ]
+  },
   {
    "id": "278b500f7ddd",
    "titre": "Vail Resorts data breach exposed personal info of 8.9 million guests",
@@ -3327,17 +3339,6 @@
    "source": "BleepingComputer",
    "date": "2026-12-18T11:24:48+00:00",
    "extrait": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-   "tags": [
-    "Faille"
-   ]
-  },
-  {
-   "id": "e1dc9bae8138",
-   "titre": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "lien": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T11:13:35+00:00",
-   "extrait": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most…",
    "tags": [
     "Faille"
    ]
