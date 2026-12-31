@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-31T20:15:20+00:00",
+ "maj": "2026-12-31T21:05:52+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,17 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "11193879d502",
+   "titre": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "lien": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T20:56:54+00:00",
+   "extrait": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "8270ffa0d3ea",
    "titre": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -3330,17 +3341,6 @@
    "tags": [
     "Jailbreak",
     "IA"
-   ]
-  },
-  {
-   "id": "6536eaddc32d",
-   "titre": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "lien": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T11:24:48+00:00",
-   "extrait": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-   "tags": [
-    "Faille"
    ]
   }
  ]

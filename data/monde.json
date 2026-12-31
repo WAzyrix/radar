@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-31T20:15:20+00:00",
+ "maj": "2026-12-31T21:05:52+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,15 +19,39 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "franceinfo"
+ ],
  "articles": [
+  {
+   "id": "ecfd49a2dd3f",
+   "titre": "AI-fueled cyberattacks are overwhelming the experts who stop them",
+   "lien": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
+   "source": "CBS News",
+   "date": "2026-12-31T20:37:35+00:00",
+   "extrait": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
+   "tags": [
+    "Tech"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "10facc241c56",
+   "titre": "\"Face the Nation with Margaret Brennan\" guests for Jan. 3, 2027",
+   "lien": "https://www.cbsnews.com/news/face-the-nation-margaret-brennan-guests-jan-3-2027/",
+   "source": "CBS News",
+   "date": "2026-12-31T20:34:26+00:00",
+   "extrait": "This week's guests include Republican Rep. Tom Emmer of Minnesota and Democratic Rep. Jim Himes of Connecticut.",
+   "tags": [],
+   "zone": "usa"
+  },
   {
    "id": "201de138a446",
    "titre": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
    "lien": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2026-12-31T20:15:31+00:00",
-   "extrait": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+   "extrait": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a…",
    "tags": [
     "Conflits"
    ],
@@ -72,10 +96,10 @@
   },
   {
    "id": "1540da7798c3",
-   "titre": "Virginia becomes 5th state to declare emergency due to cyberattacks",
+   "titre": "Virginia is 5th state to declare emergency over cyberattacks",
    "lien": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
    "source": "CBS News",
-   "date": "2026-12-31T19:36:55+00:00",
+   "date": "2026-12-31T19:36:00+00:00",
    "extrait": "Virginia, Maryland, Kansas, Wyoming and Missouri previously declared states of emergency following cyberattacks.",
    "tags": [],
    "zone": "usa"
@@ -106,7 +130,7 @@
   },
   {
    "id": "ceba71b1a276",
-   "titre": "EN DIRECT, Nouvel An 2027 | Emmanuel Macron à propos de l’élection présidentielle : « Pour nos enfants, préférons l’avenir aux rancœurs du passé et aux colères du présent »",
+   "titre": "EN DIRECT, Nouvel An 2027 | Emmanuel Macron reconnaît, lors de ses derniers vœux aux Français, qu’il n’a « pas tout réussi » en dix ans, et estime que « l’histoire jugera » son bilan",
    "lien": "https://www.lemonde.fr/les-envies-du-monde/live/2026/12/31/en-direct-nouvel-an-2027-emmanuel-macron-reconnait-lors-de-ses-derniers-voeux-aux-francais-n-avoir-pas-tout-reussi-en-dix-ans-et-estime-que-l-histoire-jugera-son-bilan_6826987_6024727.html",
    "source": "Le Monde",
    "date": "2026-12-31T19:09:43+00:00",
@@ -365,6 +389,19 @@
    "zone": "usa"
   },
   {
+   "id": "87e6ae8de4fa",
+   "titre": "En Irak, Bagdad accentue la pression sur les milices pro-iraniennes pour reprendre leur contrôle",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-31T17:30:03+00:00",
+   "extrait": "Fort du soutien de Washington, le premier ministre irakien, Ali Al-Zaidi, multiplie les mesures visant à reprendre le contrôle des factions armées chiites. Les résistances au désarmement de ces…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "c2c770d43152",
    "titre": "Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
    "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/en-images-australie-thailande-inde-le-monde-bascule-peu-a-peu-en-2027_8351408.html#xtor=RSS-3-[lestitres]",
@@ -414,6 +451,16 @@
    "tags": [
     "Climat"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "74e59b4c5342",
+   "titre": "« Un plaisir gustatif m’envahit dès la première bouchée de canard Apicius, je ne peux pas cacher mon émotion » : le jour où Patrice a pleuré de joie",
+   "lien": "https://www.lemonde.fr/intimites/article/2026/12/31/un-plaisir-gustatif-m-envahit-des-la-premiere-bouchee-de-canard-apicius-je-ne-peux-pas-cacher-mon-emotion-le-jour-ou-patrice-a-pleure-de-joie_6827007_6190330.html",
+   "source": "Le Monde",
+   "date": "2026-12-31T17:00:14+00:00",
+   "extrait": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Patrice Merville, 77 ans, avocat à la retraite à Paris, revient sur…",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -2296,7 +2343,7 @@
    "titre": "Rose Parade postponed amid storm, new date to be confirmed",
    "lien": "https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/",
    "source": "CBS News",
-   "date": "2026-12-31T06:42:37+00:00",
+   "date": "2026-12-31T06:42:00+00:00",
    "extrait": "For the first time in its 138-year history, the Rose Parade in Pasadena will be postponed from its usual Jan. 1 date because of a powerful storm​ expected to impact most of Southern California.",
    "tags": [
     "Climat"
@@ -2551,6 +2598,16 @@
    "zone": "france"
   },
   {
+   "id": "286d373aa664",
+   "titre": "« La belle aventure » du bathyscaphe, ce sous-marin qui fut le premier explorateur des abysses, bientôt restauré à Toulon",
+   "lien": "https://www.lemonde.fr/sciences/article/2026/12/31/la-belle-aventure-du-bathyscaphe-ce-sous-marin-qui-fut-le-premier-explorateur-des-abysses-bientot-restaure-a-toulon_6826945_1650684.html",
+   "source": "Le Monde",
+   "date": "2026-12-31T05:30:02+00:00",
+   "extrait": "Le « FNRS-III », fleuron des missions sous-marines françaises du milieu du XXᵉ siècle, qui rouille aujourd’hui dans la cité du Var, va faire peau neuve d’ici au printemps 2027. Retour sur l’histoire…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "77872f74ec42",
    "titre": "\"Qu'il parte vite\" : le Rassemblement national souhaite réduire le délai entre le second tour de la présidentielle et la passation de pouvoir",
    "lien": "https://www.franceinfo.fr/elections/qu-il-parte-vite-le-rassemblement-national-souhaite-reduire-le-delai-entre-le-second-tour-de-la-presidentielle-et-la-passation-de-pouvoir_8350523.html#xtor=RSS-3-[lestitres]",
@@ -2628,6 +2685,16 @@
     "Climat",
     "Tech"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "c2c8db9ddc56",
+   "titre": "Les Bulgares et les Roumains se voient comme des « citoyens européens de seconde zone », vingt ans après leur entrée dans l’UE",
+   "lien": "https://www.lemonde.fr/international/article/2026/12/31/les-bulgares-et-les-roumains-se-voient-comme-des-citoyens-europeens-de-seconde-zone-vingt-ans-apres-leur-entree-dans-l-ue_6826852_3210.html",
+   "source": "Le Monde",
+   "date": "2026-12-31T05:00:07+00:00",
+   "extrait": "Membres de l’Union européenne depuis 2007, la Bulgarie et la Roumanie sont confrontées à l’euroscepticisme grandissant de leur population. A l’image de ce qu’éprouvent les habitants de Roussé et de…",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -3398,73 +3465,6 @@
    "tags": [
     "Politique",
     "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "8cbb829c1dbe",
-   "titre": "Didier Lallement, ancien préfet de police de Paris, siégera en tant qu’expert à la commission de qualification des émeutes",
-   "lien": "https://www.lemonde.fr/societe/article/2026/12/30/didier-lallement-ancien-prefet-de-police-de-paris-siegera-en-tant-qu-expert-a-la-commission-de-qualification-des-emeutes_6826642_3224.html",
-   "source": "Le Monde",
-   "date": "2026-12-30T20:30:41+00:00",
-   "extrait": "Très critiqué pour sa gestion jugée brutale des manifestations à Paris, M. Lallement fait notamment l’objet de deux informations judiciaires au sujet du maintien de l’ordre pendant le mouvement des…",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b8c377fea20a",
-   "titre": "What happens if you can't afford your pet insurance deductible?",
-   "lien": "https://www.cbsnews.com/news/what-happens-if-you-cant-afford-pet-insurance-deductible/",
-   "source": "CBS News",
-   "date": "2026-12-30T20:26:53+00:00",
-   "extrait": "Can't afford your pet insurance deductible when a big vet bill hits? Here's what could happen and what you can do.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "8d99c1e081c9",
-   "titre": "Affaire des actions Hermès : LVMH annonce la fin des procédures judiciaires avec l'héritier Nicolas Puech",
-   "lien": "https://www.franceinfo.fr/economie/entreprises/affaire-des-actions-hermes-lvmh-annonce-la-fin-des-procedures-judiciaires-avec-l-heritier-nicolas-puech_8350427.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-30T20:21:16+00:00",
-   "extrait": "Nicolas Puech, arrière-petits-fils du fondateur d'Hermès, réclamait plus de 14 milliards d'euros au groupe de luxe français.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "724d690ecc93",
-   "titre": "2026 in review: WCCO's most memorable, most clickable stories of the year",
-   "lien": "https://www.cbsnews.com/live-updates/best-of-wcco-2026-favorite-minnesota-stories-of-the-year/",
-   "source": "CBS News",
-   "date": "2026-12-30T20:14:18+00:00",
-   "extrait": "WCCO looks back at the stories we're proudest of from 2026, including a doctor back in her white coat, a WWII \"Code Girl,\" Jimmy Jam and Terry Lewis inside Electric Fetus and a baby who finally went…",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "e05361de04f3",
-   "titre": "Democrats skeptical of idea Cuba posed imminent threat to U.S.",
-   "lien": "https://www.cbsnews.com/video/democrats-slam-idea-cuba-posed-imminent-threat-to-us/",
-   "source": "CBS News",
-   "date": "2026-12-30T20:10:00+00:00",
-   "extrait": "Congress is continuing to react to President Trump's decision to launch strikes against Cuba. CBS News' Taurean Small reports and Kpler analyst Matt Smith joins with his thoughts.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "05ee30bda573",
-   "titre": "Le Conseil constitutionnel valide l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires français",
-   "lien": "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_8350448.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-30T20:08:32+00:00",
-   "extrait": "Le gouvernement s'était opposé au texte, mais les Sages ont validé la disposition prévoyant une présomption incontestable d'exposition aux rayonnements issus des essais nucléaires pour les personnes…",
-   "tags": [
-    "Politique"
    ],
    "zone": "france"
   }
