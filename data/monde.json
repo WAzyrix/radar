@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2026-12-31T03:05:44+00:00",
+ "maj": "2026-12-31T04:05:42+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -21,6 +21,77 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "d98852b38110",
+   "titre": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+   "lien": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+   "source": "CBS News",
+   "date": "2026-12-31T04:03:39+00:00",
+   "extrait": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "465c3bcf0ca3",
+   "titre": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+   "lien": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
+   "source": "CBS News",
+   "date": "2026-12-31T03:35:30+00:00",
+   "extrait": "The CIA assessed that Cuban-made drones were not capable of reaching the United States, two U.S. officials confirmed to CBS News on Wednesday.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "50e231a0b128",
+   "titre": "La Californie secouée par de violentes intempéries qui contrarient déjà les célébrations du Nouvel An",
+   "lien": "https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html",
+   "source": "Le Monde",
+   "date": "2026-12-31T03:20:19+00:00",
+   "extrait": "Le risque de crues soudaines et d’inondations urbaines « susceptibles de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "23cb07d032ae",
+   "titre": "Nouvelle frappe au Liban, \"une continuité de la politique de Benjamin Netanyahu\"",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-nouvelle-frappe-au-liban-une-continuit%C3%A9-de-la-politique-de-benjamin-netanyahu",
+   "source": "France 24",
+   "date": "2026-12-31T03:18:23+00:00",
+   "extrait": "Un car a été frappé mercredi dans le nord du Liban par Israël, qui a affirmé qu'il transportait des armes pour le Hezbollah. \"Ça faisait longtemps qu'Israël n'avait pas frappé aussi profondément…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "7ba4e8ebbe44",
+   "titre": "Coupures de courant et frappes avant le début de la trêve du Nouvel An",
+   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-coupures-de-courant-et-frappes-avant-le-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an",
+   "source": "France 24",
+   "date": "2026-12-31T03:03:15+00:00",
+   "extrait": "La trêve entre Kiev et Moscou, censée durer 48 heures, arrive à un \"moment critique pour les Ukrainiens\", relève Emmanuelle Chaze, la correspondante de France 24 en direct de Kharkiv. Elle fait part…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "d8efea52140c",
+   "titre": "Ukraine en direct : le cessez-le-feu du Nouvel an a débuté, la Russie dit le respecter",
+   "lien": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve",
+   "source": "France 24",
+   "date": "2026-12-31T02:46:44+00:00",
+   "extrait": "La trêve de 48 heures entre la Russie et l'Ukraine a débuté mercredi à 21 h 01 (GMT). Le ministère russe de la Défense a dit, tôt jeudi, que ce deuxième cessez-le-feu était respecté par ses forces…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
   {
    "id": "e5f358729c7b",
    "titre": "Judge lets Trump admin. move forward with vote on golf course",
@@ -112,19 +183,6 @@
    "date": "2026-12-31T00:56:20+00:00",
    "extrait": "A New Year ceasefire took effect hours after the two countries exchanged 1,400 prisoners of war and Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine.",
    "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "d98852b38110",
-   "titre": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-   "lien": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-   "source": "CBS News",
-   "date": "2026-12-31T00:55:08+00:00",
-   "extrait": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-   "tags": [
-    "Politique",
     "Conflits"
    ],
    "zone": "usa"
@@ -281,7 +339,7 @@
   },
   {
    "id": "16436847cea3",
-   "titre": "Avant son départ, Antonio Guterres salue la Finul et appelle les Houthis à libérer les employés de l'ONU",
+   "titre": "Avant son départ de l'ONU, Antonio Guterres salue le travail de la Finul",
    "lien": "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire",
    "source": "France 24",
    "date": "2026-12-30T23:38:21+00:00",
@@ -557,7 +615,7 @@
    "titre": "Trump touts \"extremely good talks\" with Cuba, says Rubio in touch with regime",
    "lien": "https://www.cbsnews.com/video/trump-touts-extremely-good-talks-with-cuba-says-rubio-in-touch-with-government/",
    "source": "CBS News",
-   "date": "2026-12-30T21:36:22+00:00",
+   "date": "2026-12-30T21:36:00+00:00",
    "extrait": "President Trump touted \"extremely good talks\" with Cuba after conducting targeted strikes on the island. Mr. Trump also said Secretary of State Marco Rubio has been in touch with the Cubans on an…",
    "tags": [
     "Politique",
@@ -1303,7 +1361,7 @@
    "titre": "Un apéro avec Anna Roy, sage-femme : « Une chose dont je suis fière, c’est d’avoir contribué à faire reconnaître ma profession à sa juste valeur »",
    "lien": "https://www.lemonde.fr/m-perso/article/2026/12/30/un-apero-avec-anna-roy-sage-femme-une-chose-dont-je-suis-fiere-c-est-d-avoir-contribue-a-faire-reconnaitre-ma-profession-a-sa-juste-valeur_6826620_4497916.html",
    "source": "Le Monde",
-   "date": "2026-12-30T17:00:06+00:00",
+   "date": "2026-12-30T17:00:03+00:00",
    "extrait": "Chaque semaine, « L’Epoque » paie son coup. Chroniqueuse de l’émission « La Maison des maternelles », sur France Télévisions, la maïeuticienne est l’autrice de plusieurs ouvrages, dont le dernier, «…",
    "tags": [],
    "zone": "france"
@@ -1330,6 +1388,18 @@
    "extrait": "Depuis les frappes états-uniennes de lundi à Cuba, des montages vidéo montrant des amas de déchets à La Havane circulent sur les réseaux sociaux, où des utilisateurs, proches de la mouvance…",
    "tags": [
     "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "8ee0eb476d79",
+   "titre": "Israël frappe un car transportant des armes du Hezbollah dans le nord du Liban, le mouvement dément",
+   "lien": "https://www.france24.com/fr/moyen-orient/20261230-isra%C3%ABl-a-frapp%C3%A9-un-car-transportant-des-armes-du-hezbollah-au-liban-le-mouvement-d%C3%A9ment",
+   "source": "France 24",
+   "date": "2026-12-30T16:52:22+00:00",
+   "extrait": "L'armée israélienne a déclaré mercredi avoir frappé un bus de transport de passagers immatriculé en Syrie, qui contiendrait une cargaison d'armes destinée au Hezbollah, dans la région de Tripoli…",
+   "tags": [
     "Conflits"
    ],
    "zone": "monde"
@@ -3385,77 +3455,6 @@
     "Politique",
     "Santé"
    ],
-   "zone": "france"
-  },
-  {
-   "id": "d5f49445da4b",
-   "titre": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette",
-   "lien": "https://www.lemonde.fr/planete/article/2026/12/30/climat-et-biodiversite-10-films-et-podcasts-a-savourer-sous-la-couette_6826561_3244.html",
-   "source": "Le Monde",
-   "date": "2026-12-30T05:30:04+00:00",
-   "extrait": "Pour finir l’année 2026 en douceur et commencer 2027 avec des idées et de l’espoir, une sélection de films et de podcasts de l’équipe du podcast « Chaleur humaine »",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "7273d22c0dcd",
-   "titre": "Officials say storm could force decision on whether to postpone Rose Parade",
-   "lien": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/",
-   "source": "CBS News",
-   "date": "2026-12-30T05:24:00+00:00",
-   "extrait": "An incoming winter storm could potentially force the postponement of the New Year's Day Rose Parade in Pasadena for the first time in the event's 138-year history.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "91fad55cdd13",
-   "titre": "\"Vous êtes un menteur !\" : un vif échange à l'ONU entre les ambassadeurs américain et cubain refait surface après les frappes à La Havane",
-   "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/menteur-vous-ne-pouvez-pas-me-reduire-au-silence-un-vif-echange-a-l-onu-refait-surface-apres-les-frappes-americaines-a-cuba_8348642.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-30T05:22:56+00:00",
-   "extrait": "Le 27 octobre dernier, l'ambassadeur américain, Mike Waltz, et le ministre cubain des Affaires étrangères, Bruno Rodriguez, s'étaient violemment invectivés en pleine Assemblée générale des Nations…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "fc253845627d",
-   "titre": "Attaque américaine contre Cuba : des images satellites montrent les dégâts de la \"frappe limitée\" à La Havane",
-   "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/avant-apres-attaque-americaine-contre-cuba-des-images-satellites-montrent-les-degats-de-la-frappe-limitee_8348480.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-30T05:22:30+00:00",
-   "extrait": "Lancée après des mois de pression croissante, cette première intervention militaire américaine à Cuba depuis 1961 a été largement condamnée à travers le monde comme un acte d'agression. La nature…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "69ccf9d568ff",
-   "titre": "Réunion d'urgence au Conseil de sécurité de l'ONU sur Cuba",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
-   "source": "France 24",
-   "date": "2026-12-30T05:05:18+00:00",
-   "extrait": "Au lendemain des frappes américaines sur Cuba, le Conseil de sécurité de l'ONU s'est réuni en urgence à New York. À la tribune, le représentant américain Mike Waltz a affirmé que les frappes avaient…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "00544bca1f73",
-   "titre": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
-   "lien": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
-   "source": "Le Monde",
-   "date": "2026-12-30T05:04:35+00:00",
-   "extrait": "Outre le piratage spectaculaire de Binance, le FBI accuse Pyongyang d’avoir « agressivement ciblé des personnes travaillant dans les secteurs des cryptomonnaies et du Web3, en recourant à des…",
-   "tags": [],
    "zone": "france"
   }
  ]
