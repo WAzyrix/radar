@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2026-12-31T14:05:39+00:00",
+ "maj": "2026-12-31T15:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "59d1c9ef5fba",
+   "titre": "Zoho confirms data breach after hackers compromise employee accounts",
+   "lien": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T14:45:30+00:00",
+   "extrait": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "3bcecc13d127",
+   "titre": "PocketNT - De vrais logiciels Windows sur votre Android",
+   "lien": "https://korben.info/pocketnt-windows-11-android-sans-root.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-31T14:30:00+00:00",
+   "extrait": "PocketNT lance LibreOffice, Firefox ou VS Code pour Windows sur Android, sans root. Voici ce qu'il faut comme téléphone, et ce qui coince encore.",
+   "tags": [
+    "Outil",
+    "Windows",
+    "Mobile"
+   ]
+  },
   {
    "id": "c925fe82a2ab",
    "titre": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -3314,24 +3338,6 @@
    "tags": [
     "Fuite de données"
    ]
-  },
-  {
-   "id": "aae4d5dc5e90",
-   "titre": "GPT 6-3 recolle les papiers déchiquetés d'Epstein",
-   "lien": "https://korben.info/epstein-papiers-dechiquetes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-18T10:17:45+00:00",
-   "extrait": "Un développeur dit avoir replacé avec GPT-6.3 Astra 8 768 pièces des papiers déchiquetés d'Epstein. Son comparatif avec le FBI ne repose pas sur la même base, et des lamelles semblent mal placées.",
-   "tags": []
-  },
-  {
-   "id": "2b015a6c456f",
-   "titre": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
-   "lien": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
-   "source": "Zataz",
-   "date": "2026-12-18T10:06:09+00:00",
-   "extrait": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en…",
-   "tags": []
   }
  ]
 }
