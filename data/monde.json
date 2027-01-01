@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2027-01-01T20:05:37+00:00",
+ "maj": "2027-01-01T20:32:25+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,22 +22,64 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "8bb504f481df",
+   "titre": "8 injured in NYC truck explosion; mayor says blast appears accidental",
+   "lien": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
+   "source": "CBS News",
+   "date": "2027-01-01T20:15:40+00:00",
+   "extrait": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "84f66b5b656b",
+   "titre": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
+   "lien": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+   "source": "France 24",
+   "date": "2027-01-01T20:15:15+00:00",
+   "extrait": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "b03f61a69359",
+   "titre": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "lien": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2027-01-01T20:09:27+00:00",
+   "extrait": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "98fba5543508",
+   "titre": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+   "lien": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2027-01-01T20:05:37+00:00",
+   "extrait": "Il s'agit d'une mesure de \"précaution\", a fait savoir, vendredi, le ministère des Affaires étrangères britannique.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "a7e4a9dd50e3",
+   "titre": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "lien": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2027-01-01T19:52:32+00:00",
+   "extrait": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
    "id": "9def2f07aee3",
    "titre": "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
    "lien": "https://www.cbsnews.com/news/gucci-owner-kering-discarded-157000-luxury-items/",
    "source": "CBS News",
    "date": "2027-01-01T19:44:43+00:00",
    "extrait": "The company behind Gucci, Balenciaga and other high-end brands dumped millions of dollars' worth of products last year. Here's why.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "8bb504f481df",
-   "titre": "8 injured in NYC truck explosion; mayor says blast appears accidental",
-   "lien": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
-   "source": "CBS News",
-   "date": "2027-01-01T19:42:26+00:00",
-   "extrait": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
    "tags": [],
    "zone": "usa"
   },
@@ -88,7 +130,7 @@
    "titre": "Massive storm ramps up in Southern California",
    "lien": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
    "source": "CBS News",
-   "date": "2027-01-01T19:26:11+00:00",
+   "date": "2027-01-01T19:26:00+00:00",
    "extrait": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service.",
    "tags": [
     "Climat"
@@ -135,8 +177,8 @@
    "titre": "L’élection controversée d’Israël au conseil d’administration de l’Unicef",
    "lien": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html",
    "source": "Le Monde",
-   "date": "2027-01-01T19:07:53+00:00",
-   "extrait": "Israël siège, à partir du 1ᵉʳ janvier 2027 et pour une durée d’un an, au conseil d’administration de l’agence onusienne. Une participation controversée pour un Etat dont les opérations militaires…",
+   "date": "2027-01-01T19:07:49+00:00",
+   "extrait": "Israël siège, à partir du 1ᵉʳ janvier et pour une durée d’un an, au conseil d’administration de l’agence onusienne. Une participation controversée pour un Etat dont les opérations militaires ont…",
    "tags": [
     "Politique",
     "Conflits"
@@ -561,18 +603,6 @@
     "Climat"
    ],
    "zone": "france"
-  },
-  {
-   "id": "b03f61a69359",
-   "titre": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "lien": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2027-01-01T16:22:45+00:00",
-   "extrait": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
   },
   {
    "id": "c29295cea9c2",
@@ -3427,38 +3457,6 @@
    "source": "franceinfo",
    "date": "2026-12-31T16:07:15+00:00",
    "extrait": "Dominique et Anne-Martine Sanglard ont perdu leur fils de 21 ans dans l'incendie du bar Le Constellation, en Suisse, lors du réveillon du Nouvel An 2026. Ils racontent à franceinfo une année de…",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "2d0e14cebc34",
-   "titre": "\"Je remplis la piste en une minute\" : à 82 ans, DJ Gloria fait danser les seniors en Suède",
-   "lien": "https://www.franceinfo.fr/monde/europe/reportage-je-remplis-la-piste-en-une-minute-a-82-ans-dj-gloria-fait-danser-les-seniors-en-suede_8351354.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-31T16:02:08+00:00",
-   "extrait": "Cette octogénaire fait carton plein pour le plaisir des plus de 50 ans qui ne demandent qu'à s'apprêter et passer un moment festif. Franceinfo s'est rendu à l'une de ses soirées qui a rassemblé plus…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "6ecdf2e32a96",
-   "titre": "Les étiquettes des bouteilles de champagne, première vitrine pour être « dans le rêve »",
-   "lien": "https://www.lemonde.fr/m-styles/article/2026/12/31/les-etiquettes-des-bouteilles-de-champagne-premiere-vitrine-pour-etre-dans-le-reve_6827002_4497319.html",
-   "source": "Le Monde",
-   "date": "2026-12-31T16:00:05+00:00",
-   "extrait": "Pour d’illustres maisons comme pour des marques plus récentes, les bouteilles sont bonnes à voir comme à boire. Tour d’horizon en images de 14 étiquettes qui ne manquent pas de tenue",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "b2db515fedec",
-   "titre": "Tempête Éric : les premières rafales de vent touchent déjà l'ouest du pays",
-   "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/tempete-eric-les-premieres-rafales-de-vent-touchent-deja-l-ouest-du-pays_8351369.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-31T15:59:01+00:00",
-   "extrait": "Le plus fort de la tempête Éric est attendu vendredi 1er janvier, avec des vents jusqu'à 130 km/h sur la côte ouest du pays. En conséquence, des trains sont supprimés, au point qu'aucun ne circulera…",
    "tags": [
     "Climat"
    ],
