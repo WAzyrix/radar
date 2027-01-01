@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2027-01-01T11:05:39+00:00",
+ "maj": "2027-01-01T12:05:41+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,30 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "7eb745acd846",
+   "titre": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "lien": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T11:30:00+00:00",
+   "extrait": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical…",
+   "tags": [
+    "Faille",
+    "IA"
+   ]
+  },
+  {
+   "id": "90eb99858eda",
+   "titre": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "lien": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T11:20:28+00:00",
+   "extrait": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo…",
+   "tags": [
+    "Faille",
+    "IA"
+   ]
+  },
   {
    "id": "0897eed15c39",
    "titre": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
@@ -3328,27 +3352,6 @@
    "source": "Korben",
    "date": "2026-12-18T14:49:21+00:00",
    "extrait": "Un site recense 477 dégradations de services en ligne, datées et sourcées avec des liens d'archives. Six fiches tirées au hasard tiennent face à leurs sources.",
-   "tags": []
-  },
-  {
-   "id": "c30d0e4cf11e",
-   "titre": "Just the Links - L'extension de l'EFF qui vire les résumés IA",
-   "lien": "https://korben.info/eff-just-the-links-resumes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-18T14:24:19+00:00",
-   "extrait": "L'EFF sort une extension libre qui retire les résumés IA de Google et Bing en modifiant l'adresse de recherche. Côté Google, l'astuce n'a rien d'officiel.",
-   "tags": [
-    "IA",
-    "Outil"
-   ]
-  },
-  {
-   "id": "2477c232960d",
-   "titre": "Test du SanDisk Extreme PRO V3, 2 To en USB4 pour les gros transferts",
-   "lien": "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-18T13:58:06+00:00",
-   "extrait": "Le SanDisk Extreme PRO Portable SSD V3 en 2 To fonctionne en USB4 à 40 Gbit/s, avec des débits annoncés jusqu'à 4 000 Mo/s en lecture et 3 800 Mo/s en écriture, et environ 2 500 Mo/s constatés. Il…",
    "tags": []
   }
  ]
