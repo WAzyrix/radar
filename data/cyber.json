@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2027-01-01T02:05:55+00:00",
+ "maj": "2027-01-01T03:06:00+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,21 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "888326b900ea",
+   "titre": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "lien": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T02:03:26+00:00",
+   "extrait": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build…",
+   "tags": [
+    "Faille",
+    "Ransomware",
+    "Fuite de données",
+    "IA",
+    "Outil"
+   ]
+  },
   {
    "id": "11193879d502",
    "titre": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -3329,18 +3344,6 @@
     "Fuite de données",
     "Malware",
     "Windows"
-   ]
-  },
-  {
-   "id": "8a086d7abc34",
-   "titre": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "lien": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T11:25:19+00:00",
-   "extrait": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls…",
-   "tags": [
-    "Jailbreak",
-    "IA"
    ]
   }
  ]
