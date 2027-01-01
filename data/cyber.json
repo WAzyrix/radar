@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2027-01-01T07:05:39+00:00",
+ "maj": "2027-01-01T07:41:34+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,31 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "e11e4fb4ad53",
+   "titre": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "lien": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T07:02:29+00:00",
+   "extrait": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO…",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "Windows"
+   ]
+  },
+  {
+   "id": "2d88ff376e3e",
+   "titre": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "lien": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T06:54:38+00:00",
+   "extrait": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team…",
+   "tags": [
+    "Fuite de données",
+    "Outil"
+   ]
+  },
   {
    "id": "8b38d9f6c310",
    "titre": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
@@ -3323,27 +3348,6 @@
    "date": "2026-12-18T13:31:00+00:00",
    "extrait": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur…",
    "tags": []
-  },
-  {
-   "id": "9a8de26280be",
-   "titre": "macOS sur Raspberry Pi 5 - Le doute tombe, la lenteur reste",
-   "lien": "https://korben.info/projectmalum-macos-raspberry-pi-5.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-18T12:02:32+00:00",
-   "extrait": "Jeff Geerling a fait démarrer macOS 27.2 sur son Raspberry Pi 5 avec Project Malum, à 1 ou 2 images par seconde au départ. Le nouvel installateur, qui exige un Mac Apple silicon, n'a pas encore été…",
-   "tags": []
-  },
-  {
-   "id": "3ae866dfddc0",
-   "titre": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "lien": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T12:02:23+00:00",
-   "extrait": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the…",
-   "tags": [
-    "Faille",
-    "IA"
-   ]
   }
  ]
 }
