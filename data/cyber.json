@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2027-01-01T06:05:37+00:00",
+ "maj": "2027-01-01T07:05:39+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,18 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "8b38d9f6c310",
+   "titre": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "lien": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "source": "The Hacker News",
+   "date": "2027-01-01T05:47:13+00:00",
+   "extrait": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on…",
+   "tags": [
+    "CVE",
+    "Faille"
+   ]
+  },
   {
    "id": "888326b900ea",
    "titre": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
@@ -3331,19 +3343,6 @@
    "tags": [
     "Faille",
     "IA"
-   ]
-  },
-  {
-   "id": "12db1dfe5357",
-   "titre": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "lien": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T11:37:38+00:00",
-   "extrait": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the…",
-   "tags": [
-    "Fuite de données",
-    "Malware",
-    "Windows"
    ]
   }
  ]
