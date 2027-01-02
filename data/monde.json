@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2027-01-02T04:05:41+00:00",
+ "maj": "2027-01-02T05:05:55+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,6 +22,67 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "9a35cf356817",
+   "titre": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
+   "lien": "https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/",
+   "source": "CBS News",
+   "date": "2027-01-02T05:03:39+00:00",
+   "extrait": "Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
+   "id": "033ae397f04c",
+   "titre": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+   "lien": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+   "source": "CBS News",
+   "date": "2027-01-02T05:02:22+00:00",
+   "extrait": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "1202db558999",
+   "titre": "U.S. declassifies report on Iran's \"efforts to target US officials\"",
+   "lien": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+   "source": "CBS News",
+   "date": "2027-01-02T04:56:00+00:00",
+   "extrait": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "a782d8124b4c",
+   "titre": "Dans le Gard, les riverains de l’ancien site chimique Solvay inquiets pour leur santé : « C’est un empoisonnement généralisé »",
+   "lien": "https://www.lemonde.fr/planete/article/2027/01/02/dans-le-gard-les-riverains-de-l-ancien-site-chimique-solvay-inquiets-pour-leur-sante-c-est-un-empoisonnement-generalise_6827445_3244.html",
+   "source": "Le Monde",
+   "date": "2027-01-02T04:30:17+00:00",
+   "extrait": "Santé publique France a confirmé l’existence d’un cluster de tumeurs du cerveau dans les communes de Salindres et Rousson. Des habitants réclament une étude de biosurveillance.",
+   "tags": [
+    "Santé"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "14d98589aa8b",
+   "titre": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
+   "lien": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
+   "source": "Le Monde",
+   "date": "2027-01-02T04:30:12+00:00",
+   "extrait": "Le premier ministre, Sébastien Lecornu, est parvenu à faire passer son budget grâce à un compromis qui repose en partie sur sa rétractibilité, mais qui nuit également à sa crédibilité sur les marchés.",
+   "tags": [
+    "Politique",
+    "Économie"
+   ],
+   "zone": "france"
+  },
+  {
    "id": "14e9cd9c26d3",
    "titre": "Massive storm ramps up in Southern California",
    "lien": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
@@ -34,6 +95,16 @@
    "zone": "usa"
   },
   {
+   "id": "e9000197ea41",
+   "titre": "Nos conseils de documentaires à voir en replay : Mory Sacko, la « Justine » de Sade, Marcello Mastroianni…",
+   "lien": "https://www.lemonde.fr/culture/article/2027/01/02/nos-conseils-de-documentaires-a-voir-en-replay-mory-sacko-la-justine-de-sade-marcello-mastroianni_6827441_3246.html",
+   "source": "Le Monde",
+   "date": "2027-01-02T04:00:12+00:00",
+   "extrait": "La Matinale du Monde vous propose une sélection de programmes à (re)voir en différé. Aujourd’hui, notamment, une relecture post-#MeToo de l’œuvre du marquis de Sade.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "7a713a9cca0c",
    "titre": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
    "lien": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
@@ -41,19 +112,6 @@
    "date": "2027-01-02T03:38:24+00:00",
    "extrait": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
    "tags": [
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "033ae397f04c",
-   "titre": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
-   "lien": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-   "source": "CBS News",
-   "date": "2027-01-02T03:07:01+00:00",
-   "extrait": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
-   "tags": [
-    "Politique",
     "Conflits"
    ],
    "zone": "usa"
@@ -149,16 +207,6 @@
    "tags": [
     "Conflits"
    ],
-   "zone": "usa"
-  },
-  {
-   "id": "9a35cf356817",
-   "titre": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
-   "lien": "https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/",
-   "source": "CBS News",
-   "date": "2027-01-02T01:18:06+00:00",
-   "extrait": "Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say.",
-   "tags": [],
    "zone": "usa"
   },
   {
@@ -3416,54 +3464,6 @@
     "Climat"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "42c24ba10063",
-   "titre": "NYPD ramps up security for Times Square New Year's Eve celebrations",
-   "lien": "https://www.cbsnews.com/video/nypd-ramps-up-security-measures-for-new-years-eve-in-times-square/",
-   "source": "CBS News",
-   "date": "2026-12-31T19:00:47+00:00",
-   "extrait": "The New York City Police Department is ramping up its security measures for Thursday's New Year's Eve ball drop in Times Square. CBS News' Anna Schecter reports.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "cdcc5413f0a4",
-   "titre": "Pelosi: \"I think impeachment is always on the table\" for Trump or Cabinet members",
-   "lien": "https://www.cbsnews.com/video/pelosi-impeachment-is-always-on-the-table/",
-   "source": "CBS News",
-   "date": "2026-12-31T18:59:44+00:00",
-   "extrait": "Former House Speaker Nancy Pelosi says Democrats have a responsibility to conduct oversight that they can't ignore. Asked by Robert Costa whether impeachment should be on the table for President…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "75d15abc805e",
-   "titre": "Lindsay Clancy jury will not be sequestered during retrial",
-   "lien": "https://www.cbsnews.com/video/lindsay-clancy-jury-will-not-be-sequestered-during-retrial/",
-   "source": "CBS News",
-   "date": "2026-12-31T18:58:35+00:00",
-   "extrait": "Lindsay Clancy's retrial in Massachusetts will not have a sequestered jury, a judge ruled at a hearing Wednesday. Meg Oliver has the details.",
-   "tags": [
-    "Justice"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "d69784e270a5",
-   "titre": "🔴 En direct : Emmanuel Macron présente ses derniers vœux du Nouvel An avant la fin de son mandat",
-   "lien": "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir",
-   "source": "France 24",
-   "date": "2026-12-31T18:58:30+00:00",
-   "extrait": "",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "monde"
   }
  ]
 }
