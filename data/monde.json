@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2027-01-02T15:05:54+00:00",
+ "maj": "2027-01-02T16:05:37+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,15 +19,17 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "France 24"
+ ],
  "articles": [
   {
    "id": "033ae397f04c",
-   "titre": "Watch Live: Trump gives update as U.S. and Israel resume strikes on Iran",
+   "titre": "Trump says strikes in Iran will continue until \"total victory\"",
    "lien": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "source": "CBS News",
-   "date": "2027-01-02T15:06:03+00:00",
-   "extrait": "President Trump said declassified intelligence will show he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit Tehran and Iran's holy city of Mashhad.",
+   "date": "2027-01-02T16:05:42+00:00",
+   "extrait": "President Trump said declassified intelligence shows he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit across Iran.",
    "tags": [
     "Politique",
     "Conflits"
@@ -35,16 +37,154 @@
    "zone": "usa"
   },
   {
+   "id": "929c596c650c",
+   "titre": "EN DIRECT, tempête Eric : la circulation des trains toujours perturbée dans le Sud-Ouest et le Grand-Est",
+   "lien": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-la-circulation-des-trains-toujours-perturbee-dans-le-sud-ouest-et-le-grand-est_6827295_3244.html",
+   "source": "Le Monde",
+   "date": "2027-01-02T15:58:49+00:00",
+   "extrait": "Les départements alpins, de leur côté, restent placés samedi en vigilance orange neige-verglas et avalanches jusqu’à minuit, selon le dernier bulletin de Météo-France.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "6238c403dd5f",
+   "titre": "Tempête Eric : fin de vigilance orange pour le Lot, les Hautes-Alpes et les Alpes-de-Haute-Provence, dix départements restent concernés par une alerte",
+   "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2027-01-02T15:56:49+00:00",
+   "extrait": "La vigilance rouge pluie-inondation a été levée dans les Landes et en Gironde, mais 13 départements de l'Hexagone sont toujours placés samedi en vigilance orange pour différents phénomènes.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "7e0fde0fa6f7",
+   "titre": "This week on \"Sunday Morning\" (Jan. 3)",
+   "lien": "https://www.cbsnews.com/news/this-week-on-sunday-morning-jan-3-2027/",
+   "source": "CBS News",
+   "date": "2027-01-02T15:52:48+00:00",
+   "extrait": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
    "id": "1d1f11b726d5",
-   "titre": "Frappes en Iran : \"Nous poursuivrons jusqu'à ce que tous les objectifs militaires soient atteints\", prévient Donald Trump",
+   "titre": "Guerre au Moyen-Orient : Emmanuel Macron annonce l'envoi d'une \"frégate de défense aérienne\" pour \"la protection de Chypre et de l'Europe\" face au risque de frappes iraniennes",
    "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
-   "date": "2027-01-02T14:56:09+00:00",
-   "extrait": "Ces bombardements ont fait 97 morts et 389 blessés, selon un bilan du ministère de la Santé iranien. En Irak, des frappes imputées aux Etats-Unis et à Israël ont fait 42 morts et 165 blessés.",
+   "date": "2027-01-02T15:47:33+00:00",
+   "extrait": "Les bombardements menés conjointement par les Etats-Unis et Israël samedi matin ont fait 97 morts et 389 blessés, selon un bilan du ministère de la Santé iranien. En Irak, des frappes ont également…",
    "tags": [
     "Politique",
     "Conflits",
     "Santé"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "7f24ab443dbe",
+   "titre": "La France à l’heure du déclassement : les finances publiques tricolores inquiètent le reste de l’Europe",
+   "lien": "https://www.lemonde.fr/politique/article/2027/01/02/la-france-a-l-heure-du-declassement-les-finances-publiques-tricolores-inquietent-le-reste-de-l-europe_6827493_823448.html",
+   "source": "Le Monde",
+   "date": "2027-01-02T15:46:13+00:00",
+   "extrait": "« La peur du déclassement français » (9/10). Pour s’endetter, la France doit depuis 2026 payer plus cher que tous les autres Etats de la zone euro, même l’Italie ou la Grèce. L’Hexagone est…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "61e37b95a63e",
+   "titre": "Trump says U.S. will continue striking Iran \"until all military objectives are completed\"",
+   "lien": "https://www.cbsnews.com/video/trump-says-us-will-continue-striking-iran-until-all-military-objectives-are-completed/",
+   "source": "CBS News",
+   "date": "2027-01-02T15:39:04+00:00",
+   "extrait": "President Trump delivered remarks at a news conference after the U.S. and Israel hit Iran with a new wave of strikes.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "ff4b70bd7d9c",
+   "titre": "En Ukraine, les frappes russes ont repris dans plusieurs régions, dont la capitale, après une fragile trêve du Nouvel an",
+   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-ont-repris-dans-plusieurs-regions-dont-la-capitale-apres-une-fragile-treve-du-nouvel-an_8353616.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2027-01-02T15:27:20+00:00",
+   "extrait": "Deux personnes sont mortes samedi matin dans la région de Kharkiv et à Zaporijjia, ont notamment rapporté les autorités ukrainiennes.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "94b7ece1351d",
+   "titre": "Lou Jeanmonnot et les Bleues du biathlon assomment la concurrence dans le relais de Pokljuka",
+   "lien": "https://www.lemonde.fr/sport/article/2027/01/02/lou-jeanmonnot-et-les-bleues-du-biathlon-assomment-la-concurrence-dans-le-relais-de-pokljuka_6827490_3242.html",
+   "source": "Le Monde",
+   "date": "2027-01-02T15:23:41+00:00",
+   "extrait": "L’équipe de France n’a jamais été inquiétée lors d’une course parfaitement lancée par Julia Simon, impériale sur les skis et derrière la carabine. Dans la matinée, leurs homologues masculins ont…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "ecd63b4b4d43",
+   "titre": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+   "lien": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2027-01-02T15:20:32+00:00",
+   "extrait": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+   "tags": [],
+   "zone": "monde"
+  },
+  {
+   "id": "42de6da4c523",
+   "titre": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+   "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2027-01-02T15:17:55+00:00",
+   "extrait": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". Téhéran a répliqué…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "01f0d4c07982",
+   "titre": "Storm batters California with flash floods, tornadoes and a blizzard",
+   "lien": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
+   "source": "CBS News",
+   "date": "2027-01-02T15:10:04+00:00",
+   "extrait": "Extreme weather including tornadoes slammed California on New Year's Day, leading officials to cancel the Rose Bowl Game.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "946bdd226407",
+   "titre": "Photos: See the aftermath of U.S.-Israel strikes",
+   "lien": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+   "source": "NPR",
+   "date": "2027-01-02T15:07:59+00:00",
+   "extrait": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "21cdffefacdb",
+   "titre": "\"C'est le bazar\" : en Savoie, la circulation toujours compliquée après le passage de la tempête Eric",
+   "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/reportage-c-est-le-bazar-en-savoie-la-circulation-toujours-compliquee-apres-le-passage-de-la-tempete-eric_8353583.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2027-01-02T14:58:18+00:00",
+   "extrait": "La circulation sur les routes des Alpes reste perturbée par de nouvelles fortes chutes de neige, samedi au lendemain d'importantes difficultés causées par la météo.",
+   "tags": [
+    "Climat"
    ],
    "zone": "france"
   },
@@ -56,19 +196,6 @@
    "date": "2027-01-02T14:55:25+00:00",
    "extrait": "La Russie avait enfreint ce deuxième cessez-le-feu près de 10 000 fois, selon Kiev. Il doit être suivi d’une troisième trêve, du 6 au 8 janvier, pour le Noël orthodoxe.",
    "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "42de6da4c523",
-   "titre": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
-   "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-02T14:51:19+00:00",
-   "extrait": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". Téhéran a répliqué…",
-   "tags": [
-    "Politique",
     "Conflits"
    ],
    "zone": "france"
@@ -104,6 +231,16 @@
    "zone": "france"
   },
   {
+   "id": "1a06ba95ff97",
+   "titre": "\"Tabloïd\" : Danny Boyle signe un film bancal sur l'ascension controversée du journal \"The Sun\"",
+   "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/tabloid-danny-boyle-signe-un-film-bancal-sur-l-ascension-controversee-du-journal-the-sun_8333454.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2027-01-02T14:40:21+00:00",
+   "extrait": "Malgré un début tonitruant, le réalisateur oscarisé de \"Slumdog Millionaire\" peine à s'affranchir de la pièce de théâtre qu'il adapte. Son film s'attache aux deux personnages principaux et néglige…",
+   "tags": [],
+   "zone": "france"
+  },
+  {
    "id": "c561dc7c52d9",
    "titre": "Vers un nouveau choc énergétique après les frappes israélo-américaines en Iran ?",
    "lien": "https://www.france24.com/fr/moyen-orient/20270102-vers-nouveau-choc-%C3%A9nerg%C3%A9tique-apr%C3%A8s-frappes-isra%C3%A9lo-am%C3%A9ricaines-iran",
@@ -117,14 +254,14 @@
    "zone": "monde"
   },
   {
-   "id": "ecd63b4b4d43",
-   "titre": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
-   "lien": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2027-01-02T14:34:29+00:00",
-   "extrait": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+   "id": "ba629947fe60",
+   "titre": "Les Françaises écrasent la concurrence et s'imposent sur le relais de Pokljuka en Coupe du monde de biathlon",
+   "lien": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-francaises-ecrasent-la-concurrence-et-s-imposent-sur-le-relais-de-pokljuka-en-coupe-du-monde-de-biathlon_8353610.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2027-01-02T14:34:46+00:00",
+   "extrait": "Déjà victorieuse du premier relais de la saison en décembre, l'équipe de France féminine a doublé la mise samedi en Slovénie. Elle a largement devancé la Suède et l'Autriche.",
    "tags": [],
-   "zone": "monde"
+   "zone": "france"
   },
   {
    "id": "d3758f9b1e60",
@@ -172,18 +309,6 @@
    "tags": [
     "Politique",
     "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "6238c403dd5f",
-   "titre": "Tempête Eric : 290 000 foyers toujours privés d'électricité en France à midi, annonce Enedis",
-   "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-02T14:18:19+00:00",
-   "extrait": "La vigilance rouge pluie-inondation a été levée dans les Landes et en Gironde, mais 13 départements de l'Hexagone sont toujours placés samedi en vigilance orange pour différents phénomènes.",
-   "tags": [
-    "Climat"
    ],
    "zone": "france"
   },
@@ -309,7 +434,7 @@
   },
   {
    "id": "76cbb4082d05",
-   "titre": "Sommeil, eau,alimentation équilibrée... Les bons conseils pour se remettre des excès des fêtes de fin d'année",
+   "titre": "Sommeil, hydratation, alimentation... Les bons conseils pour se remettre des excès des fêtes de fin d'année",
    "lien": "https://www.franceinfo.fr/replay-radio/c-est-ma-sante/sommeil-eau-alimentation-equilibree-les-bons-conseils-pour-se-remettre-des-exces-des-fetes-de-fin-d-annee_8314374.html#xtor=RSS-3-[lestitres]",
    "source": "franceinfo",
    "date": "2027-01-02T13:46:41+00:00",
@@ -405,15 +530,14 @@
   },
   {
    "id": "b8b1fcbf11f0",
-   "titre": "EN DIRECT, Iran : « Nous avons frappé plus fort que la première fois », affirme Donald Trump, après la reprise des bombardements israélo-américains",
+   "titre": "EN DIRECT, Iran : Donald Trump compte poursuivre les bombardements jusqu’à la « destruction de la machine de guerre iranienne » et s’en prend aux démocrates américains",
    "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-teheran-recense-pres-de-100-morts-apres-les-bombardements-americains-et-israeliens-incertitude-autour-du-sort-du-guide-supreme-iranien-mojtaba-khamenei_6827344_3210.html",
    "source": "Le Monde",
    "date": "2027-01-02T13:22:06+00:00",
-   "extrait": "Le ministère de la santé iranien a fait état de 97 morts et 389 blessés dans ces bombardements. Suivez les derniers événements.",
+   "extrait": "Au moins 161 personnes ont été tuées et plusieurs centaines blessées dans les frappes américano-israéliennes lancées contre l’Iran, a annoncé samedi un responsable médical iranien. Emmanuel Macron a…",
    "tags": [
     "Politique",
-    "Conflits",
-    "Santé"
+    "Conflits"
    ],
    "zone": "france"
   },
@@ -449,6 +573,16 @@
    "extrait": "Molly Poenitzsch didn't know she had a rare neurological condition until she had a stroke while 35 weeks pregnant.",
    "tags": [],
    "zone": "usa"
+  },
+  {
+   "id": "31fbebfd4929",
+   "titre": "« Enfant, au lieu d’aller à la mer, j’allais visiter des temples » : rencontre avec le cinéaste et illusionniste thaïlandais Sompot Chidgasornpongse",
+   "lien": "https://www.lemonde.fr/culture/article/2027/01/02/enfant-au-lieu-d-aller-a-la-mer-j-allais-visiter-des-temples-rencontre-avec-le-cineaste-et-illusionniste-thailandais-sompot-chidgasornpongse_6827484_3246.html",
+   "source": "Le Monde",
+   "date": "2027-01-02T13:00:16+00:00",
+   "extrait": "Assistant réalisateur de son compatriote Apichatpong Weerasethakul, le quadragénaire signe une troublante fiction avec « 9 temples vers le ciel ».",
+   "tags": [],
+   "zone": "france"
   },
   {
    "id": "45cdef5f4e2d",
@@ -749,18 +883,6 @@
    "zone": "france"
   },
   {
-   "id": "01f0d4c07982",
-   "titre": "Storm batters California with flash floods, tornadoes and a blizzard",
-   "lien": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
-   "source": "CBS News",
-   "date": "2027-01-02T10:51:47+00:00",
-   "extrait": "Extreme weather including tornadoes slammed California on New Year's Day, leading officials to cancel the Rose Bowl Game.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "78c724761770",
    "titre": "Frappes sur l’Iran : Téhéran annonce 25 morts et affirme qu’il ne cédera pas",
    "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-sur-l-iran-t%C3%A9h%C3%A9ran-annonce-25-morts-et-affirme-qu-il-ne-c%C3%A9dera-pas",
@@ -966,6 +1088,18 @@
    "date": "2027-01-02T09:37:42+00:00",
    "extrait": "Il s'agit d'une mesure de \"précaution\", a fait savoir vendredi le ministère des Affaires étrangères britannique.",
    "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "dd67ce017fb3",
+   "titre": "Les émissions des influenceurs sont devenues le canal de communication favori des athlètes, à leurs risques et périls",
+   "lien": "https://www.lemonde.fr/sport/article/2027/01/02/les-emissions-des-influenceurs-sont-devenues-le-canal-de-communication-favori-des-athletes-a-leurs-risques-et-perils_6827470_3242.html",
+   "source": "Le Monde",
+   "date": "2027-01-02T09:30:09+00:00",
+   "extrait": "« Le sport sous influence (5/6) ». Depuis plusieurs années, les sportifs font des émissions des streameurs le lieu privilégié où s’exprimer sans crainte d’être contredits. Malgré ce cadre rassurant…",
+   "tags": [
+    "Sport"
+   ],
    "zone": "france"
   },
   {
@@ -1915,7 +2049,7 @@
   },
   {
    "id": "a7e4a9dd50e3",
-   "titre": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "titre": "Celebratory gunfire during Texas New Year celebrations leaves one dead and eight hurt",
    "lien": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "date": "2027-01-01T19:52:32+00:00",
@@ -3344,145 +3478,6 @@
    "tags": [
     "Conflits"
    ],
-   "zone": "france"
-  },
-  {
-   "id": "54fbc20a024d",
-   "titre": "Plusieurs personnes se sont introduites dans une école en Alsace, des locaux techniques incendiés",
-   "lien": "https://www.franceinfo.fr/faits-divers/plusieurs-personnes-se-sont-introduites-dans-une-ecole-en-alsace-des-locaux-techniques-incendies_8352317.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-01T10:32:14+00:00",
-   "extrait": "Les salles de classe n'ont pas été touchées par les flammes. Pour autant, la mairie n'est pas en mesure de se prononcer sur \"les conditions de reprise des classes\" pour la rentrée scolaire lundi.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "011892a1221c",
-   "titre": "\"Une commémoration peut faire sens pour certaines victimes et pas du tout pour d'autres\", selon une psychiatre qui accompagne des survivants du drame de Crans-Montana",
-   "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-a-crans-montana-un-an-apres/une-commemoration-peut-faire-sens-pour-certaines-victimes-et-pas-du-tout-pour-d-autres-selon-une-psychiatre-qui-accompagne-des-survivants-de-l-incendie-de-crans-montana_8352341.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-01T10:29:51+00:00",
-   "extrait": "Un an après l'incendie, qui a fait 41 morts et 115 blessés en Suisse au Nouvel-An 2026, une cérémonie d'hommage est organisée le 1er janvier.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "30cac6535224",
-   "titre": "En Ukraine, au moins six personnes ont été tuées lors de violations par Moscou de la trêve de Nouvel An, dénonce l'armée",
-   "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-01T10:23:13+00:00",
-   "extrait": "\"Depuis le début de la deuxième phase du cessez-le-feu, 5 726 violations [ont été] commises par l'ennemi\", a déclaré vendredi l'état-major ukrainien sur les réseaux sociaux.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "4e40a3609d27",
-   "titre": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
-   "lien": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html",
-   "source": "Le Monde",
-   "date": "2027-01-01T10:19:12+00:00",
-   "extrait": "Six civils ont été tués depuis le début de la trêve en raison de violations commises par la Russie, a affirmé l’armée ukrainienne vendredi matin.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "00f9e3add535",
-   "titre": "Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
-   "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-01T10:06:33+00:00",
-   "extrait": "Dans un message publié par les médias d'Etat jeudi, l'ancien dirigeant de 95 ans s'est dit \"convaincu que, unis par le devoir et les principes, nous avancerons et surmonterons tous les obstacles\".",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "8a002b9b7ed9",
-   "titre": "Congo Brazza : vers un apaisement du climat politique ?",
-   "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-congo-brazza-vers-un-apaisement-du-climat-politique",
-   "source": "France 24",
-   "date": "2027-01-01T10:06:18+00:00",
-   "extrait": "🇨🇬 Au Congo, e général Jean-Marie Michel Mokoko et l'ancien ministre André Okombi Salissa, ont retrouvé la liberté ce mardi, après près de 10 ans de détention. Les deux opposants bénéficient d'une…",
-   "tags": [
-    "Politique",
-    "Climat"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "966cbba2ac17",
-   "titre": "Wemby bat un nouveau record en NBA et fait briller les Spurs face aux Hornets pour le Nouvel An",
-   "lien": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/wemby-bat-un-nouveau-record-en-nba-et-fait-briller-les-spurs-face-aux-hornets-pour-le-nouvel-an_8352296.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-01T10:03:25+00:00",
-   "extrait": "Lors du dernier match de NBA de 2026 jeudi, Victor Wembanyama a porté à 19 matchs d'affilée à 25 points ou plus le record des Spurs et y a ajouté 13 rebonds et quatre contres.",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "4509bda814b4",
-   "titre": "What's open and closed on New Year's Day 2027?",
-   "lien": "https://www.cbsnews.com/news/whats-open-closed-new-years-day-2027/",
-   "source": "CBS News",
-   "date": "2027-01-01T10:00:19+00:00",
-   "extrait": "Most retailers will keep their doors open, but banks and post offices are closed. Here's what to know.",
-   "tags": [],
-   "zone": "usa"
-  },
-  {
-   "id": "a85e7ed06d67",
-   "titre": "Visionnez le traditionnel feu d'artifice du Nouvel An sur les Champs-Elysées, à Paris",
-   "lien": "https://www.franceinfo.fr/culture/video-visionnez-le-traditionnel-feu-d-artifice-du-nouvel-an-sur-les-champs-elysees-a-paris_8352233.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-01T09:57:11+00:00",
-   "extrait": "Le bouquet final du feu d'artifice a rendu hommage à l'artiste DJ Mehdi, disparu en 2011, en diffusant son titre \"Signatune\", l'un des hymnes de la French Touch.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "18a7cf4a1da2",
-   "titre": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
-   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-01T09:50:07+00:00",
-   "extrait": "Le Premier ministre a également annoncé jeudi avoir demandé à l'Agence nationale de la sécurité des systèmes d'information de réévaluer \"dans les meilleurs délais (…) son appréciation\" sur la…",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "3c68db877b4b",
-   "titre": "EN DIRECT, tempête Eric : 52 000 foyers privés d’électricité dans le nord-ouest de la France",
-   "lien": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
-   "source": "Le Monde",
-   "date": "2027-01-01T09:36:41+00:00",
-   "extrait": "La tempête, qui affectera plus des deux tiers de la France hexagonale ce vendredi, cause déjà de fortes rafales de vent, jusqu’à 140 km/h sur la pointe bretonne. Les cumuls de pluie pourraient…",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9851c2454199",
-   "titre": "Plus de vingt personnes blessées, dont six grièvement, dans une explosion lors d'un feu de joie pour le Nouvel An dans l'Oise",
-   "lien": "https://www.franceinfo.fr/faits-divers/plus-de-vingt-personnes-blessees-dont-six-grievement-dans-une-explosion-lors-d-un-feu-de-joie-pour-le-nouvel-an-dans-l-oise_8352194.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-01T09:35:48+00:00",
-   "extrait": "Selon la préfecture, six personnes sont en \"urgence absolue\" et souffrent de \"brûlures ou de traumas\".",
-   "tags": [],
    "zone": "france"
   }
  ]

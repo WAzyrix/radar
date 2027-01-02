@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2027-01-02T15:05:54+00:00",
+ "maj": "2027-01-02T16:05:37+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,31 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "872e5292b458",
+   "titre": "Roblox warns of malicious games that can hack players' Windows PCs",
+   "lien": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+   "source": "BleepingComputer",
+   "date": "2027-01-02T16:04:44+00:00",
+   "extrait": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and…",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "Malware",
+    "Windows"
+   ]
+  },
+  {
+   "id": "9fe2446d4f51",
+   "titre": "The biggest cybersecurity and cyberattack stories of 2026",
+   "lien": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+   "source": "BleepingComputer",
+   "date": "2027-01-02T15:11:21+00:00",
+   "extrait": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in…",
+   "tags": [
+    "IA"
+   ]
+  },
   {
    "id": "13b462a73952",
    "titre": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
@@ -74,9 +99,8 @@
    "lien": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
    "source": "The Hacker News",
    "date": "2027-01-02T01:52:58+00:00",
-   "extrait": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report…",
+   "extrait": "The first known exploit chain targeting iOS 27 has emerged, and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and…",
    "tags": [
-    "CVE",
     "Faille",
     "Fuite de données",
     "Mobile"
@@ -3332,30 +3356,6 @@
    "date": "2026-12-18T19:54:51+00:00",
    "extrait": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault…",
    "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "3f7cfb7c7d37",
-   "titre": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "lien": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T17:45:31+00:00",
-   "extrait": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called…",
-   "tags": [
-    "Malware"
-   ]
-  },
-  {
-   "id": "76687b0fff96",
-   "titre": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "lien": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "source": "The Hacker News",
-   "date": "2026-12-18T17:44:35+00:00",
-   "extrait": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening…",
-   "tags": [
-    "CVE",
     "Faille",
     "Fuite de données"
    ]
