@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2027-01-02T11:05:37+00:00",
+ "maj": "2027-01-02T12:05:37+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -19,8 +19,145 @@
   "Tech",
   "Sport"
  ],
- "erreurs": [],
+ "erreurs": [
+  "France 24"
+ ],
  "articles": [
+  {
+   "id": "033ae397f04c",
+   "titre": "U.S., Israel resume major attacks on Iran after 10 months of war",
+   "lien": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+   "source": "CBS News",
+   "date": "2027-01-02T12:03:25+00:00",
+   "extrait": "President Trump says declassified intelligence will show he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit Tehran and Iran's holy city of Mashhad.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "ac1b80c4b0c9",
+   "titre": "Extended interview: Outgoing Speaker Mike Johnson",
+   "lien": "https://www.cbsnews.com/video/extended-interview-outgoing-speaker-mike-johnson/",
+   "source": "CBS News",
+   "date": "2027-01-02T12:00:07+00:00",
+   "extrait": "Outgoing House Speaker Mike Johnson reflects on his \"wild ride\" leading the House, shares why he believes history will be kind to President Trump, and previews the priorities of the new Congress and…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "6238c403dd5f",
+   "titre": "Tempête Eric : 290 000 foyers toujours privés d'électricité en France à midi, annonce Enedis",
+   "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2027-01-02T11:50:18+00:00",
+   "extrait": "La vigilance rouge pluie-inondation a été levée dans les Landes et en Gironde, mais 13 départements de l'Hexagone sont toujours placés samedi en vigilance orange pour différents phénomènes.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "e3026695be8b",
+   "titre": "Qu'est-ce que la \"mère de toutes les bombes\", utilisée par les Etats-Unis contre l'Iran ?",
+   "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2027-01-02T11:48:37+00:00",
+   "extrait": "La GBU-43, la plus puissante bombe non nucléaire de l'arsenal américain, crée une explosion comparable à 11 tonnes de TNT pour dégager des zones en surface. Elle n'avait été utilisée qu'une fois, en…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "42de6da4c523",
+   "titre": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+   "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2027-01-02T11:42:35+00:00",
+   "extrait": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". Téhéran a répliqué…",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "1d1f11b726d5",
+   "titre": "Guerre au Moyen-Orient : le site nucléaire d'enrichissement de Natanz, dans le centre de l'Iran, visé par de nouvelles frappes",
+   "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2027-01-02T11:38:35+00:00",
+   "extrait": "Le site nucléaire de \"Natanz a de nouveau été attaqué\", a déclaré la télévision d'Etat iranienne, sans fournir plus d'information.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "844bde43a027",
+   "titre": "L'Iran dément tout projet d'assassinat et d'attaque sur le sol américain, comme l'affirme Donald Trump pour justifier les nouvelles frappes israélo-américaines",
+   "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/accuse-par-donald-trump-de-projeter-des-assassinats-et-des-attaques-sur-le-sol-americain-avec-des-armes-chimiques-sur-le-sol-americain-l-iran-dement_8353454.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2027-01-02T11:33:09+00:00",
+   "extrait": "Dans un communiqué, les Gardiens de la Révolution ont qualifié samedi ces accusations de \"nouveaux mensonges\" des Etats-Unis.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "02169dcbe365",
+   "titre": "\"Il a tout ce qu'il faut pour réussir\" : Hugo Yimga-Moukouri, nouveau grand espoir du basket français ?",
+   "lien": "https://www.franceinfo.fr/sports/basket/il-a-tout-ce-qu-il-faut-pour-reussir-hugo-yimga-moukouri-nouveau-grand-espoir-du-basket-francais_8353442.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2027-01-02T11:17:28+00:00",
+   "extrait": "Le jeune ailier de Nanterre est attendu au premier tour de la draft de la NBA, ce qui lui offrirait un contrat garanti avec la franchise qui le choisira.",
+   "tags": [
+    "Sport"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "74c69e453201",
+   "titre": "How fresh attacks on Iran by US and Israel have unfolded",
+   "lien": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2027-01-02T11:15:04+00:00",
+   "extrait": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile…",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "2ddba383f444",
+   "titre": "What we know about US and Israel's latest strikes on Iran",
+   "lien": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2027-01-02T11:13:58+00:00",
+   "extrait": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "d169127ca3ba",
+   "titre": "Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient après les frappes américano-israéliennes en Iran",
+   "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html#xtor=RSS-3-[lestitres]",
+   "source": "franceinfo",
+   "date": "2027-01-02T11:05:02+00:00",
+   "extrait": "Les frappes israéliennes et américaines ont par ailleurs entraîné la fermeture d'espaces aériens au Moyen-Orient et des dizaines d'annulations et de déroutements de vols.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "france"
+  },
   {
    "id": "d8d551767c2c",
    "titre": "\"C'est de pire en pire\" : après de nouvelles frappes américaines et israéliennes en Iran, les villes d'Israël sous la menace des missiles iraniens",
@@ -35,28 +172,17 @@
    "zone": "france"
   },
   {
-   "id": "6238c403dd5f",
-   "titre": "Tempête Eric : 350 000 foyers privés d'électricité en France à 8 heures, annonce Enedis",
-   "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-02T10:59:04+00:00",
-   "extrait": "La vigilance rouge pluie-inondation a été levée dans les Landes et en Gironde, mais 13 départements de l'Hexagone sont toujours placés samedi matin en vigilance orange pour différents phénomènes.",
+   "id": "a00aca430580",
+   "titre": "Un sapeur-pompier meurt dans un incendie à Longwy, en Meurthe-et-Moselle, un autre grièvement blessé ; « la nation tout entière est à leurs côtés », réagit Laurent Nuñez",
+   "lien": "https://www.lemonde.fr/societe/article/2027/01/02/un-sapeur-pompier-meurt-dans-un-incendie-a-longwy-en-meurthe-et-moselle-un-autre-grievement-blesse-la-nation-tout-entiere-est-a-leurs-cotes-reagit-laurent-nunez_6827474_3224.html",
+   "source": "Le Monde",
+   "date": "2027-01-02T11:00:36+00:00",
+   "extrait": "« Ce drame nous rappelle les risques auxquels s’exposent nos sapeurs-pompiers pour protéger nos concitoyens », a insisté le ministre de l’intérieur.",
    "tags": [
+    "Politique",
     "Climat"
    ],
    "zone": "france"
-  },
-  {
-   "id": "2ddba383f444",
-   "titre": "What we know about US and Israel's latest strikes on Iran",
-   "lien": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2027-01-02T10:58:36+00:00",
-   "extrait": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
   },
   {
    "id": "85845332dcc2",
@@ -83,31 +209,6 @@
    "zone": "france"
   },
   {
-   "id": "74c69e453201",
-   "titre": "Why have the US and Israel launched fresh strikes on Iran?",
-   "lien": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2027-01-02T10:52:36+00:00",
-   "extrait": "New US-Israeli strikes on Iran have sparked a new wave of hostilities across the Gulf, as explosions have been in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait also say they…",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "033ae397f04c",
-   "titre": "U.S., Israel resume major attacks on Iran after 10 months of war",
-   "lien": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-   "source": "CBS News",
-   "date": "2027-01-02T10:52:27+00:00",
-   "extrait": "President Trump says declassified intelligence will show he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit Tehran and Iran's holy city of Mashhad.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "01f0d4c07982",
    "titre": "Storm batters California with flash floods, tornadoes and a blizzard",
    "lien": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
@@ -118,19 +219,6 @@
     "Climat"
    ],
    "zone": "usa"
-  },
-  {
-   "id": "42de6da4c523",
-   "titre": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
-   "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-02T10:51:01+00:00",
-   "extrait": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". Téhéran a répliqué…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
   },
   {
    "id": "78c724761770",
@@ -191,26 +279,14 @@
    "zone": "france"
   },
   {
-   "id": "d169127ca3ba",
-   "titre": "Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient",
-   "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-02T10:19:57+00:00",
-   "extrait": "Les frappes israéliennes et américaines ont par ailleurs entraîné la fermeture d'espaces aériens au Moyen-Orient et des dizaines d'annulations et de déroutements de vols.",
+   "id": "073ac0ac6f9a",
+   "titre": "« Avec l’IA, c’est la première fois que la machine élabore elle-même, de façon largement autonome, sa stratégie de recherche »",
+   "lien": "https://www.lemonde.fr/idees/article/2027/01/02/avec-l-ia-c-est-la-premiere-fois-que-la-machine-elabore-elle-meme-de-facon-largement-autonome-sa-strategie-de-recherche_6827472_3232.html",
+   "source": "Le Monde",
+   "date": "2027-01-02T10:30:03+00:00",
+   "extrait": "Les progrès de l’intelligence artificielle concernent toutes les sciences et interrogent même l’avenir de la connaissance scientifique, estime Thierry Poibeau, directeur de recherche au CNRS…",
    "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "1d1f11b726d5",
-   "titre": "Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
-   "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-02T10:15:04+00:00",
-   "extrait": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités…",
-   "tags": [
-    "Conflits"
+    "Tech"
    ],
    "zone": "france"
   },
@@ -366,14 +442,14 @@
   },
   {
    "id": "a9253b564daf",
-   "titre": "EN DIRECT, Iran : représailles iraniennes, réactions politiques en cascade, vols annulés… les bombardements israélo-américains secouent tout le Moyen-Orient",
+   "titre": "EN DIRECT : l’Iran recense au moins 97 morts dans les attaques israélo-américaines ; des bombardements « de grande ampleur » menés sur le site d’enrichissement d’uranium de Natanz",
    "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html",
    "source": "Le Monde",
    "date": "2027-01-02T09:20:04+00:00",
-   "extrait": "Les Etats-Unis de Donald Trump et Israël ont lancé, dans la nuit, une série de bombardements contre l’Iran, près d’un an après le début de la guerre au Moyen-Orient. Téhéran a riposté par des tirs…",
+   "extrait": "Le ministère de la santé iranien a fait état de 97 morts et 389 blessés dans les bombardements israélo-américains, dont des femmes et enfants. Suivez les derniers développements.",
    "tags": [
-    "Politique",
-    "Conflits"
+    "Conflits",
+    "Santé"
    ],
    "zone": "france"
   },
@@ -401,6 +477,28 @@
     "Économie",
     "Tech"
    ],
+   "zone": "france"
+  },
+  {
+   "id": "334ffa8cdee5",
+   "titre": "Retour sur 2026, l’année où la social-démocratie a été balayée du pouvoir en Europe",
+   "lien": "https://www.lemonde.fr/international/article/2027/01/02/retour-sur-2026-l-annee-ou-la-social-democratie-a-ete-balayee-du-pouvoir-en-europe_6827468_3210.html",
+   "source": "Le Monde",
+   "date": "2027-01-02T09:00:10+00:00",
+   "extrait": "A la fin de l’année 2026, les sociaux-démocrates n’étaient ainsi plus que trois autour de la table du Conseil des 27 chefs d’Etat et de gouvernement de l’UE. Un quart des gouvernements du Vieux…",
+   "tags": [
+    "Politique"
+   ],
+   "zone": "france"
+  },
+  {
+   "id": "13c5bc962101",
+   "titre": "Comment l’Europe fortifie ses frontières face à la Russie",
+   "lien": "https://www.lemonde.fr/videos/video/2027/01/02/comment-l-europe-fortifie-ses-frontieres-face-a-la-russie_6827467_1669088.html",
+   "source": "Le Monde",
+   "date": "2027-01-02T09:00:09+00:00",
+   "extrait": "En 16 ans, l’Union européenne a multiplié les murs, clôtures et barbelés à ses frontières orientales.",
+   "tags": [],
    "zone": "france"
   },
   {
@@ -772,6 +870,16 @@
    "source": "Le Monde",
    "date": "2027-01-02T04:00:12+00:00",
    "extrait": "La Matinale du Monde vous propose une sélection de programmes à (re)voir en différé. Aujourd’hui, notamment, une relecture post-#MeToo de l’œuvre du marquis de Sade.",
+   "tags": [],
+   "zone": "france"
+  },
+  {
+   "id": "183a483d12d6",
+   "titre": "La Leyre, l’Aquitaine entre terre et mer",
+   "lien": "https://www.lemonde.fr/m-styles/article/2027/01/02/la-leyre-l-aquitaine-entre-terre-et-mer_6827442_4497319.html",
+   "source": "Le Monde",
+   "date": "2027-01-02T04:00:05+00:00",
+   "extrait": "Chaque mercredi et samedi, jusqu’au 2 janvier, découvrez notre sélection de dix voyages, en France et en Europe. Aujourd’hui, le nᵒ 1 de notre classement. Sous une voûte végétale qui lui vaut le…",
    "tags": [],
    "zone": "france"
   },
@@ -3371,111 +3479,6 @@
     "Politique",
     "Économie",
     "Tech"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "92f9b77fb47a",
-   "titre": "La réforme du système des transferts des footballeurs, véritable révolution ou simple avancée « cosmétique » ?",
-   "lien": "https://www.lemonde.fr/sport/article/2027/01/01/la-reforme-du-systeme-des-transferts-des-footballeurs-veritable-revolution-ou-simple-avancee-cosmetique_6827275_3242.html",
-   "source": "Le Monde",
-   "date": "2027-01-01T06:00:03+00:00",
-   "extrait": "Les nouvelles règles encadrant les transferts internationaux entrent en vigueur ce vendredi. Fruits d’un compromis politique entre la FIFA et les syndicats des footballeurs, elles préservent la…",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "cde7e74560f6",
-   "titre": "Wemby, Seixas, équipes de France : 2027, une année pour rêver des défis les plus impossibles pour le sport français",
-   "lien": "https://www.franceinfo.fr/sports/wemby-seixas-equipes-de-france-2027-une-annee-pour-rever-des-defis-les-plus-impossibles-pour-le-sport-francais_8341406.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-01T06:00:02+00:00",
-   "extrait": "L'année 2026 est désormais refermée, place donc à 2027, ces bonnes résolutions et ces rêves. Pour le sport français, ces 365 prochains jours pourraient faire naître des sacres inédits, des…",
-   "tags": [
-    "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "82d7b3c8526f",
-   "titre": "Un nouvel ailier pour le PSG, le cas Lucas Chevalier, quels mouvements pour les candidats à l'Europe... Quatre questions sur le mercato d'hiver en Ligue 1",
-   "lien": "https://www.franceinfo.fr/sports/foot/ligue-1/un-nouvel-ailier-pour-le-psg-le-cas-lucas-chevalier-quels-mouvements-pour-les-candidats-a-l-europe-quatre-questions-sur-le-mercato-d-hiver-en-ligue-1_8348699.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-01T06:00:02+00:00",
-   "extrait": "Le marché des transferts hivernal s'ouvre vendredi, pour se conclure le 1er février avec, comme souvent, bonnes affaires et ajustements à faire.",
-   "tags": [
-    "Économie",
-    "Sport"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "b959749c85a8",
-   "titre": "« Je regarde le monde à travers les fenêtres plutôt qu’à travers les écrans » : pour le musicien Jonny Greenwood, une beauté après l’autre",
-   "lien": "https://www.lemonde.fr/culture/article/2027/01/01/je-regarde-le-monde-a-travers-les-fenetres-plutot-qu-a-travers-les-ecrans-pour-le-musicien-jonny-greenwood-une-beaute-apres-l-autre_6827276_3246.html",
-   "source": "Le Monde",
-   "date": "2027-01-01T06:00:01+00:00",
-   "extrait": "Deux albums de l’Anglais ont marqué 2026, conçus avec les Israéliens Shye Ben Tzur et Dudu Tassa, autour de rythmes indiens et moyen-orientaux.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "988bddc7932e",
-   "titre": "EN DIRECT, guerre en Ukraine : l’interdiction d’importer du gaz naturel liquéfié russe est entrée en vigueur dans l’Union européenne",
-   "lien": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-l-interdiction-d-importer-du-gaz-naturel-liquefie-russe-est-entree-en-vigueur-dans-l-union-europeenne_6825724_3210.html",
-   "source": "Le Monde",
-   "date": "2027-01-01T05:45:05+00:00",
-   "extrait": "Derrière les Etats-Unis, dont l’Union européenne est de plus en plus dépendante, la Russie restait, en 2026, le deuxième fournisseur de gaz naturel liquéfié, jusqu’à jeudi soir.",
-   "tags": [
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "58407c73b5bc",
-   "titre": "Pékin prévoit une \"riposte\" après l'interdiction de la vente de voitures chinoises aux États-Unis",
-   "lien": "https://www.france24.com/fr/info-en-continu/20270101-p%C3%A9kin-pr%C3%A9voit-une-riposte-apr%C3%A8s-l-interdiction-de-la-vente-de-voitures-chinoises-aux-%C3%A9tats-unis",
-   "source": "France 24",
-   "date": "2027-01-01T05:44:14+00:00",
-   "extrait": "La Chine a annoncé vendredi prévoir \"une riposte\" contre les États-Unis, après l'interdiction par Washington de la vente de voitures chinoises pour au moins 15 ans.",
-   "tags": [],
-   "zone": "monde"
-  },
-  {
-   "id": "a366416c5f93",
-   "titre": "La Chine menace de représailles après l'interdiction de la vente de ses voitures aux États-Unis",
-   "lien": "https://www.france24.com/fr/%C3%A9co-tech/20270101-la-chine-menace-de-repr%C3%A9sailles-apr%C3%A8s-l-interdiction-de-la-vente-de-ses-voitures-aux-%C3%A9tats-unis",
-   "source": "France 24",
-   "date": "2027-01-01T05:44:14+00:00",
-   "extrait": "Après la signature par Donald Trump d'une loi interdisant la vente de véhicules chinois sur le marché américain jusqu'en 2042, Pékin a promis vendredi une \"riposte\", sans en préciser la nature.",
-   "tags": [
-    "Politique",
-    "Économie"
-   ],
-   "zone": "monde"
-  },
-  {
-   "id": "862350e13b8d",
-   "titre": "Un double carambolage fait une trentaine de blessés dont 4 en urgence absolue sur l'A64 dans les Pyrénées-Atlantiques",
-   "lien": "https://www.franceinfo.fr/faits-divers/accident/un-double-carambolage-fait-une-trentaine-de-blesses-dont-10-graves-sur-l-a64-dans-les-pyrenees-atlantiques_8351747.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-01T05:42:06+00:00",
-   "extrait": "Selon la gendarmerie, la météo a provoqué l'accident. Une partie de la circulation a été totalement fermée entre Bayonne et Toulouse, après ce double carambolage survenu jeudi à hauteur de Lahontan…",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "9c39edb155b1",
-   "titre": "Un des avocats de familles de victimes de Crans-Montana dénonce \"l'insincérité, la dissimulation et du maquillage\" de la part des époux Moretti après un an d’enquête",
-   "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-a-crans-montana-un-an-apres/un-des-avocats-de-familles-de-victimes-de-crans-montana-denonce-l-insincerite-la-dissimulation-et-du-maquillage-de-la-part-des-epoux-moretti-apres-un-an-d-enquete_8352128.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2027-01-01T05:34:02+00:00",
-   "extrait": "Selon Christophe de Galembert, l'enquête menée par le parquet du canton du Valais démontre que rien n'a été fait \"dans les règles de l'art\", des travaux de rénovation du bar en 2015 à la manière…",
-   "tags": [
-    "Climat",
-    "Justice"
    ],
    "zone": "france"
   }
