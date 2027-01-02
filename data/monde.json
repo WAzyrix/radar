@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2027-01-01T23:05:38+00:00",
+ "maj": "2027-01-02T00:05:39+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,24 +22,98 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "033ae397f04c",
+   "titre": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+   "lien": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+   "source": "CBS News",
+   "date": "2027-01-02T00:05:49+00:00",
+   "extrait": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "14e9cd9c26d3",
+   "titre": "Massive storm ramps up in Southern California",
+   "lien": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
+   "source": "CBS News",
+   "date": "2027-01-02T00:01:51+00:00",
+   "extrait": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "9a35cf356817",
    "titre": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
    "lien": "https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/",
    "source": "CBS News",
-   "date": "2027-01-01T23:02:09+00:00",
+   "date": "2027-01-02T00:00:08+00:00",
    "extrait": "Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say.",
    "tags": [],
    "zone": "usa"
   },
   {
+   "id": "064f15eaf4db",
+   "titre": "The U.S. and Israel have launched new strikes against Iran",
+   "lien": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+   "source": "NPR",
+   "date": "2027-01-01T23:48:46+00:00",
+   "extrait": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "c61786dbb891",
+   "titre": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "lien": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "date": "2027-01-01T23:42:46+00:00",
+   "extrait": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+   "tags": [
+    "Politique",
+    "Conflits"
+   ],
+   "zone": "monde"
+  },
+  {
+   "id": "2375a0f907fc",
+   "titre": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+   "lien": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/",
+   "source": "CBS News",
+   "date": "2027-01-01T23:29:00+00:00",
+   "extrait": "The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal.",
+   "tags": [
+    "Climat",
+    "Sport"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "3b9a3325f33e",
+   "titre": "From Fiona the hippo to Punch the monkey: Remembering the animals of 2026",
+   "lien": "https://www.cbsnews.com/video/from-fiona-the-hippo-to-punch-the-monkey-remembering-the-animals-of-2026/",
+   "source": "CBS News",
+   "date": "2027-01-01T23:11:52+00:00",
+   "extrait": "From Fiona, the hippo known for surviving her premature birth, to the viral Japanese macaque Punch, we lost some beloved animals in 2026. CBS News' Juliette Goodrich remembers them and others who…",
+   "tags": [],
+   "zone": "usa"
+  },
+  {
    "id": "febac1f16145",
-   "titre": "EN DIRECT, Iran : des explosions entendues dans plusieurs villes dont Téhéran et Machhad",
+   "titre": "EN DIRECT, Iran : ​Donald Trump annonce que les Etats-Unis ont bombardé massivement l’Iran pour « éradiquer » les gardiens de la révolution ; Israël confirme une opération « conjointe »",
    "lien": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html",
    "source": "Le Monde",
    "date": "2027-01-01T22:45:31+00:00",
-   "extrait": "Trois explosions ont secoué, tôt samedi, Machhad, deuxième ville du pays, selon un média d’Etat. La préparation, par l’administration de Donald Trump, d’une nouvelle offensive d’ampleur contre…",
+   "extrait": "La préparation, par l’administration de Donald Trump, d’une nouvelle offensive d’ampleur contre l’Iran était évoquée depuis plusieurs jours dans les médias américains. Selon l’armée israélienne, les…",
    "tags": [
-    "Politique"
+    "Politique",
+    "Conflits"
    ],
    "zone": "france"
   },
@@ -224,19 +298,6 @@
    "zone": "france"
   },
   {
-   "id": "c61786dbb891",
-   "titre": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "lien": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "date": "2027-01-01T20:52:08+00:00",
-   "extrait": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "monde"
-  },
-  {
    "id": "56bedb179caf",
    "titre": "Truck explosion in New York City injures eight people",
    "lien": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
@@ -340,18 +401,6 @@
    "zone": "france"
   },
   {
-   "id": "14e9cd9c26d3",
-   "titre": "Massive storm ramps up in Southern California",
-   "lien": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
-   "source": "CBS News",
-   "date": "2027-01-01T19:26:00+00:00",
-   "extrait": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service.",
-   "tags": [
-    "Climat"
-   ],
-   "zone": "usa"
-  },
-  {
    "id": "68549d1aee58",
    "titre": "Tempête Eric : \"Les premiers constats font état de dégâts significatifs sur le réseau ferroviaire\", prévient la SNCF",
    "lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
@@ -375,19 +424,6 @@
     "Conflits"
    ],
    "zone": "france"
-  },
-  {
-   "id": "2375a0f907fc",
-   "titre": "Rose Bowl Game postponed to Saturday amid Southern California storm",
-   "lien": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/",
-   "source": "CBS News",
-   "date": "2027-01-01T19:07:06+00:00",
-   "extrait": "The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal.",
-   "tags": [
-    "Climat",
-    "Sport"
-   ],
-   "zone": "usa"
   },
   {
    "id": "ea410a657ca6",
@@ -3426,39 +3462,6 @@
     "Économie",
     "Tech"
    ],
-   "zone": "usa"
-  },
-  {
-   "id": "87e6ae8de4fa",
-   "titre": "En Irak, Bagdad accentue la pression sur les milices pro-iraniennes pour reprendre leur contrôle",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html",
-   "source": "Le Monde",
-   "date": "2026-12-31T17:30:03+00:00",
-   "extrait": "Fort du soutien de Washington, le premier ministre irakien, Ali Al-Zaidi, multiplie les mesures visant à reprendre le contrôle des factions armées chiites. Les résistances au désarmement de ces…",
-   "tags": [
-    "Politique",
-    "Conflits"
-   ],
-   "zone": "france"
-  },
-  {
-   "id": "c2c770d43152",
-   "titre": "Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
-   "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/en-images-australie-thailande-inde-le-monde-bascule-peu-a-peu-en-2027_8351408.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-31T17:24:51+00:00",
-   "extrait": "Avant l'Afrique, l'Europe et l'Amérique, les continents océanien et asiatique ont déjà commencé à célébrer le passage à la nouvelle année. Tour d'horizon des festivités à travers le monde.",
-   "tags": [],
-   "zone": "france"
-  },
-  {
-   "id": "8b8cd508a126",
-   "titre": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-   "lien": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-   "source": "NPR",
-   "date": "2026-12-31T17:24:51+00:00",
-   "extrait": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
-   "tags": [],
    "zone": "usa"
   }
  ]
