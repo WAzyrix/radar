@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2027-01-02T16:05:37+00:00",
+ "maj": "2027-01-02T17:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -35,6 +35,17 @@
     "Fuite de données",
     "Malware",
     "Windows"
+   ]
+  },
+  {
+   "id": "37b7c4e7b245",
+   "titre": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+   "lien": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+   "source": "The Hacker News",
+   "date": "2027-01-02T15:34:53+00:00",
+   "extrait": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit…",
+   "tags": [
+    "Fuite de données"
    ]
   },
   {
@@ -3347,18 +3358,6 @@
    "date": "2026-12-18T20:12:09+00:00",
    "extrait": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
    "tags": []
-  },
-  {
-   "id": "80944e86e423",
-   "titre": "Side-channel attack could leak 1Password vault data to any site",
-   "lien": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T19:54:51+00:00",
-   "extrait": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault…",
-   "tags": [
-    "Faille",
-    "Fuite de données"
-   ]
   }
  ]
 }
