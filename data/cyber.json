@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2027-01-02T12:05:37+00:00",
+ "maj": "2027-01-02T13:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,39 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "13b462a73952",
+   "titre": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "lien": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+   "source": "The Hacker News",
+   "date": "2027-01-02T12:30:52+00:00",
+   "extrait": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting…",
+   "tags": []
+  },
+  {
+   "id": "8a7c0776a5c4",
+   "titre": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "lien": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+   "source": "The Hacker News",
+   "date": "2027-01-02T12:25:16+00:00",
+   "extrait": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages…",
+   "tags": [
+    "Fuite de données"
+   ]
+  },
+  {
+   "id": "aff5ac26cafc",
+   "titre": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "lien": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+   "source": "The Hacker News",
+   "date": "2027-01-02T12:00:38+00:00",
+   "extrait": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker…",
+   "tags": [
+    "Faille",
+    "Fuite de données",
+    "Linux"
+   ]
+  },
   {
    "id": "afffd180eb6d",
    "titre": "Ma sélection 100% meufs pour votre veille tech 2027",
@@ -3326,39 +3359,6 @@
     "Faille",
     "Fuite de données"
    ]
-  },
-  {
-   "id": "14cf865ee48c",
-   "titre": "hotd0g - Une faille iPhone ouvre vos photos aux apps piégées",
-   "lien": "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-18T15:31:27+00:00",
-   "extrait": "Déposée sur GitHub avec son code le 11 décembre, la faille hotd0g permet à une app installée puis lancée de lire vos photos et les données des autres apps. Aucun correctif identifié pour l'instant.",
-   "tags": [
-    "Faille",
-    "Outil",
-    "Mobile"
-   ]
-  },
-  {
-   "id": "4ac1a0fb6b55",
-   "titre": "Booking.com : alerte sur les données d’identité",
-   "lien": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
-   "source": "Zataz",
-   "date": "2026-12-18T15:25:28+00:00",
-   "extrait": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur…",
-   "tags": [
-    "Fuite de données"
-   ]
-  },
-  {
-   "id": "1803fe7d0923",
-   "titre": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
-   "lien": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
-   "source": "Zataz",
-   "date": "2026-12-18T15:10:38+00:00",
-   "extrait": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies. Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur…",
-   "tags": []
   }
  ]
 }
