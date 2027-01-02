@@ -1,6 +1,6 @@
 {
  "categorie": "Cyber & info",
- "maj": "2027-01-02T02:05:38+00:00",
+ "maj": "2027-01-02T03:05:38+00:00",
  "sources": [
   "CERT-FR",
   "BleepingComputer",
@@ -23,6 +23,20 @@
  ],
  "erreurs": [],
  "articles": [
+  {
+   "id": "6f107b622ae4",
+   "titre": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "lien": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "source": "The Hacker News",
+   "date": "2027-01-02T01:52:58+00:00",
+   "extrait": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report…",
+   "tags": [
+    "CVE",
+    "Faille",
+    "Fuite de données",
+    "Mobile"
+   ]
+  },
   {
    "id": "639d5646de2a",
    "titre": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -3345,17 +3359,6 @@
     "IA",
     "Linux",
     "Windows"
-   ]
-  },
-  {
-   "id": "21ab7510fabb",
-   "titre": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "lien": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18T15:00:10+00:00",
-   "extrait": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need…",
-   "tags": [
-    "IA"
    ]
   }
  ]
