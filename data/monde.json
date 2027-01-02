@@ -1,6 +1,6 @@
 {
  "categorie": "Actu",
- "maj": "2027-01-02T03:05:38+00:00",
+ "maj": "2027-01-02T04:05:41+00:00",
  "sources": [
   "franceinfo",
   "Le Monde",
@@ -22,11 +22,35 @@
  "erreurs": [],
  "articles": [
   {
+   "id": "14e9cd9c26d3",
+   "titre": "Massive storm ramps up in Southern California",
+   "lien": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
+   "source": "CBS News",
+   "date": "2027-01-02T04:01:35+00:00",
+   "extrait": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service.",
+   "tags": [
+    "Climat"
+   ],
+   "zone": "usa"
+  },
+  {
+   "id": "7a713a9cca0c",
+   "titre": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+   "lien": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+   "source": "NPR",
+   "date": "2027-01-02T03:38:24+00:00",
+   "extrait": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+   "tags": [
+    "Conflits"
+   ],
+   "zone": "usa"
+  },
+  {
    "id": "033ae397f04c",
    "titre": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
    "lien": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "source": "CBS News",
-   "date": "2027-01-02T03:03:53+00:00",
+   "date": "2027-01-02T03:07:01+00:00",
    "extrait": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
    "tags": [
     "Politique",
@@ -57,18 +81,6 @@
    "tags": [
     "Politique",
     "Conflits"
-   ],
-   "zone": "usa"
-  },
-  {
-   "id": "14e9cd9c26d3",
-   "titre": "Massive storm ramps up in Southern California",
-   "lien": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
-   "source": "CBS News",
-   "date": "2027-01-02T02:42:04+00:00",
-   "extrait": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service.",
-   "tags": [
-    "Climat"
    ],
    "zone": "usa"
   },
@@ -189,7 +201,7 @@
    "lien": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
    "source": "France 24",
    "date": "2027-01-02T00:30:07+00:00",
-   "extrait": "Les États-Unis et Israël ont lancé tôt samedi une nouvelle série de bombardements contre l'Iran, le président américain Donald Trump qualifiant l'attaque de \"rarement vue dans l'ère militaire…",
+   "extrait": "Les États-Unis et Israël ont lancé tôt samedi une série de bombardements contre l'Iran, une attaque \"rarement vue dans l'ère militaire moderne\", selon Donald Trump. Il a affirmé au New York Times…",
    "tags": [
     "Politique",
     "Conflits"
@@ -3452,18 +3464,6 @@
     "Politique"
    ],
    "zone": "monde"
-  },
-  {
-   "id": "10a3a1ac81df",
-   "titre": "\"Le moment des choix arrive\" : Marine Le Pen forme des vœux \"d'espérance\" à cent jours de la présidentielle",
-   "lien": "https://www.franceinfo.fr/politique/marine-le-pen/video-le-moment-des-choix-arrive-marine-le-pen-forme-des-v-ux-d-esperance-a-cent-jours-de-la-presidentielle_8351768.html#xtor=RSS-3-[lestitres]",
-   "source": "franceinfo",
-   "date": "2026-12-31T18:53:44+00:00",
-   "extrait": "La candidate du RN estime que l'élection présidentielle doit permettre à la France \"de sortir du déni coupable et de l'inertie exaspérante dans lesquels le pays est plongé\".\"",
-   "tags": [
-    "Politique"
-   ],
-   "zone": "france"
   }
  ]
 }
